@@ -1,0 +1,74 @@
+{
+  "id": "25",
+  "title": "习题22",
+  "total": 5,
+  "chapter_total": 103,
+  "actual_total": 103,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者女性，36岁，脾破裂行脾切除术后1周，低热，腹腔引流管引流80～180ml淡咖啡色浑浊液体。目前考虑出现的并发症是",
+      "options": [
+        "A.膈下脓肿",
+        "B.胰瘘",
+        "C.脾床渗血",
+        "D.肠间隙感染",
+        "E.脾切除术后凶险性感染"
+      ],
+      "analysis": "2.脾切除术后引流液增多，有咖啡色或乳白色液引出应首先考虑胰瘘，首选引流液淀粉酶检查。 3.胰瘘流量不大，引流通畅多可自愈，不必急于其他处理。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "患者女性，36岁，脾破裂行脾切除术后1周，低热，腹腔引流管引流80～180ml淡咖啡色浑浊液体。可明确诊断的检查是",
+      "options": [
+        "A.查血淀粉酶",
+        "B.血常规",
+        "C.腹腔引流液白细胞",
+        "D.腹腔引流液淀粉酶",
+        "E.血培养"
+      ],
+      "analysis": "2.脾切除术后引流液增多，有咖啡色或乳白色液引出应首先考虑胰瘘，首选引流液淀粉酶检查。 3.胰瘘流量不大，引流通畅多可自愈，不必急于其他处理。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "患者女性，36岁，脾破裂行脾切除术后1周，低热，腹腔引流管引流80～180ml淡咖啡色浑浊液体。下一步应采取的治疗措施是",
+      "options": [
+        "A.通畅引流",
+        "B.拔除腹腔引流管",
+        "C.给予大剂量抗生素",
+        "D.引流管冲洗",
+        "E.手术清除病灶"
+      ],
+      "analysis": "2.脾切除术后引流液增多，有咖啡色或乳白色液引出应首先考虑胰瘘，首选引流液淀粉酶检查。 3.胰瘘流量不大，引流通畅多可自愈，不必急于其他处理。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "男，65岁，行腹腔镜胆囊切除手术，突然从气管插管中涌出大量粉红色泡沫样痰，BP80/50mmHg，HR130次/分，CVP36cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_急诊科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_急诊科/images/XB2.jpg' style='max-width:98%; width:auto;'>O，SpO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_急诊科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_急诊科/images/XB2.jpg' style='max-width:98%; width:auto;'>86%，心电图示ST段压低。对于该患者的正确诊断是",
+      "options": [
+        "A.低血容量休克",
+        "B.心源性休克",
+        "C.感染性休克",
+        "D.神经源性休克",
+        "E.过敏性休克"
+      ],
+      "analysis": "根据患者的临床表现和心电图、血流动力学监测结果，可以做出心源性休克的诊断，右心衰竭的患者中心静脉压升高、咳粉红色泡沫样痰。手术中没有大量出血、没有酸碱平衡的紊乱、患者也没有感染中毒的表现，可能的原因就是急性心肌梗死。已经出现右心衰竭的症状了，应该采取强心、脱水利尿的治疗方法，加快输液是错误的。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "男，65岁，行腹腔镜胆囊切除手术，突然从气管插管中涌出大量粉红色泡沫样痰，BP80/50mmHg，HR130次/分，CVP36cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_急诊科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_急诊科/images/XB2.jpg' style='max-width:98%; width:auto;'>O，SpO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_急诊科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_急诊科/images/XB2.jpg' style='max-width:98%; width:auto;'>86%，心电图示ST段压低。导致患者休克的原因是",
+      "options": [
+        "A.血容量不足",
+        "B.麻醉药物过敏",
+        "C.急性心肌梗死",
+        "D.急性腹膜炎",
+        "E.呼吸性酸中毒"
+      ],
+      "analysis": "根据患者的临床表现和心电图、血流动力学监测结果，可以做出心源性休克的诊断，右心衰竭的患者中心静脉压升高、咳粉红色泡沫样痰。手术中没有大量出血、没有酸碱平衡的紊乱、患者也没有感染中毒的表现，可能的原因就是急性心肌梗死。已经出现右心衰竭的症状了，应该采取强心、脱水利尿的治疗方法，加快输液是错误的。",
+      "answer": "C"
+    }
+  ]
+}

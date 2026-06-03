@@ -1,0 +1,74 @@
+{
+  "id": "41",
+  "title": "练习二",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列均为CT三维重建技术的有(    )。",
+      "options": [
+        "A.MPVR，SSD",
+        "B.VR，MPR",
+        "C.CTVE，CPR",
+        "D.SSD，CPR",
+        "E.MPR，MPVR"
+      ],
+      "analysis": "MPVR(multi-planar volume render- ing，多层面容积再现)、SSD(surface shaded dis- play，表面遮盖显示)、VR(volume rendering，容积再现)、CTVE（CT virtual endoscopy，CT仿真内镜成像技术）均属于三维重建技术，而 MPR(multi-planar reconstruction，多层面重建)和CPR（curved planar reconstruction，曲面重建)属于二维重建技术。 【避错】要记住各个重建技术英文缩小，MPR，CPR属于二维重建技术。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "关于CT增强扫描，说法不正确的是(    )。",
+      "options": [
+        "A.常规增强扫描常用于颅脑的扫描，对对比剂的注射速率要求严格",
+        "B.肝动脉供血的时相扫描称为肝动脉期扫描",
+        "C.不同的时相扫描需要设定不同的扫描时间",
+        "D.小剂量试验常用于寻求造影剂的峰值时间，寻找最佳延迟时间",
+        "E.CT值监测激发扫描能保证精确的扫描延迟时间"
+      ],
+      "analysis": "常规增强扫描常用于颅脑的扫描，对对比剂的注射速率及延迟时间要求不是十分严格。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "与MRI相比，下列哪一项是CT的优势",
+      "options": [
+        "A.无射线损伤",
+        "B.对比剂安全系数较大",
+        "C.对钙化和骨质结构敏感",
+        "D.直接多轴面成像",
+        "E.化学成像，信息量大"
+      ],
+      "analysis": "MRI对钙化和骨质结构不敏感，显示不如CT。其余均为MRI的优势。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "CT图像的放射状伪影通常产生于",
+      "options": [
+        "A.患者的自主或不自主运动",
+        "B.X射线剂量不足",
+        "C.计算机处理故障",
+        "D.电路不稳定",
+        "E.被检者身体上的高密度结构或异物"
+      ],
+      "analysis": "放射状伪影是由于扫描区域内密度差异较大所致，如金属异物、钡剂、碘油、枕骨内外隆凸周围等。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "与普通X线相比，CT的优点是",
+      "options": [
+        "A.密度分辨率高",
+        "B.空间分辨率高",
+        "C.时间分辨率高",
+        "D.空间分辨率低而时间分辨率高",
+        "E.密度分辨率低而空间分辨率高"
+      ],
+      "analysis": "CT的密度分辨率比普通X线高10～20倍。CT的空间分辨率不如X线图像高。",
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "239",
+  "title": "临床免疫学和免疫学检验（B1型题）",
+  "total": 5,
+  "chapter_total": 9,
+  "actual_total": 9,
+  "questions": [
+    {
+      "index": 1,
+      "title": "荧光素将吸收的光能转换为荧光的百分比，称之为",
+      "options": [
+        "A.荧光效率",
+        "B.荧光猝灭",
+        "C.激发波长",
+        "D.发射波长",
+        "E.荧光寿命"
+      ],
+      "analysis": "见荧光效率定义。一定条件下，荧光强度=荧光效率×激发光的光量子数。发射波长决定荧光色泽。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "荧光素不变的情况下，与荧光强度相关的参数是",
+      "options": [
+        "A.荧光效率",
+        "B.荧光猝灭",
+        "C.激发波长",
+        "D.发射波长",
+        "E.荧光寿命"
+      ],
+      "analysis": "见荧光效率定义。一定条件下，荧光强度=荧光效率×激发光的光量子数。发射波长决定荧光色泽。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "荧光素受到激发后，决定荧光颜色的是",
+      "options": [
+        "A.荧光效率",
+        "B.荧光猝灭",
+        "C.激发波长",
+        "D.发射波长",
+        "E.荧光寿命"
+      ],
+      "analysis": "见荧光效率定义。一定条件下，荧光强度=荧光效率×激发光的光量子数。发射波长决定荧光色泽。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "用于描述<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/SB125.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/SB125.jpg' style='max-width:98%; width:auto;'>I活度的单位是",
+      "options": [
+        "A.Bq",
+        "B.EC",
+        "C.Gy",
+        "D.MeV",
+        "E.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/XB1chuyi2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/XB1chuyi2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "Bq(贝克，放射性活度的国际单位)； EC(电子俘获，放射性核素衰变的一种形式)； Gy(戈瑞，吸收剂量的国际单位)；MeV(百万电子伏特，能量单位)；T（半衰期，核素衰变单位）。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "用于描述<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/SB125.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/SB125.jpg' style='max-width:98%; width:auto;'>I能量的单位是",
+      "options": [
+        "A.Bq",
+        "B.EC",
+        "C.Gy",
+        "D.MeV",
+        "E.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/XB1chuyi2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/XB1chuyi2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "Bq(贝克，放射性活度的国际单位)； EC(电子俘获，放射性核素衰变的一种形式)； Gy(戈瑞，吸收剂量的国际单位)；MeV(百万电子伏特，能量单位)；T（半衰期，核素衰变单位）。",
+      "answer": "D"
+    }
+  ]
+}

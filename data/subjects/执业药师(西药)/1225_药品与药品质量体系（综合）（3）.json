@@ -1,0 +1,74 @@
+{
+  "id": "1225",
+  "title": "药品与药品质量体系（综合）（3）",
+  "total": 5,
+  "chapter_total": 81,
+  "actual_total": 81,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于药物和药品下列说法错误的是（　　）。",
+      "options": [
+        "A.药物可以影响、改变或查明机体的生理功能及病理状态",
+        "B.药品质量无等级之分，只有符合规定与不符合规定之分",
+        "C.药品可用于预防、治疗、诊断人的疾病",
+        "D.药物只包括化学药和中药",
+        "E.药品具有结构复杂性、医用专属性和质量严格性"
+      ],
+      "analysis": "药物是可以影响、改变或查明机体的生理功能及病理状态，用于预防、治疗和诊断人的疾病，有目的地调节人的生理机能的物质，A项正确。药品质量还有其显著的特点，即不像其他商品一样，有质量等级之分，如优等品、一等品、二等品、合格品、残次品等，但都可以销售，而药品只有符合规定与不符合规定之分，B项正确。药品是指用于预防、治疗、诊断人的疾病，有目的地调节人的生理机能并规定有适应证或者功能主治、用法和用量的物质，包括化学药、中药和生物制品等，C项正确，D项错误。从药品的定义和分类可以看出，药品具有结构复杂性、医用专属性和质量严格性。E项正确。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "在药品质量标准中，药品的外观、臭、味等内容归属的项目为",
+      "options": [
+        "A.性状",
+        "B.鉴别",
+        "C.检查",
+        "D.含量测定",
+        "E.类别"
+      ],
+      "analysis": "本题考查药品质量标准正文性状项下的主要内容。药品质量标准正文性状项下包括外观、臭、味等内容，具有鉴别的意义，反映内在的质量。性状项下还包括溶解度和物理常数。物理常数不但具有鉴别的意义，也可反映药物的纯度，包括相对密度、馏程、熔点、凝点、比旋度、折光率、黏度、吸收系数、碘值、酸值和皂化值等。物理常数测定方法收载于《中国药典》附录。建议考生熟悉药品质量标准各部分主要包含的内容。本题答案应选A。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "中枢作用强的M胆碱受体拮抗剂药物是",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_4.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_4.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_5.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_5.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_6.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_6.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_7.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_7.jpg' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_8.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(西药)/images/YA265_156_8.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "本题考查M胆碱受体拮抗剂药物的构效关系及使用特点。A、D、E药物结构均属于季铵盐，水溶性大，不易通过血脑屏障，C山莨菪碱托品环上含有亲水性羟基(-OH)也不易通过血脑屏障，仅东莨菪碱为环氧基(醚类结构)脂溶性较大，可通过血脑屏障到达脑脊液，其中枢作用强，故本题答案应选B。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "氨苄青霉素在含乳酸钠的复方氯化钠输液中4小时后损失20%，是由于（　　）。",
+      "options": [
+        "A.溶剂组成改变引起",
+        "B.pH值改变",
+        "C.离子作用",
+        "D.配合量",
+        "E.混合顺序"
+      ],
+      "analysis": "有些离子能加速某些药物水解反应，如乳酸根离子能加速氨苄青霉素和青霉素G的水解，氨苄青霉素在含乳酸钠的复方氯化钠输液中4小时后损失20%。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "为适应治疗或预防的需要而制成的药物应用形式称为（　　）。",
+      "options": [
+        "A.调剂",
+        "B.剂型",
+        "C.方剂",
+        "D.制剂",
+        "E.药剂学"
+      ],
+      "analysis": "药物在临床应用之前，一般都必须制成适合于诊断、治疗和预防疾病的应用形式，以充分发挥药效、减少毒副作用、便于运输、使用与保存。这种适合于疾病的诊断、治疗或预防的需要而制备的不同给药形式，称为药物剂型，简称剂型。",
+      "answer": "B"
+    }
+  ]
+}

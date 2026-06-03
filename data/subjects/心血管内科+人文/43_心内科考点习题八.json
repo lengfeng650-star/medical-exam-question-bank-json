@@ -1,0 +1,74 @@
+{
+  "id": "43",
+  "title": "心内科考点习题八",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在心动周期中动脉血压最低的时相是(  )",
+      "options": [
+        "A.心房收缩期末",
+        "B.等容收缩相末",
+        "C.快速射血相末",
+        "D.减慢射血相末",
+        "E.快速充盈相末"
+      ],
+      "analysis": "动脉血压是指血液对单位面积主动脉管壁的侧压力。动脉血压升高在快速射血期。所以血压最低是在射血之前即等容收缩期末。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "左心衰竭时左室舒张末期压力(LV-EDP)一般应高于(  )",
+      "options": [
+        "A.1.3kPa(10mmHg)",
+        "B.2.7kPa(20mmHg)",
+        "C.3.3kPa(25mmHg)",
+        "D.2.0kPa(15mmHg)",
+        "E.4.0kPa(30mmHg)"
+      ],
+      "analysis": "左心衰竭时左室舒张末期压力一般应高2.0kPa(15mmHg)。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "心肌细胞内Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/~2+.jpg' style='max-width:98%; width:auto;'>降低的机制与下列哪一项因素无关(  )",
+      "options": [
+        "A.肌质网释放Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/~2+.jpg' style='max-width:98%; width:auto;'>减少",
+        "B.钙泵功能障碍",
+        "C.肌质网摄取Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/~2+.jpg' style='max-width:98%; width:auto;'>增多",
+        "D.细胞膜钙通道障碍",
+        "E.酸中毒"
+      ],
+      "analysis": "心肌细胞内Ca降低的机制与细胞膜钙通道障碍无关。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "心功能不全发展过程中无代偿意义的变化是(  )",
+      "options": [
+        "A.心肌肥大",
+        "B.心肌收缩力增强",
+        "C.心脏肌源性扩张",
+        "D.心率加快",
+        "E.全身血流重分布"
+      ],
+      "analysis": "心功能不全发展过程中无代偿意义的变化是心脏肌源性扩张",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "高血压早期病理变化主要是(  )",
+      "options": [
+        "A.周身细小动脉痉挛",
+        "B.高血压出现即有各脏器缺血改变",
+        "C.小动脉内膜粥样硬化斑块的出现",
+        "D.动脉内膜钙化",
+        "E.早期出现动脉内膜增生，管腔变窄"
+      ],
+      "analysis": "高血压早期病理变化主要是周身细小动脉痉挛。",
+      "answer": "A"
+    }
+  ]
+}

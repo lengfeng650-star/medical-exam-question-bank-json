@@ -1,0 +1,74 @@
+{
+  "id": "211",
+  "title": "历年习题（9）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "房间隔最薄弱的地方为",
+      "options": [
+        "A.近下腔动脉处",
+        "B.近冠状静脉窦处",
+        "C.卵圆窝处",
+        "D.近心内膜垫处",
+        "E.近上肺动脉处"
+      ],
+      "analysis": "卵圆窝缺损所引起房间隔缺损最为多见。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "以下叙述中，不属于早孕期间经阴道超声检查指征的为",
+      "options": [
+        "A.鉴别附件包块性质",
+        "B.鉴别子宫内孕与子宫外孕",
+        "C.除外前置胎盘",
+        "D.确定宫内孕的孕龄",
+        "E.除外异位妊娠"
+      ],
+      "analysis": "早期妊娠胎盘可以附着于子宫壁的任何部位，大约50%覆盖在子宫下段，此时不应视为低置或前置胎盘。因此，早孕期间不能诊断前置胎盘。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "经颞窗超声检查颅内结构不可以显示的为",
+      "options": [
+        "A.不可显示顶叶全貌",
+        "B.不可显示丘脑",
+        "C.不可显示侧脑室",
+        "D.不可显示小脑",
+        "E.不可显示脑中线"
+      ],
+      "analysis": "经颞窗超声检查颅内结构时，顶叶结构往往不可以全部显示。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "对于正常成人的二尖瓣口面积，正确的是",
+      "options": [
+        "A.>5.0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.2.0～4.9cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.4.0～4.9cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.1.0～1.9cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.2.0～2.9cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "正常成年人二尖瓣瓣口面积为4～5cm；小于或者等于2.5cm时属于狭窄。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "二尖瓣狭窄可以引起",
+      "options": [
+        "A.二尖瓣口血流速度减慢",
+        "B.左心房扩大",
+        "C.左心室扩大",
+        "D.主动脉扩张",
+        "E.左心室缩小"
+      ],
+      "analysis": "二尖瓣狭窄，左房内血容量增加，可以继发左房增大。",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "170",
+  "title": "常见急症（共用题干单选题）",
+  "total": 5,
+  "chapter_total": 12,
+  "actual_total": 12,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，女性，18岁。突发呼吸困难2天来诊。无发热，无咳嗽、咳痰，无胸痛，无意识障碍，既往体健。查体：T36.5℃，P110次/min，R31次/min，BP96/65mmHg，神志清，消瘦，双肺呼吸音清，无啰音，HR110次/min，律齐，无杂音，腹软，无压痛，双下肢不肿。为明确病因，首选检查是",
+      "options": [
+        "A.X线胸片",
+        "B.胸部CT",
+        "C.心脏超声",
+        "D.心电图",
+        "E.床旁血糖"
+      ],
+      "analysis": "青年女性，消瘦，突发呼吸困难入院，心肺查体无异常，首选须考虑有无糖尿病并发症，如酮症酸中毒，床旁血糖简便易行。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "患者，女性，18岁。突发呼吸困难2天来诊。无发热，无咳嗽、咳痰，无胸痛，无意识障碍，既往体健。查体：T36.5℃，P110次/min，R31次/min，BP96/65mmHg，神志清，消瘦，双肺呼吸音清，无啰音，HR110次/min，律齐，无杂音，腹软，无压痛，双下肢不肿。床旁血糖40mmol/L；[Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SBjia.jpg' style='max-width:98%; width:auto;'>]120mmol/L；血气分析：pH7.15，PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' style='max-width:98%; width:auto;'>90mmHg，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' style='max-width:98%; width:auto;'>18mmHg，BE-20mmol/L。患者诊断首先考虑为",
+      "options": [
+        "A.糖尿病酮症",
+        "B.糖尿病酮症酸中毒",
+        "C.糖尿病高渗",
+        "D.糖尿病高血糖高渗状态",
+        "E.呼吸性酸中毒"
+      ],
+      "analysis": "患者血糖明显升高，血钠低，血浆渗透压&lt;320mmol/L，血气分析提示代谢性酸中毒，首先考虑糖尿病酮症酸中毒，可查血酮或尿酮进一步明确。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "老年男性患者，胸痛2个月，加重3小时入院。既往高血压及糖尿病病史10年，吸烟史20年。查体：BP.94/70mmHg，神志清，肢端冷，呼吸促，双肺可及广泛湿啰音，HR128次/min，心律不齐，心音低钝，双下肢不肿。ECG提示窦性心律，V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' style='max-width:98%; width:auto;'>~V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB6.jpg' style='max-width:98%; width:auto;'>导联ST段明显压低。此患者的治疗是",
+      "options": [
+        "A.立即利尿抗心衰",
+        "B.补液维持血压",
+        "C.去甲肾上腺素升压",
+        "D.电复律",
+        "E.毛花苷C强心"
+      ],
+      "analysis": "患者为急性前壁心肌梗死，心源性休克，首先需血管活性药物升压，给氧，必要时呼吸机辅助通气，尽快行PCI。毛花苷C在心肌梗死24小时内属禁忌。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "老年男性患者，胸痛2个月，加重3小时入院。既往高血压及糖尿病病史10年，吸烟史20年。查体：BP.94/70mmHg，神志清，肢端冷，呼吸促，双肺可及广泛湿啰音，HR128次/min，心律不齐，心音低钝，双下肢不肿。ECG提示窦性心律，V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' style='max-width:98%; width:auto;'>~V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB6.jpg' style='max-width:98%; width:auto;'>导联ST段明显压低。患者首先考虑的诊断为",
+      "options": [
+        "A.肺栓塞",
+        "B.主动脉夹层",
+        "C.张力性气胸",
+        "D.肺部感染",
+        "E.急性冠脉综合征"
+      ],
+      "analysis": "老年患者，有胸痛，心电图提示心肌缺血，既往有冠心病高危因素，首先考虑为急性心肌梗死。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "患者，男性，28岁。因“发热4天，神志不清1天”入院。急诊行腰椎穿刺检查，压力320cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB2.jpg' style='max-width:98%; width:auto;'>O；脑脊液常规：白细胞130/μl↑，分叶核百分比15%，淋巴细胞百分比82%↑，单核巨噬细胞百分比3%，潘氏试验阳性；墨汁染色阴性。患者脑脊液生化结果最可能是",
+      "options": [
+        "A.糖、氯化物正常",
+        "B.糖、氯化物升高",
+        "C.糖、氯化物降低",
+        "D.糖升高，氯化物降低",
+        "E.糖升高，氯化物正常"
+      ],
+      "analysis": "青年男性，发热伴意识障碍起病，脑脊液压力明显升高，脑脊液常规提示白细胞升高，淋巴细胞为主，首先考虑结核性脑膜炎，脑脊液生化常为糖及氯化物降低。",
+      "answer": "C"
+    }
+  ]
+}

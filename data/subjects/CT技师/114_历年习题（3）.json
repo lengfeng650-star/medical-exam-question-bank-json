@@ -1,0 +1,74 @@
+{
+  "id": "114",
+  "title": "历年习题（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "颅脑横断面CT扫描时，不必包括的结构是（　　）。",
+      "options": [
+        "A.颞叶底部",
+        "B.蝶鞍",
+        "C.上额窦",
+        "D.四脑室",
+        "E.小脑下部"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "肝、脾动脉CTA扫描平面应包括（　　）。",
+      "options": [
+        "A.右膈面至肝脏下缘",
+        "B.右膈面至肝门",
+        "C.右膈面至肾脏下缘",
+        "D.肝门至肝脏下缘",
+        "E.膈面上5cm至肝脏下缘"
+      ],
+      "analysis": "肝、脾动脉CTA扫描范围从右膈面至肝脏下缘，或依据病变情况具体确定。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "如下图所示，为激光热成像的过程图，图中的步骤2表示的是（　　）。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CT技师/images/d4e9237d-16ef-4ed7-befb-0b2ac814baa4.png' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CT技师/images/d4e9237d-16ef-4ed7-befb-0b2ac814baa4.png' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.PTG胶片受压",
+        "B.激光曝光-生成潜影",
+        "C.加热-分解-还原",
+        "D.生成黑色影像",
+        "E.打印"
+      ],
+      "analysis": "激光热成像的成像过程：胶片首先经由810nm激光曝光，成像层的卤化银晶体感光生成潜影，然后热敏性银源（山嵛酸银）在加热（120°C左右，15秒）及潜影银的催化下，分解并还原成金属银沉积在潜影上，还原银的多少与潜影的大小（曝光多少）成正比；稳定剂保证了影像的稳定性；调色剂使显影银影像能获得黑色的色调。过程如图所示：&lt;span style=\\'display:block;text-align:center;\\'>&lt;/span>",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "CT质量控制方法中，水的平均CT值正常波动范围小于（　　）。",
+      "options": [
+        "A.±1HU",
+        "B.±2HU",
+        "C.±3HU",
+        "D.±4HU",
+        "E.±5HU"
+      ],
+      "analysis": "水模平均CT值测试中，水的平均CT值正常波动范围不应超过±3HU，空气的平均CT值不应超过±5HU。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "普通CT的扫描和重建成像参数不包括（　　）。",
+      "options": [
+        "A.管电压",
+        "B.管电流量",
+        "C.螺距",
+        "D.层间距",
+        "E.视野"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    }
+  ]
+}

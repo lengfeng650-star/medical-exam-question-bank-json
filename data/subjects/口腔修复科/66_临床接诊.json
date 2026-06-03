@@ -1,0 +1,35 @@
+{
+  "id": "66",
+  "title": "临床接诊",
+  "total": 2,
+  "chapter_total": 2,
+  "actual_total": 2,
+  "questions": [
+    {
+      "index": 1,
+      "title": "口腔修复科医师对患者颌面部检查不包括（　　）。",
+      "options": [
+        "A.皮肤是否粗糙",
+        "B.张口型",
+        "C.面部比例是否协调",
+        "D.侧面轮廓",
+        "E.前牙位置与口唇的关系"
+      ],
+      "analysis": "颌面部检查：包括颌面部左右对称性，唇的丰满度，面部比例是否协调，张口型，下颌运动情况，侧面型，颞下颌关节有无病变及不适。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "某患者，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/实践/Z_实践_口腔修复科/images/f0fc0c26-adac-4dd9-840d-496f52f3b5c7.png' src='https://h5.img.zhukao.com.cn/Z/实践/Z_实践_口腔修复科/images/f0fc0c26-adac-4dd9-840d-496f52f3b5c7.png' style='max-width:98%; width:auto;'>面大面积龋坏，要求修复，检查<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/实践/Z_实践_口腔修复科/images/f0fc0c26-adac-4dd9-840d-496f52f3b5c7.png' src='https://h5.img.zhukao.com.cn/Z/实践/Z_实践_口腔修复科/images/f0fc0c26-adac-4dd9-840d-496f52f3b5c7.png' style='max-width:98%; width:auto;'>探（－）叩（＋＋），<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/实践/Z_实践_口腔修复科/images/f0fc0c26-adac-4dd9-840d-496f52f3b5c7.png' src='https://h5.img.zhukao.com.cn/Z/实践/Z_实践_口腔修复科/images/f0fc0c26-adac-4dd9-840d-496f52f3b5c7.png' style='max-width:98%; width:auto;'>根尖部牙龈上有瘘道，牙周结石Ⅱ度牙龈红肿，在修复前准备工作中，不必要的是（　　）。",
+      "options": [
+        "A.X线牙片",
+        "B.牙周治疗",
+        "C.根管治疗",
+        "D.曲面断层片",
+        "E.给患者讲明治疗方案"
+      ],
+      "analysis": "治疗单颗，不需拍全景片（曲面断层片），X线牙片即可。",
+      "answer": "D"
+    }
+  ]
+}

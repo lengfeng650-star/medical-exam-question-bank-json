@@ -1,0 +1,74 @@
+{
+  "id": "306",
+  "title": "五、 神经内分泌肿瘤",
+  "total": 5,
+  "chapter_total": 67,
+  "actual_total": 67,
+  "questions": [
+    {
+      "index": 1,
+      "title": "神经内分泌肿瘤（NEN）最常见的起源部位不包括以下哪项",
+      "options": [
+        "A.胃肠",
+        "B.肺支气管",
+        "C.胸腺",
+        "D.胰腺",
+        "E.肝脏"
+      ],
+      "analysis": "神经内分泌肿瘤可发生于全身多处，最常见的起病部位是胃肠、肺支气管、胸腺及胰腺，肝脏属于其他少见起病部位，故答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "根据组织胚胎起源，中肠NEN的常见发病部位不包括",
+      "options": [
+        "A.空肠",
+        "B.回肠",
+        "C.阑尾",
+        "D.近端结肠",
+        "E.直肠"
+      ],
+      "analysis": "中肠NEN的发病部位包括空肠、回肠、阑尾和近端结肠，直肠属于后肠NEN的发病部位，因此答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "分化好的神经内分泌肿瘤对应的是",
+      "options": [
+        "A.神经内分泌癌（NEC）",
+        "B.神经内分泌瘤（NET）",
+        "C.混合性神经内分泌-非神经内分泌肿瘤（MiNEN）",
+        "D.大细胞神经内分泌癌（LCNEC）",
+        "E.小细胞神经内分泌癌（SCNEC）"
+      ],
+      "analysis": "根据分化程度，NEN可分为分化好的神经内分泌瘤（NET）和分化差的神经内分泌癌（NEC），MiNEN、LCNEC、SCNEC均不属于分化好的类型，故答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "功能性神经内分泌肿瘤（F-NEN）的核心特征是",
+      "options": [
+        "A.无激素分泌功能",
+        "B.占所有NEN的80%左右",
+        "C.能分泌激素并产生相关临床症状",
+        "D.仅发生于胰腺部位",
+        "E.肿瘤体积均较大"
+      ],
+      "analysis": "F-NEN指能够分泌激素，并产生激素相关临床症状的NEN，约占所有NEN的20%，可发生于胰腺、小肠、肺支气管等多个部位，肿瘤体积无固定特点，故答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "GEP-NEN中，G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/XB1.jpg' style='max-width:98%; width:auto;'>级NET的核分裂象标准是",
+      "options": [
+        "A.&lt;2个/2mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.2~20个/2mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.>20个/2mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.2~10个/2mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.>10个/2mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "GEP-NEN的分级标准中，G级NET的分化良好，核分裂象&lt;2个/2mm，G级为2~20个/2mm，G级及NEC均>20个/2mm，故答案为A。",
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "127",
+  "title": "强化练习（3）",
+  "total": 5,
+  "chapter_total": 76,
+  "actual_total": 76,
+  "questions": [
+    {
+      "index": 1,
+      "title": "单位fl相当于",
+      "options": [
+        "A.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-6.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-6.jpg' style='max-width:98%; width:auto;'>L",
+        "B.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-9.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-9.jpg' style='max-width:98%; width:auto;'>L",
+        "C.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-12.png' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-12.png' style='max-width:98%; width:auto;'>L",
+        "D.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-15.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-15.jpg' style='max-width:98%; width:auto;'>L",
+        "E.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-18.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/SB-18.jpg' style='max-width:98%; width:auto;'>L"
+      ],
+      "analysis": "1L=10fl",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "病毒性脑膜炎细胞分类比例较多的细胞是",
+      "options": [
+        "A.单核细胞",
+        "B.中性粒细胞",
+        "C.淋巴细胞",
+        "D.嗜酸性粒细胞",
+        "E.脓细胞"
+      ],
+      "analysis": "病毒性脑膜炎细胞分类比例较多的细胞是淋巴细胞。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "巴氏染色时，完全角化细胞质被染成",
+      "options": [
+        "A.灰蓝色",
+        "B.橘黄色",
+        "C.浅绿色",
+        "D.深绿色",
+        "E.粉色"
+      ],
+      "analysis": "巴氏染色时完全角化细胞胞质呈橘黄色。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "尿液放置时间过长，不会引起",
+      "options": [
+        "A.盐类结晶析出",
+        "B.尿胆原转变为尿胆素",
+        "C.尿糖增高",
+        "D.尿色加深",
+        "E.混浊度增高"
+      ],
+      "analysis": "尿放置时间过长，盐类结晶析出，尿胆原变为尿胆素，细菌增殖和腐败，尿素分解，均可使尿液颜色加深、混浊度增高。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "正常成人红细胞中90％以上的血红蛋白是",
+      "options": [
+        "A.HbF",
+        "B.HbA2",
+        "C.SHb",
+        "D.HbA",
+        "E.HbH"
+      ],
+      "analysis": "人体生长各期，Hb种类与比例不同。在胚胎早期，约妊娠第5周，形成个体发育中第一个有功能的胚胎期Hb(HbGowerI)，妊娠第8周，γ链合成达到高峰，β链开始合成，形成HbA（α2β2）；出生3个月后，HbA逐渐占Hb总量的95％以上，而HbF逐渐降至1％下。",
+      "answer": "D"
+    }
+  ]
+}

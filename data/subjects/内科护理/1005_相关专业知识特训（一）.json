@@ -1,0 +1,74 @@
+{
+  "id": "1005",
+  "title": "相关专业知识特训（一）",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "属于高度危险性物品为",
+      "options": [
+        "A.喉镜",
+        "B.听诊器",
+        "C.麻醉机管道",
+        "D.压舌板",
+        "E.1ml空针"
+      ],
+      "analysis": "高度危险性物品进入人体无菌组织、器官、脉管系统，或有无菌体液从中流过的物品或接触破损皮肤、破损黏膜的物品，一旦被维生物污染，具有极高感染风险，如手术器械、穿刺针、腹腔镜、活检钳、心脏导管、植入物等。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "属于按照影响划分的冲突类型是",
+      "options": [
+        "A.建设性冲突",
+        "B.认知冲突",
+        "C.程序冲突",
+        "D.群体冲突",
+        "E.组织间冲突"
+      ],
+      "analysis": "冲突可根据内容划分为目标冲突、认知冲突、感情冲突和程序冲突；根据影响划分为建设性冲突和破坏性冲突；根据范围划分为人际冲突、群体冲突和组织间冲突。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "群体是一种非正式组织，是处于平衡状态的一种“力场”，这体现的是哪一理论的内容",
+      "options": [
+        "A.X理论",
+        "B.人际关系理论",
+        "C.群体力学理论",
+        "D.行政组织理论",
+        "E.管理过程理论"
+      ],
+      "analysis": "群体力学理论的主要内容是：①群体是一种非正式组织，是处于平衡状态的一种“力场”；②群体行为就是各种相互影响力的结合，这种“力场”可修正个人的行为；③群体的内聚力可以用每个成员对群体忠诚、责任感、对外攻击的防御、友谊等态度来说明。故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "合理营养、充足睡眠、适量运动属于（　　）。",
+      "options": [
+        "A.日常健康行为",
+        "B.避开有害环境行为",
+        "C.预警行为",
+        "D.保健行为",
+        "E.遵医行为"
+      ],
+      "analysis": "日常健康行为是指日常生活中有益于健康的行为，如合理营养、充足睡眠、适量运动等。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "使用中紫外线灯管的照射强度不得低于",
+      "options": [
+        "A.≥70μW/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.≥80μW/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.≥90μW/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.≥100μW/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.≥10μW/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "使用中紫外线灯管的照射强度不得低于70μW/cm。",
+      "answer": "A"
+    }
+  ]
+}

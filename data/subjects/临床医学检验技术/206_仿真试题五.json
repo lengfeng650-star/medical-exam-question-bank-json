@@ -1,0 +1,74 @@
+{
+  "id": "206",
+  "title": "仿真试题五",
+  "total": 5,
+  "chapter_total": 74,
+  "actual_total": 74,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于尿液检验质控要求，错误的是",
+      "options": [
+        "A.可以不考虑药物对检验结果的影响",
+        "B.尿液检验记录本应存档2年以上",
+        "C.不能直接用敏纸打印的结果贴在报告单上",
+        "D.电脑定期备份检测数据结果",
+        "E.必须做好室内、室间质控的数据记录"
+      ],
+      "analysis": "尿液检验质控应当考虑物理及化学因素，如药物对检验结果的干扰。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "关于试带法测定维生素C的叙述，错误的是",
+      "options": [
+        "A.采用还原法原理",
+        "B.尿十项中不含维生素C",
+        "C.只能检测氧化型抗坏血酸",
+        "D.可引起ERY、GLU等出现假阴性",
+        "E.测定目的是了解其他分析项目是否可靠"
+      ],
+      "analysis": "试带法只能测定左旋抗坏血酸，即还原型抗坏血酸。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "用鼠肝切片免疫荧光法检测抗核抗体主要可见4种荧光模型，下列哪种不是",
+      "options": [
+        "A.周边型",
+        "B.斑点型",
+        "C.均质型",
+        "D.原生质型",
+        "E.核仁型"
+      ],
+      "analysis": "抗核抗体的核型主要有周边型、均质型、斑点型、核仁型。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "正常成年人血红蛋白的主要肽链结构为",
+      "options": [
+        "A.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "B.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>γ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "C.ξ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "D.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>ε<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "E.ξ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>ε<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "正常成年人血红蛋白的主要肽链结构为αβ。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "下列关于正常精子形态的描述，正确的是",
+      "options": [
+        "A.精子头部长5.1μm，顶体清楚，顶体帽覆盖头部表面的1／2",
+        "B.精子头部长3.9μm，顶体清楚，顶体帽覆盖头部表面的1／3",
+        "C.精子头部长3.9μm，尾部细长，长47μm",
+        "D.精子头部长4.5μm，顶体清楚，尾部细长，长52μm",
+        "E.精子头部长4.7μm，顶体清楚，尾部细长，长69μm"
+      ],
+      "analysis": "正常精子形态头部长4.0～5.0μm,顶体清楚，顶体帽至少覆盖头部表面的1／3，尾部细长，约50～60μm。",
+      "answer": "D"
+    }
+  ]
+}

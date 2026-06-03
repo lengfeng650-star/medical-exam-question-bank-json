@@ -1,0 +1,74 @@
+{
+  "id": "77",
+  "title": "试题(单项选择题3)",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于室间隔缺损的阐述，不正确的是",
+      "options": [
+        "A.可表现为左心室肥大",
+        "B.可出现双侧心室肥大",
+        "C.以膜部缺损最多见",
+        "D.室间隔缺损患者均有心电图异常改变",
+        "E.可出现心电轴左偏"
+      ],
+      "analysis": "当室间隔缺损较小、分流量小时，心电图可正常。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "关于动脉导管未闭心电图改变的表述，不正确的是",
+      "options": [
+        "A.不出现右心室肥大",
+        "B.心电图可正常",
+        "C.晚期出现右心室肥大",
+        "D.常见左心室肥大",
+        "E.可出现左心房肥大"
+      ],
+      "analysis": "动脉导管未闭时，因血流动力学改变的程度不同，心电图可表现为：①心电图正常；②左心室肥大、左心房肥大；③晚期有肺动脉高压时，可出现右心房肥大及右心室肥大。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "关于法洛四联症心电图改变的阐述，不正确的是",
+      "options": [
+        "A.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>导联R波增高",
+        "B.右心室肥大",
+        "C.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联R／S>1",
+        "D.右心房肥大",
+        "E.额面QRS心电轴右偏"
+      ],
+      "analysis": "法洛四联症患者-般不出现左心室肥大。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "患者女性，15岁，室间隔缺损。心电图如下图所示，应考虑为\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_101_11.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_101_11.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.双侧心室肥大",
+        "B.左心室肥大",
+        "C.右心室肥大",
+        "D.左心房肥大",
+        "E.右心房肥大"
+      ],
+      "analysis": "心电图见V导联R／S>1，R>2．5mV，结合室间隔缺损病史，考虑为双侧心室肥大。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "以下为洋地黄治疗后可能出现的心电图表现，但应除外",
+      "options": [
+        "A.心律失常",
+        "B.PR间期延长",
+        "C.T波负、正双向或倒置",
+        "D.ST段下斜型下移，ST-T呈鱼钩样改变",
+        "E.QT间期延长"
+      ],
+      "analysis": "应用洋地黄治疗后，心电图可表现为PR间期轻度延长，QT间期缩短，ST段下斜型下移，T波负、正双向或倒置，ST-T呈鱼钩样改变。洋地黄中毒还可引起各种心律失常。",
+      "answer": "E"
+    }
+  ]
+}

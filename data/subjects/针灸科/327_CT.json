@@ -1,0 +1,74 @@
+{
+  "id": "327",
+  "title": "CT",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "有关CT的临床应用中，错误的是",
+      "options": [
+        "A.颅脑肿瘤的检查首选普通X线，次选CT",
+        "B.脑出血的检查首选CT，次选MRI",
+        "C.腰椎间盘突出的检查首选CT，次选MRI",
+        "D.椎管内肿瘤的检查首选MRI，次选CT",
+        "E.肝脏肿瘤的检查首选超声，次选CT"
+      ],
+      "analysis": "中枢神经系统的疾病CT诊断价值较高，由于CT图像的特点，断层显示解剖，可以把普通X线摄影所遮挡的解剖或病理结构显示得非常清楚，还有较高水平的软组织分辨力，所以颅脑肿瘤应首选CT检查。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "诊断眼眶骨折主要应用的影像学检查方法是",
+      "options": [
+        "A.超声",
+        "B.X线",
+        "C.DSA",
+        "D.MRI",
+        "E.HRCT"
+      ],
+      "analysis": "HRCT可以更好地显示眼眶骨折，它具有扫描时间短，层厚更薄，图像后处理功能更强的特点。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "患者，女性，10岁，颅脑CT平扫图像如下，应考虑为\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_75_37.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_75_37.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.脑白质脱髓鞘改变",
+        "B.脑出血",
+        "C.生理性钙化",
+        "D.甲状旁腺功能减退性脑病",
+        "E.肝豆状核变性"
+      ],
+      "analysis": "脑内生理性钙化发生于松果体区、基底节区、脑室内脉络膜等，而不经常发生在双侧小脑半球、放射冠区甚至半卵圆中心；并且一般都在中年及以后发生，而不发生于儿童。脑白质脱髓鞘改变CT平扫表现为脑室周围脑白质内较对称性片状低密度影，而不是高密度影。肝豆状核变性的颅脑CT平扫表现为双侧对称的基底节区豆状核条状或新月形低密度区，其低密度病变亦可见于基底核以外其他部位，如脑干、皮层或小脑。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "女，40岁，头部外伤4小时，CT示侧脑室旁白质、胼胝体压部、大脑脚散在斑点样高密度影，提示有可能是",
+      "options": [
+        "A.脑出血",
+        "B.蛛网膜下腔出血",
+        "C.丘脑出血",
+        "D.脑穿通伤",
+        "E.脑白质剪切伤"
+      ],
+      "analysis": "脑白质剪切伤的典型部位在中央和周边灰白质交界，脑白质、基底节区、胼胝体和大脑脚处。CT表现为散在灶状出血，直径小于2mm，双侧弥漫性脑肿胀。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "女性，60岁，意识不清1小时，血压：118/88mmHg，颅脑CT如下图，最可能的诊断为\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_76_46.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_76_46.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.脑挫裂伤",
+        "B.脑室出血",
+        "C.脑出血",
+        "D.硬膜下出血",
+        "E.蛛网膜下腔出血"
+      ],
+      "analysis": "蛛网膜下腔出血是由于颅内血管破裂，血液进入蛛网膜下腔所致。有外伤性和自发性。自发性者以颅内动脉瘤最多见，其次为高血压动脉硬化。CT直接征象为脑沟、脑池密度增高。",
+      "answer": "E"
+    }
+  ]
+}

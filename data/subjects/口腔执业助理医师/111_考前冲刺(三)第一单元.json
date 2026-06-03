@@ -1,0 +1,74 @@
+{
+  "id": "111",
+  "title": "考前冲刺(三)第一单元",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "载脂蛋白的主要结构特征是含有较多的",
+      "options": [
+        "A.酸性氨基酸残基",
+        "B.碱性氨基酸残基",
+        "C.双性a<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/~-.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/~-.jpg' style='max-width:98%; width:auto;'>螺旋(一侧亲水而另一侧疏水)",
+        "D.a<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/~-.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/~-.jpg' style='max-width:98%; width:auto;'>螺旋",
+        "E.a<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/~-.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/~-.jpg' style='max-width:98%; width:auto;'>螺旋和β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/~-.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/~-.jpg' style='max-width:98%; width:auto;'>折叠"
+      ],
+      "analysis": "载脂蛋白的主要结构特征是含有较多的双性α螺旋(一侧亲水而另一侧疏水)。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "特纳牙常见于",
+      "options": [
+        "A.六龄牙",
+        "B.前磨牙",
+        "C.犬齿",
+        "D.第二磨牙",
+        "E.乳牙"
+      ],
+      "analysis": "特纳牙常见于前磨牙。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "对Ⅰ和Ⅱ型单纯性疱疹病毒有高度选择性的抗病毒药是",
+      "options": [
+        "A.利巴韦林",
+        "B.干扰素",
+        "C.聚肌胞",
+        "D.阿昔洛韦",
+        "E.胸腺素"
+      ],
+      "analysis": "阿昔洛韦是时I和Ⅱ型单纯性疱疹病毒有高度选择性的抗病毒药。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "医德荣誉的客观评价是以下列哪项为基础和价值尺度的",
+      "options": [
+        "A.医德良心",
+        "B.医德责任感",
+        "C.社会舆论",
+        "D.风俗习惯",
+        "E.以上都不是"
+      ],
+      "analysis": "社会舆论是对医德客观评价的基础和价值尺度。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "下列与用药剂量无关的反应是",
+      "options": [
+        "A.副作用",
+        "B.后遗反应",
+        "C.毒性反应",
+        "D.变态反应",
+        "E.以上都是"
+      ],
+      "analysis": "变态反应是机体的过敏反应，与药物剂量无关。",
+      "answer": "D"
+    }
+  ]
+}

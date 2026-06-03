@@ -1,0 +1,74 @@
+{
+  "id": "556",
+  "title": "消化系统疾病",
+  "total": 5,
+  "chapter_total": 21,
+  "actual_total": 21,
+  "questions": [
+    {
+      "index": 1,
+      "title": "可抑制幽门螺杆菌生长的药物是",
+      "options": [
+        "A.阿莫西林",
+        "B.红霉素",
+        "C.氢氧化铝",
+        "D.西咪替丁",
+        "E.青霉素"
+      ],
+      "analysis": "幽门螺杆菌（Hp）是一种与胃炎、消化性溃疡等疾病密切相关的细菌，抑制其生长需使用抗菌药物。阿莫西林属于β-内酰胺类抗生素，能干扰细菌细胞壁合成，对幽门螺杆菌具有较强的抑制作用，是临床根除Hp联合方案中的常用药物。红霉素虽为大环内酯类抗生素，对Hp有一定作用，但耐药性较高，通常不作为首选。氢氧化铝为抗酸剂，仅中和胃酸，无抗菌效果。西咪替丁是H2受体拮抗剂，通过减少胃酸分泌缓解症状，不直接抑制Hp。青霉素虽属抗生素，但对Hp的抑菌作用较弱，且易受胃酸影响。因此，本题正确答案为阿莫西林。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "细胞内液中最多的阴离子是",
+      "options": [
+        "A.钠",
+        "B.钙",
+        "C.钾",
+        "D.磷酸盐",
+        "E.氯"
+      ],
+      "analysis": "细胞内液中主要阴离子为碳酸氢根、蛋白质、硫酸根和磷酸根；主要阳离子为钾离子、镁和钠离子。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "新生儿体液电解质组成除哪项外均较成人偏高",
+      "options": [
+        "A.血钠",
+        "B.血氯",
+        "C.血钾",
+        "D.血磷",
+        "E.乳酸盐"
+      ],
+      "analysis": "新生儿体液电解质组成与成人相比有其特点。血钾（C）因肾功能不成熟、排钾能力较低而偏高；血磷（D）因骨骼代谢活跃及甲状旁腺功能相对不足而偏高；乳酸盐（E）由于新生儿无氧代谢比例较高，乳酸水平常偏高。血氯（B）浓度新生儿与成人相近或略高，但通常也被视为较成人偏高。血钠（A）浓度新生儿与成人相似，维持在135-145 mmol/L的正常范围，无明显偏高，因此本题答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "轻度脱水，脱水量占体重的百分比为",
+      "options": [
+        "A.9%",
+        "B.1%",
+        "C.5%",
+        "D.11%",
+        "E.13%"
+      ],
+      "analysis": "脱水程度根据失水量占体重的百分比来划分，临床常用标准为：轻度脱水失水量约占体重的3%-5%，中度脱水为6%-10%，重度脱水超过10%。本题问轻度脱水的百分比，选项中5%（C）处于轻度脱水的典型范围，因此为正确答案。其他选项不符合轻度脱水定义：1%（B）失水量过小，常无显著临床表现；9%（A）和11%（D）以上已分别达到中、重度脱水标准。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "哪项不符合代谢性酸中毒",
+      "options": [
+        "A.pH7.25",
+        "B.SB15mmol/L",
+        "C.PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' style='max-width:98%; width:auto;'>28mmHg",
+        "D.BE+8mmol/L",
+        "E.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' style='max-width:98%; width:auto;'>CP10mmol/L"
+      ],
+      "analysis": "代谢性酸中毒时，机体固定酸积聚或HCO₃⁻丢失，导致血液pH下降，SB（标准碳酸氢盐）和CO₂CP（二氧化碳结合力）降低，BE（碱剩余）为负值（反映碱缺失），PaCO₂常代偿性降低。选项A pH 7.25（＜7.35）符合酸中毒；B SB 15mmol/L（低于正常值22-26mmol/L）提示代谢性酸中毒；C PaCO₂ 28mmHg（低于正常值35-45mmHg）为呼吸代偿表现；E CO₂CP 10mmol/L（低于正常值22-31mmol/L）也支持酸中毒。而D BE +8mmol/L（正常范围-2～+2mmol/L），正值表示碱剩余，见于代谢性碱中毒，与代谢性酸中毒不符。因此，正确答案为D。",
+      "answer": "D"
+    }
+  ]
+}

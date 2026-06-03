@@ -1,0 +1,74 @@
+{
+  "id": "467",
+  "title": "历年考点（3）",
+  "total": 5,
+  "chapter_total": 106,
+  "actual_total": 106,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于CT扫描特点的阐述，错误的是",
+      "options": [
+        "A.可做定量分析",
+        "B.可获取断面图像",
+        "C.层厚与CT密度分辨率有关",
+        "D.CT空间分辨率比常规X线摄影高",
+        "E.CT密度分辨率比常规X线检查高"
+      ],
+      "analysis": "CT扫描具有以下特点： A. **可做定量分析**：正确。CT可以通过CT值（亨氏单位）进行组织密度定量评估。 B. **可获取断面图像**：正确。CT通过旋转X射线束和探测器获取人体横断面图像。 C. **层厚与CT密度分辨率有关**：正确。层厚越小，部分容积效应越弱，对密度差异的分辨能力可能提高。 D. **CT空间分辨率比常规X线摄影高**：错误。常规X线摄影（如胶片摄影）的空间分辨率一般高于CT，CT图像由像素矩阵构成，空间分辨率受限于扫描几何、探测器大小等因素。 E. **CT密度分辨率比常规X线检查高**：正确。CT能区分微小密度差异（通常可达0.5%），远优于常规X线检查（约5-10%）。 因此，选项D的描述与事实不符，为本题错误选项。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "CT滤波函数中关于软组织模式叙述不正确的是",
+      "options": [
+        "A.是一种平滑、柔和的函数",
+        "B.会提高密度分辨率",
+        "C.会降低噪声",
+        "D.会降低对比度",
+        "E.会强化边缘、轮廓"
+      ],
+      "analysis": "软组织模式是一种平滑函数，不会强化边缘，反而会降低边缘锐利度。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "关于肾细胞癌影像学表现，以下哪一项是错误的",
+      "options": [
+        "A.X线平片上病灶内可见点状、条状、弧线状钙化",
+        "B.尿路造影示肾盂与肾盏受压、移位、变形、拉长、闭塞",
+        "C.肾动脉造影示肿瘤血管一般较少",
+        "D.CT检查病灶内可见钙化",
+        "E.CT可见假包膜影"
+      ],
+      "analysis": "肾细胞癌的影像学表现如下： A. 正确。X线平片上偶可见钙化，多呈点状、条状或弧线状。 B. 正确。尿路造影常见肾盂、肾盏因肿瘤占位而受压、移位、变形、拉长或闭塞。 C. 错误。肾细胞癌多数为富血供肿瘤，肾动脉造影常显示肿瘤区血管增多、增粗、迂曲，可见不规则肿瘤血管团、血池及早期静脉显影。 D. 正确。CT检查可发现病灶内钙化，较平片更敏感。 E. 正确。CT上部分肾细胞癌可见假包膜影，表现为肿瘤周围低密度环，代表受压的肾实质或纤维包膜。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "HIV阳性患者近来咳嗽，胸闷，胸片检查发现病变，CT检查如图，最可能的诊断为\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/YZ332_5_37_21.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/YZ332_5_37_21.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/YZ332_5_37_21_1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/YZ332_5_37_21_1.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/YZ332_5_38_21.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/YZ332_5_38_21.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.肺淋巴瘤",
+        "B.卡波济肉瘤",
+        "C.双肺感染",
+        "D.间质性肺炎",
+        "E.肺癌"
+      ],
+      "analysis": "胸片示两肺门血管影增粗，胸膜增厚，肺窗示双肺野磨玻璃样改变，纵隔窗示两肺胸腔积液，血管前可见肿大淋巴结，结合临床，患者为HIV感染者，可诊断为卡波济肉瘤。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "指出下列说法中错误者",
+      "options": [
+        "A.X线束是从X线管向人体作锥形投射，因此使X线影像有一定的放大和变形",
+        "B.伴影的产生与锥形束有关",
+        "C.斜射投照会造成影像歪曲失真",
+        "D.减少伴影的方法是增大靶片距离",
+        "E.影像放大率与靶片距离成正比"
+      ],
+      "analysis": "X线束是从X线管向人体作锥形投射，因此使X线影像有一定的放大和变形失真，并产生伴影。影像放大率与靶片距离成反比。",
+      "answer": "E"
+    }
+  ]
+}

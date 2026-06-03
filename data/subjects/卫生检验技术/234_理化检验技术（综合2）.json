@@ -1,0 +1,74 @@
+{
+  "id": "234",
+  "title": "理化检验技术（综合2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "用某实验室的测汞仪，测定同一含低浓度汞的样品多次（6次以上），计算测定值的标准偏差为0.01μg，该实验室测汞的定量下限为",
+      "options": [
+        "A.0.05μg/L",
+        "B.0.05μg",
+        "C.0.10μg/L",
+        "D.0.10μg",
+        "E.0.15μg/L"
+      ],
+      "analysis": "通常以10倍的标准偏差为一个适宜的定量分析下限的估计值。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "在分光光度法中，采用萃取技术的目的是",
+      "options": [
+        "A.提高灵敏度",
+        "B.消除共存物的干扰",
+        "C.减少共存物的干扰",
+        "D.提高显色的稳定性",
+        "E.提高灵敏度和显色的稳定性，消除或减少共存物的干扰"
+      ],
+      "analysis": "萃取分光光度法可以提高灵敏度，消除或减少干扰，有时也可提高显色的稳定性。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "明矾的化学式是(    )。",
+      "options": [
+        "A.KAl(SO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/DiS_8Qx.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/DiS_8Qx.jpg' style='max-width:98%; width:auto;'>)<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' style='max-width:98%; width:auto;'>",
+        "B.Al<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' style='max-width:98%; width:auto;'>(SO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/DiS_8Qx.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/DiS_8Qx.jpg' style='max-width:98%; width:auto;'>)<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/HQk_X33.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/HQk_X33.jpg' style='max-width:98%; width:auto;'>",
+        "C.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' style='max-width:98%; width:auto;'>SO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/DiS_8Qx.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/DiS_8Qx.jpg' style='max-width:98%; width:auto;'>",
+        "D.AlCl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/HQk_X33.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/HQk_X33.jpg' style='max-width:98%; width:auto;'>",
+        "E.KAl(SO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/DiS_8Qx.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/DiS_8Qx.jpg' style='max-width:98%; width:auto;'>)<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' style='max-width:98%; width:auto;'>·12H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wo1_s62.jpg' style='max-width:98%; width:auto;'>O"
+      ],
+      "analysis": "明矾，十二水合硫酸铝钾{KAl(SO)·12HO}。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "下列离子，既能电离又能水解，且既能和强酸反应又能和强碱反应的是",
+      "options": [
+        "A.CH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/HQk_X33.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/HQk_X33.jpg' style='max-width:98%; width:auto;'>COO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/tCM_gFX.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/tCM_gFX.jpg' style='max-width:98%; width:auto;'>",
+        "B.HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wxN_ITP.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wxN_ITP.jpg' style='max-width:98%; width:auto;'>",
+        "C.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wZs_7QP.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wZs_7QP.jpg' style='max-width:98%; width:auto;'>",
+        "D.HSO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/c0h_eI6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/c0h_eI6.jpg' style='max-width:98%; width:auto;'>",
+        "E.HPO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wZs_7QP.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/wZs_7QP.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "多元弱酸的酸式根既能电离又能水解，既能和强酸反应又能和强碱反应。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "用草酸钙重量法测定Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2jia.jpg' style='max-width:98%; width:auto;'>时，得到的沉淀形式是CaC<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' style='max-width:98%; width:auto;'>O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB4.jpg' style='max-width:98%; width:auto;'>H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' style='max-width:98%; width:auto;'>O,灼烧后得到的称量形式是",
+      "options": [
+        "A.CaC<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' style='max-width:98%; width:auto;'>O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB4.jpg' style='max-width:98%; width:auto;'>",
+        "B.CaO",
+        "C.CaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "D.Ca",
+        "E.Ca(OH)<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "CaO是草酸钙重量法最后的称量形式。",
+      "answer": "B"
+    }
+  ]
+}

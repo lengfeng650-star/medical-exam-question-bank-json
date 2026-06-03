@@ -1,0 +1,74 @@
+{
+  "id": "10",
+  "title": "习题7",
+  "total": 5,
+  "chapter_total": 105,
+  "actual_total": 105,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者男，21岁。因'胸闷、气促1周'入院，胸部CT示纵隔巨大肿块，纵隔镜活检示'霍奇金病'， 诊断为霍奇金病ⅠA期，行6周期ABVD方案化疗后，患者胸闷症状消失，复查胸部CT示纵隔肿块较前缩 小。下一步治疗方案选择",
+      "options": [
+        "A.纵隔放疗",
+        "B.继续ABVD方案化疗2周期",
+        "C.更换化疗方案",
+        "D.手术",
+        "E.自体干细胞移植"
+      ],
+      "analysis": "纵隔霍奇金病化疗6周期后仍有残留，可对纵隔行放疗，争取达到完全缓解。此时更换化疗方案 和自体干细胞移植都不恰当。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "患者男性，65岁，发现下睑硬结1个月余。体检发现硬结在睑缘皮肤黏膜移行处，边界不规则，边缘质硬隆起。完善相关检查，肿瘤仅有局部侵犯，没有淋巴结及远处转移，取细胞学眼睑鳞状细胞癌。正确的治疗原则是",
+      "options": [
+        "A.应首选手术，彻底切除肿瘤",
+        "B.先放疗，再化疗",
+        "C.考虑到美容的需要，可首选放疗",
+        "D.先诱导化疗，再放疗",
+        "E.先诱导化疗，再手术"
+      ],
+      "analysis": "眼睑鳞状细胞癌的治疗原则是应彻底切除肿瘤病变，术中或术后可辅以放疗。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "患者男，50岁。发现右侧舌外侧缘溃疡半年，近1周出现右侧耳痛，伴颈部淋巴结肿大，完善检查后临床诊断为舌癌cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/XGF_sDd.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/XGF_sDd.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/5EY_qIu.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/5EY_qIu.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/0m4_osW.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/0m4_osW.jpg' style='max-width:98%; width:auto;'>。正确的处理原则为",
+      "options": [
+        "A.化学治疗",
+        "B.单纯手术",
+        "C.姑息性放疗",
+        "D.术前同步放化疗+手术",
+        "E.根治性放射治疗"
+      ],
+      "analysis": "局部晚期舌癌需要综合治疗，单纯手术或放疗疗效均低于联合治疗。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "原发性肝癌在下列哪种情况下仍可考虑试行放疗",
+      "options": [
+        "A.有严重的肝功能损害并伴有肝硬化",
+        "B.肿瘤位于第一肝门区，压迫肝门引起黄疸、腹水",
+        "C.一般情况差，伴有黄疸、腹水",
+        "D.炎症型肝癌",
+        "E.伴有肝外转移"
+      ],
+      "analysis": "原发性肝癌位于第一肝门区，压迫肝门引起黄疸、腹水者可考虑试行放疗。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "膀胱癌最常见的病理类型是",
+      "options": [
+        "A.乳头状癌",
+        "B.移行上皮癌",
+        "C.恶性乳头状瘤",
+        "D.腺癌",
+        "E.鳞癌"
+      ],
+      "analysis": "膀胱癌多起源于移行上皮细胞。",
+      "answer": "B"
+    }
+  ]
+}

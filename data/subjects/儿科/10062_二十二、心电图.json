@@ -1,0 +1,74 @@
+{
+  "id": "10062",
+  "title": "二十二、心电图",
+  "total": 5,
+  "chapter_total": 81,
+  "actual_total": 81,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在心电图上计算心率，如PP间期为0.6s，其心率是",
+      "options": [
+        "A.60次/min",
+        "B.80次/min",
+        "C.90次/min",
+        "D.120次/min",
+        "E.100次/min"
+      ],
+      "analysis": "通常只需要测量一个PP(或RR)间期的时间，然后计算出心率(60除以测量的时间即60/0.6=100)。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "心电图以25mm/s的纸速行进时，每毫米横向间距相当于",
+      "options": [
+        "A.10ms",
+        "B.20ms",
+        "C.40ms",
+        "D.50ms",
+        "E.100ms"
+      ],
+      "analysis": "心电图记录纸是由lmm×1mm大小的正方形小方格组成，横坐标代表时间，当走纸速度为25mm/s时，每一小格lmm的宽度为40ms。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "关于心电轴的变动范围，下列不正确的是",
+      "options": [
+        "A.正常人的心电轴可变动于0°~909",
+        "B.电轴0°~-30°称为电轴轻度左偏",
+        "C.电轴-30°~-90°称电轴重度左偏",
+        "D.心电轴+90°~+110°，称电轴轻度右偏",
+        "E.心电轴>180°称电轴重度右偏"
+      ],
+      "analysis": "电轴重度右偏为-90~+180°。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "关于P波的阐述，错误的是",
+      "options": [
+        "A.P波代表左右心房除极时的电位变化",
+        "B.心房除极的综合向量是指向左、前、下",
+        "C.P波在Ⅰ、Ⅱ、aVF、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/XB4.jpg' style='max-width:98%; width:auto;'>~V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/XB6.jpg' style='max-width:98%; width:auto;'>和aVR导联中均应向上",
+        "D.P波宽度&lt;0.11s",
+        "E.P波振幅在肢导联&lt;0.25mV，胸前导联&lt;0.2mV"
+      ],
+      "analysis": "P波为心房除极波，P波在Ⅰ、Ⅱ、aVF导联直立，aVR导联倒置:V导联常为双向，V~V。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "下列不是窦性心动过速的心电图特征的是",
+      "options": [
+        "A.心率>100次/min",
+        "B.P波在Ⅱ、Ⅲ、aVF导联直立，aVR导联倒置",
+        "C.PR及OT时限可相应缩短",
+        "D.不应有ST段和T波的改变",
+        "E.常见于运动、发热、甲亢、贫血和服用拟肾上腺素类药物时"
+      ],
+      "analysis": "窦性心动过速的心电图特征窦性节律，P波频率>100次/min，常伴ST-T改变。",
+      "answer": "D"
+    }
+  ]
+}

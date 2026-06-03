@@ -1,0 +1,74 @@
+{
+  "id": "482",
+  "title": "血液系统",
+  "total": 5,
+  "chapter_total": 26,
+  "actual_total": 26,
+  "questions": [
+    {
+      "index": 1,
+      "title": "中性粒细胞反应性增多最常见的原因不包括",
+      "options": [
+        "A.急性白血病",
+        "B.急性感染",
+        "C.急性失血",
+        "D.急性溶血",
+        "E.恶性肿瘤"
+      ],
+      "analysis": "中性粒细胞增多的病因很多，包括造血祖细胞增值和分化异常如白血病，某些细菌或特殊生物病原体的感染，广泛组织损伤坏死，急性溶血、失血、中毒等。血液恶性病变多有中性粒细胞增多，而其它恶性肿瘤无此表现，故选E。考点：中性粒细胞增多的病因",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "肿瘤坏死因子(TNF)等造血负调控因子产生增多会引起贫血的疾病是",
+      "options": [
+        "A.肿瘤性疾病",
+        "B.肾功能不全",
+        "C.垂体功能低下",
+        "D.肝病",
+        "E.甲状腺功能低下"
+      ],
+      "analysis": "贫血的病因包括红细胞生成减少、破坏过多和失血性贫血。其中造血因子异常可以导致贫血发生，在此题中肾功能低下、垂体或甲状腺功能低下、肝病是因为产生促红细胞生成素不足而导致贫血。肿瘤性疾病或某些病毒感染会诱导机体产生较多的肿瘤坏死因子、干扰素等造血负调节因子，抑制造血，导致贫血。故选A。考点：贫血的病因",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "下列不支持缺铁性贫血的实验室检查是",
+      "options": [
+        "A.平均红细胞体积减低",
+        "B.血清铁减低",
+        "C.血清铁蛋白减低",
+        "D.总铁结合力减低",
+        "E.转铁蛋白饱和度减低"
+      ],
+      "analysis": "缺铁性贫血时红细胞呈典型特征性小细胞低色素性，红细胞平均容积(MCV)&lt;80fl(80μm)，红细胞平均血红蛋白浓度(MCHC)&lt;30％。在血片中可见到红细胞大小很不一致，以体积小者多见，中心浅染区扩大。血清铁低于8．95μmol／L，总铁结合力升高，大于64．44μmoL／L，转铁蛋白饱和度减低，小于15％，血清铁蛋白低于12μg／L。故选D。考点：缺铁性贫血的实验室检查",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "正常人铁的主要吸收部位是",
+      "options": [
+        "A.胃",
+        "B.十二指肠",
+        "C.空肠下段",
+        "D.回肠",
+        "E.结肠"
+      ],
+      "analysis": "正常人维持体内铁平衡需每天从食物中摄铁1～1．5mg，铁吸收部位主要在十二指肠及空场上段。铁的吸收及利用形式均为二价铁，而运输形式为三价铁。故选B。考点：铁的代谢",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列不符合急性再生障碍性贫血诊断标准的是",
+      "options": [
+        "A.贫血进行性加重",
+        "B.脾大",
+        "C.网织红细胞绝对值&lt;15×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/~9.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/~9.jpg' style='max-width:98%; width:auto;'>／L",
+        "D.中性粒细胞&lt;0．5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/~9.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/~9.jpg' style='max-width:98%; width:auto;'>／L",
+        "E.血小板&lt;20×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/~9.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/~9.jpg' style='max-width:98%; width:auto;'>／L"
+      ],
+      "analysis": "急性再生障碍性贫血多见于儿童。起病急，起病时贫血不明显，但随着病程的延长出现进行性贫血，常伴有严重感染和出血，血常规显示全血细胞减少，贫血为正细胞正色素性。急性再生障碍性贫血血红蛋白随贫血的进展而降低；网织红细胞计数&lt;0．01，绝对值&lt;15×10／L；中性粒细胞绝对值&lt;0．5×10／L；血小板数&lt;20×10／L。一般无肝脾肿大，骨髓增生广泛重度减低。故选B。考点：再障的诊断",
+      "answer": "B"
+    }
+  ]
+}

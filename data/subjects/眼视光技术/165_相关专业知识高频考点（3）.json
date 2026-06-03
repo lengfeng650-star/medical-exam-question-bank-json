@@ -1,0 +1,74 @@
+{
+  "id": "165",
+  "title": "相关专业知识高频考点（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "轻中度眼外伤不包括",
+      "options": [
+        "A.眼内异物",
+        "B.结膜下出血",
+        "C.角膜异物",
+        "D.角膜上皮剥脱",
+        "E.眼睑Ⅱ度烧伤"
+      ],
+      "analysis": "轻度眼外伤包括眼睑擦伤及瘀血、结膜下出血、结膜和角膜表面异物、角膜上皮擦伤、眼睑Ⅰ度热烧伤和电光性眼炎等。中度眼外伤包括眼睑及泪小管撕裂伤、眼睑Ⅱ度烧伤、球结膜撕裂伤、角膜浅层异物等。重度眼外伤包括眼睑广泛撕脱和缺损、眼睑Ⅲ度烧伤、眼球贯通伤、眼内异物、眼球钝挫伤合并眼内出血、眶骨骨折等。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "引起Wernicke偏盲性瞳孔强直的视路病变应位于",
+      "options": [
+        "A.视束",
+        "B.外膝状体",
+        "C.视放射背侧束",
+        "D.视放射外侧束",
+        "E.枕叶皮质"
+      ],
+      "analysis": "视束病变可引起Wernicke偏盲性瞳孔强直，即用光源照射偏盲瞳孔不引起瞳孔的收缩。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "老年性黄斑变性典型性脉络膜新生血管时，治疗是",
+      "options": [
+        "A.全视网膜光凝",
+        "B.全视网膜光凝+周边视网膜冷凝",
+        "C.玻璃体切除手术+眼内填充",
+        "D.局部视网膜光凝",
+        "E.光动力疗法(PDT)"
+      ],
+      "analysis": "老年性黄斑变性典型性脉络膜新生血管时，治疗选择光动力疗法(PDT)。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "皮质性白内障发展过程中，晶状体溶解性青光眼出现在",
+      "options": [
+        "A.初发期",
+        "B.膨胀期",
+        "C.成熟期",
+        "D.过熟期",
+        "E.收缩期"
+      ],
+      "analysis": "过熟期白内障晶状体囊膜皱缩钙化，皮质溢出，皮质颗粒积存在前房角，堵塞小梁网，产生继发性青光眼，临床上称为晶状体溶解性青光眼。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "患者，男，45岁。头痛、视物模糊3个月余，查体：视力明显减退，视野缺损。查血T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼视光技术（师）/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼视光技术（师）/images/XB3.jpg' style='max-width:98%; width:auto;'>、T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼视光技术（师）/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼视光技术（师）/images/XB4.jpg' style='max-width:98%; width:auto;'>、TSH降低，血ACTH、皮质醇降低。最可能的诊断是",
+      "options": [
+        "A.垂体肿瘤",
+        "B.肾上腺肿瘤",
+        "C.甲状腺癌",
+        "D.库欣病",
+        "E.甲状旁腺癌"
+      ],
+      "analysis": "垂体肿瘤主要分为压迫型(导致视野缺损等)和分泌型(导致激素水平异常等)。",
+      "answer": "A"
+    }
+  ]
+}

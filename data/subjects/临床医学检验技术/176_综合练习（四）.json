@@ -1,0 +1,74 @@
+{
+  "id": "176",
+  "title": "综合练习（四）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "钩虫病所致的贫血属于何种类型",
+      "options": [
+        "A.正细胞正色素性贫血",
+        "B.小细胞正色素性贫血",
+        "C.红细胞酶缺陷性贫血",
+        "D.巨幼细胞性贫血",
+        "E.小细胞低色素性贫血"
+      ],
+      "analysis": "钩虫病是慢性失血慢性出血，体内铁丢失，细胞形态为小细胞低色素性贫血。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "与急性白血病治疗后完全缓解不符合的是",
+      "options": [
+        "A.骨髓原粒细胞≤10％",
+        "B.HGB≥100g／L(男性)",
+        "C.外周血中性粒细胞≥1.5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/~9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/~9.jpg' style='max-width:98%; width:auto;'>／L",
+        "D.PLT≥100×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/~9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/~9.jpg' style='max-width:98%; width:auto;'>／L",
+        "E.临床无白血病浸润所致的症状与体征"
+      ],
+      "analysis": "完全缓解时原粒细胞Ⅰ型+Ⅱ型（原单核+幼单核细胞或原淋巴+幼淋巴细胞）≤5％。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "不符合浆细胞白血病病人检查结果的是",
+      "options": [
+        "A.红细胞沉降率增高",
+        "B.尿本-周蛋白试验阴性",
+        "C.血清β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>-微球蛋白增高",
+        "D.血清乳酸脱氢酶含量增高",
+        "E.出现异常免疫球蛋白"
+      ],
+      "analysis": "浆细胞白血病患者尿本-周蛋白试验阳性。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "下列哪项不符合甲型血友病的诊断",
+      "options": [
+        "A.凝血时间延长",
+        "B.活化部分凝血活酶时间延长",
+        "C.血浆凝血酶原时间延长",
+        "D.血浆复钙时间延长",
+        "E.简易凝血活酶生成试验时间延长可被正常血浆纠正"
+      ],
+      "analysis": "血浆凝血酶原时间反映外源性凝血途径有无障碍。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "肠杆菌科细菌与O特异性抗血清反应常不出现凝集是因为",
+      "options": [
+        "A.细菌表面抗原的存在",
+        "B.细菌O抗原发生变异",
+        "C.反应条件不当",
+        "D.细菌H抗原的存在",
+        "E.其他原因"
+      ],
+      "analysis": "当存在表面Vi抗原时，可阻挡菌体O抗原的凝集反应。",
+      "answer": "A"
+    }
+  ]
+}

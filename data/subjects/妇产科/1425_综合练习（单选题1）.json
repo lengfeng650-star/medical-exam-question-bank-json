@@ -1,0 +1,74 @@
+{
+  "id": "1425",
+  "title": "综合练习（单选题1）",
+  "total": 5,
+  "chapter_total": 96,
+  "actual_total": 96,
+  "questions": [
+    {
+      "index": 1,
+      "title": "未婚女性，25岁，初潮14岁，近3年月经周期逐渐延长，内分泌激素检查结果： LH/FSH>3。初步诊断应为",
+      "options": [
+        "A.闭经",
+        "B.多囊卵巢综合征",
+        "C.功血",
+        "D.早发性卵巢功能不全",
+        "E.垂体功能低下"
+      ],
+      "analysis": "该病例符合多囊卵巢综合征的特征：月经稀发，LH水平升高，而FSH则相当于早卵泡期水平，因此LH/FSH>2～3。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "下列产科处理哪项不正确",
+      "options": [
+        "A.穿颅术：头位死胎，宫口开全，先露已入盆",
+        "B.胎头吸引术：胎儿窘迫，头位，先露棘下1cm，宫口开全",
+        "C.臀牵引术：臀位，脐带脱垂，宫口开全",
+        "D.剖宫取胎术：横位，死胎，先兆子宫破裂",
+        "E.剖宫产术：臀位，足先露"
+      ],
+      "analysis": "胎头吸引术是将吸引器外口置于露出的胎头上，再用注射器将吸引器内空气吸出，形成负压区，利用负压吸引原理，吸住胎头，配合宫缩，娩出胎头。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "30岁，G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/XB1.jpg' style='max-width:98%; width:auto;'>P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/XB0.jpg' style='max-width:98%; width:auto;'>。孕37<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/SBjia2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/SBjia2.jpg' style='max-width:98%; width:auto;'>周，已确诊为前置胎盘，出血多，血压90/60mmHg，宫口开大4cm，头棘上2cm，胎心尚好，应选",
+      "options": [
+        "A.头皮钳术",
+        "B.人工破膜术",
+        "C.胎头吸引术",
+        "D.剖宫产术",
+        "E.产钳术"
+      ],
+      "analysis": "前置胎盘剖宫产术指征：孕妇反复大量出血致贫血甚至休克者；胎龄达36周以后；胎儿成熟度检查提示胎儿肺成熟者。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "女，26岁，停经2月余，少量阴道流血13天，尿HCG阳性，诊断早孕行人流术，术中仅刮出蜕膜组织，进一步处理下列哪项首选(   )",
+      "options": [
+        "A.B超检查",
+        "B.1周后再次人流术",
+        "C.腹腔镜检查",
+        "D.剖腹探查",
+        "E.宫腔镜检查"
+      ],
+      "analysis": "患者停经2月余，尿HCG阳性，人工流产术中仅见蜕膜组织，未见绒毛组织，提示可能为异位妊娠（宫外孕）或宫内妊娠物已排出不全。此时首选B超检查（选项A），因其可直观观察子宫腔内是否有孕囊、附件区有无包块及盆腔积液情况，对异位妊娠的诊断有重要价值。其他选项中，1周后再次人流术（B）可能延误异位妊娠的诊治；腹腔镜（C）与剖腹探查（D）为有创操作，通常在明确诊断或急诊情况下选用；宫腔镜检查（E）主要用于宫内病变的直视诊断，但异位妊娠时并非首选。因此，B超检查为最安全、快捷且首选的进一步处理方式。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "对于妊娠滋养细胞疾病，下列哪项不恰当",
+      "options": [
+        "A.葡萄胎时半数以上的子宫大于相应停经月份",
+        "B.约7%的葡萄胎者可出现轻度甲亢症状",
+        "C.葡萄胎时血hCG水平均应高于相应孕周的正常妊娠值",
+        "D.葡萄胎时hCG水平越高，表明滋养细胞增生活跃",
+        "E.侵蚀性葡萄胎多发生于葡萄胎术后6个月内"
+      ],
+      "analysis": "有少数葡萄胎，尤其是部分性葡萄胎因绒毛的退行性变，hCG升高不明显。",
+      "answer": "C"
+    }
+  ]
+}

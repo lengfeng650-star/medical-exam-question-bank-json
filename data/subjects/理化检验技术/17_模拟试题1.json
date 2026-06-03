@@ -1,0 +1,74 @@
+{
+  "id": "17",
+  "title": "模拟试题1",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在用离子选择性电极法测定氟离子时，什么离子对测定有干扰，去除的办法是",
+      "options": [
+        "A.汞、锌等金属离子干扰，加氰化钠去除",
+        "B.氯离子干扰，加入硫代硫酸钠去除",
+        "C.铁、铝等离子干扰，加柠檬酸盐掩蔽去除",
+        "D.PO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB4.jpg' style='max-width:98%; width:auto;'>、SO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB2jianXB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB2jianXB4.jpg' style='max-width:98%; width:auto;'>有干扰，加热蒸馏去除",
+        "E.溴离子干扰，用通过离子交换柱去除"
+      ],
+      "analysis": "醋酸盐缓冲溶液含有的柠檬酸盐可以掩蔽铝、铁等的干扰。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "用无泵型采样器采样时，适合的风速范围是",
+      "options": [
+        "A.1～10cm/s",
+        "B.10～500cm/s",
+        "C.5～10m/s",
+        "D.10～15m/s",
+        "E.15～20m/s"
+      ],
+      "analysis": "风速过低，＜10cm/s时，采样器表面空气中被采集物未能及时补充，将引起采样速率降低（饥饿现象）；风速过高；＞500cm/s时，则破坏分子静态扩散造成超量采样。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "用石墨炉原子吸收光谱法测得尿铅浓度为100μg/L，同时，用比色法测得尿中肌酐浓度为2.0μg/L。用肌酐校正的尿铅浓度是",
+      "options": [
+        "A.30μg/g",
+        "B.40μg/g",
+        "C.50μg/g",
+        "D.60μg/g",
+        "E.70μg/g"
+      ],
+      "analysis": "尿中待测物浓度=实际测量值/肌酐浓度。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "与钩体病关系最为密切的自然灾害是",
+      "options": [
+        "A.地震灾害",
+        "B.洪涝灾害",
+        "C.干旱",
+        "D.飓风",
+        "E.蝗灾"
+      ],
+      "analysis": "洪涝灾害与钩体病关系最为密切。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "除索氏抽提法外，国标方法中规定的脂肪测定方法是",
+      "options": [
+        "A.液液萃取法",
+        "B.高效液相法",
+        "C.酸水解法",
+        "D.纸层析法",
+        "E.超临界二氧化碳法"
+      ],
+      "analysis": "国标方法中规定脂肪的测定方法有：索氏抽提法和酸水解法。",
+      "answer": "C"
+    }
+  ]
+}

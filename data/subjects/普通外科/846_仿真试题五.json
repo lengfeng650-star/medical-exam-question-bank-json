@@ -1,0 +1,74 @@
+{
+  "id": "846",
+  "title": "仿真试题五",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列哪一项不是腹腔镜手术腹壁并发症",
+      "options": [
+        "A.戳孔出血",
+        "B.戳孔感染",
+        "C.戳孔疝",
+        "D.戳孔开裂",
+        "E.内脏损伤"
+      ],
+      "analysis": "腹腔镜手术的腹壁并发症主要是与戳孔有关，有戳孔出血与腹壁血肿、戳孔感染、腹壁坏死性筋膜炎和戳孔疝等。内脏损伤则是腹腔镜手术过程中因操作不慎造成的内脏损伤，根据损伤脏器的不同可分为空腔脏器损伤和实质性脏器损伤。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "胸腔负压正常值为",
+      "options": [
+        "A.吸气相3～5cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/2.jpg' style='max-width:98%; width:auto;'>O，呼气相8-10cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/2.jpg' style='max-width:98%; width:auto;'>O",
+        "B.吸气相8～10cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/2.jpg' style='max-width:98%; width:auto;'>O，呼气相3～5cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/2.jpg' style='max-width:98%; width:auto;'>O",
+        "C.吸气相3～5mmHg，呼气相8～10mmHg",
+        "D.吸气相8～10mmHg，呼气相3～5mmHg",
+        "E.吸气相3～5kPa，呼气相8～10kPa"
+      ],
+      "analysis": "胸内负压正常值的参考范围：吸气相8～10cmH2O，呼气相3～5cmH2O。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "左向右分流的先心病包括",
+      "options": [
+        "A.动脉导管未闭、室间隔缺损、房间隔缺损",
+        "B.动脉导管未闭、室间隔缺损、房间隔缺损、肺动脉瓣狭窄、法洛四联症",
+        "C.主动脉-肺动脉间隔缺损、法氏窦瘤破入右室、冠状动脉-左心室腔瘘、冠状动静脉瘘、主动脉瓣关闭不全",
+        "D.A+B+C",
+        "E.A+B"
+      ],
+      "analysis": "动脉导管未闭、室间隔缺损、房间隔缺损、主动脉-肺动脉间隔缺损、法氏窦瘤破人右室、冠状动静脉瘘等疾病均属于左向右分流型先心病，通常用房缺室缺和导管未闭代表，所以A是被\\'包括\\'在左向右分流先心病的唯一正确答案。B中的肺动脉瓣狭窄、法洛四联症则属于右向左分流的先心病；而C中的冠状动脉-左心室腔瘘虽是先心病但不是左向右分流、主动脉瓣关闭不全则是反流且多为后天性。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "正常尿液检查所见中，下列哪项不正确",
+      "options": [
+        "A.尿比重1.003～1.030",
+        "B.离心尿高倍镜每视野红细胞0～3个",
+        "C.离心尿高倍镜每视野白细胞0～5个",
+        "D.尿液中无晶体、管型",
+        "E.尿液混浊如牛奶，放置后有凝块，镜检有脂肪滴"
+      ],
+      "analysis": "正常尿为黄色，可深可浅。尿色主要取决于所含有的尿黄素，它是内在新陈代谢的产物。尿色深浅与尿量及尿的反应有关。尿液内混有乳糜时才表现为混浊如牛奶，放置后有凝块，镜检可见脂肪滴，属异常所见，其余各项均正常。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "上尿路感染包括（   ）",
+      "options": [
+        "A.肾盂肾炎、输尿管炎",
+        "B.膀胱炎",
+        "C.尿道炎",
+        "D.前列腺炎（急、慢性）",
+        "E.精囊炎"
+      ],
+      "analysis": "尿路感染又称泌尿系统感染，是尿路上皮对细菌侵入导致的炎症反应，通常伴随有菌尿和脓尿。尿路感染分为上尿路感染和下尿路感染，上尿路感染指的是肾盂肾炎，下尿路感染包括尿道炎和膀胱炎。",
+      "answer": "A"
+    }
+  ]
+}

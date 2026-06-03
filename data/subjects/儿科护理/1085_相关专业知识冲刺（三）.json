@@ -1,0 +1,74 @@
+{
+  "id": "1085",
+  "title": "相关专业知识冲刺（三）",
+  "total": 5,
+  "chapter_total": 80,
+  "actual_total": 80,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列符合医院内下呼吸道感染的病原学诊断标准的是",
+      "options": [
+        "A.痰细菌定量培养分离病原菌数≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~8.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~8.jpg' style='max-width:98%; width:auto;'>CFU／ml",
+        "B.痰细菌定量培养分离病原菌数≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~7.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~7.jpg' style='max-width:98%; width:auto;'>CFU／ml",
+        "C.痰细菌定量培养分离病原菌数≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~6.jpg' style='max-width:98%; width:auto;'>CFU／ml",
+        "D.痰细菌定量培养分离病原菌数≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~5.jpg' style='max-width:98%; width:auto;'>CFU／ml",
+        "E.痰细菌定量培养分离病原菌数≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~4.jpg' style='max-width:98%; width:auto;'>CFU／ml"
+      ],
+      "analysis": "医院内感染的病原学诊断标准之一是痰细菌定量培养分离病原菌数≥10CFU／ml。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "使用中紫外线灯的强度应不低于（　　）。",
+      "options": [
+        "A.30μW/cm2",
+        "B.50μW/cm2",
+        "C.70μW/cm2",
+        "D.80μW/cm2",
+        "E.100μW/cm2"
+      ],
+      "analysis": "紫外线消毒灯在电压为220V、相对湿度为60%、温度为20℃时，辐射的253.7nm紫外线强度（使用中的强度）应不低于70μW/cm。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "为了防止高血压的发生，WHO建议每人每天食盐摄入量不超过（　　）。",
+      "options": [
+        "A.12g",
+        "B.8g",
+        "C.4g",
+        "D.10g",
+        "E.6g"
+      ],
+      "analysis": "WHO建议健康成年人每日盐摄入量上限为6g。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "患者男性，54岁。因骨折而入院，4d后出现肺部感染的症状和体征，该感染属于",
+      "options": [
+        "A.医院感染",
+        "B.非医院感染",
+        "C.正常现象",
+        "D.并发症",
+        "E.社会感染"
+      ],
+      "analysis": "医院感染诊断标准指出：无明确潜伏期的感染，规定入院48h后发生的感染为医院感染。患者入院后4d出现有关肺部感染症状属于医院感染。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "关于物品选择消毒、灭菌方法的叙述，错误的是（　　）。",
+      "options": [
+        "A.内镜需采用中水平消毒方法",
+        "B.对受到真菌污染的物品选用中水平以上的消毒方法",
+        "C.腹腔镜可选择环氧乙烷消毒、灭菌",
+        "D.表面光滑的物品表面可选择紫外线消毒",
+        "E.器械浸泡灭菌，应选择对金属基本无腐蚀性的消毒剂"
+      ],
+      "analysis": "内镜需采用高水平消毒方法。",
+      "answer": "A"
+    }
+  ]
+}

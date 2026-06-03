@@ -1,0 +1,74 @@
+{
+  "id": "284",
+  "title": "放射治疗（单选题2）",
+  "total": 5,
+  "chapter_total": 74,
+  "actual_total": 74,
+  "questions": [
+    {
+      "index": 1,
+      "title": "鼻咽癌放射治疗后低头时出现一过性腰、骶及下肢闪电感，其原因是(　　)。",
+      "options": [
+        "A.早期放射性垂体反应",
+        "B.早期放射性颞叶反应",
+        "C.早期放射性颈段脊髓反应",
+        "D.早期放射性小脑反应",
+        "E.放射性椎体脱钙"
+      ],
+      "analysis": "颈段脊髓急性放疗后因为肿胀、缺血等出现感觉障碍，常表现为麻木、蚁行感、闪电感、温觉异常等可逆性改变。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "鼻咽癌最常见的颈淋巴结转移部位是(　　)。",
+      "options": [
+        "A.颌下淋巴结",
+        "B.颈后淋巴结",
+        "C.咽后淋巴结",
+        "D.颈深上淋巴结",
+        "E.耳前淋巴结"
+      ],
+      "analysis": "鼻咽癌最常见的颈淋巴结转移部位是颈深上淋巴结，其次为颈后淋巴结和咽后淋巴结。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "上颌窦癌有眶底骨壁或后壁破坏术前放疗剂量(　　)。",
+      "options": [
+        "A.8000cGy",
+        "B.3000cGy",
+        "C.6000cGy",
+        "D.4000cGy",
+        "E.9000cGy"
+      ],
+      "analysis": "头颈部肿瘤一般情况下术前放疗的剂量为50～60Gy/5～6周。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患者男性，64岁，反复鼻出血3月，伴头痛耳鸣月余，患者行MR图像如下，最有可能的诊断是(　　)。\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/CF20151217_2_1_109_1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/CF20151217_2_1_109_1.jpg' style='max-width:98%; width:auto;'>\n\n\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/CF20151217_2_1_109_2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/CF20151217_2_1_109_2.jpg' style='max-width:98%; width:auto;'>\n\n\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/CF20151217_2_1_109_3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/CF20151217_2_1_109_3.jpg' style='max-width:98%; width:auto;'>\n\n\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/CF20151217_2_1_109_4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/CF20151217_2_1_109_4.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.鼻咽纤维血管瘤",
+        "B.恶性淋巴瘤",
+        "C.鼻咽癌",
+        "D.颅咽管瘤",
+        "E.慢性鼻咽炎"
+      ],
+      "analysis": "鼻咽部6cm肿块，TWI低信号，TWI等信号，颈部淋巴结明显广泛肿大。淋巴瘤鼻咽部一般无肿块，颅咽管瘤多发生在鞍区，鼻咽纤维血管瘤颈部淋巴结不大。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "不影响上颌窦癌预后的因素包括(　　)。",
+      "options": [
+        "A.治疗的技术",
+        "B.淋巴结有无转移",
+        "C.病理类型",
+        "D.各壁受累情况",
+        "E.患者的性别"
+      ],
+      "analysis": "上颌窦癌的预后与疾病的分期、病理类型、解剖、治疗的模式等成正相关，而与患者的性别无明显相关性。",
+      "answer": "E"
+    }
+  ]
+}

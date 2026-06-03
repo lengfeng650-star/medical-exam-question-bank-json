@@ -1,0 +1,74 @@
+{
+  "id": "135",
+  "title": "劳动卫生职业病学",
+  "total": 5,
+  "chapter_total": 11,
+  "actual_total": 11,
+  "questions": [
+    {
+      "index": 1,
+      "title": "“亚硝酸钠-硫代硫酸钠”疗法：立即将亚硝酸异戊酯1～2支包在手帕或纱布内弄碎，给患者吸人15～30秒，每隔3分钟重复1次。接着静脉缓慢注射3%亚硝酸钠10～15ml，随即用同一针头缓慢静脉注射硫代硫酸钠20～50ml。上述疗法用于下列那项化学物中毒的治疗",
+      "options": [
+        "A.硫化氢",
+        "B.甲烷",
+        "C.氰化氢",
+        "D.亚硝酸盐",
+        "E.一氧化碳"
+      ],
+      "analysis": "选析第2题，窒息性气体氰化氢中毒抢救中，使用亚硝酸异戊酯和亚硝酸钠，促使体内形成一定量的高铁血红蛋白，利用其Fe争夺血液中的CN，起到解毒作用，所以B为正确答案。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "“亚硝酸钠-硫代硫酸钠”疗法：立即将亚硝酸异戊酯1～2支包在手帕或纱布内弄碎，给患者吸人15～30秒，每隔3分钟重复1次。接着静脉缓慢注射3%亚硝酸钠10～15ml，随即用同一针头缓慢静脉注射硫代硫酸钠20～50ml。使用上述疗法可在体内快速形成",
+      "options": [
+        "A.碳氧血红蛋白",
+        "B.亚铁血红蛋白",
+        "C.高铁血红蛋白",
+        "D.血红蛋白",
+        "E.氧合血红蛋白"
+      ],
+      "analysis": "选析第2题，窒息性气体氰化氢中毒抢救中，使用亚硝酸异戊酯和亚硝酸钠，促使体内形成一定量的高铁血红蛋白，利用其Fe争夺血液中的CN，起到解毒作用，所以B为正确答案。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "“亚硝酸钠-硫代硫酸钠”疗法：立即将亚硝酸异戊酯1～2支包在手帕或纱布内弄碎，给患者吸人15～30秒，每隔3分钟重复1次。接着静脉缓慢注射3%亚硝酸钠10～15ml，随即用同一针头缓慢静脉注射硫代硫酸钠20～50ml。下列哪种离子经上述疗法转变为无毒的代谢物质",
+      "options": [
+        "A.OH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~-.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~-.jpg' style='max-width:98%; width:auto;'>",
+        "B.O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2-.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2-.jpg' style='max-width:98%; width:auto;'>",
+        "C.Fe<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "D.Fe<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~3+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~3+.jpg' style='max-width:98%; width:auto;'>",
+        "E.CN"
+      ],
+      "analysis": "硫代硫酸钠是利用其中之硫与CN-结合成无毒的硫氰化物，由肾脏排出；亚硝酸盐是使血红蛋白转变为高铁血红蛋白，从而夺取CN-形成氰化高铁血红蛋白，减少CN与细胞色素氧化酶的结合，恢复细胞呼吸，起到缓解中毒的作用。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "某石英粉厂100例矽肺的发病工龄分布如表所示：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_194_3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_194_3.jpg' style='max-width:98%; width:auto;'>该厂速发型矽肺占矽肺患者的比例为",
+      "options": [
+        "A.85%",
+        "B.5%",
+        "C.10%",
+        "D.55%",
+        "E.15%"
+      ],
+      "analysis": "速发型矽肺的概念，它是指接触矽尘2年以下发病，这样便包括了潜伏期&lt;1年的矽肺患者，答案C．15%是正确的。此外，尘肺一般是慢性疾病，全国尘肺流行病学调查表明，其潜伏期平均>20年，该石英粉厂矽肺发病明显提前，潜伏期短。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "某石英粉厂100例矽肺的发病工龄分布如表所示：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_194_3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_194_3.jpg' style='max-width:98%; width:auto;'>与全国尘肺流行病学调查的结果相比，该厂矽肺发病的潜伏期",
+      "options": [
+        "A.不能比较",
+        "B.短",
+        "C.长",
+        "D.大致相等",
+        "E.相等"
+      ],
+      "analysis": "速发型矽肺的概念，它是指接触矽尘2年以下发病，这样便包括了潜伏期&lt;1年的矽肺患者，答案C．15%是正确的。此外，尘肺一般是慢性疾病，全国尘肺流行病学调查表明，其潜伏期平均>20年，该石英粉厂矽肺发病明显提前，潜伏期短。",
+      "answer": "B"
+    }
+  ]
+}

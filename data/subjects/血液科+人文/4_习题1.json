@@ -1,0 +1,74 @@
+{
+  "id": "4",
+  "title": "习题1",
+  "total": 5,
+  "chapter_total": 107,
+  "actual_total": 107,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于再生障碍性贫血的发病机制正确的是",
+      "options": [
+        "A.造血干细胞中CD8<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/~+.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/~+.jpg' style='max-width:98%; width:auto;'>T细胞明显减少",
+        "B.T辅助细胞Ⅰ型(Thl)比例增高",
+        "C.患者体内IFN-γ水平下降",
+        "D.骨髓中CD34<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/~+.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/~+.jpg' style='max-width:98%; width:auto;'>细胞增加",
+        "E.骨髓中造血细胞减少，基质细胞正常"
+      ],
+      "analysis": "再生障碍性贫血的发病机制是①造血干细胞缺陷，骨髓中CD34细胞是\\'类原始细胞\\'，数量下降(D错误)；②骨髓微环境异常，除造血细胞减少外，还有基质细胞破坏(E错误)；③免疫异常，CD8T抑制细胞功能增强(A错误)，INF-γ是造血负性调控因子水平增强(C错误)。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "巨幼细胞性贫血骨髓象特点",
+      "options": [
+        "A.增生活跃，粒系增生旺盛",
+        "B.增生低下，红系增生低下",
+        "C.造血组织减少，非造血组织增多",
+        "D.三系病态造血",
+        "E.增生活跃，红系增生旺盛伴巨幼变"
+      ],
+      "analysis": "巨幼细胞贫血典型的骨髓象改变即为粒系、红系、巨核系造血细胞体增大，核、质发育不平衡，出现核幼浆老现象，其中红系最明显，称为巨幼样变。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "APL伴有染色体异常是",
+      "options": [
+        "A.t(9；22)",
+        "B.t(15；17)",
+        "C.inv(16)",
+        "D.t(11；14)",
+        "E.t(8；21)"
+      ],
+      "analysis": "这是一组染色体的异常，对鉴别急性白血病的类型有帮助。急性早幼粒细胞白血病(APL)伴有的染色体异常是t(15；17)；急性粒-单核细胞白血病(M4E0)伴有的染色体异常是inv(16)；急性粒细胞白血病部分分化型(M2)伴有的染色体异常是t(8；21)；T细胞急性淋巴白血病伴有的染色体异常是t(11；14)。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "棒状小体(Auer)最常见于",
+      "options": [
+        "A.急性粒细胞白血病",
+        "B.急性淋巴细胞白血病",
+        "C.急性单核细胞白血病",
+        "D.急性早幼粒细胞白血病",
+        "E.急性红白血病"
+      ],
+      "analysis": "Auer小题是急性非淋巴细胞白血病的细胞标记物，只见于急性非淋巴细胞白血病细胞质内，特别是急性早幼粒细胞白血病内最多见。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "急性白血病引起贫血的原因主要是",
+      "options": [
+        "A.幼红细胞的增殖受抑制",
+        "B.脾功能亢进",
+        "C.红细胞寿命缩短",
+        "D.铁利用不良",
+        "E.出血"
+      ],
+      "analysis": "急性白血病引起贫血的原因有幼红细胞增殖受抑、无效红细胞生成、红细胞寿命缩短、不同部位的出血等，其中幼红细胞增殖受抑最为重要。",
+      "answer": "A"
+    }
+  ]
+}

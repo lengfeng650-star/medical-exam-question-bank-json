@@ -1,0 +1,74 @@
+{
+  "id": "811",
+  "title": "考前冲刺（4）",
+  "total": 5,
+  "chapter_total": 109,
+  "actual_total": 109,
+  "questions": [
+    {
+      "index": 1,
+      "title": "47岁，男，腹泻、体重下降，伴有重症肌无力，请结合胸片和CT图，选择最可能的诊断  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-21601.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-21601.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-21602.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-21602.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-21603.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-21603.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.胸腺增生",
+        "B.错构瘤",
+        "C.胸腺瘤",
+        "D.淋巴瘤",
+        "E.纵隔血肿"
+      ],
+      "analysis": "本题的关键在于识别“重症肌无力”与“胸腺瘤”的经典关联。胸腺瘤是前纵隔最常见的原发性肿瘤，约15%-30%的胸腺瘤患者合并重症肌无力。同时，胸腺瘤可引起副肿瘤综合征，导致腹泻、体重下降等症状。影像学上，胸腺瘤多表现为前纵隔的软组织肿块，边界清楚或呈分叶状。其他选项分析：A.胸腺增生也可引起重症肌无力，但影像学上通常表现为胸腺弥漫性对称性增大，而非明确的肿块；B.错构瘤（如肺错构瘤）多为偶然发现，与重症肌无力无明确关联；D.淋巴瘤可表现为纵隔肿块，但常伴全身症状（如发热、盗汗），且与重症肌无力的直接关联较弱；E.纵隔血肿常有外伤史或出血性疾病，急性起病，与慢性病程不符。因此，综合临床表现与影像学特征，最可能的诊断是胸腺瘤。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "男，56岁，食管癌术后，胸痛，呼吸困难，结合CT图像，最可能的诊断是  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-16771.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-16771.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-16772.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-16772.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-16773.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-16773.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.肺不张",
+        "B.食管癌肺转移",
+        "C.肺栓塞",
+        "D.肺水肿",
+        "E.支气管扩张"
+      ],
+      "analysis": "患者为56岁男性，食管癌术后出现胸痛、呼吸困难。食管癌术后并发症包括肺不张、肺炎、肺栓塞等。肺栓塞是术后高危并发症，因手术导致高凝状态，易形成深静脉血栓，血栓脱落阻塞肺动脉引起。典型症状为突发胸痛、呼吸困难、咯血等。CT肺动脉造影（CTPA）是诊断肺栓塞的重要方法，可显示肺动脉内充盈缺损。其他选项：肺不张常见于术后痰液阻塞或疼痛限制通气，CT可见肺叶体积缩小、密度增高，但胸痛不明显；食管癌肺转移多为血行转移，CT显示多发结节或肿块，但术后短期出现转移概率较低；肺水肿常由心功能不全或液体负荷过重引起，CT有磨玻璃影、小叶间隔增厚等表现；支气管扩张为慢性疾病，多有长期咳嗽、咳痰史，CT可见支气管壁增厚、管腔扩张。结合CT图像（假设显示肺动脉内血栓），最可能诊断为肺栓塞。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "男，31岁，上感后畏寒，发热，体温达39.8℃，伴咳嗽，痰中带血，左侧胸痛，放射至左肩部，大便次数增加。查体：左肺呼吸音稍低，无啰音。为明确诊断最有价值而简便的检查是  (    )",
+      "options": [
+        "A.CT检查",
+        "B.痰涂片",
+        "C.胸部X线照片",
+        "D.血培养",
+        "E.血常规"
+      ],
+      "analysis": "患者为青年男性，急性起病，有上感前驱症状，后出现高热（39.8℃）、咳嗽、痰中带血、左侧胸痛并放射至左肩部，查体左肺呼吸音稍低，无啰音。此临床表现高度提示社区获得性肺炎，尤其是大叶性肺炎可能。胸痛放射至左肩可能为炎症累及膈胸膜所致。在所列检查中，胸部X线照片是诊断肺炎最常用、最直接且简便、经济的影像学方法，能快速评估肺部有无炎性浸润、实变或胸腔积液，对明确诊断具有重要价值。痰涂片、血培养及血常规虽对病因诊断及评估病情有帮助，但均不如胸片直观；CT检查虽分辨率更高，但并非简便、首选的方法。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "结核性脑膜炎脑神经损害最常见  (    )",
+      "options": [
+        "A.视神经",
+        "B.动眼神经",
+        "C.面神经",
+        "D.展神经",
+        "E.舌咽神经"
+      ],
+      "analysis": "结核性脑膜炎最严重的病变与颅底有关，展神经损害最常见，展神经从脑桥到眼窝走行长，易受炎症波及或高颅压时脑干下移，展神经被牵扯而麻痹（选D）。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "电轴右偏，顺钟向转位RV<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/1.jpg' style='max-width:98%; width:auto;'>+SV<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/5.jpg' style='max-width:98%; width:auto;'>≥1．01，PⅡ≥0．25mV，PⅡ≥0．25mV，上述心电图改变最正确的解释是哪一项",
+      "options": [
+        "A.哮喘持续状态",
+        "B.风湿性心脏病、二尖瓣狭窄",
+        "C.肺气肿",
+        "D.房间隔缺损",
+        "E.肺心病"
+      ],
+      "analysis": "1. **电轴右偏：多见于右心室肥厚或肺部疾病导致的右心负荷增加，肺心病因肺动脉高压常引起右心室肥厚。 2. **顺钟向转位：心脏沿长轴顺时针旋转，V₁-V₄导联出现右心室波形，常见于右心室肥厚。 3. **RV₁+SV₅≥1.01 mV：反映右心室肥厚，是肺心病的重要心电图指标之一。 4. **PⅡ≥0.25 mV（肺性P波）：因右心房扩大或压力增高所致，P波高尖，多见于慢性阻塞性肺疾病、肺心病。 综合以上表现，最符合肺心病的心电图特征。其他选项虽可能伴部分心电图改变，但不完全匹配： A 哮喘持续状态：可有一过性电轴右偏，但通常无持续右心室肥厚及肺性P波。 B 风湿性心脏病二尖瓣狭窄：主要表现左心房扩大（P波增宽双峰），常见电轴右偏不明显。 C 肺气肿：可有电轴右偏、顺钟向转位，但若无右心受累，一般无RV₁+SV₅增高及明显肺性P波。 D 房间隔缺损：表现为右心室肥厚、不完全性右束支阻滞，P波高尖较少见。",
+      "answer": "E"
+    }
+  ]
+}

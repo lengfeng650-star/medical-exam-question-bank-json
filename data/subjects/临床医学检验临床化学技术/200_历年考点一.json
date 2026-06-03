@@ -1,0 +1,74 @@
+{
+  "id": "200",
+  "title": "历年考点一",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于临床生物化学的作用中，哪一个不正确",
+      "options": [
+        "A.论述疾病的生化机制",
+        "B.研究药物在体内的代谢",
+        "C.阐明疾病发生发展过程中的生物化学变化",
+        "D.阐明疾病生化诊断的原理",
+        "E.阐明有关疾病的生物化学基础"
+      ],
+      "analysis": "临床生物化学的作用是阐明有关疾病的生物化学基础和疾病发生发展过程中的生物化学变化，又称为临床生物化学；开发应用临床生化检验的方法和技术，对检验结果的数据及其临床价值作出评价，称为临床生化检验学。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "下列描述为2型糖尿病的特征的是",
+      "options": [
+        "A.每天胰岛素分泌总量40～50U",
+        "B.胰岛素释放试验为低水平",
+        "C.空腹血糖降低，血浆胰岛素／血糖比值大于0.4",
+        "D.当血糖升高时胰岛素分泌量增加",
+        "E.空腹胰岛素可正常、稍低或稍高，服糖后呈延迟释放"
+      ],
+      "analysis": "2型糖尿病的特征为不同程度的胰岛素分泌不足，伴有胰岛素抵抗。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "血糖测定时最佳的抗凝剂为",
+      "options": [
+        "A.草酸钾-氟化钠",
+        "B.乙二胺四乙酸二钾",
+        "C.枸橼酸钠",
+        "D.草酸钠",
+        "E.肝素"
+      ],
+      "analysis": "用于血糖测定的最佳抗凝剂为草酸钾-氟化钠，这主要是由于一方面可以防止血糖被分解，另一方面又不干扰试验。枸橼酸钠适用范围：止血学检验、血沉、输血保养液；草酸钠适用范围：止血学检验；乙二胺四乙酸(EDTA)盐适用范围：血细胞分析；肝素适用范围：标本为全血的检验项目和多种生化项目，但不能抑制标本中糖代谢。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "糖尿病早期肾损害的敏感指标是",
+      "options": [
+        "A.尿补体C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验技术/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验技术/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "B.尿微量清蛋白",
+        "C.本-周蛋白",
+        "D.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>微球蛋白",
+        "E.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验技术/images/1.jpg' style='max-width:98%; width:auto;'>微球蛋白"
+      ],
+      "analysis": "尿微量清蛋白是指尿液中清蛋白超过正常水平，但常规试带法可检出的范围，尤其当清蛋白的排泄率持续超过20μg／min，常作为糖尿病早期肾损害的敏感指标。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列胰岛素对糖化代谢影响的论述错误的是",
+      "options": [
+        "A.促进细胞膜对葡萄糖的通透性",
+        "B.促进糖原合成",
+        "C.促进糖变为脂肪",
+        "D.促进肝葡萄糖激酶的活性",
+        "E.促进糖的异生"
+      ],
+      "analysis": "促进糖的异生是指非糖物质转化为糖，血糖浓度升高，所以是胰岛素对糖代谢影响的错误论述。",
+      "answer": "E"
+    }
+  ]
+}

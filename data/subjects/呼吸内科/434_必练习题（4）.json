@@ -1,0 +1,74 @@
+{
+  "id": "434",
+  "title": "必练习题（4）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，男性，27岁。夏季在空调房间着凉后发热2周。T38℃，伴咽痛、干咳、头痛、乏力。近2日食欲缺乏，肌肉酸痛，支原体抗体1：160。治疗首选药物",
+      "options": [
+        "A.红霉素",
+        "B.利巴韦林",
+        "C.利福平",
+        "D.青霉素",
+        "E.头孢拉定"
+      ],
+      "analysis": "红霉素为常用的抗生素，它抗菌谱较广，临床上主要应用于耐药青霉素金葡菌所致的多种严重感染，特别是对军团菌肺炎、支原体肺炎和非典性肺炎等，红霉素是首选药。故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "男性，57岁，反复咳嗽、咳痰15年伴活动后气短2年，诊断为慢性喘息型支气管炎及阻塞性肺气肿，因病情加重伴呼吸困难、紫绀收入院，在未吸氧时做动脉血气分析，下面结果与其病情相符的是",
+      "options": [
+        "A.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>正常，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>降低",
+        "B.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>正常，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>升高",
+        "C.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>升高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>正常",
+        "D.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>升高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>降低",
+        "E.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>降低，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>升高"
+      ],
+      "analysis": "该患者诊断为慢性喘息型支气管炎、阻塞性肺气肿，本次因病情加重入院。慢性阻塞性肺疾病（COPD）的病理生理核心是持续的气流受限，导致肺泡通气不足、通气/血流比例失调。在急性加重期，气道炎症和阻塞加剧，使得有效肺泡通气量进一步下降。氧气和二氧化碳的交换均受到影响，但由于二氧化碳的弥散能力远高于氧气（约为氧气的20倍），因此主要问题在于通气不足导致的二氧化碳排出障碍，从而引起二氧化碳潴留（PaCO₂升高）。同时，通气不足和通气/血流比例失调共同导致氧合障碍，引起低氧血症（PaO₂降低）。在未吸氧状态下进行血气分析，典型表现为动脉血氧分压（PaO₂）降低，同时伴有动脉血二氧化碳分压（PaCO₂）升高，即Ⅱ型呼吸衰竭。选项E（PaO₂降低，PaCO₂升高）准确反映了这一病理生理变化。其他选项中的PaO₂正常或升高、PaCO₂降低或正常，均不符合COPD急性加重的典型血气表现。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "男性患者，23岁，农民，每于清理谷仓后出现发作性咳嗽伴哮鸣音3年，为鉴别肺嗜酸性粒细胞增多性浸润和支气管哮喘，下列哪项最有意义",
+      "options": [
+        "A.肺部闻及哮鸣音",
+        "B.血清IgE升高",
+        "C.血嗜酸性粒细胞增多",
+        "D.X线胸片有多发、游走性片状阴影",
+        "E.有发热、咳嗽"
+      ],
+      "analysis": "本题旨在鉴别肺嗜酸性粒细胞增多性浸润（如过敏性肺炎、嗜酸粒细胞性肺炎等）与支气管哮喘。患者为年轻农民，有明确过敏原（谷仓粉尘）接触史，两者均可出现发作性咳嗽、哮鸣音、血嗜酸性粒细胞增多和血清IgE升高，因此选项A、B、C、E均缺乏特异性。而肺嗜酸性粒细胞增多性浸润的典型X线表现为多发、游走性片状阴影，此为特征性改变；支气管哮喘的胸片通常无此类阴影，多表现为过度充气或正常。故D选项最具鉴别意义。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "男性，62岁。因刺激性咳嗽、痰血6个月，近1周发热就诊。检查证实右中肺支气管鳞癌，CT示右肺门淋巴结肿大。下列治疗选择哪项欠合理",
+      "options": [
+        "A.手术，术后加用放射治疗、化学治疗",
+        "B.辅助免疫治疗",
+        "C.单纯手术或单纯放射治疗",
+        "D.辅助中医中药治疗",
+        "E.化学治疗联合放射治疗"
+      ],
+      "analysis": "患者为老年男性，临床表现为刺激性咳嗽、痰血伴发热，确诊右中肺支气管鳞癌（非小细胞肺癌），CT示右肺门淋巴结肿大。这表明肿瘤已存在局部淋巴结转移（临床分期至少为II期或III期）。肺癌治疗需根据分期采取综合治疗策略：对于有淋巴结转移的非小细胞肺癌，单纯手术或单纯放疗往往不足，术后常需辅助化疗、放疗或靶向/免疫治疗以提高疗效。选项A（手术+术后放化疗）是II-III期患者的常见标准治疗；选项B（辅助免疫治疗）可作为术后辅助手段，改善预后；选项D（辅助中医中药治疗）可用于减轻症状及放化疗副作用，属于合理辅助治疗；选项E（化学治疗联合放射治疗）是局部晚期（III期）患者的首选非手术治疗。而选项C仅采用单一手术或单一放疗，未考虑淋巴结转移带来的复发和转移风险，因此欠合理。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "支气管哮喘发作早期肺部X线表现是",
+      "options": [
+        "A.无特殊征象",
+        "B.两肺纹理增粗紊乱",
+        "C.肺野透亮度增加",
+        "D.膈肌下降",
+        "E.肋间隙增宽"
+      ],
+      "analysis": "根据临床表现哮喘可分为急性发作期、慢性持续期和临床缓解期。胸部X线检查早期在哮喘发作时可见两肺透亮度增加，呈过度充气状态；在缓解期多无明显异常。如并发呼吸道感染，可见肺纹理增加及炎症性浸润阴影。同时要注意肺不张、气胸或纵隔气肿等并发症的存在。故该题答案为C。",
+      "answer": "C"
+    }
+  ]
+}

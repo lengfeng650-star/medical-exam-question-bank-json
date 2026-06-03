@@ -1,0 +1,74 @@
+{
+  "id": "10218",
+  "title": "早产用药",
+  "total": 5,
+  "chapter_total": 6,
+  "actual_total": 6,
+  "questions": [
+    {
+      "index": 1,
+      "title": "抑制子宫收缩的药物为",
+      "options": [
+        "A.β受体激动剂",
+        "B.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB2.jpg' style='max-width:98%; width:auto;'>肾上腺素能受体激动剂",
+        "C.腺受体抑制剂",
+        "D.抑受体抑制剂",
+        "E.钙离子"
+      ],
+      "analysis": "目前常用的宫缩抑制剂有钙通道阻滞剂、前列腺素抑制剂、β肾上腺素能受体激动剂、缩宫素受体拮抗剂。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "为预防新生儿发生呼吸窘迫综合征，应采取的措施错误的是",
+      "options": [
+        "A.剖宫产分娩新生儿应使用抗生素",
+        "B.合理掌握剖宫产指征",
+        "C.预防并及时纠正胎儿宫内缺氧",
+        "D.早产分娩前24~72小时给予孕妇肾上腺皮质激素",
+        "E.预防早产"
+      ],
+      "analysis": "预防早产、早产前给予孕妇肾上腺皮质激素促胎肺成熟、合理掌握剖宫产指征是预防新生儿发生呼吸窘迫综合征的手段。使用抗生素是为了预防围术期感染，并不能减少RDS的发生。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "有关早产的治疗原则，以下说法不正确的是",
+      "options": [
+        "A.防止即刻早产",
+        "B.完成促胎肺成熟",
+        "C.赢得转运时间",
+        "D.必要时可联合应用宫缩抑制剂",
+        "E.宫缩抑制剂使用不宜超过48小时"
+      ],
+      "analysis": "应用宫缩抑制剂是为了促胎肺成熟或赢得转运时间。因副作用较明显，故一般不联合使用宫缩抑制剂。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "以下有关促胎肺成熟的说法中，不正确的是",
+      "options": [
+        "A.所有妊娠28~34<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SBjia6.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SBjia6.jpg' style='max-width:98%; width:auto;'>周的先兆早产应当给予1个疗程的糖皮质激素",
+        "B.促胎肺成熟常用药物有倍他米松和地塞米松",
+        "C.地塞米松6mg肌内注射，12小时重复1次，共4次",
+        "D.倍他米松12mg肌内注射，24小时重复1次，共2次",
+        "E.若早产临产，来不及完成整疗程者，不需促肺成熟"
+      ],
+      "analysis": "所有妊娠28~34周的先兆早产应当给予1个疗程的糖皮质激素；促胎肺成熟常用药物有倍他米松和地塞米松；地塞米松6mg肌内注射12小时重复1次，共4次；倍他米松12mg肌内注射，24小时重复1次，共2次；若早产临产，来不及完成整疗程者，也应给药。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "孕妇24岁，孕2产0，孕31<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SBjia5.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SBjia5.jpg' style='max-width:98%; width:auto;'>周，自述下腹痛5小时。查体:BP120/70mmHg，P82/min，宫高26cm，腹围100cm，LOA位，头浅定，FHR144次/min，宫缩25~30s/4~5min，肛查颈管展平，宫口开指尖。下列处理不正确的是",
+      "options": [
+        "A.休息，必要时服用镇静剂",
+        "B.镇肾上腺素能受体兴奋剂",
+        "C.静脉滴注硫酸镁抑制宫缩",
+        "D.应用糖皮质激素预防预防新生儿RDS发生",
+        "E.可密切观察宫缩变化暂不处理"
+      ],
+      "analysis": "有先兆早产时，应予孕妇肾上腺皮质激素促胎肺成熟、宫缩抑制剂争取促胎肺成熟时间，32周前使用硫酸镁脑保护",
+      "answer": "E"
+    }
+  ]
+}

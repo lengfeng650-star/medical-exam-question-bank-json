@@ -1,0 +1,74 @@
+{
+  "id": "699",
+  "title": "医院感染护理（单选题2）",
+  "total": 5,
+  "chapter_total": 82,
+  "actual_total": 82,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于无菌物品的储藏，叙述错误的是",
+      "options": [
+        "A.储物架及运送车要保持干净",
+        "B.合格的灭菌物品均应有合格标志，并标明灭菌日期",
+        "C.快速压力蒸气灭菌物品不论是否潮湿，均可保存7～14 d",
+        "D.清洁工作要保持湿式清扫，避免扬尘",
+        "E.灭菌物品应与未灭菌的物品分开放置"
+      ],
+      "analysis": "快速压力蒸汽灭菌物品在干燥的情况下可保存7～14d。如果潮湿则认为被污染，应重新灭菌。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "层流洁净手术室和层流洁净病房的空气及物体表面细菌总数的卫生标准分别为",
+      "options": [
+        "A.空气：≤10 CFU/m3 ，物体表面：≤5 CFU/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.空气：≤100 CFU/m3 ，物体表面：≤5 CFU/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.空气：≤200 CFU/m3 ，物体表面：≤5 CFU/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.空气：≤200 CFU/m3 ，物体表面：≤10 CFU/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.空气：≤500 CFU/m3 ，物体表面：≤15 CFU/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "层流洁净手术室、层流洁净病房： 空气cfu/m3：≤10 物体表面cfu/cm2：≤5 医护人员手cfu/cm2 ：≤5",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "关于给予预防性抗生素的时间，叙述正确的是",
+      "options": [
+        "A.术前1～2 d",
+        "B.麻醉诱导期，即术前1～2 h",
+        "C.手术结束后3 h内",
+        "D.手术结束后3 d内",
+        "E.手术结束后1周内"
+      ],
+      "analysis": "预防性抗生素旨在在手术过程中维持组织有效药物浓度，以预防手术部位感染。国际通行指南（如WHO、CDC及外科学会推荐）指出，预防性抗生素应在手术切皮前0.5-2小时内给药，最佳时机为麻醉诱导期。此时给药可确保手术开始时血液和组织中药物浓度达峰值，有效覆盖污染可能发生的时段。其他选项均不正确：术前1-2天（A）给药过早，药物浓度在手术时已下降，且增加耐药风险；手术结束后3小时内（C）、3天内（D）或1周内（E）给药已无法在手术过程中提供保护，不属于预防性使用范畴。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "无菌技术操作中，发现手套破裂时应采取的措施是(   )",
+      "options": [
+        "A.用无菌纱布将破裂处包好继续使用",
+        "B.用胶布将破裂处粘好",
+        "C.立即更换",
+        "D.再加戴一副手套",
+        "E.若操作者手部皮肤未受损，可不必进行处理"
+      ],
+      "analysis": "在无菌技术操作中，手套是维持无菌屏障的关键。若手套破裂，无菌环境即被破坏，可能引入微生物污染操作区域或物品，增加感染风险。根据无菌技术原则，一旦发现手套破裂，必须立即停止操作，更换新的无菌手套，以确保操作的无菌性。其他选项均不符合无菌要求：A选项用无菌纱布包裹破裂处无法保证密封无菌；B选项用胶布粘贴不能恢复无菌状态；D选项再加戴一副手套不能解决已破裂手套的污染问题，且可能影响操作灵敏度；E选项即使操作者手部皮肤未受损，手套破裂仍会导致污染，必须处理。因此，正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "关于配药、皮试、胰岛素注射、免疫接种等护理操作，下列叙述正确的是(   )",
+      "options": [
+        "A.配药用的一次性使用注射器可连续给多名患者配药",
+        "B.使用多剂量药物进行皮试或注射时，不同患者可共用一个注射器，只更换针头即可",
+        "C.非一次性使用的玻璃注射器，用毕应彻底清洗后，方可进行灭菌处理",
+        "D.配药使用后的注射器可以再次抽取药物",
+        "E.胰岛素针头用毕用消毒剂擦拭消毒后可再次为同一例患者进行胰岛素注射"
+      ],
+      "analysis": "本题考查护理操作中的无菌原则和安全注射要求。根据《基础护理学》及相关医疗规范： - A项错误：一次性使用注射器应严格执行一人一用一废弃，不可连续用于多名患者配药，以避免交叉感染。 - B项错误：使用多剂量药物时，即使更换针头，注射器本身也可能被污染，且药物瓶易因多次穿刺引入微生物，因此不同患者必须使用单独的注射器，不能共用。 - C项正确：非一次性使用的玻璃注射器属于可重复使用的医疗器械，使用后应彻底清洗去除有机物（如血液、药液残留），再行灭菌处理，以确保灭菌效果，这是标准的再处理流程。 - D项错误：配药后的注射器可能已被污染，再次抽取药物易导致药物污染，应一次性使用，不得重复使用。 - E项错误：胰岛素针头为一次性使用物品，重复使用会导致针头钝化、增加注射疼痛、感染风险及皮下脂肪增生等，即使对同一患者也不应重复使用，消毒剂擦拭无法保证彻底灭菌。 综上，正确答案为C。",
+      "answer": "C"
+    }
+  ]
+}

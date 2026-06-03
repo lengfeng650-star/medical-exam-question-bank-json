@@ -1,0 +1,74 @@
+{
+  "id": "479",
+  "title": "专业知识通关特训四",
+  "total": 5,
+  "chapter_total": 97,
+  "actual_total": 97,
+  "questions": [
+    {
+      "index": 1,
+      "title": "易发生休克的骨折",
+      "options": [
+        "A.骨盆骨折",
+        "B.肱骨髁上骨折",
+        "C.股骨颈骨折",
+        "D.锁骨骨折",
+        "E.Colles骨折"
+      ],
+      "analysis": "下肢的骨盆骨折以及股骨干骨折容易出现大量间隙性出血造成休克。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "脊柱外伤时，关节突交锁是指",
+      "options": [
+        "A.关节突完全骨折",
+        "B.关节突不完全脱位",
+        "C.上关节突位于下一椎骨下关节突的前方",
+        "D.下关节突位于下一椎骨上关节突的前方",
+        "E.关节突骨折并伴脱位"
+      ],
+      "analysis": "关节突交索就是指关节突的单纯脱位。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "判断脊柱骨折脱位是否并发脊髓损伤，下列检查最重要的是",
+      "options": [
+        "A.X线拍片",
+        "B.CT",
+        "C.超声",
+        "D.神经系统检查",
+        "E.腰穿做奎肯试验及脑脊液生化检查"
+      ],
+      "analysis": "神经系统查体是判断脊髓损伤的“金标准”。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "骨盆骨折合并尿道完全断裂，最好的处理是",
+      "options": [
+        "A.采用橡皮导尿管导尿",
+        "B.采用金属导尿管导尿",
+        "C.膀胱穿刺",
+        "D.膀胱造瘘",
+        "E.尿道吻合术"
+      ],
+      "analysis": "骨盆骨折并发尿道断裂需要行手术进行吻合。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "了解各个椎骨与脊髓节段间的关系，对于判断脊髓损伤的平面有指导意义，马尾的平面是在",
+      "options": [
+        "A.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB1.jpg' style='max-width:98%; width:auto;'>平面",
+        "B.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB2.jpg' style='max-width:98%; width:auto;'>平面以下",
+        "C.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB2.jpg' style='max-width:98%; width:auto;'>平面以上",
+        "D.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB1chuyi2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB1chuyi2.jpg' style='max-width:98%; width:auto;'>平面",
+        "E.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/XB3.jpg' style='max-width:98%; width:auto;'>平面以上"
+      ],
+      "analysis": "图锥位于L/L水平，L以下称马尾。",
+      "answer": "B"
+    }
+  ]
+}

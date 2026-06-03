@@ -1,0 +1,74 @@
+{
+  "id": "8",
+  "title": "基础知识",
+  "total": 5,
+  "chapter_total": 132,
+  "actual_total": 132,
+  "questions": [
+    {
+      "index": 1,
+      "title": "气相色谱分析定性时，相同色谱柱之间可以通用的定性参数是",
+      "options": [
+        "A.调整保留体积",
+        "B.保留时间",
+        "C.保留体积",
+        "D.相对保留值",
+        "E.调整保留时间"
+      ],
+      "analysis": "气相色谱分析定性时，相同色谱柱之间可以通用的定性参数是相对保留值。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "下列化合物中酸性最强的是",
+      "options": [
+        "A.HClO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/4.jpg' style='max-width:98%; width:auto;'>",
+        "B.HC1",
+        "C.HAc",
+        "D.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/2.jpg' style='max-width:98%; width:auto;'>SO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/4.jpg' style='max-width:98%; width:auto;'>",
+        "E.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/3.jpg' style='max-width:98%; width:auto;'>PO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/4.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "HClO酸性大于硫酸。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "维生素C是一种几碳化合物",
+      "options": [
+        "A.三碳",
+        "B.五碳",
+        "C.七碳",
+        "D.四碳",
+        "E.六碳"
+      ],
+      "analysis": "维生素C是一种六碳化合物。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "下列离子中，离子的溶液颜色为棕黄色的是",
+      "options": [
+        "A.Fe<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~3+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~3+.jpg' style='max-width:98%; width:auto;'>",
+        "B.Fe<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~2-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~2-.jpg' style='max-width:98%; width:auto;'>",
+        "C.Cr<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~3+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~3+.jpg' style='max-width:98%; width:auto;'>",
+        "D.Mn<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "E.Zn<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/~2+.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "Fe浅绿色，Fe棕黄色，Cr绿色，Mn为浅粉色，Zn无色。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "使用气相色谱进行分析时，对于卤代烃、硝基化合物等电子亲和能力较强的物质，最适合的检测器为",
+      "options": [
+        "A.热导检测器(TCD)",
+        "B.电子捕获检测器(ECD)",
+        "C.氢焰离子化检测器(FID)",
+        "D.火焰光度检测器(FPD)",
+        "E.热离子检测器(TD)"
+      ],
+      "analysis": "电子捕获检测器是一种离子化检测器，主要用于分析测定卤化物、含磷（硫）化合物以及过氧化物、硝基化合物、金属有机物、金属螯合物、甾族化合物、多环芳烃和共轭羟基化合物等电负性物质。",
+      "answer": "B"
+    }
+  ]
+}

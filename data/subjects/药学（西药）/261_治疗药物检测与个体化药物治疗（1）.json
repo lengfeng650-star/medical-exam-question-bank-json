@@ -1,0 +1,74 @@
+{
+  "id": "261",
+  "title": "治疗药物检测与个体化药物治疗（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于氯氮平，叙述正确的是",
+      "options": [
+        "A.剂量与血药浓度间存在良好的相关性",
+        "B.口服吸收慢",
+        "C.给药间隔为24小时",
+        "D.药动学特征符合一室模型",
+        "E.个体差异小"
+      ],
+      "analysis": "口服氯氮平片吸收快而完全,食物对其吸收速率和程度无影响,吸收后迅速广泛分布到各组织,个体差异较大。在同等剂量与体重一定的情况下，女性病人的血清药物浓度明显高于男性病人。口服药物从小剂量开始，首次剂量为一次25mg(1片)，一日2~3次，逐渐缓慢增加至常用治疗量一日200~400mg(8~16片)，高量可达一日600mg(24片)。维持量为一日100~200mg(4~8片)。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "不能作为气相色谱中载气的是",
+      "options": [
+        "A.氮气（N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' style='max-width:98%; width:auto;'>）",
+        "B.氧气（O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' style='max-width:98%; width:auto;'>）",
+        "C.氩气（Ar）",
+        "D.氢气（H2）",
+        "E.氦气（He）"
+      ],
+      "analysis": "氧气（O）不能作为气相色谱中载气，故选B",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "关于庆大霉素，叙述正确的是",
+      "options": [
+        "A.每日1次给药的肾毒性大于每日2～3次",
+        "B.最佳峰浓度为2～4mg/L",
+        "C.多次给药时可产生体内蓄积",
+        "D.体内呈双相消除",
+        "E.老年人应用不需调整剂量"
+      ],
+      "analysis": "多次给药时可产生体内蓄积是庆大霉素的特点，故选C",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "苯妥英钠中毒的血药浓度为",
+      "options": [
+        "A.＞15μg/ml",
+        "B.＞25μg/ml",
+        "C.＞50μg/ml",
+        "D.＞100μg/ml",
+        "E.＞150μg/ml"
+      ],
+      "analysis": "苯妥英钠中毒的血药浓度是25ug/ml以上。故选B",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "抗精神病药物应进行治疗药物监测的依据是",
+      "options": [
+        "A.口服后，药动学特征符合二室开放模型",
+        "B.个体差异大",
+        "C.血药浓度测定的方法简便、快捷",
+        "D.体内呈双相消除",
+        "E.药效不稳定"
+      ],
+      "analysis": "个体差异大是抗精神病药物应进行治疗药物监测的依据，故选B",
+      "answer": "B"
+    }
+  ]
+}

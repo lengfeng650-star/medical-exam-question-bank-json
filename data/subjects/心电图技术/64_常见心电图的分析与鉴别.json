@@ -1,0 +1,74 @@
+{
+  "id": "64",
+  "title": "常见心电图的分析与鉴别",
+  "total": 5,
+  "chapter_total": 84,
+  "actual_total": 84,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下为Vereckei提出的aVR单导联诊断宽QRS波心动过速的新流程，其中错误的是",
+      "options": [
+        "A.存在房室分离，诊断为室性心动过速",
+        "B.aVR导联初始为R波，诊断为室性心动过速",
+        "C.aVR导联初始r波或q波时限>40ms，诊断为室性心动过速",
+        "D.aVR导联主波负向时，后支有顿挫，诊断为室性心动过速",
+        "E.QRS波初始40ms的除极速率(Vi值)≤QRS波终末40ms除极速率(Vt值)时，诊断为室性心动过速"
+      ],
+      "analysis": "aVR导联主波负向时，如果前支有顿挫，可诊断为室性心动过速。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "提示左束支阻滞合并急性心肌缺血／梗死的是",
+      "options": [
+        "A.在QRS波群为正向的导联，ST段抬高≥0.1mV",
+        "B.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/3.jpg' style='max-width:98%; width:auto;'>导联ST段压低≥0.1mV",
+        "C.在QRS波群为负向的导联，ST段抬高≥0.5mV",
+        "D.ST段出现异常偏移和动态演变",
+        "E.以上都是"
+      ],
+      "analysis": "2009年AHA、ACCF和HRS心电图指南推荐的左束支阻滞合并急性心肌缺血／梗死的诊断标准为：①在QRS波群为正向的导联，ST段抬高≥0.1mV;②在V～V导联，ST段压低≥0.1mV;③在QRS波群为负向的导联，ST段抬高≥0.5mV。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "以下为V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联呈rSr′图形而QRS时限&lt;0.12秒的临床意义的表述，其中不正确的是",
+      "options": [
+        "A.正常人可见此类图形",
+        "B.正常人V3R导联和V4R导联可见此类图形",
+        "C.束支传导延迟病变可产生此类图形",
+        "D.右心室肥厚不会引起此类图形",
+        "E.r′波可以是右心室流出道室上嵴部位生理性激动延迟所致"
+      ],
+      "analysis": "V导联呈rSr′图形而QRS时限&lt;0.12秒，可见于2.4%的正常人。此时，r′波是右心室流出道室上嵴部位生理性激动延迟所致。V导联呈rSr′图形同样能在病变心脏如右心室肥大或束支传导延迟中见到。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "以下原因可引起V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联呈rSr′图形而时限&lt;0.12秒，但应除外",
+      "options": [
+        "A.正常变异",
+        "B.室间隔缺损",
+        "C.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联电极位置不正确",
+        "D.漏斗胸",
+        "E.右心室肥厚"
+      ],
+      "analysis": "房间隔缺损患者V导联可呈rSr′图形，而不是室间隔缺损。另外，V导联电极位置从正常的第4肋间置于第3肋间亦可出现r′波。骨髂畸形(如漏斗胸)也可产生此类图形。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列疾病可引起异常Q波，但不包括",
+      "options": [
+        "A.肥厚型心肌病患者，Ⅰ、aVL、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/4.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>导联可出现异常Q波",
+        "B.心肌淀粉样变性患者，V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/4.jpg' style='max-width:98%; width:auto;'>导联可见异常Q波",
+        "C.进行性肌营养不良患者，异常Q波常出现在V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>或Ⅱ、Ⅲ、aVF导联",
+        "D.左房黏液瘤患者，常在V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>导联出现异常Q波",
+        "E.心脏肿瘤偶可产生类似梗死样异常Q波"
+      ],
+      "analysis": "左房黏液瘤一般不产生异常Q波。",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "284",
+  "title": "专业知识通关特训（二）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "婴儿较年长儿体液总量相对较多，主要增多的是",
+      "options": [
+        "A.细胞内液，细胞外液",
+        "B.细胞外液，间质液",
+        "C.细胞外液，血浆",
+        "D.细胞内液，血浆",
+        "E.细胞内液，间质液"
+      ],
+      "analysis": "婴儿较年长儿体液总量相对较对，主要增多的是细胞外液中的间质液。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "急性感染性多发性神经根神经炎脑脊液生化检查的改变是（　　）。",
+      "options": [
+        "A.蛋白细胞分离",
+        "B.蛋白细胞降低",
+        "C.蛋白细胞增高",
+        "D.糖、氯化物增高",
+        "E.糖、氯化物降低"
+      ],
+      "analysis": "脑脊液检查，80%～90%患儿脑脊液蛋白含量逐渐增高，2～3周可达正常时的2倍，4周后逐渐下降。细胞数正常，蛋白细胞分离现象为本病的特征，糖含量正常，细菌培养阴性。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "20公斤小儿体表面积为",
+      "options": [
+        "A.0.50m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "B.0.60m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "C.0.80m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "D.1.08m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "E.1.15m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/~2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "根据体重计算体表面积=体重（kg）×0 .035+0 .1=20×0 .035+0 .1=0.80m",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "新生儿生理性体重下降的范围一般为体重的",
+      "options": [
+        "A.1%～5%",
+        "B.3%～9%",
+        "C.4%～6%",
+        "D.15%～20%",
+        "E.20%～25%"
+      ],
+      "analysis": "新生儿生后由于体内水分丢失较多，导致体重下降，约生后3～4日降至最低点（小于出生体重的10%），生后第7～10日恢复到出生体重，称生理性体重下降。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "恢复重症寒冷损伤综合征患儿正常体温，所用的时间为",
+      "options": [
+        "A.越快越好",
+        "B.1～3小时",
+        "C.6～12小时",
+        "D.12～24小时",
+        "E.24～48小时"
+      ],
+      "analysis": "肛温＜30℃，腋-肛温差为负值的重度寒冷损伤综合征患儿，先将患儿置于比肛温高1～2℃的暖箱中，并逐步提高暖箱的温度，每小时升高1℃，每小时监测肛温、腋温1次，于12～24小时恢复正常体温。体温恢复正常后，将患儿放置调至中性温度的暖箱中。【该题针对“专业知识-新生儿寒冷损伤综合征临床表现、治疗要点”知识点进行考核】",
+      "answer": "D"
+    }
+  ]
+}

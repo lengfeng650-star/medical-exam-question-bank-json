@@ -1,0 +1,74 @@
+{
+  "id": "126",
+  "title": "习题集九",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下牙髓坏死的症状不包括",
+      "options": [
+        "A.叩诊同正常对照牙或略有不适",
+        "B.无自觉症状",
+        "C.探察到根尖来源的瘘道",
+        "D.牙冠变色",
+        "E.牙髓活力测验无反应"
+      ],
+      "analysis": "牙髓坏死患牙一般没有自觉症状，可有牙冠变色，牙髓活力测试无反应，叩诊同正常对照牙或不适感，牙龈无根尖来源的瘘管。故答案为B",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "根管预备和消毒后根管充填的时机是",
+      "options": [
+        "A.没有明显自觉症状",
+        "B.没有明显叩痛",
+        "C.无严重气味",
+        "D.无大量渗出及急性根尖周炎症状",
+        "E.以上都是"
+      ],
+      "analysis": "根管适当消毒后，并不需要等症状全部消失后根充，因为反复封药消毒药物刺激可导致效果不佳。严密充填根管后轻微的症状可逐渐消除，根尖周病可逐渐愈合。但是明显的症状及渗出要先控制。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "很可能引起氟中毒的氟摄入阈值是",
+      "options": [
+        "A.3mg/kg",
+        "B.4mg/kg",
+        "C.5mg/kg",
+        "D.6mg/kg",
+        "E.8mg/kg"
+      ],
+      "analysis": "由于氟的平均致死量相差太大，Whitford提出用很可能中毒剂(probablytoxic-dose，PTD)作为确定需立即急诊住院治疗的指征。PTD是很可能导致急性中毒、很可能引起中毒的氟摄入阈值，为每千克体重5mg。所以，正确答案是C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "营养不良性口角炎与下列哪种维生素缺乏最为相关",
+      "options": [
+        "A.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔内科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔内科/images/XB1.jpg' style='max-width:98%; width:auto;'>",
+        "B.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔内科/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.维生素C",
+        "D.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔内科/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔内科/images/XB6.jpg' style='max-width:98%; width:auto;'>",
+        "E.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔内科/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔内科/images/XB12.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "营养不良性口角炎由营养不良或维生素缺乏等因素引起，其中尤其是维生素B2即核黄素缺乏可导致体内生物氧化过程长期不正常或脂肪代谢障碍，发生口角炎。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "以下有关地图舌的描述错误的是",
+      "options": [
+        "A.一种浅表性非感染性的舌部炎症",
+        "B.形态和位置多变",
+        "C.仅见于儿童",
+        "D.合并感染时可有疼痛",
+        "E.发作可有自限性"
+      ],
+      "analysis": "地图舌是一种浅表性非感染性的舌部炎症，因其形态和位置多变，又被称为游走性舌炎。任何年龄都可发病，但儿童多见。一般无疼痛，但合并真菌、细菌感染时可有疼痛。病损可有间歇缓解期，发作可有自限性，经一段时间后黏膜可能恢复如常。",
+      "answer": "C"
+    }
+  ]
+}

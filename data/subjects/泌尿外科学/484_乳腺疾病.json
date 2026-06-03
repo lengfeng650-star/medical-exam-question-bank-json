@@ -1,0 +1,74 @@
+{
+  "id": "484",
+  "title": "乳腺疾病",
+  "total": 5,
+  "chapter_total": 81,
+  "actual_total": 81,
+  "questions": [
+    {
+      "index": 1,
+      "title": "女，18岁，左乳包块2年，查体：右乳外上象限可触及2cm×2cm大小质韧肿物，边界清，表面光滑，易活动，诊断首先应考虑为",
+      "options": [
+        "A.乳腺导管扩张症",
+        "B.乳房纤维腺瘤",
+        "C.乳腺增生症",
+        "D.导管内乳头状瘤",
+        "E.孔腺癌"
+      ],
+      "analysis": "乳腺纤维腺瘤多见年轻女性，肿块多为单发、无痛性孤立肿块，表面光滑、边界清楚、质地坚韧、易被推动，故答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "乳腺癌TNM分期中T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_泌尿外科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_泌尿外科/images/3.jpg' style='max-width:98%; width:auto;'>代表肿瘤直径的大小是",
+      "options": [
+        "A.=0.5cm",
+        "B.=1cm",
+        "C.>1cm,&lt;2cm",
+        "D.>2cm,&lt;5cm",
+        "E.>5cm"
+      ],
+      "analysis": "T是指肿瘤直径>5cm。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "乳房发生乳腺癌最常见的部位为",
+      "options": [
+        "A.乳头部位",
+        "B.内上象限",
+        "C.外上象限",
+        "D.内下象限",
+        "E.外下象限"
+      ],
+      "analysis": "外上象限是乳腺癌的好发部位，约1/3的乳腺癌发生于此。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "影响乳癌预后的最主要的因素是",
+      "options": [
+        "A.乳癌的分期",
+        "B.乳癌的放化疗",
+        "C.乳癌的细胞分化",
+        "D.年龄",
+        "E.乳癌早期诊断，早期治疗"
+      ],
+      "analysis": "影响乳腺癌预后的最主要因素为乳腺癌的早期诊断及治疗。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "女性，48岁，发现右乳无痛性肿块半年，肿块大小约2cm×2cm，右侧腋窝未触及肿大淋巴结。该病人最不可能的诊断是",
+      "options": [
+        "A.乳腺囊性增生病",
+        "B.急性乳房炎",
+        "C.乳腺恶性肿瘤",
+        "D.乳腺纤维腺瘤",
+        "E.Paget病"
+      ],
+      "analysis": "急性乳腺炎的病人主要症状是感觉乳房疼痛、局部红肿、发热，常伴有患侧淋巴结肿大、压痛，白细胞升高等。",
+      "answer": "B"
+    }
+  ]
+}

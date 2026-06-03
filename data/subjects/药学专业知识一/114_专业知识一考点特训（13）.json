@@ -1,0 +1,74 @@
+{
+  "id": "114",
+  "title": "专业知识一考点特训（13）",
+  "total": 5,
+  "chapter_total": 102,
+  "actual_total": 102,
+  "questions": [
+    {
+      "index": 1,
+      "title": "雷尼替丁的化学结构是",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_1.png' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_1.png' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_2.png' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_2.png' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_3.png' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_3.png' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_4.png' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_4.png' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_5.png' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/YA273_34_5.png' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "本题考查雷尼替丁的化学结构式。A为西咪替丁，B为法莫替丁，D为尼扎替丁，E为罗沙替丁；雷尼替丁属于呋喃类，含有呋喃环，故选C答案。由此可见同系列药物结构式的辨析，为考查药物结构式的一种命题方式，须考生重点注意。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "属于非离子型表面活性剂的是",
+      "options": [
+        "A.肥皂类",
+        "B.高级脂肪醇硫酸酯类",
+        "C.脂肪族磺酸化物",
+        "D.聚山梨酯类",
+        "E.卵磷脂"
+      ],
+      "analysis": "本题考查表面活性剂的分类、特点、毒性和应用。非离子表面活性剂系指在水溶液中不解离的一类表面活性剂，其分子的亲水基团是甘油、聚乙二醇和山梨醇等多元醇；其亲油基团是长链脂肪酸或长链脂肪醇以及烷基或芳基，它们以酯键或醚键与亲水基团结合。聚山梨酯是聚氧乙烯脱水山梨醇脂肪酸酯，是由失水山梨醇脂肪酸酯与环氧乙烷反应生成的亲水性化合物，在水溶液中不解离的一类表面活性剂；肥皂类、脂肪族磺酸化物和高级脂肪醇硫酸酯类为阴离子表面活性剂，起表面活性作用的部分是阴离子部分，带有负电荷；卵磷脂为是天然的两性离子表面活性剂，由磷酸型的阴离子部分和季胺盐型的阳离子部分组成。故本题答案应选D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "下列关于剂型的表述错误的是",
+      "options": [
+        "A.剂型系指为适应治疗、诊断或预防的需要而制成的药物应用形式",
+        "B.同一种剂型可以有不同的药物",
+        "C.同一药物也可制成多种剂型",
+        "D.剂型系指某一药物的具体品种",
+        "E.阿司匹林片、对乙酰氨基酚片、维生素C片和尼莫地平片等均为片剂剂型"
+      ],
+      "analysis": "本题考查药物剂型的基本概念，剂型系指为适应治疗、诊断或预防的需要而制成的药物应用形式，同一药物可制成多种剂型，同一种剂型可以有不同的药物。故本题答案应选D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "属于钾通道阻滞剂的抗心律失常药物是",
+      "options": [
+        "A.利多卡因",
+        "B.胺碘酮",
+        "C.普罗帕酮",
+        "D.奎尼丁",
+        "E.普萘洛尔"
+      ],
+      "analysis": "本题考查胺碘酮作用机制。A、C、D均为钠通道阻滞剂，E为β受体拮抗剂。故本题答案应选B。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "滴眼剂中通常不加入哪种附加剂",
+      "options": [
+        "A.缓冲剂",
+        "B.抑菌剂",
+        "C.着色剂",
+        "D.增稠剂",
+        "E.渗透压调节剂"
+      ],
+      "analysis": "滴眼剂是多剂量制剂，在使用过程中无法始终保持无菌。因此选用适当有效的抑菌剂是十分重要的。【避错】不但要求抑菌剂有效，还要求作用迅速，在病人在两次使用的间隔时间内达到抑菌。此外，适当加入稳定剂、增溶剂、助溶剂等。滴眼剂中通常不加入着色剂。",
+      "answer": "C"
+    }
+  ]
+}

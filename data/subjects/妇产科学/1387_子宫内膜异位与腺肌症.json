@@ -1,0 +1,74 @@
+{
+  "id": "1387",
+  "title": "子宫内膜异位与腺肌症",
+  "total": 5,
+  "chapter_total": 54,
+  "actual_total": 54,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下不是子宫内膜异位症病理变化的是",
+      "options": [
+        "A.异位内膜发生周期性出血",
+        "B.异位内膜周围纤维组织增生",
+        "C.粘连形成",
+        "D.紫褐色斑点",
+        "E.子宫肌层内有呈岛状分布的异位内膜腺体及间质"
+      ],
+      "analysis": "子宫肌层内有呈岛状分布的异位内膜腺体及间质是子宫腺肌病的病理特点。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "子宫内膜异位症临床表现中错误的是",
+      "options": [
+        "A.子宫内膜异位的部位不同症状差别大",
+        "B.异位的子宫内膜面积大，则症状明显",
+        "C.痛经的特点为继发性和进行性加重",
+        "D.可因盆腔粘连、子宫后倾而不育",
+        "E.可因卵巢功能失调及性交疼痛而不育"
+      ],
+      "analysis": "异位内膜面积大小与症状不一定成正比。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "女性，45岁，G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_妇产科学/images/4.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_妇产科学/images/4.jpg' style='max-width:98%; width:auto;'>P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_妇产科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_妇产科学/images/1.jpg' style='max-width:98%; width:auto;'>，月经量多2年，伴痛经，需服止痛药物，妇科检查：子宫前位，均匀增大如孕8周大小，较硬，活动；左侧附件还可触及6cm囊性包块，活动差，后陷凹有大小不等硬结。下列叙述不正确的是",
+      "options": [
+        "A.子宫腺肌病并内膜异位症罕见",
+        "B.子宫腺肌病合并子宫肌瘤多见",
+        "C.多次刮宫可引起子宫腺肌病",
+        "D.本例应手术治疗",
+        "E.人工流产有增加内膜异位症发病机会的可能"
+      ],
+      "analysis": "子宫腺肌病约15%合并内异症。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "女.28岁，继发不育.22岁时人工流产一次，之后患盆腔炎住院治疗。现有痛经及性交痛。妇科检查：子宫后位固定，双附件区增厚，轻度触痛。下一步的处理是",
+      "options": [
+        "A.药物治疗",
+        "B.腹腔镜诊断",
+        "C.物理治疗",
+        "D.剖腹探查",
+        "E.试管婴儿"
+      ],
+      "analysis": "子宫内膜异位症合并继发不育，正确处理是首选腹腔镜检查治疗。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "关于子宫内膜异位症的主要病理变化，错误的是",
+      "options": [
+        "A.异位内膜随卵巢激素的变化而发生周期性出血",
+        "B.病变伴有周围纤维组织增生和粘连形成",
+        "C.病变的浆膜面可见粟粒结节",
+        "D.病变区出现紫褐色斑点或小泡",
+        "E.可发展为紫蓝色包块"
+      ],
+      "analysis": "病变的浆膜面可见粟粒结节不是子宫内膜异位症的特征性表现。",
+      "answer": "C"
+    }
+  ]
+}

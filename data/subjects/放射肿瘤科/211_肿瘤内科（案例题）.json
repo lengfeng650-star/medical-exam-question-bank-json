@@ -1,0 +1,74 @@
+{
+  "id": "211",
+  "title": "肿瘤内科（案例题）",
+  "total": 5,
+  "chapter_total": 52,
+  "actual_total": 52,
+  "questions": [
+    {
+      "index": 1,
+      "title": "女，40岁。持续低热伴盗汗2周。体格检查：右颈淋巴结肿大；胸部CT：前中纵隔肿物影，直径约12cm；腹、盆腔CT未见异常。右颈淋巴结切除活检为弥漫性大B细胞淋巴瘤。为明确肿瘤分期，该患者还必须完善以下何种检查",
+      "options": [
+        "A.腹盆腔磁共振成像",
+        "B.纵隔肿物穿刺活检",
+        "C.痰找瘤细胞检查",
+        "D.血清乳酸脱氢酶检查",
+        "E.骨髓穿刺细胞学检查"
+      ],
+      "analysis": "3.Ann Arbor-Cotswolds分期 4.CHOP方案6～8周期 5.常规治疗方法",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "女，40岁。持续低热伴盗汗2周。体格检查：右颈淋巴结肿大；胸部CT：前中纵隔肿物影，直径约12cm；腹、盆腔CT未见异常。右颈淋巴结切除活检为弥漫性大B细胞淋巴瘤。患者接受化疗1周期后，发热、盗汗症状消失；2周期化疗后，患者体格检查：右颈肿大淋巴结消失；胸CT示：纵隔肿物缩小至直径4cm。此时，疗效评价为",
+      "options": [
+        "A.CR",
+        "B.PR",
+        "C.NC",
+        "D.PD",
+        "E.MR"
+      ],
+      "analysis": "3.Ann Arbor-Cotswolds分期 4.CHOP方案6～8周期 5.常规治疗方法",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "女，40岁。持续低热伴盗汗2周。体格检查：右颈淋巴结肿大；胸部CT：前中纵隔肿物影，直径约12cm；腹、盆腔CT未见异常。右颈淋巴结切除活检为弥漫性大B细胞淋巴瘤。其临床分期为",
+      "options": [
+        "A.Ⅱ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBEA.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBEA.jpg' style='max-width:98%; width:auto;'>",
+        "B.Ⅰ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBBX.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBBX.jpg' style='max-width:98%; width:auto;'>",
+        "C.Ⅱ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBBX.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBBX.jpg' style='max-width:98%; width:auto;'>",
+        "D.Ⅲ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBB.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBB.jpg' style='max-width:98%; width:auto;'>",
+        "E.Ⅱ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBBEX.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XBBEX.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "3.Ann Arbor-Cotswolds分期 4.CHOP方案6～8周期 5.常规治疗方法",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "女，40岁。持续低热伴盗汗2周。体格检查：右颈淋巴结肿大；胸部CT：前中纵隔肿物影，直径约12cm；腹、盆腔CT未见异常。右颈淋巴结切除活检为弥漫性大B细胞淋巴瘤。下一步应选择的治疗是",
+      "options": [
+        "A.继续原方案化疗",
+        "B.改用DICE方案",
+        "C.停止化疗，进行纵隔野放疗",
+        "D.停止化疗，应用干扰素维持治疗",
+        "E.同时加用内分泌治疗"
+      ],
+      "analysis": "3.Ann Arbor-Cotswolds分期 4.CHOP方案6～8周期 5.常规治疗方法",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "女，40岁。持续低热伴盗汗2周。体格检查：右颈淋巴结肿大；胸部CT：前中纵隔肿物影，直径约12cm；腹、盆腔CT未见异常。右颈淋巴结切除活检为弥漫性大B细胞淋巴瘤。该患者首选的治疗模式",
+      "options": [
+        "A.首先开胸切除肿物，然后再行辅助化、放疗",
+        "B.化、放疗联合治疗",
+        "C.放疗为主，一旦复发可加用化疗",
+        "D.内分泌治疗联合生物治疗",
+        "E.化疗为主，一旦复发可加用放疗"
+      ],
+      "analysis": "3.Ann Arbor-Cotswolds分期 4.CHOP方案6～8周期 5.常规治疗方法",
+      "answer": "B"
+    }
+  ]
+}

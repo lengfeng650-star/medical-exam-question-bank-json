@@ -1,0 +1,74 @@
+{
+  "id": "311",
+  "title": "病情观察",
+  "total": 5,
+  "chapter_total": 51,
+  "actual_total": 51,
+  "questions": [
+    {
+      "index": 1,
+      "title": "中心静脉压的正常值是",
+      "options": [
+        "A.0.20～0.29kPa(2～3cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' style='max-width:98%; width:auto;'>O)",
+        "B.0.29～0.39kPa(3～4cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' style='max-width:98%; width:auto;'>O)",
+        "C.0.39～0.49kPa(4～5cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' style='max-width:98%; width:auto;'>O)",
+        "D.0.49～1.18kPa(5～12cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' style='max-width:98%; width:auto;'>O)",
+        "E.1.18～1.47kPa(12～15cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_中医护理学/images/2.jpg' style='max-width:98%; width:auto;'>O)"
+      ],
+      "analysis": "中心静脉压是上、下腔静脉进入右心房处的压力，通过上、下腔静脉或右心房内置管测得，它反映右房压，是临床观察血流动力学的主要指标之一，它受右心泵血功能、循环血容量及体循环静脉系统血管紧张度3个因素影响。测定CVP对了解有效循环血容量和右心功能有重要意义。正常值为0.49～1.18kPa(50～120mmHO)。故D正确。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "若患者需要放腹水治疗，一次放腹水量一般不超过多少",
+      "options": [
+        "A.500ml",
+        "B.1000ml",
+        "C.1200ml",
+        "D.800ml",
+        "E.1500ml"
+      ],
+      "analysis": "腹腔穿刺放液不宜过快、过多，首次不超过1000～2000ml，以后每次不超过3000～4000ml，避免多次放腹水导致蛋白质与电解质的丢失，增加腹水感染的机会，故选B。解题关键：腹腔放液一次不超过1000ml；胸腔放液一次不超过600ml。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "肺炎链球菌肺炎患者的热型常为",
+      "options": [
+        "A.稽留热",
+        "B.弛张热",
+        "C.间歇热",
+        "D.波状热",
+        "E.不规则热"
+      ],
+      "analysis": "稽留热，体温恒定在39～40℃以上的高水平，24小时波动范围不大于1℃，常见于大叶性肺炎、斑疹伤寒及伤寒；弛张热又称败血症热型，体温常在39℃以上，波动幅度大，24小时内波动范围超过2℃，但都在正常水平上；间歇热，体温骤升达高峰后持续数小时，又迅速降至正常水平，无热期（间歇期）可持续一天至数天，如此高热期与无热期反复交替出现，常见于疟疾，急性肾盂肾炎等；波状热，体温渐升，达到39℃或以上，持续数天后又渐降至正常水平，数天后体温又渐升，如此反复多次，常见于布鲁菌病；不规则热，发热的体温曲线无一定规律。临床常见于流感、支气管肺炎、渗出性胸膜炎、亚急性细菌性心内膜炎、风湿热、恶性疟疾、肺结核。故选A。解题关键：稽留热常见于大叶性肺炎、伤寒、斑疹伤寒等。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "测血压时袖带缠得过紧可使",
+      "options": [
+        "A.血压偏低",
+        "B.脉压加大",
+        "C.收缩压偏高",
+        "D.舒张压偏高",
+        "E.舒张压偏低"
+      ],
+      "analysis": "缠袖带的松紧度应适宜，松紧以容下一手指为宜，过紧使血管在未注气前已受压，使测得数值偏低，过松则使测得数值偏高。故选A。解题关键：松紧以容下一手指为宜，松则偏高，紧型偏低。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "患者男，36岁。因脑外伤急诊入院已3天，病人呈睡眠状态，可以唤醒随即入睡，可以回答问题但有时不正确，病人的意识状态是",
+      "options": [
+        "A.浅昏迷",
+        "B.昏睡",
+        "C.嗜睡",
+        "D.意识模糊",
+        "E.谵妄"
+      ],
+      "analysis": "浅昏迷：病人意识大部分丧失，对周围事物及声光刺激均无反应，但对强烈的刺激有反应，病人各种反射存在，有大小便失禁，A不正确。昏睡：病人处于熟睡状态，不易唤醒，强烈刺激下虽可被唤醒，但很快又入睡，醒时答话含糊或答非所问，B不正确。嗜睡：病人处于持续睡眠状态，可被唤醒，醒后能正确回答问题及做出各种反应，刺激停止后很快又入睡，故选C。意识模糊：病人能保持简单的精神活动，但对时间、地点、人物等的定向力发生障碍，D不正确。谵妄：病人意识模糊、胡言乱语、有错觉幻觉、情绪失常，或有兴奋激动等症状，E不正确。解题关键：嗜睡是程度最轻的意识障碍。病人处于持续睡眠状态，可被唤醒，醒后能正确回答问题及做出各种反应，刺激停止后很快又入睡，属病理性倦困。",
+      "answer": "C"
+    }
+  ]
+}

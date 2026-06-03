@@ -1,0 +1,74 @@
+{
+  "id": "101",
+  "title": "考点特训（14）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "血液中缓冲能力最强的是",
+      "options": [
+        "A.NaHCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB3.jpg' style='max-width:98%; width:auto;'>/H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' style='max-width:98%; width:auto;'>CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "B.还原型Hb/Hb",
+        "C.白蛋白",
+        "D.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' style='max-width:98%; width:auto;'>HPO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB4.jpg' style='max-width:98%; width:auto;'>/NaH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' style='max-width:98%; width:auto;'>PO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB4.jpg' style='max-width:98%; width:auto;'>",
+        "E.免疫球蛋白"
+      ],
+      "analysis": "本题考查血液中不同缓冲对的缓冲能力，碳酸氢盐-碳酸缓冲系统的量最大，作用最强。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "血浆中含量最多的蛋白质是",
+      "options": [
+        "A.白蛋白",
+        "B.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB1.jpg' style='max-width:98%; width:auto;'>-球蛋白",
+        "C.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' style='max-width:98%; width:auto;'>-球蛋白",
+        "D.β-球蛋白",
+        "E.γ-球蛋白"
+      ],
+      "analysis": "本题考查血清中蛋白质的含量，白蛋白是血浆中含量最多的蛋白质，占总蛋白的40%～60%。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "男性，35岁，贫血貌。实验室检查：MCV 85fl，MCH 28pg，MCHC 320g/L。贫血性质属于",
+      "options": [
+        "A.正细胞正色素性贫血",
+        "B.小细胞低色素性贫血",
+        "C.小细胞正色素性贫血",
+        "D.大细胞高色素性贫血",
+        "E.大细胞正色素性贫血"
+      ],
+      "analysis": "三项指标数据均在正常参考范围内。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "目前临床上确定白血病诊断的检查是",
+      "options": [
+        "A.骨髓涂片检查",
+        "B.细胞化学染色",
+        "C.细胞免疫标志检查",
+        "D.染色体检查",
+        "E.分子生物学检查"
+      ],
+      "analysis": "骨髓涂片检查是确证白血病最基本最重要的手段。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "属于幼稚红细胞的是",
+      "options": [
+        "A.网织红细胞",
+        "B.有核红细胞",
+        "C.含卡波氏环的红细胞",
+        "D.碱性点彩红细胞",
+        "E.含染色质小体的红细胞"
+      ],
+      "analysis": "有核红细胞即为幼稚红细胞。",
+      "answer": "B"
+    }
+  ]
+}

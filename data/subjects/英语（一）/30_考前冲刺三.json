@@ -1,0 +1,69 @@
+{
+  "id": "30",
+  "title": "考前冲刺三",
+  "total": 5,
+  "chapter_total": 48,
+  "actual_total": 48,
+  "questions": [
+    {
+      "index": 1,
+      "title": "根据以下材料，回答1-20题。\n  We create countless memories as we live our lives but many of these we forget.Why? Counter to the general  1  that memories simply decay with time, “forgetting” might not be a bad thing—that is according to scientists who believe it may  2  a form of learning.  The scientists  3  the new theory suggest that changes in our ability to access  4  memories are based on environmental feedback and predictability. 5  being a bug, forgetting may be a functional feature of the brain,  6  it to interact dynamically with the environment.  In a changing world like the one we and many other  7  live in, forgetting some memories can be beneficial  8  this can lead to more  9  behaviour and better decision-making.If memories, were gained in circumstances that are not wholly  10  to the current environment, forgetting them can be a positive change that improves our wellbeing.  So,  11 , the scientists believe we learn to forget some memories while  12  others that are important.Forgetting of course comes at the  13  of lost information, but a growing  14  of research indicates that, at least in some cases, forgetting is  15  altered memory access rather than memory loss.  Memories are stored in groups of neurons called “engram cells” and successful recall of these memories  16  the reactivation of these groups.The logical  17  of this is that forgetting occurs when engram cells cannot be reactivated.The memories themselves are still there, but if the specific groups cannot be activated, they can’t be recalled.It’s as if the memories are stored in a safe but you can’t remember the code to  18  it.  Importantly, “natural forgetting” is reversible in certain circumstances, and in disease states these natural forgetting  19  are hijacked, which results in greatly  20  engram cell accessibility and pathological memory loss.第1处填写",
+      "options": [
+        "A.principle",
+        "B.assumption",
+        "C.response",
+        "D.excuse"
+      ],
+      "analysis": "文章开头先引出“遗忘”这一现象，并提出对原因的探究。空格句随即介绍一些科学家的看法：与“记忆只是随着时间的推移而逐渐衰退”这个普遍的 1 相反，遗忘可能并非坏事。可见，空格句意在援引科学家的新观点“遗忘并非坏事”，来反驳人们的普遍认识／假设／观点，assumption通常指“（无证据的）假定；臆断”，符合语境，选项B正确。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "根据以下材料，回答1-20题。\n  We create countless memories as we live our lives but many of these we forget.Why? Counter to the general  1  that memories simply decay with time, “forgetting” might not be a bad thing—that is according to scientists who believe it may  2  a form of learning.  The scientists  3  the new theory suggest that changes in our ability to access  4  memories are based on environmental feedback and predictability. 5  being a bug, forgetting may be a functional feature of the brain,  6  it to interact dynamically with the environment.  In a changing world like the one we and many other  7  live in, forgetting some memories can be beneficial  8  this can lead to more  9  behaviour and better decision-making.If memories, were gained in circumstances that are not wholly  10  to the current environment, forgetting them can be a positive change that improves our wellbeing.  So,  11 , the scientists believe we learn to forget some memories while  12  others that are important.Forgetting of course comes at the  13  of lost information, but a growing  14  of research indicates that, at least in some cases, forgetting is  15  altered memory access rather than memory loss.  Memories are stored in groups of neurons called “engram cells” and successful recall of these memories  16  the reactivation of these groups.The logical  17  of this is that forgetting occurs when engram cells cannot be reactivated.The memories themselves are still there, but if the specific groups cannot be activated, they can’t be recalled.It’s as if the memories are stored in a safe but you can’t remember the code to  18  it.  Importantly, “natural forgetting” is reversible in certain circumstances, and in disease states these natural forgetting  19  are hijacked, which results in greatly  20  engram cell accessibility and pathological memory loss.第2处填写",
+      "options": [
+        "A.prohibiting",
+        "B.forcing",
+        "C.reminding",
+        "D.allowing"
+      ],
+      "analysis": "空格句指出：遗忘并非大脑故障，它可能是大脑的一种功能特征， 6 大脑（it回指the brain）与环境动态互动。联系上句“遗忘与环境反馈和可预测性有关”可知，空格句意在从大脑功能出发，解释遗忘与环境之间的关系：使大脑与环境能够动态互动。allow可表示“使可能；使能够发生”，用于此处与后半部分构成现在分词短语作伴随状语，解释说明遗忘的功能性(a functional feature)，D项正确。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "根据以下材料，回答1-20题。\n  We create countless memories as we live our lives but many of these we forget.Why? Counter to the general  1  that memories simply decay with time, “forgetting” might not be a bad thing—that is according to scientists who believe it may  2  a form of learning.  The scientists  3  the new theory suggest that changes in our ability to access  4  memories are based on environmental feedback and predictability. 5  being a bug, forgetting may be a functional feature of the brain,  6  it to interact dynamically with the environment.  In a changing world like the one we and many other  7  live in, forgetting some memories can be beneficial  8  this can lead to more  9  behaviour and better decision-making.If memories, were gained in circumstances that are not wholly  10  to the current environment, forgetting them can be a positive change that improves our wellbeing.  So,  11 , the scientists believe we learn to forget some memories while  12  others that are important.Forgetting of course comes at the  13  of lost information, but a growing  14  of research indicates that, at least in some cases, forgetting is  15  altered memory access rather than memory loss.  Memories are stored in groups of neurons called “engram cells” and successful recall of these memories  16  the reactivation of these groups.The logical  17  of this is that forgetting occurs when engram cells cannot be reactivated.The memories themselves are still there, but if the specific groups cannot be activated, they can’t be recalled.It’s as if the memories are stored in a safe but you can’t remember the code to  18  it.  Importantly, “natural forgetting” is reversible in certain circumstances, and in disease states these natural forgetting  19  are hijacked, which results in greatly  20  engram cell accessibility and pathological memory loss.第3处填写",
+      "options": [
+        "A.flexible",
+        "B.informed",
+        "C.volatile",
+        "D.disruptive"
+      ],
+      "analysis": "空格所在从句介绍遗忘有益的原因：遗忘可以带来更 9 行为和更好的决策。联系句首状语“在不断变化的世界里”及常识可知，旧有记忆可能会使人们固守成规，难以适应世界的新变化；而遗忘一些记忆则可以帮助人们突破桎梏，带来更加灵活、更具适应性的行为，以更好地适应世界的新变化，A项正确。 【选项辨析】 B项有一定干扰，informed语义指向积极，但其内在含义为“对某事物有更多的了解，掌握更多的信息”，与此处forgetting some memories恰好相悖。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "根据以下材料，回答1-20题。\n  We create countless memories as we live our lives but many of these we forget.Why? Counter to the general  1  that memories simply decay with time, “forgetting” might not be a bad thing—that is according to scientists who believe it may  2  a form of learning.  The scientists  3  the new theory suggest that changes in our ability to access  4  memories are based on environmental feedback and predictability. 5  being a bug, forgetting may be a functional feature of the brain,  6  it to interact dynamically with the environment.  In a changing world like the one we and many other  7  live in, forgetting some memories can be beneficial  8  this can lead to more  9  behaviour and better decision-making.If memories, were gained in circumstances that are not wholly  10  to the current environment, forgetting them can be a positive change that improves our wellbeing.  So,  11 , the scientists believe we learn to forget some memories while  12  others that are important.Forgetting of course comes at the  13  of lost information, but a growing  14  of research indicates that, at least in some cases, forgetting is  15  altered memory access rather than memory loss.  Memories are stored in groups of neurons called “engram cells” and successful recall of these memories  16  the reactivation of these groups.The logical  17  of this is that forgetting occurs when engram cells cannot be reactivated.The memories themselves are still there, but if the specific groups cannot be activated, they can’t be recalled.It’s as if the memories are stored in a safe but you can’t remember the code to  18  it.  Importantly, “natural forgetting” is reversible in certain circumstances, and in disease states these natural forgetting  19  are hijacked, which results in greatly  20  engram cell accessibility and pathological memory loss.第4处填写",
+      "options": [
+        "A.though",
+        "B.as",
+        "C.unless",
+        "D.until"
+      ],
+      "analysis": "空格所在句意为：在不断变化的世界里，忘记一些记忆可能是有益的， 8 这可以带来 9 行为和更好的决策。可见，空格前引出结论（遗忘有益），空格后则论述理由（遗忘可优化决策），空格词应传递因果关系，B项正确。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "根据以下材料，回答1-20题。\n  We create countless memories as we live our lives but many of these we forget.Why? Counter to the general  1  that memories simply decay with time, “forgetting” might not be a bad thing—that is according to scientists who believe it may  2  a form of learning.  The scientists  3  the new theory suggest that changes in our ability to access  4  memories are based on environmental feedback and predictability. 5  being a bug, forgetting may be a functional feature of the brain,  6  it to interact dynamically with the environment.  In a changing world like the one we and many other  7  live in, forgetting some memories can be beneficial  8  this can lead to more  9  behaviour and better decision-making.If memories, were gained in circumstances that are not wholly  10  to the current environment, forgetting them can be a positive change that improves our wellbeing.  So,  11 , the scientists believe we learn to forget some memories while  12  others that are important.Forgetting of course comes at the  13  of lost information, but a growing  14  of research indicates that, at least in some cases, forgetting is  15  altered memory access rather than memory loss.  Memories are stored in groups of neurons called “engram cells” and successful recall of these memories  16  the reactivation of these groups.The logical  17  of this is that forgetting occurs when engram cells cannot be reactivated.The memories themselves are still there, but if the specific groups cannot be activated, they can’t be recalled.It’s as if the memories are stored in a safe but you can’t remember the code to  18  it.  Importantly, “natural forgetting” is reversible in certain circumstances, and in disease states these natural forgetting  19  are hijacked, which results in greatly  20  engram cell accessibility and pathological memory loss.第5处填写",
+      "options": [
+        "A.nationalities",
+        "B.organisms",
+        "C.institutions",
+        "D.respondents"
+      ],
+      "analysis": "空格句指出：在一个不断变化的世界里，比如我们和许多其他 7 所生活的当下，忘记一些记忆可能是有益的。由and many other可知，空格词应与we并列，并且指向we的上义词。而we此处实指“生活在当下世界里，每一个可能会忘记一些记忆的个体”，选项中唯有B项organisms能够涵盖we的具体所指，可视为we的上义词，故正确。",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "178",
+  "title": "呼吸系统疾病病人的护理1",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列哪项是吸入性肺脓肿的发病部位",
+      "options": [
+        "A.仰卧位时，好发于下叶后段或背段",
+        "B.直立位好发于下叶后基底段",
+        "C.坐卧位好发于下叶背段",
+        "D.右侧位时好发于右上叶后段",
+        "E.左侧位好发于腋亚段"
+      ],
+      "analysis": "仰卧位时，好发于上叶后段或下叶背段；直立位或坐位时，好发于下叶后基底段；右侧位时好发于右上叶前段或后段形成的腋亚段。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "下列哪项不是胸腔穿刺的适应证",
+      "options": [
+        "A.胸腔积液性质不明者",
+        "B.胸腔大量积液或气胸者",
+        "C.脓胸抽脓灌洗治疗",
+        "D.恶性胸腔积液",
+        "E.原因不明的刺激性咳嗽"
+      ],
+      "analysis": "胸腔穿刺的适应证有：胸腔积液性质不明者、胸腔大量积液或气胸者、脓胸抽脓灌洗治疗或恶性胸腔积液，需胸腔内注入药物者。排除A、B、C、D，选E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "右侧卧位者吸入性肺脓肿的好发部位是",
+      "options": [
+        "A.右下叶背段",
+        "B.右中叶内侧段",
+        "C.右下叶前基底段",
+        "D.右下叶后段",
+        "E.右上叶前段"
+      ],
+      "analysis": "在仰卧位时，吸入性肺脓肿好发于肺上叶后段或下叶背段；坐位时，好发于下叶后基底段；右侧位时，好发于右上叶前段或后段。故本题选E。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "下列何种血气分析变化属于Ⅰ型呼吸衰竭。",
+      "options": [
+        "A.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>65mmHg,PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>40mmHg",
+        "B.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>55mmHg,PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>45mmHg",
+        "C.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>50mmHg,PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>60mmHg",
+        "D.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>85mmHg,PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>55mmHg",
+        "E.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>75mmHg,PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/2.jpg' style='max-width:98%; width:auto;'>30mmHg"
+      ],
+      "analysis": "Ⅰ型则仅有缺氧，氧分压在60毫米汞柱以下，无二氧化碳潴留，二氧化碳分压降低或正常，见于换气功能障碍。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "肺炎支原体肺炎的突出症状是什么",
+      "options": [
+        "A.发热",
+        "B.咳嗽",
+        "C.气短",
+        "D.恶心",
+        "E.休克"
+      ],
+      "analysis": "肺炎支原体肺炎起病缓慢，有咽痛、咳嗽、畏寒、发热、头痛、乏力、肌痛等症状。咳嗽逐渐加剧，呈阵发性刺激性呛咳，咳黏液痰，偶有血丝。 【该题针对“专业知识-肺炎临床表现和治疗”知识点进行考核】",
+      "answer": "B"
+    }
+  ]
+}

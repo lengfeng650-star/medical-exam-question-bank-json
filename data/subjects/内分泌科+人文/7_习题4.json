@@ -1,0 +1,74 @@
+{
+  "id": "7",
+  "title": "习题4",
+  "total": 5,
+  "chapter_total": 102,
+  "actual_total": 102,
+  "questions": [
+    {
+      "index": 1,
+      "title": "高钾血症的典型心电图改变为（　　）。",
+      "options": [
+        "A.T波变宽",
+        "B.出现U波",
+        "C.高而尖的T波",
+        "D.T波双向",
+        "E.QT间期延长"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "幽门梗阻引起反复呕吐，最可能引起（　　）。",
+      "options": [
+        "A.低氯高钾碱中毒",
+        "B.低氯低钾酸中毒",
+        "C.高钾酸中毒",
+        "D.低氯低钾碱中毒",
+        "E.低氯高钠碱中毒"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "最常引起代谢性碱中毒的外科疾病是（　　）。",
+      "options": [
+        "A.低位小肠梗阻",
+        "B.结肠癌",
+        "C.食道癌",
+        "D.幽门梗阻",
+        "E.以上都不是"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "最常引起代谢性碱中毒的电解质紊乱是（　　）。",
+      "options": [
+        "A.低钾血症",
+        "B.高钾血症",
+        "C.低镁血症",
+        "D.低钙血症",
+        "E.高钠血症"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "关于肾调节酸碱平衡的机理，错误的是（　　）。",
+      "options": [
+        "A.H+Na+交换",
+        "B.HCO3-重吸收",
+        "C.分泌NH3",
+        "D.分泌HCO3-",
+        "E.尿的酸化"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    }
+  ]
+}

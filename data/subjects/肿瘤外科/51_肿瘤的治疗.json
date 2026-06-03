@@ -1,0 +1,74 @@
+{
+  "id": "51",
+  "title": "肿瘤的治疗",
+  "total": 5,
+  "chapter_total": 291,
+  "actual_total": 291,
+  "questions": [
+    {
+      "index": 1,
+      "title": "1890年，美国的William Stewart Halsted根据肿瘤解剖及生理学特点，制订的肿瘤外科处理原则是（   ）",
+      "options": [
+        "A.扩大根治",
+        "B.整块切除",
+        "C.尽可能保存器官及功能",
+        "D.综合治疗",
+        "E.严格遵守无瘤原则"
+      ],
+      "analysis": "外科的创始人是著名外科学家William Stewart Halsted，他提出的肿瘤外科处理原则就是整块切除。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "下列肿瘤中切除后复发率高，需要加用术后辅助治疗的是（   ）",
+      "options": [
+        "A.黄色瘤",
+        "B.炎性假瘤",
+        "C.假肉瘤样筋膜炎",
+        "D.蟹足肿",
+        "E.色素痣"
+      ],
+      "analysis": "手术加上电疗：千万不要只是要医师把蟹足肿切掉，因为下场往往是从疤痕处长出更大的蟹足肿。如果您试过上述方法都无效，才考虑用手术。但是术后一定要配合放射线放射治疗。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "关于肿瘤生长分数(GF)说法正确的是（   ）",
+      "options": [
+        "A.恶性程度越高，生长越快的肿瘤一般GF较高，对化疗放疗反应差",
+        "B.恶性程度越高，生长越快的肿瘤一般GF较低，对化疗放疗反应好",
+        "C.恶性程度越低，生长越慢的肿瘤一般GF较低，对化疗放疗反应差",
+        "D.恶性程度越低，生长越慢的肿瘤一般GF较低，对化疗放疗反应好",
+        "E.与肿瘤的生长速度无关"
+      ],
+      "analysis": "恶性程度越低，生长越慢的肿瘤一般GF较低，对化疗放疗反应差；恶性程度越高，生长越快的肿瘤一般GF较高，对化疗放疗反应好。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "阿霉素的心脏毒性的限制性剂量为（   ）",
+      "options": [
+        "A.200～300mg／m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.350～450mg／m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.450～550mg／m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.550～650mg／m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.600～700mg／m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤外科(包括内、外)/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "多柔比星 心脏 大累积剂量450 - 550mg/m2",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "会引起毛细血管渗漏综合征的细胞因子是（   ）",
+      "options": [
+        "A.干扰素(IFN)",
+        "B.白细胞介素-2（IL-2）",
+        "C.转化生长因子-β(TGF-β)",
+        "D.集落刺激因子(CSF)",
+        "E.肿瘤坏死因子(TNF)"
+      ],
+      "analysis": "大剂量IL-2相关的剂量限制性不良反应最常为低血压、水肿和肾功异常。低血压系血流动力学改变所致，若平均动脉压下降2.7～4.0kPa，则需扩容治疗，只有少数患者需用升压药物。水肿原因与毛细血管渗漏综合征有关。肾脏损害表现为氮质潴留、血肌酐升高。IL-2对肾细胞癌患者的肾毒性并不比其他肿瘤明显。",
+      "answer": "B"
+    }
+  ]
+}

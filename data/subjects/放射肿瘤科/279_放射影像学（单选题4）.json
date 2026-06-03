@@ -1,0 +1,74 @@
+{
+  "id": "279",
+  "title": "放射影像学（单选题4）",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "CT平扫如下图所示，符合下列哪种诊断\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/YZ435_280_45.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/YZ435_280_45.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.肾囊肿",
+        "B.错构瘤",
+        "C.肾癌",
+        "D.肾腺瘤",
+        "E.肾血管性疾病"
+      ],
+      "analysis": "上图右肾实质区可见类圆形囊性低密度灶，边界清、锐利，CT值为水样密度，符合典型肾囊肿表现。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "中年女性，无何不适，B超查体偶然发现肾脏占位，行CT检查，如下图，应考虑符合何种疾病\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/YZ435_280_46.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/YZ435_280_46.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.肾癌",
+        "B.肾囊肿",
+        "C.错构瘤",
+        "D.肾梗死",
+        "E.以上都不是"
+      ],
+      "analysis": "上图右肾实质区可见小的类圆形混合低密度灶，边界清，其内可见更低密度的脂肪结构影，符合错构瘤的CT诊断。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "突然腹痛伴有血尿3天，来院行CT检查，如图所示，符合下列哪种疾病\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/YZ435_280_47.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/YZ435_280_47.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.输尿管肿瘤",
+        "B.输尿管钙化",
+        "C.输尿管结石",
+        "D.输尿管异物",
+        "E.以上都是"
+      ],
+      "analysis": "上图CT平扫及重建图像可见右侧输尿管上段管腔内可见椭圆形高密度灶，边界清、锐利，可见增厚的管壁，近端输尿管及肾盂扩张积水，加之临床突发急性症状，输尿管结石合并输尿管及肾盂扩张积水的诊断成立。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "下列哪项不会引起肾周脂肪囊混浊",
+      "options": [
+        "A.晚期肾细胞癌",
+        "B.肾脓肿",
+        "C.肾结石急性嵌顿",
+        "D.急性化脓性阑尾炎",
+        "E.单纯性肾囊肿"
+      ],
+      "analysis": "前4种病变均可导致肾周脂肪囊浸润、水肿，密度增高，即\\'混浊\\'征象。肾囊肿则不会。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "膀胱三角区正确的描述是",
+      "options": [
+        "A.膀胱底部两侧至膀胱颈部区域",
+        "B.膀胱顶部两侧至膀胱颈部区域",
+        "C.膀胱底部至输尿管开口区域",
+        "D.膀胱底部至膀胱颈部",
+        "E.膀胱底部输尿管开口至尿道内口区域"
+      ],
+      "analysis": "膀胱底部两侧输尿管开口至膀胱颈（尿道内口区域）组成的三角形部分称膀胱三角区，位置较固定，是膀胱癌好发部位。",
+      "answer": "E"
+    }
+  ]
+}

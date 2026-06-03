@@ -1,0 +1,74 @@
+{
+  "id": "80",
+  "title": "模拟试题二",
+  "total": 5,
+  "chapter_total": 62,
+  "actual_total": 62,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以上不属于食品卫生许可范畴的是",
+      "options": [
+        "A.食品生产经营活动的许可",
+        "B.新资源食品的审批",
+        "C.保健食品的审批",
+        "D.中药类的审批",
+        "E.食品添加剂的审批"
+      ],
+      "analysis": "不属于食品卫生许可范畴的是中药类的审批。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "行政处罚权的授权，是指法律、法规将某些行政处罚权授给下列哪一类机构行使",
+      "options": [
+        "A.具有管理公共事务职能的组织",
+        "B.非行政机关的组织及其领导",
+        "C.不特定的行政机关",
+        "D.特定的行政机关",
+        "E.以上机构均可"
+      ],
+      "analysis": "行政处罚权的授权，是指法律、法规将某些行政处罚权授给具有管理公共事务职能的组织。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "作出具体行政行为的行政机关被撤消的，当事人提出申请复议，下列谁是被申请人",
+      "options": [
+        "A.被撤消的行政机关",
+        "B.有权作出撤消的行政机关",
+        "C.继续行使其职权的行政机关",
+        "D.被撤消的行政机关的上级机关",
+        "E.委托的行政机关"
+      ],
+      "analysis": "行政复议是指卫生行政管理相对人（公民、法人、或者其他组织），对卫生行政执法机关的具体行政行为不服，依照法定的程序和条件，向作出具体行政行为的卫生行政机关的上级行政机关或法定的其他机关提出申诉，受理机关依据法定程序对引起争议的具体行政行为进行审理，并作出裁决的一种制度。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "公共场所客房毛巾和床上用品的大肠菌群应",
+      "options": [
+        "A.＜200cfu/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_营养与食品卫生/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_营养与食品卫生/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.＜100cfu/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_营养与食品卫生/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_营养与食品卫生/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.＜50cfu/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_营养与食品卫生/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_营养与食品卫生/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.＜10cfu/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_营养与食品卫生/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_营养与食品卫生/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.不得检出"
+      ],
+      "analysis": "根据《公共场所用品卫生标准》，旅店客房毛巾和床上用品不得检出大肠菌群。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "最容易被3，4-苯并芘污染的食品有",
+      "options": [
+        "A.腌肉制品",
+        "B.熏烤动物食品",
+        "C.酱制品",
+        "D.肉罐头",
+        "E.肉肠"
+      ],
+      "analysis": "吸烟烟雾和经过多次使用的高温植物油、煮焦的食物、油炸过火的食品都会产生苯并芘。",
+      "answer": "B"
+    }
+  ]
+}

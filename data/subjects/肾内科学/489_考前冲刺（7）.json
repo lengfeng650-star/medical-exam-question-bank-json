@@ -1,0 +1,74 @@
+{
+  "id": "489",
+  "title": "考前冲刺（7）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "确诊症状不典型的哮喘需要下述试验结果，除了",
+      "options": [
+        "A.激发试验阳性",
+        "B.舒张试验阳性",
+        "C.运动试验阳性",
+        "D.峰流速日变异率≥20％",
+        "E.吸入过敏原IgE阳性"
+      ],
+      "analysis": "A、B、C、D四个选项均是诊断不典型哮喘的肺功能实验，其中至少有1个阳性结果，并能排除其他可引起喘息、胸闷和咳嗽的疾病时可作出不典型哮喘的诊断。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "关于病毒性肝炎下列哪项不正确",
+      "options": [
+        "A.病后可获得免疫力，但彼此无交叉免疫保护力",
+        "B.甲肝儿童多见，戊肝成年多见",
+        "C.甲型、戊型肝炎经粪-口传播",
+        "D.传染源均为患者和(或)携带者",
+        "E.各种病毒性肝炎均应进行抗病毒治疗"
+      ],
+      "analysis": "病毒性肝炎包括甲、乙、丙、丁、戊等类型，其治疗策略因类型和病情而异。选项E中“各种病毒性肝炎均应进行抗病毒治疗”的说法不正确，因为甲型和戊型肝炎多为自限性感染，通常以对症支持治疗为主，无需常规抗病毒治疗；而乙型、丙型等慢性肝炎需根据具体情况评估是否进行抗病毒治疗。其他选项均正确：A项，感染后产生的免疫力具有型特异性，无交叉保护；B项，甲肝多见于儿童，戊肝多见于成人；C项，甲型和戊型肝炎主要经粪-口途径传播；D项，所有病毒性肝炎的传染源均为患者或携带者。因此，本题答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "支气管哮喘发作的典型肺部体征为",
+      "options": [
+        "A.全肺语颤增强",
+        "B.可听到典型的Velcro啰音",
+        "C.双肺广泛性哮鸣音",
+        "D.双肺散在密布干、湿啰音",
+        "E.双肺广泛性小水泡音"
+      ],
+      "analysis": "支气管哮喘发作时，气道因炎症、平滑肌痉挛和黏膜水肿而狭窄，气流通过受限产生湍流，形成典型的哮鸣音。哮鸣音多为高调、音乐样声音，在双肺广泛分布，尤以呼气相明显。选项A语颤增强常见于肺实变；B Velcro啰音是特发性肺纤维化的特征性细湿啰音；D散在干湿啰音多见于支气管炎或感染；E小水泡音提示肺水肿或肺炎。因此，双肺广泛性哮鸣音是支气管哮喘发作的典型肺部体征。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "某高血压患者出现偏瘫，CT如图，该患者可能出现下列哪种表现\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/YZ241_13_33.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/YZ241_13_33.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.左侧肢体感觉减退",
+        "B.胸4以下感觉减退",
+        "C.双侧下肢振动觉消失",
+        "D.左侧肢体无力",
+        "E.右侧肢体无力"
+      ],
+      "analysis": "高血压患者突发偏瘫常见于脑出血，好发于基底节区。CT图像可能显示左侧大脑半球出血，累及皮质脊髓束，导致对侧（右侧）肢体运动障碍，即偏瘫。选项A左侧肢体感觉减退通常由右侧大脑病变引起；B胸4以下感觉减退提示脊髓损伤，与脑出血定位不符；C双侧下肢振动觉消失多见于脊髓后索病变（如维生素B12缺乏）；D左侧肢体无力为右侧大脑病变表现。结合CT及高血压病史，患者最可能表现为右侧肢体无力。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "Craves病时，血清激素水平变化中哪一组是正确的",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' style='max-width:98%; width:auto;'>↑、T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/4.jpg' style='max-width:98%; width:auto;'>↑、TSH↓",
+        "B.TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' style='max-width:98%; width:auto;'>↑、TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/4.jpg' style='max-width:98%; width:auto;'>↑、TSH↑",
+        "C.TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' style='max-width:98%; width:auto;'>↓、TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/4.jpg' style='max-width:98%; width:auto;'>↓、TSH",
+        "D.TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' style='max-width:98%; width:auto;'>↑、FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/4.jpg' style='max-width:98%; width:auto;'>↑、TSH↑",
+        "E.TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' style='max-width:98%; width:auto;'>↓、FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/3.jpg' style='max-width:98%; width:auto;'>↓、TSH↓"
+      ],
+      "analysis": "Graves病是甲状腺功能亢进最常见的病因，由于甲状腺刺激免疫球蛋白（TSI）持续刺激TSH受体，导致甲状腺激素合成和分泌过多。因此，血清中总T₃（TT₃）和总T₄（TT₄）水平均升高，游离T₃（FT₃）和游离T₄（FT₄）也相应升高。高水平的甲状腺激素通过负反馈作用于垂体，抑制促甲状腺激素（TSH）的分泌，使TSH降低。选项A中T₃↑、T₄↑、TSH↓符合Graves病的典型血清激素变化，故答案为A。",
+      "answer": "A"
+    }
+  ]
+}

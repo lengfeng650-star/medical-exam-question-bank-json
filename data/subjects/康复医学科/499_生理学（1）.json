@@ -1,0 +1,74 @@
+{
+  "id": "499",
+  "title": "生理学（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列对电突触的叙述哪项是不正确的？（　　）",
+      "options": [
+        "A.突触间隙大约为2nm",
+        "B.突触前后膜阻抗较低",
+        "C.突触前动作电位是突触传递的直接因素",
+        "D.突触延搁短",
+        "E.通常为单向传递"
+      ],
+      "analysis": "电突触多为双向传递。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "神经调节的基本方式是（　　）。",
+      "options": [
+        "A.反射",
+        "B.反应",
+        "C.适应",
+        "D.正反馈调节",
+        "E.负反馈调节"
+      ],
+      "analysis": "反射是最基本的神经活动，是神经调节的基本方式。反射的结构基础为反射弧，包括五个基本环节：感受器、传入神经、神经中枢、传出神经和效应器。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "下列哪项不属于化学性突触的传递特征？（　　）",
+      "options": [
+        "A.突触延搁",
+        "B.突触传递的易疲劳性",
+        "C.空间和时间的总和",
+        "D.对内环境变化的敏感性",
+        "E.双向传递原则"
+      ],
+      "analysis": "突触间兴奋冲动的传递，只允许从突触前成分传向突触后成分，不允许逆向传导。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "肾上腺皮质球状带分泌的激素是（　　）。",
+      "options": [
+        "A.盐皮质激素",
+        "B.糖皮质激素",
+        "C.雄激素",
+        "D.雌激素",
+        "E.肾上腺素"
+      ],
+      "analysis": "肾上腺皮质球状带细胞分泌盐皮质激素，调节水盐代谢；束状带细胞分泌糖皮质激素，参与糖和蛋白质代谢等；网状带细胞分泌主要分泌雄激素，也分泌少量雌激素和糖皮质激素；肾上腺髓质分泌肾上腺素和去甲肾上腺素，能使心跳加快，心脏收缩力加强，小动脉收缩，维持血压和调节内脏平滑肌活动。因此答案选A。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "下述哪项为主动转运实例？（　　）",
+      "options": [
+        "A.红细胞与血浆的Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB－.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB－.jpg' style='max-width:98%; width:auto;'>转移",
+        "B.O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/XB2.jpg' style='max-width:98%; width:auto;'>进入静脉血",
+        "C.肾小管髓袢升支粗段对Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' style='max-width:98%; width:auto;'>重吸收",
+        "D.骨骼肌肌质网对钙离子的摄取",
+        "E.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/XB2.jpg' style='max-width:98%; width:auto;'>通过肺泡上皮细胞膜"
+      ],
+      "analysis": "主动转运为某物质由膜的浓度低的一侧向膜的高浓度一侧转运过程，需要消耗能量，一般是由离子泵提供能量。A项，Cl的转运一般为被动的，是随Na转移而转移的，尤其是在红细胞与血浆间的转移。B项，O为脂溶性物质，它是以单纯扩散方式转运的。C项，Na在肾小管髓袢升支粗段的重吸收是随Cl的吸收而被动转运的。D项，Ca被骨骼肌肌质网摄取是主动转运。肌质网内Ca浓度较高，尤其终末池是Ca的贮存库，肌细胞兴奋时，Ca由终末池释放出来，肌细胞兴奋过后，Ca在肌质网上Ca泵帮助下，被摄取，消耗能量，故是主动转运。E项，CO通过肺泡上皮细胞膜为单纯扩散。",
+      "answer": "D"
+    }
+  ]
+}

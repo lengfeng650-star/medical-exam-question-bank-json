@@ -1,0 +1,74 @@
+{
+  "id": "460",
+  "title": "外科病人的体液失调（一）",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "重度低渗性缺水的补钠治疗，下列首选的是",
+      "options": [
+        "A.0.9%氯化钠溶液",
+        "B.5%葡萄糖氯化钠溶液",
+        "C.5%氯化钠溶液",
+        "D.改良达罗液",
+        "E.平衡盐溶液"
+      ],
+      "analysis": "重度低渗性缺水可先输入高渗氯化钠溶液。一是可避免等渗溶液或平衡液用量过大，二是可使细胞外液渗透压迅速提高，有利于细胞内水转移至细胞外，减轻细胞水肿。5%氯化钠溶液中，每100ml含Na约86mmol，用量200～300ml，滴速控制在每小时100～150ml。另外，除补钠盐外，还应输入适量水分，以补充生理需要量。同时还应注意酸碱平衡以及K代谢的平衡。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "高渗性缺水的治疗主要是纠正高渗状态，下列液体中首选",
+      "options": [
+        "A.等渗盐水",
+        "B.5%葡萄糖溶液",
+        "C.平衡盐溶液",
+        "D.10%葡萄糖溶液",
+        "E.5%葡萄糖氯化钠溶液"
+      ],
+      "analysis": "高渗性缺水的治疗原则，如能通过胃肠道补充则应充分利用消化道补液，包括口服或通过鼻胃管灌注，水分一般能较快吸收，比较安全。但在重度脱水或急需补液扩充血容量时，或患者有明显呕吐、肠梗阻、腹泻时，则应经静脉补液。补液初期主要用5%葡萄糖溶液，随着血清Na下降，尿比重降低等，可根据患者情况及血生化检查结果酌情补充一些含电解质的常用液体。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "代谢性酸中毒的治疗，应特别注意避免",
+      "options": [
+        "A.病因治疗放在治疗的首位",
+        "B.血浆HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/z3-.jpg' style='max-width:98%; width:auto;'> 低于10mmol／L，动脉血pH&lt;7.1时，应立即用碱剂治疗",
+        "C.按碳酸氢钠需要量公式：（HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/z3-.jpg' style='max-width:98%; width:auto;'> 正常值-HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/z3-.jpg' style='max-width:98%; width:auto;'> 测得值）×体重×0.4，计算出所得量的1／2静脉滴入，再根据血气复查结果及视病情酌情调整补充量",
+        "D.碳酸氢钠快速输入，剂量要足，尽快纠正酸中毒",
+        "E.注意及时补充K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~+.jpg' style='max-width:98%; width:auto;'>和Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~2+.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "过快纠正酸中毒可使肺的代偿机制受到抑制，从而使血PaCO 上升，由于CO容易通过血-脑脊液屏障而使脑脊液中pH明显下降，反而加剧中枢神经系统症状。另外，过快纠正酸中毒，可使血红蛋白解离曲线向左移，血红蛋白对O的亲和力增加，组织实际供氧情况恶化。快速纠正酸中毒还易导致低钙血症，产生手足抽搐。NaHCO可使K从细胞外转移到细胞内，产生低钾血症。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "有关代谢性碱中毒的临床特点中，下列错误的是",
+      "options": [
+        "A.胃液丧失过多是外科患者最常见的原因",
+        "B.往往都存在低钾血症",
+        "C.血HC03升高，AB升高值=SB升高值，BE正值增大，血pH和PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/2.jpg' style='max-width:98%; width:auto;'> 正常或升高",
+        "D.血红蛋白解离曲线向右移，氧容易从氧合血红蛋白中释出，组织供氧情况正常",
+        "E.血HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/z3-.jpg' style='max-width:98%; width:auto;'> 达45～50mmol／L，血pH>7.65时，应用稀盐酸从中心静脉滴注治疗"
+      ],
+      "analysis": "代谢性碱中毒时，氧合血红蛋白解离曲线向左移，使氧不易从氧合血红蛋白中释出，此时尽管患者的血氧含量和氧饱和度均正常，但组织仍存在缺氧。由此应认识到积极治疗碱中毒的重要性。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "低钙血症的治疗，下列错误的是",
+      "options": [
+        "A.积极治疗病因",
+        "B.慢性低钙血症及症状不明显者口服钙剂",
+        "C.应用钙剂治疗不明显时，应考虑是否存在酸中毒",
+        "D.用钙剂未能纠正者，每天给予维生素D500～5000IU",
+        "E.每输入1500ml血，静注10%葡萄糖酸钙10ml"
+      ],
+      "analysis": "碱中毒时，Ca与蛋白质结合增多，游离Ca减少；酸中毒时，则相反。因此，纠正酸中毒后应及时补钙，以防低血钙发生。当钙剂治疗不明显时应考虑是否存在碱中毒。另外，还要考虑是否存在低镁血症。",
+      "answer": "C"
+    }
+  ]
+}

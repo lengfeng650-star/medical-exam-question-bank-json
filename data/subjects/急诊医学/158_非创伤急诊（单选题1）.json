@@ -1,0 +1,74 @@
+{
+  "id": "158",
+  "title": "非创伤急诊（单选题1）",
+  "total": 5,
+  "chapter_total": 67,
+  "actual_total": 67,
+  "questions": [
+    {
+      "index": 1,
+      "title": "不符合高血糖高渗状态诊断标准的是",
+      "options": [
+        "A.血糖≥33.3mmol/L",
+        "B.血渗透压≥320mmol/L",
+        "C.动脉血pH≥7.30，血[HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB3.jpg' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SBjian.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SBjian.jpg' style='max-width:98%; width:auto;'>]≥15mmol/L",
+        "D.血[Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SBjia.jpg' style='max-width:98%; width:auto;'>]≥155mmol/L",
+        "E.尿酮体必须为阴性"
+      ],
+      "analysis": "高血糖高渗状态（HHS）是糖尿病的严重急性并发症之一，以严重高血糖、高血浆渗透压、脱水及意识障碍为特征。诊断标准通常包括： - 血糖 ≥ 33.3 mmol/L（A选项正确）。 - 有效血浆渗透压 ≥ 320 mmol/L（B选项正确），计算公式通常为：2×（血钠 + 血钾）+ 血糖（单位均为mmol/L）。 - 无明显酮症酸中毒：动脉血pH ≥ 7.30，血碳酸氢根 ≥ 15 mmol/L（C选项正确），用于与糖尿病酮症酸中毒相鉴别。 - 血钠常升高，可≥155 mmol/L（D选项正确），但并非绝对诊断值，可因高血糖及脱水程度不同而变化。 - 酮体检查：HHS患者通常无明显酮症，但部分患者可有轻度血酮或尿酮体阳性，故“必须为阴性”并非诊断必备条件（E选项不符合诊断标准）。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "出现腹膜刺激征的原因是",
+      "options": [
+        "A.腹膜血管痉挛",
+        "B.脏腹膜受刺激",
+        "C.壁腹膜受刺激",
+        "D.肠道痉挛",
+        "E.内脏神经受刺激"
+      ],
+      "analysis": "腹膜刺激征是指腹部压痛、反跳痛和腹肌紧张，是急性腹膜炎的典型体征。其发生机制主要与壁腹膜受刺激有关：壁腹膜由体神经（肋间神经和腰神经）支配，对疼痛刺激敏感且定位准确，当受到炎症、化学物质或机械刺激时，可反射性引起腹肌紧张，形成保护性肌卫，从而出现腹膜刺激征。脏腹膜由内脏神经支配，对牵拉、膨胀和缺血等刺激敏感，但定位模糊，常表现为钝痛或绞痛，不直接导致腹肌紧张。选项A腹膜血管痉挛不是腹膜刺激征的直接原因；选项B脏腹膜受刺激主要引起内脏痛，而非典型腹膜刺激征；选项D肠道痉挛是肠道平滑肌收缩所致，可导致腹痛但无典型反跳痛和肌紧张；选项E内脏神经受刺激主要与内脏痛相关，不直接引起壁腹膜反应。因此，正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "HIV需借助易感细胞表面的受体进入细胞。HIV进入细胞的受体不包括",
+      "options": [
+        "A.CCR5受体",
+        "B.CXCR4受体",
+        "C.CCR3受体",
+        "D.CCR2β受体",
+        "E.CCR1受体"
+      ],
+      "analysis": "HIV侵入易感细胞时，首先通过病毒囊膜蛋白gp120与宿主细胞表面的CD4受体结合，进而与趋化因子共受体结合，引发膜融合进入细胞。常见的共受体包括CCR5（主要介导R5嗜性病毒进入）和CXCR4（主要介导X4嗜性病毒进入）。此外，一些HIV毒株也可利用CCR3、CCR2β、CCR8等作为辅助受体，但CCR1受体在HIV感染中的作用极不显著，研究证实其并非HIV进入的主要或常见共受体。因此，本题选项中不属于HIV进入细胞的受体是CCR1受体。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "甲状腺功能减退所致黏液性水肿昏迷的实验室指标改变为",
+      "options": [
+        "A.血清T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB4.jpg' style='max-width:98%; width:auto;'>水平降低",
+        "B.血清T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB3.jpg' style='max-width:98%; width:auto;'>水平降低",
+        "C.血清促甲状腺激素(TSH)水平明显升高和血T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB4.jpg' style='max-width:98%; width:auto;'>水平测不出",
+        "D.血清TSH水平明显降低",
+        "E.血清TSH水平测不出和血T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB3.jpg' style='max-width:98%; width:auto;'>水平测不出"
+      ],
+      "analysis": "黏液性水肿昏迷是严重甲状腺功能减退症的终末阶段和危重并发症，常见于长期未治疗或治疗不当的原发性甲减患者。 1. **核心病理生理**：甲状腺自身功能衰竭，导致甲状腺激素（T4、T3）合成与分泌极度不足。 2. **实验室指标特征**： * **甲状腺激素**：血清总T4、游离T4水平显著降低，常低至检测下限（“测不出”）。T3水平也降低，但降低程度可能不如T4显著。 * **促甲状腺激素（TSH）**：由于甲状腺激素对垂体负反馈抑制几乎消失，垂体分泌TSH会代偿性、极度地增高，表现为“明显升高”，这是诊断原发性甲减及其危象的关键依据。 * **其他改变**：常伴有低钠血症、低血糖、高碳酸血症、肌酸激酶升高等。 3. **选项分析**： * **A与B**：仅提及T4或T3降低，虽符合甲减，但并非昏迷期特异性的最显著实验室特征，且未包含TSH的变化。 * **C**：同时指出TSH“明显升高”和T4“测不出”，精确概括了原发性甲减危象时下丘脑-垂体-甲状腺轴的典型改变，是正确答案。 * **D**：TSH水平明显降低，见于中枢性甲减（垂体或下丘脑病变）或甲状腺功能亢进症，与本病表现相反。 * **E**：TSH水平“测不出”不符合原发性甲减的病理机制。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "垂体危象导致昏迷，最常见的类型是",
+      "options": [
+        "A.低血糖昏迷",
+        "B.感染诱发昏迷",
+        "C.低温导致昏迷",
+        "D.低钠性昏迷",
+        "E.水中毒昏迷"
+      ],
+      "analysis": "垂体危象常发生于垂体功能减退的基础上，因感染、创伤、手术、寒冷、饥饿、脱水或镇静剂使用等应激因素诱发。由于垂体前叶激素（尤其是ACTH和皮质醇）严重缺乏，导致糖皮质激素不足、糖异生减弱、肝糖原储备减少，同时对胰岛素敏感性增加，因此在应激状态下极易发生低血糖。低血糖昏迷起病急、进展快，是垂体危象中最常见的昏迷类型。其他类型（如感染诱发昏迷、低温昏迷、低钠性昏迷、水中毒昏迷）虽也可出现，但发生率相对较低。",
+      "answer": "A"
+    }
+  ]
+}

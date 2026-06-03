@@ -1,0 +1,74 @@
+{
+  "id": "1418",
+  "title": "相关专业知识特训（三）",
+  "total": 5,
+  "chapter_total": 89,
+  "actual_total": 89,
+  "questions": [
+    {
+      "index": 1,
+      "title": "非正式组织特点应除外",
+      "options": [
+        "A.有共同兴趣爱好",
+        "B.组织成员情感相投",
+        "C.组织成员相互帮助",
+        "D.有明确职责和协作关系",
+        "E.可以满足个人需求"
+      ],
+      "analysis": "非正式组织建立在组织成员感情相投的基础上，有共同的兴趣爱好而形成，重要功能是为了满足个人需要，自觉地进行相互帮助。但是组织内部没有明确职责和协作关系。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "在某项营养调查中，被调查者意识到自己正在被调查，从而自觉改变饮食习惯，以至于对调查结果产生了影响，这属于",
+      "options": [
+        "A.暗示效应",
+        "B.霍桑效应",
+        "C.选择因素",
+        "D.测量者因素",
+        "E.回归因素"
+      ],
+      "analysis": "霍桑效应就是人们趋向于表现出社会期望的、计划期望的或自己认为正确的行为。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "某手术室长6m、宽5m、高3m，安装有循环风紫外线空气消毒器，所用循环风量必须",
+      "options": [
+        "A.&lt;180m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h",
+        "B.&lt;360m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h",
+        "C.>180m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h",
+        "D.>360m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h",
+        "E.>720m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h"
+      ],
+      "analysis": "使用循环风紫外线空气消毒器时，所用消毒器的循环风量(m／h)必须是房间体积的8倍以上。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "患者男，44岁，商人。诊断为“原发性肝癌”，有20年的饮酒史。患者该行为的特点是（　　）。",
+      "options": [
+        "A.有利性",
+        "B.适宜性",
+        "C.危害性",
+        "D.违法性",
+        "E.偶然性"
+      ],
+      "analysis": "危害健康行为的类型包括：①日常危害健康行为：指日常生活、职业活动中危害健康的行为、习惯，如吸烟、酗酒、缺乏体育锻炼等；②致病性行为：指可导致特异性疾病发生的行为，如A型行为模式与冠心病的发生密切相关；C型行为模式与肿瘤的发生有关等；③不良疾病行为：指个体从感知到自身患病到疾病康复过程中所表现出来的不利于疾病治疗和健康恢复的行为，如瞒病、恐病、讳疾忌医、不遵医嘱等；④违规行为：指违反法律法规、道德规范并危害健康的行为，如药物滥用、性乱等。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "患者女性，60岁。因胃癌住院，术后使用头孢噻肟钠和甲硝唑预防感染，第5天出现发热39℃、腹痛、腹泻。大便培养：大量白色念珠菌生长。此种情况最可能的诊断是",
+      "options": [
+        "A.急性菌痢",
+        "B.急性肠炎",
+        "C.二重感染",
+        "D.败血症",
+        "E.菌群移位"
+      ],
+      "analysis": "发生了三度失调，其原因为广谱抗菌药物的大量应用使大部分正常菌群消失，而代之以过路菌或外袭菌，并大量繁殖而成为该部位的优势菌。三度失调表现为急性重病症状，如难辨梭菌引起的伪膜性肠炎。白色念珠菌、铜绿假单胞菌和葡萄球菌等都可能成为三度失调的优势菌。正常菌群的三度失调亦称菌群交替症或二重感染。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "86",
+  "title": "考点特训（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于球后炎性假瘤的叙述，下列哪一项不对",
+      "options": [
+        "A.眼外肌型者肌腱、肌腹肿大",
+        "B.肾上腺皮质激素治疗的疗效差",
+        "C.不宜手术",
+        "D.泪腺型预后较好",
+        "E.单侧突眼最常见的原因之一"
+      ],
+      "analysis": "肾上腺皮质激素治疗的疗效好，但球后炎性假瘤的容易复发。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "与X线片对比，MR最大不足是",
+      "options": [
+        "A.对微小钙化不敏感",
+        "B.检查复杂",
+        "C.显示病灶边缘欠佳",
+        "D.良恶性鉴别存在一定重叠",
+        "E.显示小病灶欠佳"
+      ],
+      "analysis": "MR对微小钙化不敏感，尤其是钙化的数目偏少（仅3～5枚）时。而微小钙化征象是诊断乳腺癌的可靠证据。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "MRT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>WI、T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>WI信号强度均较低，增强扫描为缓慢渐进性强化的乳腺肿块，最有可能的诊断是",
+      "options": [
+        "A.乳腺癌",
+        "B.纤维腺瘤",
+        "C.乳腺积乳囊肿",
+        "D.脂肪瘤",
+        "E.错构瘤"
+      ],
+      "analysis": "乳腺纤维腺瘤含纤维成分较多时，TWI、TWI信号强度较低，动态增强表现为缓慢渐进性均匀强化。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "肺癌的短毛刺形成的病理基础是",
+      "options": [
+        "A.肿瘤瘢痕收缩",
+        "B.癌细胞浸润及间质反应",
+        "C.瘤内含气扩张的细支气管",
+        "D.肿瘤内残存的正常含气肺组织",
+        "E.肿瘤钙化或包埋原有钙化灶"
+      ],
+      "analysis": "毛刺征主要反映肿瘤的恶性生长方式，另外肿瘤周围组织的轻微炎症和细小的纤维组织增生等均是形成毛刺的病理基础。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "有关肺错构瘤影像征象的描述哪项不正确",
+      "options": [
+        "A.多发生于肺门区",
+        "B.瘤内可见脂肪成分",
+        "C.瘤内可见斑点状钙化",
+        "D.瘤内可见爆米花状钙化",
+        "E.肿块边缘可出现浅分叶征象"
+      ],
+      "analysis": "一般认为错构瘤归属于胚胎发育异常，由肺部原有组织异位组合而形成的肿瘤样病变，含多种组织成分，多位于肺边缘部，位于肺门部极少见。影像上常表现为肺边缘区孤立肿块，可有轻度浅分叶，瘤内脂肪成分和爆米花状钙化具特征性。",
+      "answer": "A"
+    }
+  ]
+}

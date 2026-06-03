@@ -1,0 +1,74 @@
+{
+  "id": "1007",
+  "title": "外科休克患者的护理",
+  "total": 5,
+  "chapter_total": 48,
+  "actual_total": 48,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列哪项指标最能反映休克的好转",
+      "options": [
+        "A.中心静脉压正常，值为0.49kPa～1.18kPa（5cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O～12cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O）",
+        "B.血压有所恢复",
+        "C.成人尿量在50mL/h以上",
+        "D.精神状态好转",
+        "E.肢体的温度、色泽有所恢复"
+      ],
+      "analysis": "定时监测病人的生命体征、意识、面色、肢端温度及色泽、 CVP、尿量及尿比重等指标的变化，以判断补液效果。若病人从烦躁转为平静、淡漠迟钝转为对答如流、口唇红润、肢体温暖、血压升高、脉压变大、 CVP正常、尿 量 &gt;30ml/h, 提示血容量已基本补足，休克好转。 尿量是反应休克好转最可靠的指标。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "休克患者的体位是",
+      "options": [
+        "A.头低足高位",
+        "B.半卧位",
+        "C.中凹位",
+        "D.侧卧位",
+        "E.头高足低位"
+      ],
+      "analysis": "休克患者的体位是中凹位，抬高头胸20º～30º，抬高下肢15º～20º，以增加回心血量。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "提示休克病人的病情危重的指标是",
+      "options": [
+        "A.神志淡漠",
+        "B.体温不升",
+        "C.脉搏细速120次/分",
+        "D.皮肤出现多处淤点、淤斑",
+        "E.收缩压低于10.7kPa（80mmHg）"
+      ],
+      "analysis": "休克分休克代偿期和失代偿期，当休克严重时，病人可出现弥漫性血管内凝血，皮肤出现多处淤点、淤斑，表明病情危重。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "女性病人，因休克进行扩容疗法快速输液时，中心静脉压1.47kPa（15cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O），BP10.7/8kPa（80/60mmHg）。应采取的措施是",
+      "options": [
+        "A.暂停输液",
+        "B.用升压药",
+        "C.加快输液速度",
+        "D.减慢输液速度",
+        "E.减慢输液加用强心剂"
+      ],
+      "analysis": "病人中心静脉压高而血压偏低，应考虑心功能不全或容量相对过多，应给予减慢输液加用强心剂。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "患者，男，68岁。诊断急性广泛前壁心肌梗死，住院第二天发现其反应迟钝、面色苍白、皮肤湿冷、脉搏细弱。应首先考虑",
+      "options": [
+        "A.并发脑栓塞",
+        "B.心源性休克",
+        "C.房室传导阻滞",
+        "D.急性肺水肿",
+        "E.心室颤动"
+      ],
+      "analysis": "急性心肌梗死患者疼痛期中常见血压下降，如疼痛缓解后收缩压仍低于80mmHg，同时伴有烦躁不安、面色苍白、皮肤湿冷、脉搏细速、尿量减少，则为心源性休克。为心肌大面积坏死，心肌收缩无力，心排血量骤减所致。休克多在起病后数小时至1周内发生，发生率约为20%左右。",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2498",
+  "title": "神经系统疾病（2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "供应大脑半球内侧面3/4，额叶背侧面上1/4区的动脉为 ( )",
+      "options": [
+        "A.前交通动脉",
+        "B.大脑前动脉深支",
+        "C.大脑中动脉",
+        "D.颈内动脉",
+        "E.大脑前动脉皮质支"
+      ],
+      "analysis": "大脑前动脉皮质支主要供应大脑半球内侧面顶枕沟以前的大部分区域（约占内侧面的3/4），以及额叶和顶叶背外侧面的上部（约占额叶背侧面的1/4）。其他选项中，A前交通动脉是连接两侧大脑前动脉的吻合支，不直接供应脑组织；B大脑前动脉深支主要供应深部结构如基底节等；C大脑中动脉主要供应大脑半球背外侧面的大部分；D颈内动脉是大脑前动脉和大脑中动脉的来源动脉，但直接供血范围更广，不符合题目具体描述。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "最须注意与全面强直一阵挛发作鉴别的疾病是",
+      "options": [
+        "A.癔症",
+        "B.脑电图",
+        "C.去大脑强直",
+        "D.破伤风",
+        "E.舞蹈病"
+      ],
+      "analysis": "全面强直-阵挛发作（俗称癫痫大发作）需要与多种疾病鉴别，其中癔症（转换障碍）引起的假性癫痫发作是最需要重点鉴别的。因为两者临床表现有相似之处（如肢体抽搐、意识改变等），但病因、机制及治疗原则完全不同。癔症发作常有明显的心理诱因，发作时意识多保留或表现为朦胧状态，瞳孔对光反射正常，无舌咬伤或尿失禁（或轻微），脑电图检查无痫样放电。其他选项：B脑电图是辅助检查手段，并非疾病；C去大脑强直是脑干严重损伤后出现的姿势异常，表现为四肢伸直性强直，常伴意识障碍，但并非发作性疾病；D破伤风虽有肌肉强直痉挛，但通常始于咀嚼肌，出现牙关紧闭、苦笑面容，有外伤史，无阵挛性抽搐；E舞蹈病是锥体外系疾病，以不自主、无规律的舞蹈样动作为特征，无意识丧失及强直-阵挛过程。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "如图箭头所示为大脑哪个部位  (    )\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19601.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19601.jpg' style='max-width:98%; width:auto;'>\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19602.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19602.jpg' style='max-width:98%; width:auto;'>\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19603.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19603.jpg' style='max-width:98%; width:auto;'>\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19604.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19604.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.尾状核",
+        "B.松果体",
+        "C.丘脑",
+        "D.中脑导水管",
+        "E.豆状核"
+      ],
+      "analysis": "在典型的大脑横断面影像（如CT或MRI）中，位于中央、中线两侧、呈对称卵圆形的灰质团块为丘脑。它是间脑的主要部分，是感觉传导通路的中继站。尾状核（A）呈“C”形，头部膨大位于侧脑室前角外侧。豆状核（E）位于丘脑的外侧，被内囊与丘脑和尾状核分隔，呈楔形。松果体（B）位于间脑的后上部，体积较小，在本题的常见层面通常不显影或显示为钙化点。中脑导水管（D）是位于中脑的细小管道，连接第三和第四脑室，在影像上通常表现为低信号的线状结构。结合常见的医学影像解剖学知识，图中箭头所指最符合丘脑的形态与位置特征。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患者近半年自觉四肢麻木。查体双上肢肘以下、双下肢膝以下各种感觉均缺失，此患者可能是  (    )",
+      "options": [
+        "A.多发性神经病",
+        "B.横贯性脊髓病变",
+        "C.神经干损害",
+        "D.脊髓前角病变",
+        "E.后根受压"
+      ],
+      "analysis": "多发性神经病主要表现为四肢远端对称性感觉、运动和自主神经功能障碍，感觉障碍呈“手套-袜套样”分布，即手腕、足踝以下感觉减退或缺失。本题中患者近半年自觉四肢麻木，查体见双上肢肘以下、双下肢膝以下各种感觉均缺失，符合多发性神经病的特征。横贯性脊髓病变（B）常导致病变平面以下所有感觉、运动及括约肌功能障碍，不会仅限于肘、膝以下；神经干损害（C）多为单神经病变，感觉缺失局限且不对称；脊髓前角病变（D）主要影响运动神经元，感觉通常不受累；后根受压（E）多引起节段性感觉障碍，常伴根痛，且不对称。因此，A为正确答案。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "脊髓节段的下列哪项表述是错误的",
+      "options": [
+        "A.脊髓可分成30个节段",
+        "B.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/1.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2.jpg' style='max-width:98%; width:auto;'>节段构成腰膨大部",
+        "C.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/5.jpg' style='max-width:98%; width:auto;'>～T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2.jpg' style='max-width:98%; width:auto;'>节段组成颈膨大部",
+        "D.高颈髓部包括C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/1-4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/1-4.jpg' style='max-width:98%; width:auto;'>节段",
+        "E.脊髓圆锥部由S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/1.jpg' style='max-width:98%; width:auto;'>尾节组成"
+      ],
+      "analysis": "脊髓节段划分及特点如下： - A项错误：人类脊髓通常分为31个节段，包括颈节（C1-C8）8个、胸节（T1-T12）12个、腰节（L1-L5）5个、骶节（S1-S5）5个和尾节（Co1）1个，共31个，而非30个。 - B项正确：腰膨大位于脊髓腰骶段，主要负责下肢的运动和感觉，通常对应L1～S2节段。 - C项正确：颈膨大位于脊髓颈段，主要负责上肢的运动和感觉，通常对应C5～T1节段，部分教材扩展至T2，表述可接受。 - D项正确：高颈髓指C1-C4节段，支配膈肌及颈部、枕部感觉运动。 - E项正确：脊髓圆锥为脊髓末端变细部分，主要由骶髓和尾髓组成（S1～尾节），临床常指S1以下节段。 综上，本题要求选出错误表述，故A为正确答案。",
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "472",
+  "title": "组织学（2）",
+  "total": 5,
+  "chapter_total": 87,
+  "actual_total": 87,
+  "questions": [
+    {
+      "index": 1,
+      "title": "DNA复制发生在细胞周期的哪一期",
+      "options": [
+        "A.M",
+        "B.S",
+        "C.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_病理学技术(师)/images/Czk_bgp.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_病理学技术(师)/images/Czk_bgp.jpg' style='max-width:98%; width:auto;'>",
+        "D.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_病理学技术(师)/images/FB1_bLX.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_病理学技术(师)/images/FB1_bLX.jpg' style='max-width:98%; width:auto;'>",
+        "E.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_病理学技术(师)/images/6gK_6xM.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_病理学技术(师)/images/6gK_6xM.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "细胞周期包括间期和分裂期（M期）。间期又分为G1期、S期和G2期。DNA复制发生在S期（合成期），此时细胞完成遗传物质的复制，为后续的分裂提供完整的基因组。G1期主要为细胞生长和准备复制，G2期则用于检查DNA复制并准备分裂，M期进行有丝分裂和胞质分裂。因此，DNA复制的特定阶段是S期。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "肺泡隔中不包括的成分是(　　)。",
+      "options": [
+        "A.表面活性物质",
+        "B.弹性纤维",
+        "C.巨噬细胞、成纤维细胞",
+        "D.淋巴管和神经纤维",
+        "E.毛细血管"
+      ],
+      "analysis": "肺泡隔是相邻肺泡之间的薄层结缔组织，属于肺间质，含有丰富的毛细血管和弹性纤维，还有成纤维细胞、巨噬细胞和淋巴管。而表面活性物质分布于肺泡上皮表面。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "关于胆囊的描述，不正确的是(　　)。",
+      "options": [
+        "A.固有层较薄，无腺体",
+        "B.黏膜有许多高而分支的皱襞",
+        "C.黏膜上皮为单层柱状上皮",
+        "D.胆囊体部肌层平滑肌较厚",
+        "E.胆囊壁由黏膜、肌层和外膜组成"
+      ],
+      "analysis": "胆囊肌层平滑肌厚薄不一，底部较厚，颈部次之，体部最薄。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "淋巴结的结构特点有(　　)。",
+      "options": [
+        "A.实质分皮质和髓质两部分",
+        "B.髓质由髓索和髓窦组成",
+        "C.表面有被膜",
+        "D.皮质由浅层皮质、副皮质区及皮质淋巴窦构成",
+        "E.以上均是"
+      ],
+      "analysis": "淋巴结是重要的外周淋巴器官，其结构特点包括：表面覆盖结缔组织被膜（选项C）；实质分为皮质和髓质两部分（选项A）。皮质位于被膜下，由浅层皮质（B细胞聚集区）、副皮质区（T细胞聚集区）及皮质淋巴窦构成（选项D）。髓质位于淋巴结中央，由髓索（索状淋巴组织）和髓窦（淋巴通道）组成（选项B）。因此，A、B、C、D选项均正确，答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "肝细胞合成的胆汁首先进入",
+      "options": [
+        "A.胆小管",
+        "B.小叶中央静脉",
+        "C.肝闰管",
+        "D.肝血窦",
+        "E.小叶间胆管"
+      ],
+      "analysis": "胆汁由肝细胞合成后，首先排入相邻肝细胞膜凹陷形成的微小管道——胆小管。胆小管位于肝板内，是胆汁引流的最初通道。之后，胆汁依次流经赫令管（又称肝闰管）、小叶间胆管，最终汇入肝管排出肝脏。小叶中央静脉为肝静脉属支，参与血液回流；肝血窦是肝内血流通道，与胆汁分泌无关；小叶间胆管位于门管区，负责汇集胆小管来的胆汁，并非胆汁首先进入的部位。因此，本题答案为胆小管。",
+      "answer": "A"
+    }
+  ]
+}

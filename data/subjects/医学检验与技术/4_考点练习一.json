@@ -1,0 +1,70 @@
+{
+  "id": "4",
+  "title": "考点练习一",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于白细胞在血涂片中的分布情况描述，正确的是",
+      "options": [
+        "A.嗜碱性粒细胞多位于涂片的尾部",
+        "B.中性粒细胞多位于涂片的头部",
+        "C.单核细胞多位于涂片的尾部和两侧",
+        "D.幼稚细胞多位于涂片的体部"
+      ],
+      "analysis": "由于白细胞相对于血液的其他成分而言，体积更大一些，所以在推片的过程多位于涂片的尾部和两侧。通常涂片尾部暗中性粒细胞较多，淋巴细胞较少，单核细胞沿涂片的长轴均匀分布。幼稚细胞分布在涂片的尾部和边缘，淋巴细胞、嗜碱性粒细胞分布在涂片头部和体部。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "计数池四角4个大方格内的白细胞数分别为37、39、40、41，则白细胞数为",
+      "options": [
+        "A.8．7×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_医学检验与技术/images/YZ77_~9.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_医学检验与技术/images/YZ77_~9.jpg' style='max-width:98%; width:auto;'>／L",
+        "B.7．8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_医学检验与技术/images/YZ77_~9.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_医学检验与技术/images/YZ77_~9.jpg' style='max-width:98%; width:auto;'>／L",
+        "C.6．8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_医学检验与技术/images/YZ77_~9.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_医学检验与技术/images/YZ77_~9.jpg' style='max-width:98%; width:auto;'>／L",
+        "D.5．7×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_医学检验与技术/images/YZ77_~9.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_医学检验与技术/images/YZ77_~9.jpg' style='max-width:98%; width:auto;'>／L"
+      ],
+      "analysis": "第一步：计算 4 个大方格内白细胞总数（N） 先将 4 个大方格的白细胞数求和，再取平均值（因 4 个方格体积均为 0.1μL，总和直接代表 4 个方格的总细胞数）：N = 37 + 39 + 40 + 41 = 157 个 第二步：根据不同稀释倍数计算最终白细胞数 手工计数的核心公式为：白细胞数（×10⁹/L）= 4 个大方格总数（N）÷ 4 × 10（体积换算系数）× 稀释倍数（D）÷ 1000（单位换算）（注：“÷4” 是求单个大方格平均数，“×10” 是将单个大方格体积 0.1μL 换算为 1μL，“÷1000” 是将 μL 换算为 L） 早期「1:20 稀释」（1 份血液 + 19 份稀释液，D=20） 代入公式：白细胞数 = 157 ÷ 4 × 10 × 20 ÷ 1000= 39.25 × 200 ÷ 1000= 7850 ÷ 1000= 7.85 × 10⁹/L（约 7.9×10⁹/L，也在成人正常参考范围内）",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "下列选项中，在瑞氏染色血片中不可能见到的是:(    )",
+      "options": [
+        "A.异型淋巴细胞",
+        "B.点彩红细胞",
+        "C.幼稚细胞",
+        "D.网织红细胞"
+      ],
+      "analysis": "网织红细胞常用煌焦油蓝进行染色。瑞氏染色血片用于观察中性粒细胞、嗜酸性粒细胞、嗜碱性粒细胞、淋巴细胞、单核细胞、红白细胞异常。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下列各项中反映外源性凝血途径的试验是",
+      "options": [
+        "A.APTT",
+        "B.CT",
+        "C.PT",
+        "D.SCT"
+      ],
+      "analysis": "反映外源性凝血途径的试验是PT（凝血酶原时间）",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "采集精液标本，错误的是(  )",
+      "options": [
+        "A.标本采集后立即保温送检，不得超过1小时",
+        "B.采集标本前必须禁欲3～5天",
+        "C.不完整的精液标本，不宜进行精液分析",
+        "D.标本采集后应装在洁净、消毒的塑料试管",
+        "E.体外排精是最佳的采集方法"
+      ],
+      "analysis": "体外射精不是精液收集的可靠手段，因为含有大量精子的精液初始部分可能遗失。这可能造成样本的细菌性或真菌性污染，且阴道内的酸性环境会对精子活力造成不利影响。",
+      "answer": "E"
+    }
+  ]
+}

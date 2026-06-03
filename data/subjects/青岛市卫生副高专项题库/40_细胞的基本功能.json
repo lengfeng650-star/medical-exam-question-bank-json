@@ -1,0 +1,74 @@
+{
+  "id": "40",
+  "title": "细胞的基本功能",
+  "total": 5,
+  "chapter_total": 81,
+  "actual_total": 81,
+  "questions": [
+    {
+      "index": 1,
+      "title": "静息状态下K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' style='max-width:98%; width:auto;'>由细胞内向膜外扩散属于",
+      "options": [
+        "A.单纯扩散",
+        "B.载体介导的易化扩散",
+        "C.通道介导的易化扩散",
+        "D.原发性主动转运",
+        "E.继发性主动转运"
+      ],
+      "analysis": "细胞膜安静时对K的介导由许多通道实现，称为非门控K通道，这个通道总是处于开放状态，相对不受外在因素的影响，故K通过大量的非门控K通道外流和Na通过极少量非门控Na通道内流产生了静息电位。而这种流动是不依赖于载体和能量的易化扩散。故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "神经纤维动作电位下降支是由于",
+      "options": [
+        "A.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' style='max-width:98%; width:auto;'>内流",
+        "B.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' style='max-width:98%; width:auto;'>内流",
+        "C.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' style='max-width:98%; width:auto;'>外流",
+        "D.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' style='max-width:98%; width:auto;'>外流",
+        "E.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SB2jia.jpg' style='max-width:98%; width:auto;'>内流"
+      ],
+      "analysis": "当膜电位由-90mV开始上升时，K通道也开始打开，由于其开放的速度较慢，当膜电位达到0mV时通道才完全打开。与此同时，电压依赖性的Na通道关闭，Na内流停止，由于K在电压梯度和浓度梯度的作用之下，由细胞内快速流向细胞外，降低了膜内的电位，产生了复极化，也就是神经纤维的动作电位下降支。故选D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' style='max-width:98%; width:auto;'>通过离子通道的跨膜转运过程属于",
+      "options": [
+        "A.出胞作用",
+        "B.易化扩散",
+        "C.主动转运",
+        "D.单纯扩散",
+        "E.入胞作用"
+      ],
+      "analysis": "在体内一些非脂溶性的、亲水性强的小分子物质，如葡萄糖、氨基酸及各种离子，由细胞膜的高浓度侧向低浓度侧转运，必须依靠细胞膜上一些特殊蛋白质的辅助才能完成，这种转运方式称为易化扩散。其中包括载体为中介和通道为中介的转运，Na通过离子通道的跨膜转运属于易化扩散中通道为中介的转运。故选B。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "神经-骨骼肌接头处的化学递质是",
+      "options": [
+        "A.乙酰胆碱",
+        "B.去甲肾上腺素",
+        "C.肾上腺素",
+        "D.5-羟色胺",
+        "E.神经肽"
+      ],
+      "analysis": "神经肌肉接头的兴奋传递机制：当兴奋以动作电位形式传到神经末梢时，轴突末梢去极化，Ca进入突触前膜内，使得突触前膜内的乙酰胆碱(ACh)释放到突触间隙，与终板膜受体结合，导致终板膜离子通道开放，形成终板电位。当终板电位去极化达到阈电位水平时，可暴发一次动作电位并通过兴奋-收缩偶联而引起肌纤维的收缩。可见，乙酰胆碱是神经-骨骼肌接头处的化学传递物质。故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "静息电位产生的离子基础是",
+      "options": [
+        "A.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "B.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "C.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SB2jia.jpg' style='max-width:98%; width:auto;'>",
+        "D.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "E.Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjian.png' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjian.png' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "静息电位的产生与细胞膜内外离子的分布和运动有关。正常时膜内钾离子浓度比膜外高，膜外钠离子比膜内高，离子均有跨电位差转移趋势。但细胞膜在安静时，对K的通透性较大，对Na通透性很小，故K顺浓度梯度从细胞内流入细胞外，而随着K外移的增加，阻止K外移的电位差也增大。当K外流和内流的量相等时，膜两侧的电位差就稳定于某一数值，此电位差称为K的平衡电位，也就是静息电位。故选A。",
+      "answer": "A"
+    }
+  ]
+}

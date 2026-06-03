@@ -1,0 +1,74 @@
+{
+  "id": "10",
+  "title": "考点习题八",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者红细胞计数为2．3×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' style='max-width:98%; width:auto;'>／L，白细胞计数为180×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~9.jpg' style='max-width:98%; width:auto;'>／L，其红细胞计数结果应报告为",
+      "options": [
+        "A.2．25×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' style='max-width:98%; width:auto;'>／L",
+        "B.2．0×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' style='max-width:98%; width:auto;'>／L",
+        "C.2．3×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' style='max-width:98%; width:auto;'>／L",
+        "D.2．12×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' style='max-width:98%; width:auto;'>／L",
+        "E.2．1×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' style='max-width:98%; width:auto;'>／L"
+      ],
+      "analysis": "通常白细胞总数较少，仅相当于红细胞的1／500-1／1000，对结果影响很小，可以忽略不计。但白细胞过高者（WBC>100×10），红细胞计数结果应进行校正，方法有两种：一是直接将患者红细胞数减去白细胞数；而是在高倍镜下勿将白细胞计入。因此，本题红细胞计数结果应该报告为：（2.3×10-180×10）/L。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "关于嗜碱性点彩红细胞，错误的说法是",
+      "options": [
+        "A.常用新亚甲基蓝染液染色",
+        "B.可作为铅中毒的诊断筛查指标",
+        "C.属未完全成熟的红细胞",
+        "D.正常人血涂片中罕见(约占0．01％)",
+        "E.胞质内可见大小和数量不一的黑蓝色颗粒"
+      ],
+      "analysis": "嗜多色性红细胞呈淡灰蓝或灰红色。是一种刚脱核而未完全成熟的红细胞。体积较正常红细胞大，胞浆中嗜碱性着色物质是少量残留的核糖体、线粒体等成分。在正常人外周血中可见到少量（约占1%）。其增多反映骨髓造血功能活跃，红细胞系增生旺盛。见于各种增生性贫血，如溶血性贫血。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "关于嗜多色性红细胞，错误的叙述是",
+      "options": [
+        "A.胞质内出现大小和数量相同的深蓝色颗粒",
+        "B.属未完全成熟的红细胞",
+        "C.胞体较成熟的红细胞大",
+        "D.增多提示骨髓造红细胞功能活跃",
+        "E.溶血性贫血时最为多见"
+      ],
+      "analysis": "嗜多色性红细胞呈淡灰蓝或灰红色。是一种刚脱核而未完全成熟的红细胞。体积较正常红细胞大，胞浆中嗜碱性着色物质是少量残留的核糖体、线粒体等成分。在正常人外周血中可见到少量（约占1%）。其增多反映骨髓造血功能活跃，红细胞系增生答旺盛。见于各种增生性贫血，如溶血性贫血。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "某贫血患者外周血检查结果：RBC3．5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' style='max-width:98%; width:auto;'>／L，网织红细胞百分率15％，其网织红细胞绝对值应为",
+      "options": [
+        "A.525／L",
+        "B.525×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~9.jpg' style='max-width:98%; width:auto;'>／L",
+        "C.5．25×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' style='max-width:98%; width:auto;'>／L",
+        "D.52．5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~12.jpg' style='max-width:98%; width:auto;'>／L",
+        "E.5．25×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学检验和病理/images/~9.jpg' style='max-width:98%; width:auto;'>／L"
+      ],
+      "analysis": "网织红细胞绝对值=红细胞数×网织红细胞百分率",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患者，男，40岁，贫血外貌。外周血检查结果：MCV82fl，MCH29pg，MCHC350g/L，该患者贫血属",
+      "options": [
+        "A.小细胞低色素性贫血",
+        "B.大细胞均一性贫血",
+        "C.巨幼细胞性贫血",
+        "D.单纯小细胞性贫血",
+        "E.正常细胞性贫血"
+      ],
+      "analysis": "根据红细胞的MCV、MCH、MCHC对贫血的形态学分类： 大细胞均一性贫血：MCV增大（正常值：80-97）； 巨幼细胞性贫血：MCV：>94fl，MCH：>32pg，MCHC：0.32-0.38； 单纯小细胞性贫血：MCV：&lt;80，MCH：&lt;26，MCHC：0.32-0.36； 正常细胞性贫血：MCV：80-100、MCH：27-34、MCHC：0.32-0.36； 小细胞低色素性贫血：MCV：&lt;80、MCH&lt;26、MCHC：&lt;0.32； 根据外周血结果，判断属于正常细胞性贫血。",
+      "answer": "E"
+    }
+  ]
+}

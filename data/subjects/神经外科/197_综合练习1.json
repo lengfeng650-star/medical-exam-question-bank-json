@@ -1,0 +1,74 @@
+{
+  "id": "197",
+  "title": "综合练习1",
+  "total": 5,
+  "chapter_total": 93,
+  "actual_total": 93,
+  "questions": [
+    {
+      "index": 1,
+      "title": "脑膜瘤多发于",
+      "options": [
+        "A.男性",
+        "B.儿童",
+        "C.男性稍多于女性",
+        "D.女性稍多于男性",
+        "E.男女相等"
+      ],
+      "analysis": "脑膜瘤发病率有明显的性别差异，一般男女发病率之比约为1:2，目前认为造成女性发病率较高的原因与雌激素有关。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "儿童鞍区最常见的肿瘤是",
+      "options": [
+        "A.畸胎瘤",
+        "B.胆脂瘤",
+        "C.颅咽管瘤",
+        "D.垂体瘤",
+        "E.生殖细胞瘤"
+      ],
+      "analysis": "国内外资料统计表明，颅咽管瘤在儿童先天性颅内肿瘤中发病率居首位。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "关于继发性三叉神经痛与原发性不同点，下列说法错误的是",
+      "options": [
+        "A.疼痛程度轻",
+        "B.疼痛时间长",
+        "C.局部封闭治疗后疼痛减轻",
+        "D.有阳性体征",
+        "E.辅助检查常有阳性发现"
+      ],
+      "analysis": "局部封闭治疗是原发性三叉神经痛的治疗手段之一，但极易复发。局部封闭对继发性三叉神经痛无效或效果差。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "儿童水平侧卧位腰穿测压，其正常值应该为",
+      "options": [
+        "A.10～14mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "B.70～180mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "C.40～100mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "D.100～200mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "E.70～120mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_神经外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O"
+      ],
+      "analysis": "不同年龄段患者的正常腰穿压力也有区别；一般新生儿为10～14mmHO，儿童为40～100mmHO，成人为70～180mmHO。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "良性颅内压增高是指颅内压增高伴",
+      "options": [
+        "A.脑积水",
+        "B.头痛、视盘水肿等症状",
+        "C.共济失调",
+        "D.脑脊液蛋白增高",
+        "E.视野缺损及偏瘫"
+      ],
+      "analysis": "良性颅内压增高是指凡颅内压增高伴头痛、视盘水肿等症状，但没有其他阳性神经系统体征，脑脊液检查正常，排除占位性病变及脑积水者。",
+      "answer": "B"
+    }
+  ]
+}

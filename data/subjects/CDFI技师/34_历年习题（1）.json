@@ -1,0 +1,74 @@
+{
+  "id": "34",
+  "title": "历年习题（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "哪种情况下能够得到最佳的超声反射",
+      "options": [
+        "A.声束入射与反射间的夹角>90°",
+        "B.入射波发生绕射、衍射、折射及表面反射",
+        "C.声束入射与反射间的夹角&lt;90°",
+        "D.入射波垂直于声阻抗不同的界面",
+        "E.入射波平行于反射界面"
+      ],
+      "analysis": "当超声波垂直于声阻抗不同的界面入射时，反射最强。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "关于频谱多普勒技术的应用，不对的是",
+      "options": [
+        "A.获得速度时间积分、压差等有关血流的参数",
+        "B.测量血流速度",
+        "C.确定血流方向",
+        "D.确定血流种类，如层流、射流等",
+        "E.了解组织器官的结构"
+      ],
+      "analysis": "频谱多普勒技术并不能像普通B超一样显示组织器官的二维声像图，而是通过对沿声束出现的血流和组织运动的多普勒频移信号的提取和分析，以频谱形式显示出来，因此其并不能了解组织器官的结构。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "用测主动脉瓣口血流量的方法作为每搏量（SV）的数据，计算时应用频谱多普勒测瓣口血流的什么指标",
+      "options": [
+        "A.收缩期血流速度（v<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/9gI_52E.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/9gI_52E.jpg' style='max-width:98%; width:auto;'>）",
+        "B.搏动指数（PI）",
+        "C.血流的平均速度（V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/4C=_P7F.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/4C=_P7F.jpg' style='max-width:98%; width:auto;'>）",
+        "D.阻力指数（RI）",
+        "E.舒张期血流速度（V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/-72_fcr.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/-72_fcr.jpg' style='max-width:98%; width:auto;'>）"
+      ],
+      "analysis": "每搏输出量（stroke volume）是指一次心搏，一侧心室射出的血量，简称搏出量。故为了计算搏出量，需要测量主动脉瓣口收缩期血流速度。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "关于心动周期时相，下列哪一项是错误的",
+      "options": [
+        "A.心房收缩期",
+        "B.主动脉收缩期",
+        "C.等容舒张期",
+        "D.快速射血期",
+        "E.减慢舒张期"
+      ],
+      "analysis": "心动周期时相包括等容舒张期、快速充盈期、慢速充盈期、心房收缩期、等容收缩期、快速射血期和慢速射血期。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "主动脉压与肺动脉压有什么不同",
+      "options": [
+        "A.肺动脉压大于主动脉压",
+        "B.主动脉压与肺动脉压相等",
+        "C.主动脉压小于肺动脉压，不到肺动脉压的2/3",
+        "D.主动脉压明显高于肺动脉压",
+        "E.肺动脉压的大小主要与左心室压有关"
+      ],
+      "analysis": "主动脉压明显高于肺动脉压。正常肺动脉压力：收缩压为10～30mmHg；舒张压5～10mmHg；平均压是10mmHg，可测得肺循环毛细血管平均压力7mmHg。",
+      "answer": "D"
+    }
+  ]
+}

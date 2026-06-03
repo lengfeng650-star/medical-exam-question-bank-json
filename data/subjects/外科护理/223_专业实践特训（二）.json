@@ -1,0 +1,74 @@
+{
+  "id": "223",
+  "title": "专业实践特训（二）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "呼吸性碱中毒描述正确的是",
+      "options": [
+        "A.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP增高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>增高",
+        "B.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP增高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>降低",
+        "C.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP降低，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>降低",
+        "D.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP降低，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>升高",
+        "E.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP不变，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>升高"
+      ],
+      "analysis": "呼吸性碱中毒的实验室检查血COCP和PaCO降低，PH上升，HCO与HCO比值增加。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "建立人工气道的主要适应证不包括",
+      "options": [
+        "A.口、鼻、咽损伤",
+        "B.分泌物潴留等导致上呼吸道梗阻",
+        "C.喉部软组织损伤",
+        "D.心肺复苏后期治疗",
+        "E.严重的肺部感染"
+      ],
+      "analysis": "选项D是机械通气的适应症，除此均是人工气道适应症。 【该题针对“专业知识-人工气道的适应症、气道梗阻的常见原因、机械通气临床应用”知识点进行考核】",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "护士对幽门梗阻患者的护理措施中，可以针对性地减轻患者胃黏膜水肿的措施是",
+      "options": [
+        "A.术前禁食3天",
+        "B.营养支持3天",
+        "C.口腔护理每日2次",
+        "D.术前温盐水洗胃3天",
+        "E.遵医嘱使用"
+      ],
+      "analysis": "胃溃疡合并幽门梗阻患者因食物排空受阻，胃扩张、胃黏膜水肿，术前3天每晚用温等渗盐水洗胃，可以减轻胃壁水肿和炎症，有利于吻合口愈合。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "胃大部切除术后病人的远期并发症是",
+      "options": [
+        "A.术后出血",
+        "B.十二指肠残端破裂",
+        "C.胃肠吻合口破裂",
+        "D.倾倒综合征",
+        "E.胃排空障碍"
+      ],
+      "analysis": "术后出血、十二指肠残端破裂、胃肠吻合口破裂、胃排空障碍属于早期并发症，而倾倒综合征可在后期出现。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "呼吸性碱中毒描述正确的是",
+      "options": [
+        "A.C0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP增高，PaC0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>增高",
+        "B.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP增高，PaC0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>降低",
+        "C.C0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP降低，PaC0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>降低",
+        "D.C0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP降低，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>升高",
+        "E.C0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>CP不变，PaC0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/2.jpg' style='max-width:98%; width:auto;'>升高"
+      ],
+      "analysis": "呼吸性碱中毒的实验室检查血C0 CP和PaC0降低，PH上升， HC0与H C0",
+      "answer": "C"
+    }
+  ]
+}

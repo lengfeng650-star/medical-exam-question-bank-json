@@ -1,0 +1,74 @@
+{
+  "id": "898",
+  "title": "基础知识考点特训（三）",
+  "total": 5,
+  "chapter_total": 97,
+  "actual_total": 97,
+  "questions": [
+    {
+      "index": 1,
+      "title": "确诊胃癌最可靠的方法是",
+      "options": [
+        "A.大便隐血检查",
+        "B.X线钡剂检查",
+        "C.B超",
+        "D.纤维胃镜检查",
+        "E.CT"
+      ],
+      "analysis": "通过纤维胃镜能清晰地观察胃、十二指肠球部甚至降部的黏膜状态，而且可以对可疑病变直接钳取小块组织作病理组织学检查。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "患者，女性，33岁。孕35天，护士关于孕期营养指导不恰当的是(   )",
+      "options": [
+        "A.饮食应多样化",
+        "B.摄取多种优质蛋白",
+        "C.避免不好消化的粗粮",
+        "D.多摄入含丰富维生素的蔬菜、水果",
+        "E.孕晚期应适当补铁、钙"
+      ],
+      "analysis": "粗粮可预防便秘，孕妇可适当摄取。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "法洛四联症患儿发生昏迷抽搐的机制是",
+      "options": [
+        "A.长期脑缺氧",
+        "B.合并脑血栓",
+        "C.合并脑膜炎",
+        "D.肺动脉漏斗部肌肉痉挛",
+        "E.合并脑脓肿"
+      ],
+      "analysis": "法洛四联症患儿发生昏迷抽搐是缺氧发作的表现，这是由于在肺动脉漏斗部狭窄的基础上，突然发生该处肌肉痉挛，引起一时性肺动脉梗阻，使脑缺氧加重所致 。故选D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "室性心动过速的特征性心电图表现是",
+      "options": [
+        "A.QRS波增宽,频率＞100次/分钟",
+        "B.继发性ST-T改变,电轴左偏",
+        "C.QRS波呈右束支阻滞图形时其V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB6.jpg' style='max-width:98%; width:auto;'>呈QR或QS型",
+        "D.QRS波呈右束支阻滞图形附其V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB1.jpg' style='max-width:98%; width:auto;'>呈单相或双相波",
+        "E.房室分离,室性融合波或夺获波"
+      ],
+      "analysis": "阵发性室性心动过速连续3次或3次以上室性期前收缩（QRS波群宽大畸形，＞0.12秒，T波常与QRS波群主波方向相反）,心室率100～250次/分钟，节律可略不规则，常可见到室性夺获或室性融合波。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "一位急性心肌梗死病人心电监护时发现一提前出现的宽大畸形QRS波群， T波与QRS波主波方向相反，此提前出现的QRS波群最可能是",
+      "options": [
+        "A.窦性心律不齐",
+        "B.房性期前收缩",
+        "C.交界区期前收缩",
+        "D.室性期前收缩",
+        "E.正常现象"
+      ],
+      "analysis": "室性期前收缩：QRS波群提前出现，形态宽大畸形，QRS时限＞0.12秒，其前无相关的P波；T波常与QRS波群的主波方向相反；期前收缩后有完全代偿间歇。",
+      "answer": "D"
+    }
+  ]
+}

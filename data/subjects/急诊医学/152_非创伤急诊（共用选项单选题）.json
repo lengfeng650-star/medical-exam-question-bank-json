@@ -1,0 +1,74 @@
+{
+  "id": "152",
+  "title": "非创伤急诊（共用选项单选题）",
+  "total": 5,
+  "chapter_total": 14,
+  "actual_total": 14,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，青年女性。因“牙龈出血伴月经过多1个月”来诊。查体：双下肢可见出血点。血常规：WBC5.6×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，N65%，Hb95g/L，PLT6×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，Ret3%；骨髓穿刺报告提示巨核细胞数量增多，伴成熟障碍。以下处理措施错误的是",
+      "options": [
+        "A.使用糖皮质激素",
+        "B.静脉丙种球蛋白冲击治疗",
+        "C.卧床休息，避免外伤",
+        "D.禁止输注血小板",
+        "E.加强口腔护理"
+      ],
+      "analysis": "此患者诊断为ITP，治疗包括卧床休息，避免外伤及出血，激素抗炎，静脉丙种球蛋白冲击治疗，可输注血小板。当患者血小板低于20×10/L，伴有严重出血或有危及生命的出血风险时，应输注血小板。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "患者，青年女性。因“牙龈出血伴月经过多1个月”来诊。查体：双下肢可见出血点。血常规：WBC5.6×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，N65%，Hb95g/L，PLT6×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，Ret3%；骨髓穿刺报告提示巨核细胞数量增多，伴成熟障碍。患者首先考虑的诊断为",
+      "options": [
+        "A.血栓性血小板减少症",
+        "B.溶血性贫血",
+        "C.弥散性血管内凝血",
+        "D.再生障碍性贫血",
+        "E.特发性血小板减少症"
+      ],
+      "analysis": "青年女性，主诉为出血倾向，血常规提示血小板明显减少。根据骨穿结果，首先考虑特发性血小板减少。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "患者，45岁，农村人。发热5天，少尿1天就诊。血常规：WBC11.0×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，N75%，Hb155g/L，PLT30×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L；肾功能：Cr240μmol/L；尿常规：红细胞(+)、蛋白(-)、白细胞(-)。查体可见一皮损(见图)。\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/202305061350.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/202305061350.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/202305061351.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/202305061351.jpg' style='max-width:98%; width:auto;'>患者发热原因首先考虑为",
+      "options": [
+        "A.流行性出血热",
+        "B.斑疹伤寒",
+        "C.恙虫病",
+        "D.钩端螺旋体病",
+        "E.登革热"
+      ],
+      "analysis": "患者表现为发热、血小板减少、肾功能损害，尿常规未见大量蛋白尿，皮损为典型焦痂，符合恙虫病感染特点。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患者，45岁，农村人。发热5天，少尿1天就诊。血常规：WBC11.0×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，N75%，Hb155g/L，PLT30×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L；肾功能：Cr240μmol/L；尿常规：红细胞(+)、蛋白(-)、白细胞(-)。查体可见一皮损(见图)。\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/202305061350.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/202305061350.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/202305061351.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/202305061351.jpg' style='max-width:98%; width:auto;'>有效的治疗药物是",
+      "options": [
+        "A.青霉素",
+        "B.米诺环素",
+        "C.左氧氟沙星",
+        "D.阿奇霉素",
+        "E.两性霉素"
+      ],
+      "analysis": "患者考虑恙虫病感染，治疗药物首选四环素类或氯霉素，疗程一般7~10天，口服药物为主，严重病例需静脉使用氯霉素针剂。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患者，青年女性。发热伴意识障碍2天，同时伴腹泻来诊。查体：T40℃，BP135/72mmHg，神志淡漠，颈软，HR140次/min，律齐，无杂音，腹软，无压痛，双下肢不肿，病理征阴性。血常规：WBC12.1×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，Hb105g/L，PLT221×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L；GLU11.2mmol/L，Cr75μmol/L，3.4mmol/L；甲状腺功能：TSH0.002mIU/L，FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB3.jpg' style='max-width:98%; width:auto;'>86.4pmol/L，FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_急诊医学/images/XB4.jpg' style='max-width:98%; width:auto;'>34.2pmol/L。此患者首先考虑的诊断为",
+      "options": [
+        "A.高渗性昏迷",
+        "B.颅内感染",
+        "C.甲状腺危象",
+        "D.垂体功能减退",
+        "E.急性胃肠炎"
+      ],
+      "analysis": "患者发热伴意识障碍，体温达40℃，心率明显增快，甲功提示甲亢，首先考虑甲状腺危象。此患者血渗透压&lt;320mmol/L，血糖轻度升高，暂不考虑糖尿病高渗。",
+      "answer": "C"
+    }
+  ]
+}

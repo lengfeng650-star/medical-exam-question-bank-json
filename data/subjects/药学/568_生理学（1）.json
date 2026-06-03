@@ -1,0 +1,74 @@
+{
+  "id": "568",
+  "title": "生理学（1）",
+  "total": 5,
+  "chapter_total": 108,
+  "actual_total": 108,
+  "questions": [
+    {
+      "index": 1,
+      "title": "终板膜上的受体是",
+      "options": [
+        "A.肾上腺素受体",
+        "B.多巴胺受体",
+        "C.组胺受体",
+        "D.胆碱受体",
+        "E.5-羟色胺受体"
+      ],
+      "analysis": "终板膜上的受体是胆碱受体，当动作电位传到运动神经末梢，骨骼肌接头前膜去极化，突触小泡出胞后与接头前膜融合，将小泡中的ACh释放到间隙，ACh与终板膜上的N2型胆碱能受体结合并使之激活，使终板膜去极化产生终板电位。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "离子顺电-化学梯度通过细胞膜属于",
+      "options": [
+        "A.单纯扩散",
+        "B.载体介导的易化扩散",
+        "C.通道介导的易化扩散",
+        "D.原发性主动转运",
+        "E.继发性主动转运"
+      ],
+      "analysis": "离子顺电化学梯度通过细胞膜是指离子在浓度差和电位差共同驱动的方向上被动移动，该过程不消耗能量。通道介导的易化扩散是离子跨膜的主要方式，其通过膜上的特异性离子通道（如钠通道、钾通道）实现快速、选择性转运。单纯扩散适用于脂溶性小分子，离子因带电荷难以通过脂双层；载体介导的易化扩散主要转运葡萄糖、氨基酸等非离子物质；主动转运（原发性和继发性）均为逆浓度或电位梯度并消耗能量。因此，本题正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "每分解一分子ATP钠泵可以将",
+      "options": [
+        "A.1个Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移出膜外，同时1个K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移入膜内",
+        "B.3个Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移出膜外，同时3个K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移入膜内",
+        "C.2个Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移出膜外，同时2个K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移入膜内",
+        "D.3个Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移出膜外，同时2个K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移入膜内",
+        "E.2个Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移出膜外，同时3个K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>移入膜内"
+      ],
+      "analysis": "钠泵每分解一分子ATP可以将3个钠离子移出膜外，同时2个钾离子移入膜内。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "血浆中最重要的抗凝物质是",
+      "options": [
+        "A.尿激酶",
+        "B.抗凝血酶和肝素",
+        "C.激肽释放物",
+        "D.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "E.纤维蛋白"
+      ],
+      "analysis": "抗凝血酶Ⅲ与凝血酶结合形成复合物，使凝血酶失活。肝素能加强抗凝血酶Ⅲ的活性及加速凝血酶失活，还能使血管内皮释放凝血抑制物和纤溶酶原激活物。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "浦肯野细胞与慢反应自律心肌相比，其特点是",
+      "options": [
+        "A.自律性高",
+        "B.传导慢",
+        "C.4期自动去极化速度快",
+        "D.0期去极化速度快",
+        "E.收缩强"
+      ],
+      "analysis": "浦肯野细胞兴奋时产生快反应动作电位，所以它是一种快反应细胞，其特点是0期去极化速度快，而慢反应自律心肌0期去极化过程由慢钙通道介导，所以去极化速率较小。",
+      "answer": "D"
+    }
+  ]
+}

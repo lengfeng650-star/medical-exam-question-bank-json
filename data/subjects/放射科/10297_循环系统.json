@@ -1,0 +1,74 @@
+{
+  "id": "10297",
+  "title": "循环系统",
+  "total": 5,
+  "chapter_total": 119,
+  "actual_total": 119,
+  "questions": [
+    {
+      "index": 1,
+      "title": "'蝶翼征'是下列哪一项的征象",
+      "options": [
+        "A.肺泡性肺水肿",
+        "B.右位主动脉弓",
+        "C.房间隔缺损",
+        "D.肺动脉瓣狭窄",
+        "E.动脉导管未闭"
+      ],
+      "analysis": "肺泡性肺水肿是指过多的液体积聚在终末气腔内(如肺泡腔、肺泡囊、肺泡管及呼吸性细支气管)，导致肺泡的实变，肺内中央性对称分布是典型表现，类似蝶翼状表现，称为'蝶翼征'。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "风心病二尖瓣狭窄，其瓣口面积",
+      "options": [
+        "A.≤2．0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "B.≥2．0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "C.≥2．5cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "D.≤2．5cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "E.≥3．5cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/~2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "风心病二尖瓣狭窄其瓣口面积小于等于2．5cm。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "左前斜位心影后缘下部是哪一个房室的投影",
+      "options": [
+        "A.右心室",
+        "B.左、右心室",
+        "C.左心房",
+        "D.左心室",
+        "E.右心房"
+      ],
+      "analysis": "左前斜位心后缘上为左心房，下为左心室。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "非对称性肥厚型心肌病增厚的心肌与正常心肌厚度比",
+      "options": [
+        "A.=1．3：1",
+        "B.&lt;1．3：1",
+        "C.&lt;1．5：1",
+        "D.=1．5：1",
+        "E.>1．5：1"
+      ],
+      "analysis": "肥厚型心肌病以室间隔增厚为主，厚度≥1．5cm，而左心室后壁仅轻度增厚或不增厚，故为非对称性增厚，即室间隔与左心室后壁厚度之比>1．5：1。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "肺动脉主干在后前位X线片上位于",
+      "options": [
+        "A.左心缘下段",
+        "B.右心缘上段",
+        "C.左心缘中段",
+        "D.左心缘上段",
+        "E.右心缘下段"
+      ],
+      "analysis": "后前位片上，心脏左缘自上而下为主动脉弓、肺动脉主干、左心室。",
+      "answer": "C"
+    }
+  ]
+}

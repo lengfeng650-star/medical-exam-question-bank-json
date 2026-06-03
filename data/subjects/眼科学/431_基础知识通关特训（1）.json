@@ -1,0 +1,74 @@
+{
+  "id": "431",
+  "title": "基础知识通关特训（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "正常人在30岁以前角膜内皮细胞的平均密度约为",
+      "options": [
+        "A.6000～8000个/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.3000～4000个/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.2500～3000个/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.2000～2500个/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.1500～2000个/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "该题为基础知识题。正常人在30岁前，角膜内皮细胞的平均密度是3000～4000个/mm，50岁左右时角膜内皮细胞的平均密度为2600～2800个/mm，70岁以上的角膜内皮细胞平均密度为2100～2400个/mm。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "大部分新生婴儿屈光不正的大小一般为",
+      "options": [
+        "A.+2.00～+3.00D",
+        "B.+3.00～+4．00D",
+        "C.+4.00～+5．00D",
+        "D.+1.00～+2.00D",
+        "E.0～+1．00D"
+      ],
+      "analysis": "新生婴儿眼球尚未发育成熟，眼轴偏短，处于远视状态，一般为+2.00～+3．00D。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "一般认为，人眼可辨认的最小视角为",
+      "options": [
+        "A.1＇",
+        "B.5＇",
+        "C.10＇",
+        "D.1〃",
+        "E.5＂"
+      ],
+      "analysis": "由于需要分辨两个点必须在视网膜上有两个以上视锥细胞兴奋，而在其间至少要有一个不兴奋的视锥细胞。因为中心凹处的视锥细胞直径约为1～1.5μm，因此三个视锥细胞的距离约为4.5μm，这约相当于1＇视角。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "某眼有-5.00D的近视，且有2D的调节力，在没有矫正的情况下，该眼能够看清眼前多少范围的目标",
+      "options": [
+        "A.0．143～0.2m",
+        "B.0．2～0.5m",
+        "C.0.2～0.343m",
+        "D.0.5～0.7m",
+        "E.0.2～0.7m"
+      ],
+      "analysis": "该眼近视5D，则其远点为1／5=0.2m;其调节力只有2D，于是其近点为1／(5+2)=1／7=0.143m。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "调节不足的处理，错误的是",
+      "options": [
+        "A.尽可能完全矫正屈光不正",
+        "B.配阅读用正镜",
+        "C.推近法训练调节幅度",
+        "D.视近配BI的棱镜",
+        "E.调节训练"
+      ],
+      "analysis": "棱镜主要用于矫正聚散功能障碍。",
+      "answer": "D"
+    }
+  ]
+}

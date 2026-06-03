@@ -1,0 +1,74 @@
+{
+  "id": "582",
+  "title": "考前冲刺（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在正常情况下，SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB2.jpg' style='max-width:98%; width:auto;'>为90%时，PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB2.jpg' style='max-width:98%; width:auto;'>约为",
+      "options": [
+        "A.40mmHg",
+        "B.50mmHg",
+        "C.60mmHg",
+        "D.70mmHg",
+        "E.80mmHg"
+      ],
+      "analysis": "在正常情况下，动脉血氧饱和度（SaO₂）与动脉血氧分压（PaO₂）之间的关系可通过氧解离曲线反映。该曲线呈S形，其中PaO₂为60mmHg时，SaO₂约为90%，这是曲线上的一个重要转折点。低于此PaO₂值，氧饱和度会迅速下降，提示氧合功能可能受损。因此，当SaO₂为90%时，对应的PaO₂约为60mmHg。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "系统性红斑狼疮的诊断标准中包括",
+      "options": [
+        "A.发热",
+        "B.网状青斑",
+        "C.癫痫",
+        "D.雷诺现象",
+        "E.脱发"
+      ],
+      "analysis": "根据1997年美国风湿病学会（ACR）提出标准，下列11项中符合4项或以上者可诊断SLE：①颧部蝶形红斑；②盘状红斑；③光敏感；④口腔溃疡；⑤关节炎；⑥肾脏病：蛋白尿＞（+++）（或＞0.5g/d或细胞管型）；⑦神经系统异常：癫痫或精神症状；⑧浆膜炎：胸膜炎或心包炎；⑨血液学异常：溶血性贫血或WBC减少或淋巴细胞减少或血小板减少；⑩抗dsDNA抗体（+）或抗Sm抗体（+）或抗磷脂抗体阳性；荧光ANA（+）。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "下述何种疾病的肺功能主要表现为限制性通气功能障碍",
+      "options": [
+        "A.哮喘",
+        "B.肺纤维化",
+        "C.慢性支气管炎",
+        "D.大气道狭窄",
+        "E.DPB(弥漫性泛细支气管炎)"
+      ],
+      "analysis": "限制性通气功能障碍是指由于肺脏扩张受限导致的通气功能障碍，常见的原因有肺间质病（包括肺纤维化、肺水肿等）、肺脏占位（肺肿瘤、肺囊肿等）、胸膜病变（胸腔积液、气胸等）、胸壁（胸廓畸形等）和胸外疾病（大量腹腔积液等）以及神经肌肉病。肺纤维化由于肺脏的弹性增加，导致肺脏扩张受限，因而出现限制性通气功能障碍。哮喘、慢性支气管炎、大气道的狭窄均导致气道的阻塞，因而为阻塞性通气功能障碍。DPB主要累及细支气管，也造成细支气管的狭窄，也出现通气功能障碍。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "男性，50岁。早期胃癌术后2个月，查<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~13.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~13.jpg' style='max-width:98%; width:auto;'>C-UBT试验阳性。该患者存在何种细菌感染",
+      "options": [
+        "A.大肠杆菌",
+        "B.幽门螺杆菌",
+        "C.葡萄球菌",
+        "D.链球菌",
+        "E.粪肠球菌"
+      ],
+      "analysis": "幽门螺杆菌(Hp)可产生尿素酶，水解尿素成为氨和二氧化碳。因此可用C或C-尿素呼气试验（UBT试验）检测Hp感染，此方法的敏感性和特异性高，可作为根除Hp治疗后复查的首选方法。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "确诊催乳激素瘤，血清PRL应",
+      "options": [
+        "A.&lt;200μg/L",
+        "B.>50μg/L",
+        "C.>150μg/L",
+        "D.>100μg/L",
+        "E.>300μg/L"
+      ],
+      "analysis": "催乳激素瘤是垂体腺瘤导致催乳激素（PRL）过度分泌的疾病。正常血清PRL水平通常低于20-25 μg/L。确诊催乳激素瘤需要PRL显著升高，>300 μg/L具有高度特异性，可有效区分其他原因（如药物、应激、甲状腺功能减退或垂体柄受压）引起的轻度升高（常&lt;200 μg/L）。临床实践中，当血清PRL >300 μg/L时，强烈提示催乳激素瘤，需结合垂体MRI等影像学检查进一步确诊。因此，选项E为正确答案。",
+      "answer": "E"
+    }
+  ]
+}

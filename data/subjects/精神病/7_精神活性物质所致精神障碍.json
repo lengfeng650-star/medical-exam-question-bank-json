@@ -1,0 +1,74 @@
+{
+  "id": "7",
+  "title": "精神活性物质所致精神障碍",
+  "total": 5,
+  "chapter_total": 62,
+  "actual_total": 62,
+  "questions": [
+    {
+      "index": 1,
+      "title": "海洛因戒断反应一般持续多久",
+      "options": [
+        "A.24～48小时",
+        "B.3～4天",
+        "C.7～10天",
+        "D.15～20天",
+        "E.1个月"
+      ],
+      "analysis": "海洛因依赖的戒断症状一般在停药后8～12小时出现，极期在48～72小时，持续7～10天。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "关于震颤谵妄，不正确的是",
+      "options": [
+        "A.突然停饮数小时后开始出现的手、舌或眼睑震颤",
+        "B.出现定向力障碍",
+        "C.表现为意识模糊",
+        "D.有大量的知觉异常",
+        "E.全身肌肉粗大震颤"
+      ],
+      "analysis": "长期大量饮酒者如果突然断酒，大约在48小时后出现震颤谵妄，表现为意识模糊，定向障碍，大量的知觉异常，恐怖性幻视，病人常极不安宁、情绪激越、大叫大喊。另一重要的特征是全身肌肉粗大震颤。尚有发热、大汗淋漓、心跳加快，部分病人因高热、衰竭、感染、外伤而死亡。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "震颤谵妄的治疗不包括",
+      "options": [
+        "A.用苯二氮<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_精神病学/images/zhuo.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_精神病学/images/zhuo.jpg' style='max-width:98%; width:auto;'>类镇静",
+        "B.可选用抗精神病药控制精神症状",
+        "C.纠正水、电解质和酸碱平衡紊乱",
+        "D.保持环境足够的亮度",
+        "E.补充大剂量维生素"
+      ],
+      "analysis": "震颤谵妄的治疗包括镇静，苯二氮类药物应为首选；控制精神症状，可选用氟哌啶醇；以及纠正水、电解质和酸碱平衡紊乱、补充大剂量维生素等。发生谵妄者，多有兴奋不安，需要有安静的环境．光线不宜太强。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "酒精依赖者出现记忆力障碍，遗忘、错构、虚构和定向力障碍，此为",
+      "options": [
+        "A.Wemick脑病",
+        "B.柯萨柯夫综合征",
+        "C.精神发育迟滞",
+        "D.老年性痴呆",
+        "E.Ganser综合征"
+      ],
+      "analysis": "酒精依赖者神经系统的特有症状之一是记忆障碍，称之为Korsakoff综合征，主要表现为记忆障碍、虚构、定向障碍三大特征，病人还可能有幻觉、夜间谵妄等表现。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "单纯酒精戒断症状的处理正确的是",
+      "options": [
+        "A.一般不需要处理，或使用苯二氮<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_精神病学/images/zhuo.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_精神病学/images/zhuo.jpg' style='max-width:98%; width:auto;'>类药物",
+        "B.常规使用抗精神病药物预防精神症状",
+        "C.一般不需要补充维生素类药物",
+        "D.常规使用抗癫痫药物以预防癫痫发生",
+        "E.应长期使用苯二氮<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_精神病学/images/zhuo.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_精神病学/images/zhuo.jpg' style='max-width:98%; width:auto;'>类药物以防戒断症状反跳"
+      ],
+      "analysis": "由于酒精与苯二氮类药理作用相似，在临床上常用此类药物来缓解酒精的戒断症状。首次要足量，不要缓慢加药，这样不仅可抑制戒断症状，而且还能预防可能发生的震颤谵妄、戒断性癫痫发作。以地西泮为例，剂量一般为每次10mg，3次／日，首次剂量可更大些，口服即可，2～3日后逐渐减量，不必加用抗精神病药物。由于酒依赖者有依赖素质，所以应特别注意用药时间不宜太长，以免发生对苯二氮类的依赖。",
+      "answer": "A"
+    }
+  ]
+}

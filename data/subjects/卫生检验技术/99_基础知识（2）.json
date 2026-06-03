@@ -1,0 +1,74 @@
+{
+  "id": "99",
+  "title": "基础知识（2）",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "分离军团病患者的病原培养基是(    )。",
+      "options": [
+        "A.Korthof培养基",
+        "B.SS培养基",
+        "C.巧克力平板",
+        "D.BCYE琼脂培养基",
+        "E.庆大霉素培养基"
+      ],
+      "analysis": "分离军团病患者的病原培养基是CYE琼脂基础添BCYE添加剂，组成的BCYE琼脂培养基。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "细菌群体生长繁殖的四期是",
+      "options": [
+        "A.迟缓期；对数期；稳定期；衰亡期",
+        "B.潜伏期；对数期；稳定期；衰亡期",
+        "C.潜伏期；增长期；稳定期；衰亡期",
+        "D.预备期；增长期；稳定期；衰亡期",
+        "E.迟缓期；增长期；稳定期；衰亡期"
+      ],
+      "analysis": "将一定数的细菌接种适当培养基后，研究细菌群体生长繁殖的规律，以培养时间为横坐标，培养物中活菌数的对数为纵坐标，可得出一条生长曲线。生长曲线可分为四期：迟缓期、对数期、稳定期和衰亡期。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "下列哪种气体通入水中，水仍保持中性(　　)。",
+      "options": [
+        "A.NO",
+        "B.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' style='max-width:98%; width:auto;'>S",
+        "C.NO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' style='max-width:98%; width:auto;'>",
+        "D.Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' style='max-width:98%; width:auto;'>",
+        "E.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "其他几种气体可以与水反应生成不同的酸，使水呈酸性，而NO不与水反应，仍保持中性。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "对病毒包膜的错误叙述是(　　)。",
+      "options": [
+        "A.可保护病毒",
+        "B.对脂溶剂敏感",
+        "C.其化学组成与宿主细胞膜完全相同",
+        "D.表面刺突与吸附细胞有关",
+        "E.具有抗原特异性"
+      ],
+      "analysis": "病毒包膜主要来源于宿主细胞膜(磷脂层和膜蛋白)，但也包含有一些病毒自身的糖蛋白。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "金属锂保存的条件是",
+      "options": [
+        "A.在干燥气体中",
+        "B.有特殊要求",
+        "C.在汽油中",
+        "D.在煤油中",
+        "E.在液状石蜡中"
+      ],
+      "analysis": "金属锂应在煤油中保存。",
+      "answer": "D"
+    }
+  ]
+}

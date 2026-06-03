@@ -1,0 +1,74 @@
+{
+  "id": "159",
+  "title": "医学检验技术考前冲刺二",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "氧含量是指（）",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/d2afe8f587a044fca77d2be6cddebb65.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/d2afe8f587a044fca77d2be6cddebb65.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/5723ed2587a74435826db48aea155085.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/5723ed2587a74435826db48aea155085.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/41fb3a8194ec48c7b4792270e94b0846.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/41fb3a8194ec48c7b4792270e94b0846.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/bc7a1953f43a487d9688dc0551bacfa3.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/bc7a1953f43a487d9688dc0551bacfa3.jpg' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/45d19ee043fa4097886c85b327bb2247.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学检验技术/images/45d19ee043fa4097886c85b327bb2247.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "本题考查血气分析方面的知识，E为答案。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "红细胞和血红蛋白减少的原因为（）",
+      "options": [
+        "A.严重腹泻",
+        "B.铁供应或吸收不足",
+        "C.肾上腺皮质功能亢进",
+        "D.肺源性心脏病",
+        "E.大面积烧伤"
+      ],
+      "analysis": "铁供应不足或吸收不足时血红蛋白形成减少以致于红细胞减少。故答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "生殖器疱疹主要由下列哪种病原体感染引起（）",
+      "options": [
+        "A.HSV-2",
+        "B.HPV",
+        "C.CMV",
+        "D.苍白密螺旋体",
+        "E.淋病奈瑟菌"
+      ],
+      "analysis": "生殖器疱疹的病原体是单纯疱疹病毒，简称为HSV；单纯疱疹病毒分Ⅰ型和Ⅱ型；其中HSV-Ⅱ型是生殖器疱疹的主要病原体，通过性交而传染。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "本-周蛋白尿属于下列哪种类型的蛋白尿（）",
+      "options": [
+        "A.组织性蛋白尿",
+        "B.溢出性蛋白尿",
+        "C.肾小球性蛋白尿",
+        "D.肾小管性蛋白尿",
+        "E.混合性蛋白尿"
+      ],
+      "analysis": "血内小分子如本-周蛋白、血红蛋白、肌红蛋白等，当其浓度过高，超过吸收阈值，即从尿液中排出，形成溢出性蛋白尿。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "诺卡菌广泛存在于（）",
+      "options": [
+        "A.口腔",
+        "B.皮肤",
+        "C.土壤",
+        "D.肠道",
+        "E.水"
+      ],
+      "analysis": "诺卡菌属细胞壁含分枝菌酸，是广泛分布于土壤中的需氧性放线菌。",
+      "answer": "C"
+    }
+  ]
+}

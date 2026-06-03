@@ -1,0 +1,74 @@
+{
+  "id": "399",
+  "title": "外科病人的体液失调（三）",
+  "total": 5,
+  "chapter_total": 86,
+  "actual_total": 86,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者男，70岁，慢性肾功能衰竭，心悸2天，查心电图发现T波高尖，QT间期延长。根据上述表现应做的检查是（　　）。",
+      "options": [
+        "A.化验心肌酶",
+        "B.血电解质",
+        "C.超声心动图",
+        "D.血气分析",
+        "E.肝功能检查"
+      ],
+      "analysis": "T波高尖，QT间期延长为高钾血症的表现，应该及时检查患者的血电解质。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "患者男，70岁，慢性肾功能衰竭，心悸2天，查心电图发现T波高尖，QT间期延长。通过上述检查可能发现的异常是（　　）。",
+      "options": [
+        "A.血pH值升高",
+        "B.肝功能异常",
+        "C.血钾高",
+        "D.心肌酶升高",
+        "E.超声心动图发现心室肌肥厚"
+      ],
+      "analysis": "T波高尖，QT间期延长为高钾血症的表现。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "患者女，53岁。因腹痛，呕吐，停止排气排便2天就诊。尿量600ml/d。查体：血压100/70mmHg，皮肤干燥，眼窝凹陷，腹胀，肠鸣音亢进。血白细胞12×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_泌尿外科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_泌尿外科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，血清钾3.7mmol/L，血清钠128mmol/L，血清氯101mmol/L。该患者存在的体液代谢失调是（　　）。",
+      "options": [
+        "A.高渗性缺水",
+        "B.水中毒",
+        "C.低渗性缺水",
+        "D.等渗性缺水",
+        "E.以上都不是"
+      ],
+      "analysis": "患者尿量减少，血压降低，说明该患者出现缺水的症状，但此时尚未发生口渴，并且血清钠128mmol/L，说明患者处于低渗性缺水的状态。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患者女，53岁。因腹痛，呕吐，停止排气排便2天就诊。尿量600ml/d。查体：血压100/70mmHg，皮肤干燥，眼窝凹陷，腹胀，肠鸣音亢进。血白细胞12×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_泌尿外科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_泌尿外科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，血清钾3.7mmol/L，血清钠128mmol/L，血清氯101mmol/L。诊断的主要依据包括（　　）。",
+      "options": [
+        "A.腹痛，呕吐",
+        "B.停止排气排便",
+        "C.尿量600ml/d",
+        "D.血清氯101mmol/L",
+        "E.血清钠128mmol/L"
+      ],
+      "analysis": "血清钠128mmol/L，属于低渗性脱水。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "患者女，53岁。因腹痛，呕吐，停止排气排便2天就诊。尿量600ml/d。查体：血压100/70mmHg，皮肤干燥，眼窝凹陷，腹胀，肠鸣音亢进。血白细胞12×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_泌尿外科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_泌尿外科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，血清钾3.7mmol/L，血清钠128mmol/L，血清氯101mmol/L。纠正的正确方法是（　　）。",
+      "options": [
+        "A.给予甘露醇",
+        "B.补充5%氯化钠",
+        "C.补充0.45%氯化钠",
+        "D.给予呋塞米",
+        "E.给予高渗葡萄糖溶液"
+      ],
+      "analysis": "低渗性脱水应补充高渗盐水，5%氯化钠属于高渗盐水。",
+      "answer": "B"
+    }
+  ]
+}

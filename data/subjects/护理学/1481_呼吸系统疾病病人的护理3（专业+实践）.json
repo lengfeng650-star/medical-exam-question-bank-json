@@ -1,0 +1,74 @@
+{
+  "id": "1481",
+  "title": "呼吸系统疾病病人的护理3（专业+实践）",
+  "total": 5,
+  "chapter_total": 30,
+  "actual_total": 30,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下哪项是呼吸衰竭病人的氧疗护理",
+      "options": [
+        "A.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>>8kPa应逐渐降低氧浓度",
+        "B.PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>的高低为是否需要给氧的主要依据",
+        "C.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/xiaoyuhao.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/xiaoyuhao.jpg' style='max-width:98%; width:auto;'>60mmHg必须氧疗",
+        "D.Ⅰ型呼衰病人必须给予高浓度(>60%)氧疗",
+        "E.Ⅱ型呼衰病人应持续低浓度给氧"
+      ],
+      "analysis": "PaO的高低为是否需要给氧的主要依据；PaO60mmHg是氧疗的指征，PaO55mmHg必须氧疗；Ⅰ型呼衰给予较高浓度(35%～50%)或高浓度(>60%)氧疗；PaO>9.3kPa应逐渐降低氧浓度；Ⅱ型呼衰应持续低浓度给氧。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "指导COPD病人做腹式呼吸功能训练，以下哪一种方法不妥",
+      "options": [
+        "A.呼气时收腹，尽量将气呼出",
+        "B.每日训练两次，每次10～20分钟",
+        "C.用口吸气、用鼻呼气，缓呼深吸",
+        "D.吸气与呼气的时间之比为1：2或1：3",
+        "E.取立位，吸气时尽力挺腹，胸部不动"
+      ],
+      "analysis": "腹式呼吸训练：取立位（体弱者可取半卧位或坐位），左、右手分别放在腹部和胸前。全身肌肉放松，静息呼吸。吸气时用鼻吸入，尽力挺腹，胸部不动；呼气时用口呼出，同时收缩腹部，胸廓保持最小活动幅度，缓慢呼深吸，增加肺泡通气量。每分钟呼吸7～8次，如此反复训练，每次10～20分钟，每天2次。熟练后逐步增加次数和时间，使之成为不自觉的呼吸习惯。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "大咯血患者发生窒息时，首要的护理措施为",
+      "options": [
+        "A.补液",
+        "B.吸氧",
+        "C.安慰患者",
+        "D.保持呼吸道通畅",
+        "E.输血"
+      ],
+      "analysis": "大咯血患者发生窒息时，首先应需注意保持患者的呼吸道通畅，必要时行气管插管或气管切开，以解除呼吸道阻塞。故本题选D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "以下哪项是呼吸衰竭病人的心理护理措施",
+      "options": [
+        "A.取患侧卧位",
+        "B.禁止开窗通风，避免着凉",
+        "C.绝对卧床休息",
+        "D.急性期病人使用缩唇呼吸改善通气",
+        "E.教会病人自我放松的方法"
+      ],
+      "analysis": "呼吸衰竭病人的心理护理措施： 教会病人自我放松等各种缓解焦虑的办法，让病人说出或写出导致或加剧焦虑的因素，以缓解呼吸困难，改善通气。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "以下哪项不是支原体肺炎的护理措施",
+      "options": [
+        "A.急性期与恢复期病人分开收治",
+        "B.病程较长，做好解释",
+        "C.头低位",
+        "D.卧床休息",
+        "E.易消化营养丰富的食物"
+      ],
+      "analysis": "卧床休息，安置舒适体位，通常头高位或半卧位。",
+      "answer": "C"
+    }
+  ]
+}

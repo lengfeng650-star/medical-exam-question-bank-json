@@ -1,0 +1,74 @@
+{
+  "id": "291",
+  "title": "综合练习（单选题17）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "采用放射性核素法检测T淋巴细胞转化功能时，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB3.jpg' style='max-width:98%; width:auto;'>H-TdR加入至培养基的时间是",
+      "options": [
+        "A.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB0.jpg' style='max-width:98%; width:auto;'>期",
+        "B.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB1.jpg' style='max-width:98%; width:auto;'>期",
+        "C.S期",
+        "D.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' style='max-width:98%; width:auto;'>期",
+        "E.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB3.jpg' style='max-width:98%; width:auto;'>期"
+      ],
+      "analysis": "G期为细胞的分裂期，通过H-TdR的加入，能够有效地检测T淋巴细胞DNA合成水平。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "Ficoll淋巴细胞分离液的密度为",
+      "options": [
+        "A.1.030～1.035",
+        "B.1.035+0.001",
+        "C.1.077±0.001",
+        "D.1.075～1.092",
+        "E.1.076～1.090"
+      ],
+      "analysis": "Ficoll淋巴细胞分离液的密度为1.077±0.001。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "Ficoll分离法分离PBMC时，理想的PBMC层位于",
+      "options": [
+        "A.血浆层顶部",
+        "B.局限在血浆层",
+        "C.血浆与分离液交界处",
+        "D.分离液中部",
+        "E.分离液底部"
+      ],
+      "analysis": "红细胞、粒细胞比重大，离心后沉于管底；淋巴细胞和单核细胞的比重小于或等于分层液比重，离心后漂浮于分层液的液面上，也可有少部分细胞悬浮在分层液中。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "将PBMC悬液倾于玻璃培养瓶中，37℃静置1小时，未贴壁的细胞主要是",
+      "options": [
+        "A.淋巴细胞",
+        "B.单核细胞",
+        "C.T细胞",
+        "D.红细胞",
+        "E.中性粒细胞"
+      ],
+      "analysis": "淋巴细胞不能贴于玻璃培养瓶，而PBMC中不包含红细胞。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "淋巴细胞活力的表示常用",
+      "options": [
+        "A.活细胞占总细胞的百分比",
+        "B.活细胞浓度",
+        "C.淋巴细胞浓度",
+        "D.活细胞与总细胞的比值",
+        "E.白细胞浓度"
+      ],
+      "analysis": "淋巴细胞活力的表示用活细胞占总细胞的百分比来表示。",
+      "answer": "A"
+    }
+  ]
+}

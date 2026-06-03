@@ -1,0 +1,74 @@
+{
+  "id": "63",
+  "title": "医学影像和放射医治疗专业知识（2）",
+  "total": 5,
+  "chapter_total": 76,
+  "actual_total": 76,
+  "questions": [
+    {
+      "index": 1,
+      "title": "超声检查腹部血管时,无助于消除彩色闪烁伪像的方法是",
+      "options": [
+        "A.选择较高的滤波设置",
+        "B.增加的速度标尺",
+        "C.屏住呼吸",
+        "D.降低彩色多普勒滤波设置",
+        "E.关闭彩色优先功能"
+      ],
+      "analysis": "彩色闪烁伪像多由血管内血流湍流、呼吸运动等引起，消除方法包括：选择较高滤波设置（滤除低速干扰信号，A有助于）、增加速度标尺（匹配血流速度，减少信号溢出，B有助于）、屏住呼吸（减少呼吸运动干扰，C有助于）、关闭彩色优先功能（优化血流信号显示，E有助于）；降低彩色多普勒滤波设置会增加低速干扰信号，加重闪烁伪像（D无助于），故答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "一位年轻女性患者因'下腹部疼痛'就诊,临床医师开具了盆腔CT平扫申请单。患者进入检查室后,放射科技师未询问其月经史及是否怀孕。该技师的做法是否存在不当?",
+      "options": [
+        "A.不存在不当,CT平扫辐射剂量低,对怀孕影响不大",
+        "B.存在不当,对于育龄期女性患者,在进行盆腔等部位放射检查前,必须常规询问并确认是否怀孕或有无怀孕可能,以避免对胚胎/胎儿造成不必要的辐射危害",
+        "C.由临床医师负责询问,放射科医师无需询问",
+        "D.只要患者自己没说怀孕,就可以进行检查",
+        "E.可以先检查,出结果后再问"
+      ],
+      "analysis": "根据《放射诊疗管理规定》及放射防护“正当化”“最优化”原则，育龄期女性进行盆腔、腹部等放射检查前，必须常规询问月经史及是否怀孕（或有无怀孕可能），因辐射可能对胚胎/胎儿造成不可逆损伤（如畸形、生长受限）；临床医师与放射科技师均有责任确认，不可推诿（C错），也不可忽视患者潜在怀孕风险（A、D、E错），故答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "辐射诱发随机性效应发生的几率与辐射剂量存在着:",
+      "options": [
+        "A.线性、有阈值的关系",
+        "B.线性、无阈值的关系",
+        "C.与剂量大小无关",
+        "D.与剂量大小成反比、无阈值的关系",
+        "E.与剂量成指数关系"
+      ],
+      "analysis": "辐射效应分为随机性效应和确定性效应：随机性效应（如肿瘤、遗传效应）的发生几率与辐射剂量呈线性关系，且无剂量阈值（即任何微小剂量均有发生几率，剂量越高几率越大）；确定性效应（如皮肤灼伤、器官功能损伤）有剂量阈值，超过阈值后效应严重程度随剂量增加而加重，故答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "异位胃粘膜显像,其显像剂是()",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' style='max-width:98%; width:auto;'>Tc-胶体",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' style='max-width:98%; width:auto;'>Tc-RBC",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' style='max-width:98%; width:auto;'>Tc-ID",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' style='max-width:98%; width:auto;'>Tc-DTPA",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' style='max-width:98%; width:auto;'>TcO4-"
+      ],
+      "analysis": "异位胃粘膜（如梅克尔憩室、食管胃粘膜异位）具有正常胃粘膜的摄取功能，可摄取TcO4-（高锝酸盐）；显像时异位胃粘膜区域可出现放射性浓聚（E正确）；Tc-胶体（A）用于肝脾显像；Tc-RBC（B）用于血池显像（如血管瘤）；Tc-ID（C，应为Tc-IDA类）用于肝胆显像；Tc-DTPA（D）用于肾动态显像，故答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "若影像学研究中使用历史影像数据建立人工智能模型,下列哪项最能确保伦理合规?",
+      "options": [
+        "A.随机选取数据即可",
+        "B.不涉及活人,不需伦理审批",
+        "C.去除身份信息并经伦理审批",
+        "D.公布数据集供其他机构下载",
+        "E.获取数据后1个月内完成研究"
+      ],
+      "analysis": "历史影像数据虽可能来自既往患者，但仍属于公民个人健康信息，伦理合规要求包括：①对数据进行去标识化处理（去除姓名、身份证号等身份信息），保护患者隐私；②提交伦理委员会审批，确认研究目的合法、风险可控（C正确）；随机选取（A）未解决隐私保护和伦理审批问题；即使不涉及活人，仍需伦理审批（B错）；公布数据集（D）可能泄露隐私；研究时间（E）与伦理合规无关，故答案为C。",
+      "answer": "C"
+    }
+  ]
+}

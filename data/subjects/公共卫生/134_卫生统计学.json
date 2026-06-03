@@ -1,0 +1,74 @@
+{
+  "id": "134",
+  "title": "卫生统计学",
+  "total": 5,
+  "chapter_total": 34,
+  "actual_total": 34,
+  "questions": [
+    {
+      "index": 1,
+      "title": "某研究用甲、乙两种方法测量某市10处水源中氟含量(mg/L)，采用Wilcoxon符号秩和检验比较两种方法的测量结果是否有差别。正确的编秩方法是按两组",
+      "options": [
+        "A.原始值的绝对值从小到大统一编秩",
+        "B.差值的绝对值从小到大编秩",
+        "C.原始值从小到大分别编秩",
+        "D.差值从小到大编秩",
+        "E.原始值从大到小统一编秩"
+      ],
+      "analysis": "1.Wilcoxon符号秩和检验编秩时，按两组差值的绝对值从小到大编秩，并按差值的正、负给秩次冠以正、负号。若差值为0，舍去不计，样本含量n相应减去1。故选项B正确。2.Wilcoxon符号秩和检验编秩时，若差值的绝对值相等，而符号不同时，求平均秩次，并按差值的正、负给秩次冠以正、负号；当符号相同时，既可顺次编秩，也可求平均秩次。本题中-0.02、0.02绝对值相等，而符号不同，取其平均秩次(3+4)／2=3.5，再加上原来的正负号，故选项A正确。3.Wilcoxon符号秩和检验任取差值为正或负的秩和为统计量T，本题取T=20.5。查T界值表时，若检验统计量T值在上、下界值范围内，则P值大于相应的概率，若T值在上、下界值上或范围外，则P值等于或小于相应的概率，本题T=20.5，在8～37内，故P>0.10。故选项A正确。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "某研究用甲、乙两种方法测量某市10处水源中氟含量(mg/L)，采用Wilcoxon符号秩和检验比较两种方法的测量结果是否有差别。如果甲、乙两种方法测量值之差中有-0.02、0.02，其绝对值的位次是3、4，则这两个差值的秩次分别为",
+      "options": [
+        "A.-3.5,-3.5",
+        "B.-394",
+        "C.3.5,3.5",
+        "D.3,4",
+        "E.-3.5,3.5"
+      ],
+      "analysis": "Wilcoxon符号秩和检验中，当两个或多个差值的绝对值相等时，应分配平均秩次。本题中，差值-0.02和0.02的绝对值相同，且其绝对值的位次分别为3和4，因此平均秩次为(3+4)/2=3.5。根据差值的符号，负差值-0.02的秩次为-3.5，正差值0.02的秩次为+3.5。 因此，这两个差值的秩次分别为-3.5和3.5，对应选项E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "某研究用甲、乙两种方法测量某市10处水源中氟含量(mg/L)，采用Wilcoxon符号秩和检验比较两种方法的测量结果是否有差别。计算得T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_公共卫生/images/+.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_公共卫生/images/+.jpg' style='max-width:98%; width:auto;'>=24.5，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_公共卫生/images/-.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_公共卫生/images/-.jpg' style='max-width:98%; width:auto;'>=20.5，查配对比较的符号秩和检验用T界值表：当双侧α=0.10时，T界值范围为8～37;当双侧α=0.05时，T界值范围为8～37;当双侧α=0.01时，T界值范围为1～44。则P为",
+      "options": [
+        "A.0.01&lt;P&lt;0.05",
+        "B.0.05&lt;P&lt;0.10",
+        "C.P=0.05",
+        "D.P>0.10",
+        "E.P&lt;0.01"
+      ],
+      "analysis": "Wilcoxon符号秩和检验任取差值为正或负的秩和为统计量T，本题取T=20.5。查T界值表时，若检验统计量T值在上、下界值范围内，则P值大于相应的概率，若T值在上、下界值上或范围外，则P值等于或小于相应的概率，本题T=20.5，在8～37内，故P>0.10。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "已知2002～2006年某化工区男性和女性居民恶性肿瘤死亡率，如下表所示。其中男性居民死亡的前五位恶性肿瘤依次为：胃癌、肺癌、肝癌、食道癌和肠癌。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_公共卫生/images/YS165_155_33.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_公共卫生/images/YS165_155_33.jpg' style='max-width:98%; width:auto;'>比较2006年该化工区男性和女性居民恶性肿瘤死亡率，宜绘制",
+      "options": [
+        "A.线图",
+        "B.圆图",
+        "C.直方图",
+        "D.条图",
+        "E.散点图"
+      ],
+      "analysis": "1.条图用于分析、比较独立变量的多个组或多个类别。本题中，2006年该化工区男性和女性居民恶性肿瘤死亡率为两组独立的数据，对其比较宜绘制条图。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "已知2002～2006年某化工区男性和女性居民恶性肿瘤死亡率，如下表所示。其中男性居民死亡的前五位恶性肿瘤依次为：胃癌、肺癌、肝癌、食道癌和肠癌。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_公共卫生/images/YS165_155_33.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_公共卫生/images/YS165_155_33.jpg' style='max-width:98%; width:auto;'>描述2002～2006年该化工区男性和女性居民恶性肿瘤死亡率随时间变化的趋势，宜绘制",
+      "options": [
+        "A.直方图",
+        "B.散点图",
+        "C.圆图",
+        "D.条图",
+        "E.普通线图"
+      ],
+      "analysis": "普通线图用于分析某指标随时间或其他连续型变量变化而变化的趋势。",
+      "answer": "E"
+    }
+  ]
+}

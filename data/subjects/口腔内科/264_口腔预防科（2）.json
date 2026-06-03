@@ -1,0 +1,74 @@
+{
+  "id": "264",
+  "title": "口腔预防科（2）",
+  "total": 5,
+  "chapter_total": 43,
+  "actual_total": 43,
+  "questions": [
+    {
+      "index": 1,
+      "title": "2000年我国要实现的口腔健康目标是",
+      "options": [
+        "A.人人享有口腔卫生保健",
+        "B.人人享有初级口腔卫生保健",
+        "C.使人民群众的口腔健康水平进一步提高",
+        "D.使龋齿和牙周病得到有效的控制",
+        "E.普及有益于口腔健康的行为习惯和生活方式"
+      ],
+      "analysis": "我国2000年口腔健康的目标是人人享有初级口腔卫生保健。C、D和E都是为了实现这一目标需要做到的，也是人人享有初级口腔卫生保健的具体体现。许多考生选择了答案A，这是错误的，因为我国是发展中国家，医疗保健基础薄弱，尤其是牙病较为普遍，牙科人力资源缺乏，2000年要达到的人人享有口腔卫生保健只能是初步的和最基本的。【考点】我国2000年口腔健康的目标。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "DMFT中F所指为",
+      "options": [
+        "A.已做充填的牙数",
+        "B.需要做充填的牙数",
+        "C.因龋已做充填的牙数",
+        "D.因非龋疾患已做充填的牙数",
+        "E.因龋坏而需要做充填的牙数"
+      ],
+      "analysis": "F代表因龋充填的牙数。'因龋'二字是关键词，答A的考生可能是审题不细的原因所致。两个备选答案除了多1～2个字外基本一样，应当认真仔细地审题，辨别其含义或差异以确定正确答案。【考点】龋病指数的概念。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "饮水氟化的防龋效果应该是",
+      "options": [
+        "A.恒牙和乳牙均好",
+        "B.恒牙优于乳牙",
+        "C.乳牙优于恒牙",
+        "D.前牙优于后牙",
+        "E.后牙优于前牙"
+      ],
+      "analysis": "饮水氟化的防龋效果是恒牙优于乳牙，可能与胎盘和乳腺的部分屏障作用和乳牙牙冠与组织液接触时间较短有关，有报告表明，恒牙龋齿减少50%～59%，乳牙龋齿减少40%～49%。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "某患者，47岁。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS129_233_48_1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS129_233_48_1.jpg' style='max-width:98%; width:auto;'>坏尚未充填，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS129_203_98_5.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS129_203_98_5.jpg' style='max-width:98%; width:auto;'>因龋丧失，因龋已做充填。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS129_233_48_2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS129_233_48_2.jpg' style='max-width:98%; width:auto;'>因牙周病失牙，计算DMFT时，按照世界卫生组织的记录方法，其M即失牙数为",
+      "options": [
+        "A.1",
+        "B.2",
+        "C.3",
+        "D.4",
+        "E.5"
+      ],
+      "analysis": "恒牙簟失补指数DMFT的M指因龋丧失的牙，从本题题干可以看出是1。此题选A。考点：龋失补数计算方法",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "某学龄儿童采用0.05％NAF漱口水预防龋齿，其使用方法应为",
+      "options": [
+        "A.每月含漱1次，每次10ml，含漱1min",
+        "B.每周含漱1次，每次10ml，含漱1min",
+        "C.每天含漱1次，每次10ml，含漱1min",
+        "D.隔周含漱1次，每次10ml，含漱1min",
+        "E.隔天含漱1次，每次10ml，含漱1min"
+      ],
+      "analysis": "氟化钠漱口水的浓度0．05％的用于每天含漱一次，因此C正确。考点：不同浓度含氟漱口水的使用方法",
+      "answer": "C"
+    }
+  ]
+}

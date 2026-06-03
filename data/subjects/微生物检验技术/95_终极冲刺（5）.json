@@ -1,0 +1,74 @@
+{
+  "id": "95",
+  "title": "终极冲刺（5）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列哪种不是鉴别真菌的重要标志",
+      "options": [
+        "A.hypha",
+        "B.mycelium",
+        "C.dimorphic",
+        "D.blastospore",
+        "E.chlamydospore"
+      ],
+      "analysis": "hypha(菌丝)，mycelium(菌丝体)，blastospore(芽生孢子)，chlamydospore(厚膜孢子)都是鉴别真菌的重要标志，而dimorphic(二相性)不是鉴别的重要标志。故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "处理真菌感染患者的镜检标本常加入",
+      "options": [
+        "A.青霉素和链霉素",
+        "B.升汞",
+        "C.甘油缓冲盐水",
+        "D.NaOH",
+        "E.KOH"
+      ],
+      "analysis": "处理真菌感染标本常加入KOH溶液中。故选E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "欲用直接镜检观察真菌时，可用下列哪种物质处理标本",
+      "options": [
+        "A.5％乙醇",
+        "B.2％石炭酸",
+        "C.10％氢氧化钾",
+        "D.l％洁尔灭",
+        "E.1％硝酸银"
+      ],
+      "analysis": "用10% 的KOH溶液处理真菌感染标本可直接镜检。故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "新生隐球菌的繁殖方式是：",
+      "options": [
+        "A.芽生孢子",
+        "B.厚膜孢子",
+        "C.分生孢子",
+        "D.关节孢子",
+        "E.孢子囊孢子"
+      ],
+      "analysis": "新生隐球菌以芽生方式繁殖，常呈单芽，芽颈较细，但不生假菌丝。故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "哪种真菌属于浅部感染真菌：",
+      "options": [
+        "A.白假丝酵母菌",
+        "B.黄曲霉菌",
+        "C.毛癣菌",
+        "D.毛霉菌",
+        "E.新生隐球菌"
+      ],
+      "analysis": "引起浅部感染的真菌有毛癣菌、表皮癣菌、小孢子菌等。故选C。",
+      "answer": "C"
+    }
+  ]
+}

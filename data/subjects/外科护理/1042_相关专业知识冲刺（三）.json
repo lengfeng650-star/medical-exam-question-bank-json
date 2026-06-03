@@ -1,0 +1,74 @@
+{
+  "id": "1042",
+  "title": "相关专业知识冲刺（三）",
+  "total": 5,
+  "chapter_total": 80,
+  "actual_total": 80,
+  "questions": [
+    {
+      "index": 1,
+      "title": "护理人员个人的质量评价内容不包括",
+      "options": [
+        "A.基本素质评价",
+        "B.全面质量评价",
+        "C.行为过程评价",
+        "D.行为结果评价",
+        "E.综合评价"
+      ],
+      "analysis": "护理人员的质量评价包括：①基本素质评价；②行为过程评价；③行为结果评价；④综合评价。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "经粪-口途径传播的肝炎病毒为",
+      "options": [
+        "A.甲型肝炎病毒、丙型肝炎病毒",
+        "B.甲型肝炎病毒、戊型肝炎病毒",
+        "C.乙型肝炎病毒、丙型肝炎病毒",
+        "D.乙型肝炎病毒、戊型肝炎病毒",
+        "E.甲型肝炎病毒、乙型肝炎病毒"
+      ],
+      "analysis": "甲型肝炎病毒与戊型肝炎病毒的传播途径均以粪-口传播为主。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "预防佝偻病的措施不妥的是",
+      "options": [
+        "A.婴儿期多服用钙剂",
+        "B.多到户外晒太阳",
+        "C.多食含维生素D的食物",
+        "D.每日口服维生素D 400～800IU",
+        "E.冬季肌内注射维生素D 10万～20万IU -次"
+      ],
+      "analysis": "佝偻病是因为维生素D缺乏导致钙、磷代谢失常而引起。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "烧伤病房空气卫生学标准是(   )",
+      "options": [
+        "A.≤10cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "B.≤100cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "C.≤200cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "D.≤500cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "E.≤20cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "Ⅰ类环境：≤10cfu/m，适用于层流洁净手术室和层流洁净病房。Ⅱ类环境：≤200cfu/m，适用普通手术室、产房、婴儿室、早产儿室、普通保护性隔离室、供应室无菌区、烧伤病房、重症监病房。Ⅲ类环境：≤500cfu/m，适用儿科病房、妇产科检查室、注射室、换药室、治疗室、供应清洁区、急诊室、化验室、各类普通病室和房间。Ⅳ类环境：≤15cfu/m，适用传染科和病房。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "护士为破伤风患者换药，对污染敷料最彻底的灭菌法是",
+      "options": [
+        "A.高压蒸汽灭菌法",
+        "B.间歇灭菌法",
+        "C.焚烧法",
+        "D.消毒浸泡法",
+        "E.日光曝晒"
+      ],
+      "analysis": "敷料的处理，一般不具有传染性的伤口换药的污敷料集中运送指定地点销毁，遇到破伤风、气性坏疽患者的敷料应单独立即焚烧。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "268",
+  "title": "判断推理",
+  "total": 5,
+  "chapter_total": 28,
+  "actual_total": 28,
+  "questions": [
+    {
+      "index": 1,
+      "title": "从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性。 <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114214.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114214.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114248.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114248.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114309.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114309.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114339.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114339.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114404.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114404.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "题干图形均由线条构成，可以考虑数量性规律。题干图形的笔画数均为3，选项中只有B项图形的笔画数为3。故本题选B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114942.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718114942.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115009.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115009.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115031.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115031.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115056.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115056.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115112.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115112.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "题干图形差异较大，但是均含有正方形，且正方形均与其他图形有交点，可以考虑交点数规律。题干图形中，正方形与其他图形的交点数均为2，选项中只有D项符合此规律。故本题选D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "从所给的四个选项中，选择最合适的二个填入问号处，使之呈现一定的规律性。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115507.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115507.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115555.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115555.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115625.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115625.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115643.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115643.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115658.png' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718115658.png' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "题干图形的组成元素相同，只是位置不同，可以考虑图形的叠加等规律。每列上面两个图形的圆圈进行叠加可以得到第三个图形，叠加规律：相同为白，不同为黑。故本题选B。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "把下面的六个图形分为两类，使每一类图形都有各自的共同特征或规律，分类正确的一项是：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718133502.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_临床医学工程技术/images/20220718133502.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.①③④，②⑤⑥",
+        "B.①③⑤，②④⑥",
+        "C.①②⑥，③④⑤",
+        "D.①④⑥，②③⑤"
+      ],
+      "analysis": "题干图形均由线条构成，且图形①的线条数、交点数、封闭区域数与其他几个图形差异较大，同时图形①具有明显的笔画特征，因此可以考虑根据笔画数规律进行分类。图形①②⑥的笔画数均为2，图形③④⑤的笔画数均为1。故本题选C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "成瘾性消费，持续消费的结果是消费者往往会成为品牌或产品的忠诚型顾客。",
+      "options": [
+        "A.在布置新家时，小宋经常光顾花鸟市场，添置绿色植物",
+        "B.小英一直使用某产品，该系列一出新款，她就第一时间购买",
+        "C.小枫喜欢汽车模型，经常关注店里新出的车模产品",
+        "D.小夏经朋友介绍去了几次垂钓园，此后他经常与朋友去河边钓鱼"
+      ],
+      "analysis": "成瘾性消费的定义要点：①持续消费；②消费者往往会成为品牌或产品的忠诚型顾客。 A项，小宋只是经常光顾花鸟市场，添置绿色植物，并没有成为某品牌或产品的忠诚型顾客，不符合要点②。 B项，小英一直使用某产品，该系列一出新款就第一时间购买，说明小英持续消费且成为该品牌的忠诚型顾客，符合定义。 C项，小枫只是因喜欢而关注店里新出的车模产品，并没有持续消费且成为忠诚型顾客，不符合要点①②。 D项，小夏因为去了几次垂钓园而后经常去河边钓鱼，并没有持续消费且成为忠诚型顾客，不符合要点①②。",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "45",
+  "title": "练习六",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "正常前列腺的中央带与外围带在T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' style='max-width:98%; width:auto;'>WI的信号特点为",
+      "options": [
+        "A.两部分均为高信号",
+        "B.两部分均为低信号",
+        "C.中央带为低信号，外周带为高信号",
+        "D.外周带为低信号，中央带为高信号",
+        "E.中央带为等信号，外周带为低信号"
+      ],
+      "analysis": "前列腺中央带内含较多致密平滑肌组织，MRI信号较低，外周带是由疏松结缔组织和富含水的腺泡构成，呈较高信号。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "MRI T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' style='max-width:98%; width:auto;'>加权像上，子宫体自内向外有几层信号",
+      "options": [
+        "A.1层信号",
+        "B.2层信号",
+        "C.3层信号",
+        "D.4层信号",
+        "E.5层信号"
+      ],
+      "analysis": "MRI T加权像上，子宫体自内向外有三层信号，中心高信号代表子宫内膜及宫腔内分泌物，中间薄的低信号层即联合带为子宫肌内层，周围是中等信号的子宫肌外层。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "关于子宫解剖的MRI表现，描述正确的是",
+      "options": [
+        "A.子宫内膜正常厚度&lt;2mm",
+        "B.子宫内膜T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' style='max-width:98%; width:auto;'>加权像呈低信号",
+        "C.结合带T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' style='max-width:98%; width:auto;'>加权像呈低信号",
+        "D.子宫肌层T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB1.jpg' style='max-width:98%; width:auto;'>加权像呈低信号",
+        "E.子宫峡部位于宫颈和阴道交界处"
+      ],
+      "analysis": "子宫内膜正常厚度为3～7mm，随月经周期变化，在TWI像上为高信号，结合带为低信号，子宫峡部位于子宫颈与宫体交界处。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "属于肠系膜上动脉分支的有",
+      "options": [
+        "A.胃左动脉",
+        "B.腰动脉",
+        "C.肾动脉",
+        "D.左结肠动脉",
+        "E.右结肠动脉"
+      ],
+      "analysis": "肠系膜上动脉在腹腔干稍下方，约平第1腰椎高度起自腹主动脉前壁，经胰头与胰体交界处后方下行，越过十二指肠水平部前面进入肠系膜根部，向右髂窝方向走行，其分支如下：①胰十二指肠下动脉；②空肠动脉和回肠动脉；③回结肠动脉；④右结肠动脉；⑤中结肠动脉。肠系膜下动脉约平第3腰椎高度起自腹主动脉前壁，在腹后壁腹膜后面向左下走行，分支分布于降结肠、乙状结肠和直肠上部，其分支有：①左结肠动脉；②乙状结肠动脉；③直肠上动脉。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "下述正常前列腺影像，正确的是",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB1.jpg' style='max-width:98%; width:auto;'>WI，信号均匀",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' style='max-width:98%; width:auto;'>WI，外围叶信号最高",
+        "C.强调冠状面、矢状面扫描",
+        "D.外围叶约占前列腺体积的75%",
+        "E.以上均正确"
+      ],
+      "analysis": "T加权像上，正常前列腺呈均一较低信号；T加权像上，移行区和中央区呈较低信号，周围带呈较高信号，外围叶约占前列腺体积的75%。",
+      "answer": "E"
+    }
+  ]
+}

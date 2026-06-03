@@ -1,0 +1,74 @@
+{
+  "id": "201",
+  "title": "综合练习（单选题17）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于诱导契合学说，下列叙述正确的是(  )",
+      "options": [
+        "A.底物与酶如同锁和钥匙的关系",
+        "B.底物构象改变，酶构象不变",
+        "C.酶构象改变，底物构象不变",
+        "D.使酶的结构与产物相互适应",
+        "E.底物和酶的结构相互诱导、变形，构象匹配"
+      ],
+      "analysis": "考点：诱导契合学说。酶与底物结合时，二者的结构相互诱导、相互变形和相互适应，即酶分子的构象与作用物的结构原来并不完全吻合，当二者接近时，在底物诱导下，酶的活性中心结构发生变化，同时，底物分子的结构也发生改变，从而使酶的活性中心能与底物分子更紧密地结合起来，促进底物转变为产物。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "下列关于酶的K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' style='max-width:98%; width:auto;'>值的叙述，正确的是(  )",
+      "options": [
+        "A.是反应速度达到最大速度时的底物浓度",
+        "B.不能反映酶对底物的亲和力",
+        "C.对有多个底物的酶其K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' style='max-width:98%; width:auto;'>值相同",
+        "D.对同一底物不同的酶有不同的K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' style='max-width:98%; width:auto;'>值",
+        "E.是反应速度达到最大速度一半时的酶的浓度"
+      ],
+      "analysis": "考点：K的概念和意义。K值是酶的一个特征性常数，是酶促反应的速度为最大反应速度一半时的底物浓度。它与酶的性质、底物和反应条件均有关而与酶浓度无关。大多数酶的K值在10～10mol/L。①K可以近似地表示酶与底物的亲和力。K值愈大，表示酶与底物的亲和力愈小。②根据K值与米-曼氏方程式还可确定合适的底物浓度。③对有多个底物的酶，其K值不相同。④对同一底物，不同的酶有不同的K值。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "酶K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' style='max-width:98%; width:auto;'>值的大小所代表的含义是(  )",
+      "options": [
+        "A.酶对底物的亲和力",
+        "B.最适的酶浓度",
+        "C.酶促反应速度",
+        "D.酶抑制剂的类型",
+        "E.底物的最适浓度"
+      ],
+      "analysis": "考点：K的概念和意义。K值是酶的一个特征性常数，是酶促反应的速度为最大反应速度一半时的底物浓度。它与酶的性质、底物和反应条件均有关而与酶浓度无关。大多数酶的K值在10～10mol/L。①K可以近似地表示酶与底物的亲和力。K值愈大，表示酶与底物的亲和力愈小。②根据K值与米-曼氏方程式还可确定合适的底物浓度。③对有多个底物的酶，其K值不相同。④对同一底物，不同的酶有不同的K值。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' style='max-width:98%; width:auto;'>值是指(  )",
+      "options": [
+        "A.酶与底物的亲和力常数",
+        "B.酶-底物复合物的解离常数",
+        "C.酶促反应的底物常数",
+        "D.酶促反应的速度达到1/2V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBmax.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBmax.jpg' style='max-width:98%; width:auto;'>时所需的底物浓度",
+        "E.酶促反应达到最大速度时所需底物浓度的一半"
+      ],
+      "analysis": "考点：K的概念和意义。K值是酶的一个特征性常数，是酶促反应的速度为最大反应速度一半时的底物浓度。它与酶的性质、底物和反应条件均有关而与酶浓度无关。大多数酶的K值在10～10mol/L。①K可以近似地表示酶与底物的亲和力。K值愈大，表示酶与底物的亲和力愈小。②根据K值与米-曼氏方程式还可确定合适的底物浓度。③对有多个底物的酶，其K值不相同。④对同一底物，不同的酶有不同的K值。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "已知某种酶的K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XBzm.jpg' style='max-width:98%; width:auto;'>值为25mmol/L，欲使酶促反应达到最大反应速度的50%，该底物浓度应为(  )",
+      "options": [
+        "A.12.5mmol/L",
+        "B.25mmol/L",
+        "C.37.5mmol/L",
+        "D.50mmol/L",
+        "E.75mmol/L"
+      ],
+      "analysis": "考点：K的概念和意义。K值是酶的一个特征性常数，是酶促反应的速度为最大反应速度一半时的底物浓度。它与酶的性质、底物和反应条件均有关而与酶浓度无关。大多数酶的K值在10～10mol/L。①K可以近似地表示酶与底物的亲和力。K值愈大，表示酶与底物的亲和力愈小。②根据K值与米-曼氏方程式还可确定合适的底物浓度。③对有多个底物的酶，其K值不相同。④对同一底物，不同的酶有不同的K值。",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "278",
+  "title": "基础知识历年考点（2）",
+  "total": 5,
+  "chapter_total": 79,
+  "actual_total": 79,
+  "questions": [
+    {
+      "index": 1,
+      "title": "甲醛俗称为",
+      "options": [
+        "A.酚醛",
+        "B.酚酞",
+        "C.肉桂醛",
+        "D.巴豆醛",
+        "E.蚁醛"
+      ],
+      "analysis": "甲醛俗称为蚁醛。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "下列哪一种离子的溶液颜色为灰绿色",
+      "options": [
+        "A.Zn<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/IRx_mUA.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/IRx_mUA.jpg' style='max-width:98%; width:auto;'>",
+        "B.Fe<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/IRx_mUA.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/IRx_mUA.jpg' style='max-width:98%; width:auto;'>",
+        "C.Cr<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/A9E_rge.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/A9E_rge.jpg' style='max-width:98%; width:auto;'>",
+        "D.Al<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/A9E_rge.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/A9E_rge.jpg' style='max-width:98%; width:auto;'>",
+        "E.Mn<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/IRx_mUA.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/IRx_mUA.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "Cr的溶液颜色为灰绿色。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "d亚层中的电子数最多是",
+      "options": [
+        "A.6",
+        "B.2",
+        "C.10",
+        "D.18",
+        "E.14"
+      ],
+      "analysis": "d亚层中的电子数最多是10。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "对微粒4018X和4019Y有下列描述：①质量数几乎相同；②核外电子层数相同；③互为同位素；④单质都是单原子分子；其中正确的是(　　)。",
+      "options": [
+        "A.②③④",
+        "B.③",
+        "C.③①",
+        "D.①④",
+        "E.①"
+      ],
+      "analysis": "4018X与4019Y两微粒是同量素，不是同位素。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "下列哪种天然食物的叶酸含量比较少",
+      "options": [
+        "A.蛋类",
+        "B.乳类",
+        "C.豆类",
+        "D.绿色植物",
+        "E.肝脏"
+      ],
+      "analysis": "叶酸的分布比较广泛，在植物叶芽以及水果中的含量丰富，其次是肝脏、酵母、小麦、蛋类和乳类。",
+      "answer": "B"
+    }
+  ]
+}

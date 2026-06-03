@@ -1,0 +1,74 @@
+{
+  "id": "1492",
+  "title": "内科护理学（A1型题1）",
+  "total": 5,
+  "chapter_total": 106,
+  "actual_total": 106,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列哪项属于高血压3级",
+      "options": [
+        "A.BP≥130/85mmHg",
+        "B.BP≥140/90mmHg",
+        "C.BP≥180／100mmHg",
+        "D.BP≥160/100mmHg",
+        "E.BP≥170／105mmHg"
+      ],
+      "analysis": "根据中国高血压防治指南，高血压分级标准如下：1级为收缩压140-159mmHg和/或舒张压90-99mmHg；2级为收缩压160-179mmHg和/或舒张压100-109mmHg；3级为收缩压≥180mmHg和/或舒张压≥110mmHg。选项C（BP≥180/100mmHg）中收缩压≥180mmHg，已达到高血压3级标准，尽管舒张压为100mmHg（属2级），但分级以较高指标为准。选项A、B的血压值均未达到3级阈值；选项D、E的收缩压分别为160mmHg和170mmHg，属高血压2级范围。因此，本题正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "对患者采取保护性隔离的白细胞值是",
+      "options": [
+        "A.&lt;4×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' style='max-width:98%; width:auto;'>/L",
+        "B.&lt;1×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' style='max-width:98%; width:auto;'>/L",
+        "C.&lt;3×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' style='max-width:98%; width:auto;'>/L",
+        "D.&lt;2×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' style='max-width:98%; width:auto;'>/L",
+        "E.&lt;1.5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_护理学(护师)/images/SB9.jpg' style='max-width:98%; width:auto;'>/L"
+      ],
+      "analysis": "保护性隔离主要用于预防免疫缺陷患者发生感染，常见于白细胞显著减少的情况。白细胞是机体防御感染的重要成分，当白细胞总数低于1×10⁹/L时，感染风险急剧增加，因此临床通常将此值作为采取保护性隔离的阈值。选项中，A（&lt;4×10⁹/L）为轻度减少，C、D、E的数值虽低于正常，但感染风险相对较低，不作为常规隔离标准。故正确答案为B（&lt;1×10⁹/L），符合临床实践指南。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "ITP发病的相关因素是",
+      "options": [
+        "A.凝血因子缺乏",
+        "B.血管脆性增加",
+        "C.体内产生血小板相关抗体，致血小板破坏",
+        "D.接触了有害化学物质",
+        "E.接触了射线"
+      ],
+      "analysis": "ITP的发病与免疫因素密切相关。目前多认为血小板相关抗体或抗血小板抗体等自身抗体的形成在ITP的发病中非常重要。其依据是：正常人的血小板输入ITP患者体内，其寿命明显缩短，而ITP患者的血小板输入正常人体内，其存活正常。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "以下因素一般不诱发期前收缩的是",
+      "options": [
+        "A.过度劳累",
+        "B.大量饮酒",
+        "C.高钠饮食",
+        "D.饮浓茶",
+        "E.情绪激动"
+      ],
+      "analysis": "期前收缩（早搏）常见诱因多与心脏兴奋性增高或自主神经功能紊乱有关。过度劳累（A）可增加心脏负荷、升高交感神经张力；大量饮酒（B）和饮浓茶（D）中含有的酒精、咖啡因等兴奋性物质直接刺激心肌，易诱发心律失常；情绪激动（E）导致儿茶酚胺释放，同样易引发期前收缩。高钠饮食（C）主要引起水钠潴留和血压升高，常见于高血压或心力衰竭的诱因，但并非期前收缩的典型直接诱因，因此一般不诱发期前收缩。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "已确定能导致白血病的因素是",
+      "options": [
+        "A.电离辐射",
+        "B.过敏",
+        "C.异性蛋白",
+        "D.感染",
+        "E.免疫因素"
+      ],
+      "analysis": "电离辐射是国际公认的白血病致病因素，如核辐射、医用X射线等可直接损伤造血干细胞的DNA，诱发基因突变，导致白血病。其他选项中：过敏反应与白血病的发生无明确关联；异性蛋白（外来蛋白质）尚未被证实可导致白血病；感染因素中仅特定病毒（如HTLV-1）与少数白血病类型相关，但泛指“感染”并非确定病因；免疫因素可能影响白血病风险，但并非直接确定的致病因素。因此，本题正确答案为A。",
+      "answer": "A"
+    }
+  ]
+}

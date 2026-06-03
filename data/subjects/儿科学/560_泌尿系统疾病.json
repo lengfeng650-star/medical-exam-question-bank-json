@@ -1,0 +1,74 @@
+{
+  "id": "560",
+  "title": "泌尿系统疾病",
+  "total": 5,
+  "chapter_total": 31,
+  "actual_total": 31,
+  "questions": [
+    {
+      "index": 1,
+      "title": "有关水肿产生的机制，错误的是",
+      "options": [
+        "A.水、钠潴留",
+        "B.毛细血管滤过压升高",
+        "C.毛细血管通透性增高",
+        "D.淋巴液或静脉回流受阻",
+        "E.血浆胶体渗透压增高"
+      ],
+      "analysis": "水肿是指组织间隙内液体异常积聚，其产生机制主要涉及：①水、钠潴留（如肾衰竭时肾小球滤过率下降，A正确）；②毛细血管滤过压升高（如右心衰竭导致静脉压增高，B正确）；③毛细血管通透性增高（如炎症反应使血管内蛋白渗出，C正确）；④淋巴液或静脉回流受阻（如肿瘤压迫或血栓形成，D正确）。血浆胶体渗透压主要由血浆蛋白（特别是白蛋白）维持，其作用是吸引组织液回流入血管，从而减少水肿；若血浆胶体渗透压增高，会进一步促进回流，反而减轻水肿。因此，血浆胶体渗透压增高并非水肿产生的机制，而是对抗水肿的因素。E选项错误，为本题答案。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "目前国内确诊乙肝病毒相关肾炎的条件是",
+      "options": [
+        "A.有肾炎或肾病综合征症状",
+        "B.血清有HBV感染证据",
+        "C.肾组织病理多为膜性肾病、膜增生性肾炎",
+        "D.肾活组织免疫荧光检查有HBeAg、HBsAg、HBcAg、IgG、C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' style='max-width:98%; width:auto;'>沉积",
+        "E.以上都是"
+      ],
+      "analysis": "乙肝病毒相关肾炎的诊断需结合临床表现、血清学、病理学及免疫学证据。A项：出现肾炎或肾病综合征症状是诊断的临床基础；B项：血清HBV感染证据（如HBsAg阳性）是确诊的前提；C项：肾组织病理以膜性肾病或膜增生性肾炎为常见表现，支持诊断；D项：肾活组织免疫荧光检查见HBV抗原（HBeAg、HBsAg、HBcAg）及IgG、C3沉积，是确诊的直接依据。国内诊断标准要求综合以上条件，故E项“以上都是”正确。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "急性肾衰竭患儿尿量逐渐增多，全身水肿减轻，24h尿量大于多少时，即为利尿期",
+      "options": [
+        "A.200ml/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.250ml/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.300ml/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.350ml/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.400ml/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "急性肾衰竭患儿进入利尿期时，肾功能逐渐恢复，表现为尿量持续增加、全身水肿减轻。儿科临床中，利尿期的判断需结合患儿的体表面积。通常，当24小时尿量大于250ml/m²体表面积时，即提示进入利尿期。该标准基于儿童生理特点设定，较绝对尿量值更为准确。选项A（200ml/m²）常作为少尿期的临界值，而选项C、D、E的数值较高，多出现在利尿期进展阶段，但初始进入利尿期的阈值一般为250ml/m²。因此，正确答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "新生儿肾功能的特点哪项不正确",
+      "options": [
+        "A.肾糖阈较低",
+        "B.碳酸氢钠肾阈低，泌氢和生成铵能力差",
+        "C.钠排出能力较强",
+        "D.未成熟儿肾保留钠能力差",
+        "E.排钾能力较差"
+      ],
+      "analysis": "新生儿肾功能尚未发育完全，具有以下特点：肾小球滤过率较低，肾小管功能不成熟。A项正确，新生儿肾糖阈较低，葡萄糖重吸收能力差，易出现生理性糖尿。B项正确，碳酸氢钠肾阈低，泌氢和生成铵能力弱，故易发生代谢性酸中毒。C项不正确，新生儿钠排出能力较弱，因肾小管对钠的重吸收功能不完善，尤其是早产儿钠调节能力更差。D项正确，未成熟儿肾保留钠能力差，易导致低钠血症。E项正确，排钾能力较差，易引起高钾血症。因此，本题答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "单纯性肾病综合征多见于",
+      "options": [
+        "A.2～7岁儿童",
+        "B.7岁以上儿童",
+        "C.青年女性",
+        "D.成人",
+        "E.老年"
+      ],
+      "analysis": "单纯性肾病综合征是原发性肾病综合征的一种常见类型，以大量蛋白尿、低蛋白血症、高脂血症和水肿为主要表现，但无明显血尿、高血压或肾功能不全。该病好发于儿童，尤其多见于2～7岁的学龄前儿童，可能与儿童免疫系统发育特点及遗传易感性有关。此年龄段的发病高峰在临床中得到广泛验证，而其他年龄段如成人、老年或青年女性虽也可发病，但并非典型人群。因此，选项A符合医学共识。",
+      "answer": "A"
+    }
+  ]
+}

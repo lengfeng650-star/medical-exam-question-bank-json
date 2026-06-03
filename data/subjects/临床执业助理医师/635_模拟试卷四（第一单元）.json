@@ -1,0 +1,74 @@
+{
+  "id": "635",
+  "title": "模拟试卷四（第一单元）",
+  "total": 5,
+  "chapter_total": 145,
+  "actual_total": 145,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男性，40岁，间歇性水肿l0年，恶心、呕吐1周，查血压150/100mmHg，HB80g/L，尿蛋白（++），蜡样管型（+），血BUN40mmol/L，Cr760μmol/L，血钾5.51mmol/L。最适宜的首选治疗方法是（　　）。",
+      "options": [
+        "A.降压治疗",
+        "B.利尿药",
+        "C.纠正贫血",
+        "D.饮食治疗",
+        "E.血液透析"
+      ],
+      "analysis": "肾衰竭中末期的血液透析治疗的指征：急性肺水肿，高钾血症血钾&gt;6.5mmol/L，高代谢状态，无明显高代谢状态少尿4d或无尿2d者，COCP&lt;8mmol/L者，进行性氨质血症，血尿素氮2&gt;36mmol/L。选项E为本题正确答案。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "女孩，2岁，经常惠感冒和肺炎。体检：心前区隆起，无震颤，胸骨左缘第2肋问可闻及Ⅱ级喷射性杂音，P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/XB2.jpg' style='max-width:98%; width:auto;'>&gt;A<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/XB2.jpg' style='max-width:98%; width:auto;'>伴有固定分裂，心电显示电轴右偏，V呈rsR波型，RVIl4mm，PVl2ram，P-R间期0.16s，该惠儿考虑何种先心病（　　）。",
+      "options": [
+        "A.房间隔缺损",
+        "B.室间隔缺损",
+        "C.动脉导管未闭",
+        "D.肺动脉狭窄",
+        "E.法洛四联症"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "某妇女，骨盆测量骶耻外径l8.5cm，髂棘间径24cm，髂嵴问径26cm，坐骨棘间径9.0cm，坐骨结节间径7cm，应诊断为（　　）。",
+      "options": [
+        "A.正常骨盆",
+        "B.扁平骨盆",
+        "C.正常彤态狭窄骨盆",
+        "D.漏斗骨盆",
+        "E.横径狭小骨盆"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "男，26岁，明显的“三多一少”症状10年，经胰岛素治疗，症状时轻时重，有时出现低血糖症状。近2个月眼睑及下肢水肿，乏力，腰痛，血压160/100mmHg（213，l33kPa，尿蛋白（++）、颗粒管型少许，尿糖（++）。应诊断为（　　）。",
+      "options": [
+        "A.糖尿病性肾病",
+        "B.肾动脉硬化",
+        "C.肾盂肾炎",
+        "D.肾炎",
+        "E.胰岛素副作用"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "患者患胆管癌，术中术者用手指钝性剥离胆总管而撕破静脉急性走出血，慌乱中用钳夹止血，造成门静脉完全离断，虽经吻合，患者终固急性肝功能衰竭而死亡。产生的后果属于（　　）。",
+      "options": [
+        "A.医疗意外",
+        "B.医疗差错",
+        "C.病情重笃而发生的难以避免的死亡",
+        "D.医疗事故",
+        "E.手术难以避免的并发症"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    }
+  ]
+}

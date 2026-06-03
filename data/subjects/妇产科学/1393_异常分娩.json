@@ -1,0 +1,74 @@
+{
+  "id": "1393",
+  "title": "异常分娩",
+  "total": 5,
+  "chapter_total": 54,
+  "actual_total": 54,
+  "questions": [
+    {
+      "index": 1,
+      "title": "治疗宫缩乏力，应用缩宫素的注意事项正确的是",
+      "options": [
+        "A.常用于穴位注射",
+        "B.出现胎儿窘迫立即停药",
+        "C.用药后宫缩越强，效果越佳",
+        "D.适用于不协调宫缩乏力",
+        "E.适应于中骨盆出口狭窄者"
+      ],
+      "analysis": "出现胎儿窘迫时，应立即停药。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "胎头下降停滞，是指活跃晚期胎头停留在原处不下降达",
+      "options": [
+        "A.1小时以上",
+        "B.2小时以上",
+        "C.2小时30分以上",
+        "D.3小时以上",
+        "E.3小时30分以上"
+      ],
+      "analysis": "胎头下降停滞是指活跃晚期胎头停留在原处不下降达1小时以上。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "27岁初产妇，宫口开全近2小时，诊断为持续性枕后位，S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_妇产科学/images/~+4.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_妇产科学/images/~+4.jpg' style='max-width:98%; width:auto;'>，胎心148次／分。本例最适宜的分娩方式应是",
+      "options": [
+        "A.静脉滴注缩宫素增强宫缩经阴道分娩",
+        "B.等待胎头内旋转后经阴道自然分娩",
+        "C.会阴侧切后产钳助娩",
+        "D.会阴侧切手转胎头后产钳助娩",
+        "E.行剖宫产术"
+      ],
+      "analysis": "第二程已达2小时，胎头S，枕后位自然分娩困难，所以行会阴侧切手转胎头后产钳助娩。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "Bishop宫颈成熟度评分，应得2分的项目是",
+      "options": [
+        "A.宫口开大5cm",
+        "B.宫颈中等度硬",
+        "C.宫颈管消退80%",
+        "D.胎头位置S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_妇产科学/images/~+1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_妇产科学/images/~+1.jpg' style='max-width:98%; width:auto;'>",
+        "E.宫口位置在前"
+      ],
+      "analysis": "宫口开大5cm得3分；宫颈中度硬得1分；宫颈管消退80%得3分；胎头位置在+1得3分。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "关于协调性子宫收缩乏力正确的是",
+      "options": [
+        "A.子宫收缩极性倒置",
+        "B.容易发生胎儿窘迫",
+        "C.不宜静脉滴注缩宫素",
+        "D.不易发生胎盘残留",
+        "E.产程常延长"
+      ],
+      "analysis": "ABC均为不协调性子宫收缩乏力的特点；由于影响胎盘的正常剥离，较易发生胎盘残留。",
+      "answer": "E"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "737",
+  "title": "历年习题（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "肺癌空洞的X线表现为",
+      "options": [
+        "A.薄壁空洞，内壁光滑",
+        "B.薄壁空洞，内壁凹凸不平",
+        "C.无壁空洞，内有液平",
+        "D.厚壁偏心空洞，内壁凹凸不平",
+        "E.以上都不是"
+      ],
+      "analysis": "肺癌空洞在X线片上多表现为厚壁偏心性空洞，内壁凹凸不平。这是因为肺癌为恶性肿瘤，生长不均匀，易发生坏死液化并经支气管排出后形成空洞，空洞壁厚且内壁不光滑，位置常偏离肺门侧。其他选项不符合肺癌典型表现：A（薄壁空洞，内壁光滑）常见于肺囊肿或某些良性病变；B（薄壁空洞，内壁凹凸不平）不典型；C（无壁空洞，内有液平）多见于急性肺脓肿或感染性病变；E（以上都不是）不正确，因D为正确描述。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "结合肺段模式肺动脉干与右肺动脉层面、心室层面、主动脉弓层面、左右心房层面图(如图)，选出左肺下叶的组成  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-00671.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-00671.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-00672.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-00672.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-00673.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-00673.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-00674.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-00674.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.D+E+F+G+H+I+J",
+        "B.F +H+I+J",
+        "C.G+H+I+J",
+        "D.E+F+G+H+I+J",
+        "E.C+D+E+F+G+H+I+J"
+      ],
+      "analysis": "左肺分为上叶和下叶。左肺下叶包括四个肺段：背段（S6，通常标注为F）、前内基底段（S7与S8常合并，通常标注为H）、外基底段（S9，通常标注为I）和后基底段（S10，通常标注为J）。题目中给出的层面图（肺动脉干与右肺动脉层面、心室层面、主动脉弓层面、左右心房层面）用于展示肺段的空间位置关系，但最终考查的是左肺下叶的标准肺段组成。因此，左肺下叶的组成对应选项B（F+H+I+J）。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "下列对于肺炎支原体肺炎的描述，错误的是",
+      "options": [
+        "A.肺炎支原体是介于细菌与病毒之间，能独立生活的最小微生物",
+        "B.肺炎支原体主要通过呼吸道传播致病",
+        "C.青霉素或头孢菌素往往有效",
+        "D.有自限性，多数不经治疗可自愈",
+        "E.X线胸片肺可有多形态的浸润型，以下野多见"
+      ],
+      "analysis": "A. 正确。肺炎支原体是介于细菌与病毒之间的原核细胞型微生物，无细胞壁，能独立生活，是目前已知能独立生存的最小微生物之一。 B. 正确。肺炎支原体主要通过飞沫经呼吸道传播，可引起呼吸道感染，尤其是儿童和青少年社区获得性肺炎的常见病原体。 C. 错误。肺炎支原体缺乏细胞壁，因此作用于细胞壁的抗生素如青霉素类、头孢菌素类无效。治疗首选大环内酯类（如阿奇霉素）、四环素类或多西环素、氟喹诺酮类等。 D. 正确。肺炎支原体肺炎病程多为自限性，部分轻症患者不经抗生素治疗可自行恢复，但抗生素可缩短病程、减轻症状。 E. 正确。肺炎支原体肺炎的X线胸片表现多样，可呈斑片状、节段性或间质性浸润影，常以肺下野多见，且临床症状与影像学表现有时不一致。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "特发性肺间质纤维化临床评价疗效最主要指标是",
+      "options": [
+        "A.肺部体征",
+        "B.X线胸片",
+        "C.血沉",
+        "D.血乳酸脱氢酶",
+        "E.动脉血气分析"
+      ],
+      "analysis": "动脉血气分析是评价IPF疗效的最主要指标，因为它能直接、客观地反映肺部的气体交换功能和氧合状况，是判断病情严重程度和预后的核心依据。其他选项：A（肺部体征）主观性强，且IPF早期体征可能不明显；B（X线胸片）有助于诊断和随访，但对早期病变和细微变化不敏感；C（血沉）为非特异性炎症指标，不能直接反映肺功能；D（血乳酸脱氢酶）虽可能升高，但特异性低，不能作为疗效评价的主要指标。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "下列哪项不是肺源性心脏病的常见并发症",
+      "options": [
+        "A.肺性脑病",
+        "B.酸碱失衡及电解质紊乱",
+        "C.心律失常",
+        "D.自发性气胸",
+        "E.休克和DIC"
+      ],
+      "analysis": "肺源性心脏病的并发症包括：肺性脑病、酸碱失衡及电解质紊乱、心律失常、休克、DIC、消化道出血、深静脉血栓形成",
+      "answer": "D"
+    }
+  ]
+}

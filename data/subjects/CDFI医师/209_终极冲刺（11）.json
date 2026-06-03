@@ -1,0 +1,74 @@
+{
+  "id": "209",
+  "title": "终极冲刺（11）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "对于室水平分流压差法估测肺动脉高压叙述，不正确的为",
+      "options": [
+        "A.无右室流出道梗阻时，右心室收缩压(SRVP)等于肺动脉压(SPAP)",
+        "B.测量左向右分流血流速度，通过简化伯努力方程计算跨瓣压差",
+        "C.测量三尖瓣反流血流速度，通过简化伯努力方程计算跨瓣压差",
+        "D.根据公式可知SRVP=SBP-4×(V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/XBmax.png' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/XBmax.png' style='max-width:98%; width:auto;'>VSD)<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI医师/images/SB2.jpg' style='max-width:98%; width:auto;'>估测肺动脉收缩压",
+        "E.右心室收缩压=肱动脉收缩压-分流跨瓣压差"
+      ],
+      "analysis": "室水平分流压差法估测肺动脉高压是测量左向右分流血流速度，通过简化伯努力方程计算跨瓣压差，而不是测量三尖瓣反流血流速度。根据公式SRVP=SBP-4×(VVSD)估测肺动脉收缩压，在右室流出道无狭窄时，右心室的收缩期等于肺动脉压。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "以下相关频谱多普勒滤波调节的叙述，不正确的为",
+      "options": [
+        "A.高速血流用高通滤波",
+        "B.低速血流用低通滤波",
+        "C.低速血流用低通滤波，高速血流用高通滤波",
+        "D.低速及高速血流使用不同的壁滤波",
+        "E.低速血流应选用高通滤波"
+      ],
+      "analysis": "频谱多普勒滤波调节原则就是低速血流选用低通滤波，高速血流选用高通滤波。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "以下附睾疾病中，不常见附睾结节的为",
+      "options": [
+        "A.结核性附睾炎",
+        "B.附睾肿瘤",
+        "C.附睾囊肿",
+        "D.附睾肉芽肿",
+        "E.附睾炎"
+      ],
+      "analysis": "附睾结节多见于细菌性或者是结核性附睾急慢性炎症。附睾肿瘤不常见，有附睾平滑肌瘤、附睾肉状瘤病等。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "对于胆囊癌实块型与胆囊内胆泥鉴别诊断，那么最准确的为",
+      "options": [
+        "A.实性团块移动性",
+        "B.实性团块内部回声",
+        "C.实性团块形态",
+        "D.实性团块血流速度",
+        "E.实性团块超声造影增强"
+      ],
+      "analysis": "胆囊癌超声造影显示实性团块内早期以及晚期均增强，并可以清晰显示肿块增强的范围和周围浸润的范围和深度。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "对于过期妊娠声像图特征的叙述，不正确的为",
+      "options": [
+        "A.胎盘老化",
+        "B.皮下脂肪减少",
+        "C.巨大儿",
+        "D.羊水过多",
+        "E.过熟儿"
+      ],
+      "analysis": "怀孕后到达或者超过预产期2周以上而且尚未临产者就称为过期妊娠，其围产儿死亡率是足月分娩者的3倍。主要表现为胎盘老化、羊水量逐渐减少，有5%～10%的过期胎儿表现为体表胎脂和皮下脂肪减少，胎儿血液中含氧量减少，容易发生胎儿窘迫。",
+      "answer": "D"
+    }
+  ]
+}

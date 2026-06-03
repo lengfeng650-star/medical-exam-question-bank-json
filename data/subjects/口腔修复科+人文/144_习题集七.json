@@ -1,0 +1,74 @@
+{
+  "id": "144",
+  "title": "习题集七",
+  "total": 5,
+  "chapter_total": 22,
+  "actual_total": 22,
+  "questions": [
+    {
+      "index": 1,
+      "title": "对于洞固位形洞形预备要求，下列描述错误的是",
+      "options": [
+        "A.洞底应制备倒凹固位形",
+        "B.应制备洞斜面",
+        "C.洞深应在2mm以上",
+        "D.轴壁可向洞口敞开2°～5°",
+        "E.鸠尾峡的宽度一般约为<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/牙合.jpg' style='max-width:98%; width:auto;'>面宽度的1／2左右"
+      ],
+      "analysis": "窝洞具有一定的形状，能容纳和支持充填材料，达到恢复牙齿外形和功能的目的。窝洞应制备成盒状，即除特殊情况外，要洞底平，侧壁平直与洞底相垂直，各侧壁之间相互平行。洞底各点线角应明确而圆钝，使应力不集中，要力均匀分布。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "下列哪项不属于大连接体的作用",
+      "options": [
+        "A.连接作用",
+        "B.传导分散<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/牙合.jpg' style='max-width:98%; width:auto;'>力",
+        "C.增加义齿固位和稳定",
+        "D.增加义齿强度",
+        "E.减小基托面积"
+      ],
+      "analysis": "大连接体的作用：1.连接义齿各部分成一整体，以便修复缺牙和行使功能。2.传递和分散力至基牙和邻近的支持组织，以减少基牙在功能状态时所承受的扭力和负荷；3.因使用大连接体，可减小基托面积，并可增加义齿的强度",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "义齿重衬采用直接法，下述操作步骤错误的是  (    )",
+      "options": [
+        "A.义齿洗刷干净，将组织面均匀磨去一层，使之粗糙，用单体溶胀",
+        "B.蘸液体石蜡油涂于需衬垫部位的口腔粘膜",
+        "C.调拌自凝塑胶，在丝状后期均匀地涂于基托组织面需衬垫处",
+        "D.塑胶完全硬固后，将义齿从患者口中取出，打磨抛光义齿",
+        "E.将义齿戴入患者口中，检查支托及卡环是否完全就位，嘱患者咬于正中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/牙合.jpg' style='max-width:98%; width:auto;'>位，作肌功能整塑"
+      ],
+      "analysis": "在塑料尚未凝固之前，从口内取出义齿，避免塑料进入倒凹区的部分无法从口内取出，也避免塑料在完全硬固之前释放热量而灼伤黏膜。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下颌牙列中按牙周膜面积从小到大的排列顺序是（   ）",
+      "options": [
+        "A.1234567",
+        "B.1254376",
+        "C.1234576",
+        "D.2145367",
+        "E.2143576"
+      ],
+      "analysis": "下颌牙列中按牙周膜面积从大到小是：6 7 3 4 5 2 1，上颌牙列中按牙周膜面积从大到小是：6 7 3 5 4 1 2",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下颌牙列中按牙周膜面积从大到小的排列顺序是（   ）",
+      "options": [
+        "A.7654321",
+        "B.6734521",
+        "C.6754321",
+        "D.7635412",
+        "E.6753412"
+      ],
+      "analysis": "下颌牙列中按牙周膜面积从大到小是：6 7 3 4 5 2 1，上颌牙列中按牙周膜面积从大到小是：6 7 3 5 4 1 2",
+      "answer": "B"
+    }
+  ]
+}

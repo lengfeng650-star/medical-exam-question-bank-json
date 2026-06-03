@@ -1,0 +1,74 @@
+{
+  "id": "11",
+  "title": "习题8",
+  "total": 5,
+  "chapter_total": 103,
+  "actual_total": 103,
+  "questions": [
+    {
+      "index": 1,
+      "title": "1987年UICC对乳腺癌的分期中，同侧锁骨上淋巴结转移属",
+      "options": [
+        "A.N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/qDl_OSt.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/qDl_OSt.jpg' style='max-width:98%; width:auto;'>",
+        "B.N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/XGF_sDd.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/XGF_sDd.jpg' style='max-width:98%; width:auto;'>",
+        "C.M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/5EY_qIu.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/5EY_qIu.jpg' style='max-width:98%; width:auto;'>",
+        "D.ⅢA期",
+        "E.ⅢB期"
+      ],
+      "analysis": "1987年UICC对乳腺癌的分期中，同侧锁骨上淋巴结转移属M。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "宫颈癌根治术后放射治疗的指征为",
+      "options": [
+        "A.手术切缘不充分",
+        "B.肿瘤侵及宫颈深肌层",
+        "C.盆腔淋巴结阳性",
+        "D.切缘不净",
+        "E.包括以上各项"
+      ],
+      "analysis": "盆腔淋巴结阳性，切缘不净，肿瘤侵及宫颈深肌层，手术切缘不充分都是宫颈癌根治术后放射治疗的指征。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "原发纵隔的非晚期精原细胞瘤的治疗原则是",
+      "options": [
+        "A.手术+化疗",
+        "B.放疗+化疗",
+        "C.化疗",
+        "D.手术+全纵隔、双锁骨上区放疗",
+        "E.手术治疗"
+      ],
+      "analysis": "手术+全纵隔、双锁骨上区放疗。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "阴道下段肿瘤进行放射治疗时，恰当的治疗方案为",
+      "options": [
+        "A.阴道腔内照射加盆腔外照射",
+        "B.单纯阴道腔内照射",
+        "C.单纯体外照射即可",
+        "D.阴道腔内照射加盆腔外照射，外照射应包括双侧腹股沟淋巴结区域的照射",
+        "E.阴道腔内照射加子宫腔内照射"
+      ],
+      "analysis": "阴道下段肿瘤进行放射治疗的方案为阴道腔内照射加盆腔外照射，外照射应包括双侧腹股沟淋巴结区域的照射。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "ⅡA、ⅡB期精原细胞瘤的放疗范围是",
+      "options": [
+        "A.腹主动脉旁淋巴结+同侧髂血管淋巴结+纵隔淋巴结区",
+        "B.腹主动脉旁淋巴结+同侧髂血管淋巴结+纵隔淋巴结区+左锁骨上区",
+        "C.腹主动脉旁淋巴结+同侧髂血管淋巴结",
+        "D.腹主动脉旁淋巴结+同侧髂血管淋巴结+腹股沟巴结区",
+        "E.腹主动脉旁淋巴结+纵隔淋巴结区"
+      ],
+      "analysis": "扩大范围无益，缩小范围疗效差。",
+      "answer": "D"
+    }
+  ]
+}

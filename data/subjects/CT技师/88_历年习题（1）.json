@@ -1,0 +1,74 @@
+{
+  "id": "88",
+  "title": "历年习题（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "X线穿过均匀物质时，与衰减无关的因素是",
+      "options": [
+        "A.通过物体的厚度",
+        "B.X线通过的距离",
+        "C.物质的衰减系数",
+        "D.X线入射的强度",
+        "E.物体的面积"
+      ],
+      "analysis": "经典的匀质物体线性衰减系数公式：，与透过物体的面积无关。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "有关PTG干式激光打印机的叙述，错误的是",
+      "options": [
+        "A.依靠加热辊温度的变化成像",
+        "B.使获得的黑白影像黑化度控制在D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CT技师/images/e8B_wId.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CT技师/images/e8B_wId.jpg' style='max-width:98%; width:auto;'>>3.0，D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CT技师/images/M3E_AxQ.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CT技师/images/M3E_AxQ.jpg' style='max-width:98%; width:auto;'>&lt;0.25",
+        "C.对胶片感光依靠激光束扫描",
+        "D.胶片显影依靠加热辊筒",
+        "E.加热显影时间一般在15秒左右（取一固定值）"
+      ],
+      "analysis": "目前，实际应用的PTG成像材料及设备都不能直接捕获原始影像，数字影像捕获设备（如CT、CR、DR、MR等）捕获原始影像得到数字影像信息，储存于计算机中。打印机接受这些数据后，用以驱动激光或热打印头，再把图像信息输出到胶片上。经热辊显影（120℃左右，15秒，所需能量0.1J／cm以下），可获得D>3.0及D&lt;0.25的黑白影像。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "不属于影像客观评价法的是（　　）。",
+      "options": [
+        "A.均方根值（RMS）粒状度",
+        "B.调制传递函数（MTF）",
+        "C.威纳尔频谱（Wienerspctrum）",
+        "D.光学传递函数（OTF）",
+        "E.Bureger评价法"
+      ],
+      "analysis": "通过摄影条件、特性曲线、响应函数（MTF）、颗粒度的RMS、维纳频谱（Ws），以及近年导入的量子检出率（DQE）和等效噪声量子数（NEQ）等参数的测量方法作影像客观评价的手段。E项，Bureger评价法属于影像质量主观评价法。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "CT开机后对X线球管进行加热训练，其目的是（　　）。",
+      "options": [
+        "A.保护计算机",
+        "B.保护扫描架",
+        "C.保护X线管球",
+        "D.保护病人",
+        "E.保护显示器"
+      ],
+      "analysis": "CT开机后应训练X线管：使X线管从低千伏、毫安到高千伏、毫安的多次曝光，目的主要是使一段时间不使用的冷却的X线管逐渐升温，避免突然过冷、过热的情况出现，以起到保护X线管的作用。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "属于CT机准备工作的是（　　）。",
+      "options": [
+        "A.CT值校准",
+        "B.给予镇静剂",
+        "C.审核CT检查申请单",
+        "D.受检者的呼吸训练",
+        "E.去除被检部位金属物"
+      ],
+      "analysis": "CT机准备工作包括：训练X线管、CT值校准。",
+      "answer": "A"
+    }
+  ]
+}

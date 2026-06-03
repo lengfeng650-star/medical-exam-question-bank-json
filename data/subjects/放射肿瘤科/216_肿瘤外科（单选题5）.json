@@ -1,0 +1,74 @@
+{
+  "id": "216",
+  "title": "肿瘤外科（单选题5）",
+  "total": 5,
+  "chapter_total": 95,
+  "actual_total": 95,
+  "questions": [
+    {
+      "index": 1,
+      "title": "癌与肉瘤的主要区别在于",
+      "options": [
+        "A.组织来源不同",
+        "B.细胞形态不同",
+        "C.分化程度不同",
+        "D.发生部位不同",
+        "E.发病年龄不同"
+      ],
+      "analysis": "恶性肿瘤的组织来源于人体胚胎发育过程中的外胚层和内胚层，即上皮成分的，统称为癌;凡来自中胚层的恶性肿瘤则称为肉瘤",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "前列腺癌Gleason评分分级分为",
+      "options": [
+        "A.二级",
+        "B.三级",
+        "C.四级",
+        "D.五级",
+        "E.六级"
+      ],
+      "analysis": "根据低倍镜下形态结构分级，即腺体结构和浸润程度，而不考虑核的异型和分化，分为1～5级",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "与胰腺癌的预后无关的因素是",
+      "options": [
+        "A.恶液质",
+        "B.手术未切尽",
+        "C.早期出现黄疸",
+        "D.术后CA19-9持续升高",
+        "E.年龄"
+      ],
+      "analysis": "肿瘤大小、淋巴结转移、胰周浸润、大血管侵及、肿瘤残留、远隔转移和临床分期与胰腺癌手术预后显著相关。循证医学结果显示年龄、性别、肿瘤部位、病理组织类型、分化程度与预后无关",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "需与肝癌鉴别的最常见疾病为",
+      "options": [
+        "A.肝肉瘤",
+        "B.肝转移瘤",
+        "C.肝炎性假瘤",
+        "D.肝血管瘤",
+        "E.肝包虫病"
+      ],
+      "analysis": "临床上原发性肝癌常须与继发性肝癌、肝硬化、肝脓肿、胰腺癌等疾病相鉴别",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患者CT扫描示右肺下叶一直径2cm的结节，密度较淡伴胸膜皱缩和毛刺，肺门上纵隔淋巴结肿大，直径2cm，同侧胸腔积液，多次胸穿为血性，细胞学检查（－），按UICC分期为",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "E.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "假如临床上判断胸水是由肺癌所引起的，则不管胸水细胞学是否阳性，均定义为T；转移至同侧纵隔和（或）隆突下淋巴结；M：没有远处转移",
+      "answer": "A"
+    }
+  ]
+}

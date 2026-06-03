@@ -1,0 +1,74 @@
+{
+  "id": "174",
+  "title": "临床免疫和免疫学检验",
+  "total": 5,
+  "chapter_total": 142,
+  "actual_total": 142,
+  "questions": [
+    {
+      "index": 1,
+      "title": "免疫系统对病原体过强的免疫应答会导致",
+      "options": [
+        "A.感染加重",
+        "B.局部感染扩散至全身",
+        "C.迅速清除病原体",
+        "D.传染性超敏反应",
+        "E.发生自身免疫性疾病"
+      ],
+      "analysis": "对病原体过强的免疫应答会导致超敏反应，属于Ⅳ型超敏反应，称为传染性超敏反应。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "乳胶凝集试验可检测类风湿因子的型别是",
+      "options": [
+        "A.IgG型",
+        "B.IgE型",
+        "C.IgA型",
+        "D.IgD型",
+        "E.IgM型"
+      ],
+      "analysis": "胶乳凝集试验：以IgG吸附于聚苯乙烯胶乳颗粒上，如血清中含有RF，可与乳胶颗粒出现凝集反应。该法只能定性或半定量，灵敏度及特异性不高，只能检测IgM型RF。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "血清中五类Ig的含量最多的是",
+      "options": [
+        "A.IgD",
+        "B.IgA",
+        "C.IgG",
+        "D.IgE",
+        "E.IgM"
+      ],
+      "analysis": "正常人血清中五类Ig的含量由少到多的顺序是IgE、IgD、IgM、IgA、IgG",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "酶免疫技术中结合物(conjugate)是指",
+      "options": [
+        "A.固相的抗原或抗体",
+        "B.待测抗原或抗体",
+        "C.载体",
+        "D.酶标记的抗体或抗原",
+        "E.用于标记的抗原或抗体"
+      ],
+      "analysis": "酶标记的抗体或抗原称为结合物(conjugate)。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "补体经典途径的激活剂是",
+      "options": [
+        "A.IgG",
+        "B.IgM",
+        "C.IgG和IgM",
+        "D.IgG或IgM与相应抗原形成的复合物",
+        "E.游离抗原"
+      ],
+      "analysis": "补体经典途径的激活剂是IgG或IgM与相应抗原形成的复合物，游离抗原或抗体均不能激活补体。",
+      "answer": "D"
+    }
+  ]
+}

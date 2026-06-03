@@ -1,0 +1,74 @@
+{
+  "id": "204",
+  "title": "仿真试题三",
+  "total": 5,
+  "chapter_total": 93,
+  "actual_total": 93,
+  "questions": [
+    {
+      "index": 1,
+      "title": "尿液久置后尿胆原可氧化为",
+      "options": [
+        "A.尿胆素",
+        "B.尿胆红素",
+        "C.尿乙酰乙酸",
+        "D.尿β酰丁酸",
+        "E.尿亚硝酸盐"
+      ],
+      "analysis": "无色尿胆原经空气氧化及光线照射后转变成黄色的尿胆素。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "粪便检验，标本应采集",
+      "options": [
+        "A.可见的黏液",
+        "B.可见的脓液",
+        "C.可见的血液",
+        "D.含脓血粪便",
+        "E.表层的粪便"
+      ],
+      "analysis": "采集标本时应用干净竹签选取含有黏液、脓血等病变成分的粪便。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "脑脊液采集的第3管用于",
+      "options": [
+        "A.细菌检查",
+        "B.化学检查",
+        "C.免疫检查",
+        "D.显微镜检查",
+        "E.蛋白电泳"
+      ],
+      "analysis": "腰椎穿刺成功后立即测定脑脊液压力，然后留取脑脊液标本于3个无菌试管中，每个试管1～2ml。第一管做病原生物学检验，第二管做化学和免疫学检验，第三管做物理学和细胞学检验。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "呼吸性酸中毒完全代偿时，血气分析表现为",
+      "options": [
+        "A.血液pH为7.35～7.45",
+        "B.PCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>不变",
+        "C.PCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>降低",
+        "D.PCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>和［HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/z3-.jpg' style='max-width:98%; width:auto;'>］都下降",
+        "E.以上皆不是"
+      ],
+      "analysis": "本题考查呼吸性酸中毒代偿机制，呼吸性酸中毒完全代偿时，血液的pH在正常参考范围。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "在电阻抗型血液分析仪中，下列血细胞的参数与产生的脉冲信号大小成正比的是",
+      "options": [
+        "A.通过计数孔血细胞的数量",
+        "B.血细胞在计数孔的移动速度",
+        "C.血细胞的比密",
+        "D.血细胞的体积大小",
+        "E.血细胞是否有核"
+      ],
+      "analysis": "在电阻抗型血液分析仪中，血细胞的体积大小与产生的脉冲信号大小成正比。",
+      "answer": "D"
+    }
+  ]
+}

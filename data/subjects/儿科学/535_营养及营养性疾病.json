@@ -1,0 +1,74 @@
+{
+  "id": "535",
+  "title": "营养及营养性疾病",
+  "total": 5,
+  "chapter_total": 26,
+  "actual_total": 26,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患儿2岁，来自山区，不会叫人，体格生长落后，实验室检查应首选(    )",
+      "options": [
+        "A.血清锌测定",
+        "B.血清钙测定",
+        "C.血清铁测定",
+        "D.血浆总蛋白测定",
+        "E.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/3.jpg' style='max-width:98%; width:auto;'>、T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/4.jpg' style='max-width:98%; width:auto;'>、TSH测定"
+      ],
+      "analysis": "患儿2岁不会叫人，提示有智力低下，又来自山区可能有碘缺乏，首先应考虑地方性甲状腺功能减低症。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "预防营养不良的措施中哪项是不正确的(    )",
+      "options": [
+        "A.应用生长发育监测图及时发现问题",
+        "B.多吃保健品",
+        "C.防治传染病和先天畸形",
+        "D.合理喂养",
+        "E.合理安排生活作息制度"
+      ],
+      "analysis": "预防营养不良需采取科学综合措施。A项通过生长发育监测图可早期识别生长偏离，及时干预；C项防治传染病和先天畸形能减少疾病对营养吸收和消耗的影响；D项合理喂养保证均衡膳食，是营养基础；E项合理安排生活作息有助于维持正常代谢和食欲。B项“多吃保健品”不正确，因为保健品不能替代天然食物，盲目补充可能导致营养失衡或健康风险，预防营养不良应强调膳食多样化和科学喂养，而非依赖保健品。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "考虑锌缺乏时以下的检查中哪项不够理想(    )",
+      "options": [
+        "A.发锌测定",
+        "B.治疗性试验",
+        "C.血清锌测定",
+        "D.餐后血清锌浓度反应试验",
+        "E.根据缺锌的病史和临床表现"
+      ],
+      "analysis": "由于不同部位的头发和不同的洗涤方法可影响测定的结果，也不能反映近期体内锌营养状况，因此不够理想。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "人乳和牛乳相比下列哪项是错误的(    )",
+      "options": [
+        "A.人乳含钙较多",
+        "B.人乳含乳糖较多",
+        "C.人乳含免疫因子较多",
+        "D.人乳含不饱和脂肪酸较高",
+        "E.人乳含蛋白质较少"
+      ],
+      "analysis": "人乳中的钙仅为牛乳中的1／3左右。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "以下维生素C缺乏的体征和症状中哪项是错误的(    )",
+      "options": [
+        "A.呼吸浅速",
+        "B.假性瘫痪",
+        "C.齿龈肿胀出血",
+        "D.皮肤黏膜出血",
+        "E.有圆钝的肋串珠，内侧无凹陷"
+      ],
+      "analysis": "维生素C缺乏是肋软骨关节半脱位形成肋骨串珠，但形状是尖的，在凸起的内侧可触及凹陷，和佝偻病的肋串珠不同。",
+      "answer": "E"
+    }
+  ]
+}

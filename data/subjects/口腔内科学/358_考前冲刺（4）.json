@@ -1,0 +1,74 @@
+{
+  "id": "358",
+  "title": "考前冲刺（4）",
+  "total": 5,
+  "chapter_total": 111,
+  "actual_total": 111,
+  "questions": [
+    {
+      "index": 1,
+      "title": "釉牙本质界弧形的凹面",
+      "options": [
+        "A.与釉质生长线平行",
+        "B.与施雷格板平行",
+        "C.朝向釉质",
+        "D.与釉板长轴平行",
+        "E.朝向牙本质"
+      ],
+      "analysis": "釉牙本质界是釉质与牙本质之间的交界线，呈扇形或波浪形。其弧形的凹面朝向釉质，凸面朝向牙本质，这是牙体解剖的基本特征。选项C正确描述了这一方向。选项A错误，因为釉质生长线反映釉质发育节律，与釉牙本质界的弧形走向无直接平行关系。选项B错误，施雷格板是釉质内部明暗相间的带状结构，与釉牙本质界形态无关。选项D错误，釉板是釉质内的裂隙状缺陷，其长轴方向多变，不恒定平行于釉牙本质界。选项E与事实相反，凸面才朝向牙本质。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "投照上前牙时，应使",
+      "options": [
+        "A.听口线与地面平行",
+        "B.听鼻线与地面平行",
+        "C.听眶线与地面平行",
+        "D.前牙的唇侧面与地面垂直",
+        "E.咬合平面与地面平行"
+      ],
+      "analysis": "在牙科X线投照中，拍摄上颌前牙时，正确的体位设置对获得清晰、准确的影像至关重要。选项D“前牙的唇侧面与地面垂直”是标准做法，因为这能使上颌前牙的长轴与地面垂直，确保X线中心线垂直于牙齿和胶片，从而减少影像变形和失真，提高诊断价值。其他选项均不适用于上颌前牙投照：听口线平行地面常用于下颌牙齿，听鼻线平行地面用于上颌后牙，听眶线平行地面多用于颅骨投照，咬合平面平行地面则可能导致上颌前牙倾斜，影响影像质量。因此，本题正确答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "有三个牙尖，一个中央点隙、一条舌沟的牙是",
+      "options": [
+        "A.上颌第一前磨牙",
+        "B.上颌第二前磨牙",
+        "C.下颌第一前磨牙",
+        "D.下颌第二前磨牙",
+        "E.上、下颌第一前磨牙"
+      ],
+      "analysis": "下颌第二前磨牙的牙冠常呈方圆或长方形，典型特征为三个牙尖：近中颊尖、远中颊尖和舌尖。牙合面中央有中央窝，其中存在中央点隙；从中央点隙向舌侧延伸形成一条明显的舌沟。上颌前磨牙通常仅有两个牙尖（颊尖和舌尖），下颌第一前磨牙也多有两个牙尖，因此不符合“三个牙尖”的描述。本题描述的特征与下颌第二前磨牙的解剖形态一致，故答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "人造石调拌时水粉比例为",
+      "options": [
+        "A.(15～25)ml：100g",
+        "B.(25～35)ml：100g",
+        "C.(35～45)ml：100g",
+        "D.(45～60)ml：100g",
+        "E.(55～65)ml：100g"
+      ],
+      "analysis": "人造石是牙科常用的模型材料，其水粉比例直接影响模型的凝固时间、强度和精度。标准人造石（如Ⅲ型人造石）的推荐水粉比为（25～35）ml水对应100g粉。该比例能保证材料具有适当的流动性和凝固性能，确保模型细节清晰且强度适中。若水粉比过低，调拌物过干，流动性差，易产生气泡；若水粉比过高，则强度下降，凝固时间延长，影响模型准确性。其他选项中，A比例偏低，多用于高强度人造石；C至E比例偏高，适用于石膏类材料。因此，本题正确答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "牙齿磨耗可以发生在",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/WZyahe.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/WZyahe.jpg' style='max-width:98%; width:auto;'>面，切嵴，唇面",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/WZyahe.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/WZyahe.jpg' style='max-width:98%; width:auto;'>面，唇面，舌面",
+        "C.切嵴，唇面，舌面",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/WZyahe.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/WZyahe.jpg' style='max-width:98%; width:auto;'>面，邻面，舌面",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/WZyahe.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/WZyahe.jpg' style='max-width:98%; width:auto;'>面，切嵴，邻面"
+      ],
+      "analysis": "牙齿磨耗是指牙齿硬组织因机械摩擦而导致的渐进性丧失，主要发生在咀嚼过程中直接接触的部位。咬合面（面）在咀嚼时与对颌牙发生摩擦，是磨耗最常见的部位。切嵴作为前牙的切割边缘，在切割食物时承受反复摩擦，也容易发生磨耗。邻面是牙齿之间的接触区，随着年龄增长或咀嚼运动，相邻牙齿之间的摩擦可导致邻面磨耗。而唇面和舌面通常不直接参与咀嚼功能，除非存在异常习惯（如咬唇、磨牙症等），否则磨耗较少见。因此，牙齿磨耗主要发生于面、切嵴和邻面，选项E正确。",
+      "answer": "E"
+    }
+  ]
+}

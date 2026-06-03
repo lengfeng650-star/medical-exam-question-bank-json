@@ -1,0 +1,69 @@
+{
+  "id": "162",
+  "title": "第九章 产品成本计算与分析（不定项选择题）",
+  "total": 5,
+  "chapter_total": 50,
+  "actual_total": 50,
+  "questions": [
+    {
+      "index": 1,
+      "title": "某工业企业大量生产甲产品。生产分为两个步骤，分别由第一和第二两个车间进行。第一车间为第二车间提供半成品，第二车间将半成品加工成为产成品。该厂为了加强成本管理，采用逐步结转分步法按照生产步骤(车间)计算产品成本。该厂第一、二车间产品成本明细账部分资料如下表所示：\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_1.jpg' style='max-width:98%; width:auto;'>\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_2.jpg' style='max-width:98%; width:auto;'>\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_3.jpg' style='max-width:98%; width:auto;'>\r\n要求：根据上述资料，不考虑其他因素，分析回答下列第(1)-(4)小题。第一车间半成品入库的会计分录为(   )。",
+      "options": [
+        "A.借：自制半成品——甲半成品  23000\r\n        贷：基本生产成本——一车间——甲产品  23000",
+        "B.借：自制半成品——甲半成品  14000\r\n        贷：基本生产成本——一车间——甲产品  14000",
+        "C.借：基本生产成本——一车间——甲产品  14000\r\n        贷：自制半成品——甲半成品  14000",
+        "D.借：基本生产成本——一车间——甲产品  23000\r\n        贷：自制半成品——甲半成品  23000"
+      ],
+      "analysis": "借：自制半成品-甲半成品 14000 贷：基本生产成本——一车间——甲产品 14000 借：基本生产成本——二车间——甲产品 18900 贷：自制半成品——甲半成品 18900 借：库存商品 36750 贷：基本生产成本——二车间——甲产品 36750",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "某工业企业大量生产甲产品。生产分为两个步骤，分别由第一和第二两个车间进行。第一车间为第二车间提供半成品，第二车间将半成品加工成为产成品。该厂为了加强成本管理，采用逐步结转分步法按照生产步骤(车间)计算产品成本。该厂第一、二车间产品成本明细账部分资料如下表所示：\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_1.jpg' style='max-width:98%; width:auto;'>\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_2.jpg' style='max-width:98%; width:auto;'>\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_3.jpg' style='max-width:98%; width:auto;'>\r\n要求：根据上述资料，不考虑其他因素，分析回答下列第(1)-(4)小题。第二车间领用半成品的会计分录为(   )。",
+      "options": [
+        "A.借：基本生产成本——二车间——甲产品  18900\r\n        贷：自制半成品——甲半成品  18900",
+        "B.借：自制半成品——甲半成品  18900\r\n        贷：基本生产成本——二车间——甲产品  18900",
+        "C.借：基本生产成本——一车间——甲产品  18900\r\n        贷：基本生产成本——二车间——甲产品  18900",
+        "D.借：基本生产成本——二车间——甲产品  18900\r\n        贷：基本生产成本——一车间——甲产品  18900"
+      ],
+      "analysis": "借：自制半成品-甲半成品 14000 贷：基本生产成本——一车间——甲产品 14000 借：基本生产成本——二车间——甲产品 18900 贷：自制半成品——甲半成品 18900 借：库存商品 36750 贷：基本生产成本——二车间——甲产品 36750",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "某工业企业大量生产甲产品。生产分为两个步骤，分别由第一和第二两个车间进行。第一车间为第二车间提供半成品，第二车间将半成品加工成为产成品。该厂为了加强成本管理，采用逐步结转分步法按照生产步骤(车间)计算产品成本。该厂第一、二车间产品成本明细账部分资料如下表所示：\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_1.jpg' style='max-width:98%; width:auto;'>\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_2.jpg' style='max-width:98%; width:auto;'>\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_3.jpg' style='max-width:98%; width:auto;'>\r\n要求：根据上述资料，不考虑其他因素，分析回答下列第(1)-(4)小题。第二车间产成品入库的会计分录为(   )。",
+      "options": [
+        "A.借：库存商品  27980\r\n        贷：基本生产成本——二车间——甲产品  27980",
+        "B.借：库存商品  33290\r\n        贷：基本生产成本——二车间——甲产品  33290",
+        "C.借：库存商品  38270\r\n        贷：基本生产成本——二车间——甲产品  38270",
+        "D.借：库存商品  36750\r\n        贷：基本生产成本——二车间——甲产品  36750"
+      ],
+      "analysis": "借：自制半成品-甲半成品 14000 贷：基本生产成本——一车间——甲产品 14000 借：基本生产成本——二车间——甲产品 18900 贷：自制半成品——甲半成品 18900 借：库存商品 36750 贷：基本生产成本——二车间——甲产品 36750",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "某工业企业大量生产甲产品。生产分为两个步骤，分别由第一和第二两个车间进行。第一车间为第二车间提供半成品，第二车间将半成品加工成为产成品。该厂为了加强成本管理，采用逐步结转分步法按照生产步骤(车间)计算产品成本。该厂第一、二车间产品成本明细账部分资料如下表所示：\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_1.jpg' style='max-width:98%; width:auto;'>\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_2.jpg' style='max-width:98%; width:auto;'>\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_269_3.jpg' style='max-width:98%; width:auto;'>\r\n要求：根据上述资料，不考虑其他因素，分析回答下列第(1)-(4)小题。甲产品本月单位成本为(   )元。",
+      "options": [
+        "A.85",
+        "B.95",
+        "C.105",
+        "D.115"
+      ],
+      "analysis": "借：自制半成品-甲半成品 14000 贷：基本生产成本——一车间——甲产品 14000 借：基本生产成本——二车间——甲产品 18900 贷：自制半成品——甲半成品 18900 借：库存商品 36750 贷：基本生产成本——二车间——甲产品 36750",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "甲公司2013年3月份计划成本和2013年3月份实际发生的材料、工时消耗和材料单价、每小时工资成本如下表所示：\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_271.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_财务/images/CK671_271.jpg' style='max-width:98%; width:auto;'>\r\n要求：根据上述资料，不考虑其他因素，分析回答下列第(1)-(6)小题。材料消耗数量变动对单位成本的影响为(   )元。",
+      "options": [
+        "A.1200",
+        "B.2000",
+        "C.-1200",
+        "D.-2000"
+      ],
+      "analysis": "(1)材料消耗数量变动对单位成本的影响=(110-100)×200=2000(元)。 (2)材料价格变动对单位成本的影响=110×(180-200)=-2200(元)。 (3)单位产品的直接材料差异=2000+(-2200)=-200(元)。 (4)单位产品所耗工时变动对单位成本的影响=(40-50)×16=-160(元)。 (5)每小时工资成本变动对单位成本的影响=40×(20-16)=160(元)。 (6)单位产品所耗工时变动和每小时工资成本变动对单位成本的影响=-160+160=0(元)。",
+      "answer": "B"
+    }
+  ]
+}

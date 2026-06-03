@@ -1,0 +1,74 @@
+{
+  "id": "4",
+  "title": "习题1",
+  "total": 5,
+  "chapter_total": 102,
+  "actual_total": 102,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列哪项不属于内分泌疾病的功能检查手段",
+      "options": [
+        "A.物质代谢的平衡试验",
+        "B.血中激素水平的检测",
+        "C.血中有关内分泌组织抗体的检测",
+        "D.尿中激素代谢产物的测定",
+        "E.内分泌组织的兴奋与抑制试验"
+      ],
+      "analysis": "血中内分泌组织抗体的检查属于病因诊断，而不是功能诊断。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "对诊断垂体瘤相对来说最有价值的是",
+      "options": [
+        "A.CT扫描",
+        "B.MRI",
+        "C.X线摄片",
+        "D.激素测定",
+        "E.动态试验"
+      ],
+      "analysis": "MRI不仅可发现直径3mm的微腺瘤，而且可显示下丘脑结构，对诊断垂体瘤最有价值。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "不能用于中枢性尿崩症治疗的是",
+      "options": [
+        "A.氢氯噻嗪",
+        "B.鞣酸加压素深部肌内注射",
+        "C.去氨加压素口服或注射",
+        "D.对颅内肿瘤进行相应治疗",
+        "E.短期使用加压素水剂每日相隔3～6小时，皮下注射3～4次"
+      ],
+      "analysis": "氢氯噻嗪作用机制可能是由于尿中排钠增加，体内缺钠，肾近曲小管重吸收增加，到达远曲小管的原尿减少，因而尿量减少，对肾性尿崩症有效。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "女性Graves病患者，应用他巴唑治疗，一个月后症状缓解，但甲状腺肿及突眼加重，此时最适当的治疗措施是",
+      "options": [
+        "A.加大他巴唑用量",
+        "B.改用丙硫氧嘧啶",
+        "C.应用<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/~131.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/~131.jpg' style='max-width:98%; width:auto;'>Ⅰ治疗",
+        "D.改用普萘洛尔",
+        "E.加小剂量甲状腺激素"
+      ],
+      "analysis": "Graves病患者应用甲巯咪唑治疗一个月后症状缓解，但甲状腺肿及突眼加重，这是由于L、T4减少后对TSH反馈抑制减弱，以致分泌TSH偏多使腺体增生肥大及突眼，此时宜加小剂量甲状腺激素，其他治疗措施都无疗效。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "一位疑有甲亢的病人，2个月前曾作胆囊造影，为确定有无甲亢，下列哪项试验最有价值",
+      "options": [
+        "A.甲状腺摄<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/~131.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/~131.jpg' style='max-width:98%; width:auto;'>Ⅰ率",
+        "B.血清蛋白结合碘",
+        "C.甲状腺激素结合试验",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/3.jpg' style='max-width:98%; width:auto;'>、T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/4.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/4.jpg' style='max-width:98%; width:auto;'>",
+        "E.以上均无价值"
+      ],
+      "analysis": "T、T检查的结果不受以前是否用过碘剂的影响，而甲状腺摄Ⅰ率、血清蛋白结合碘和甲状腺激素结合试验都因曾用过碘剂而受影响。此病人2个月前曾做过胆囊造影，造影剂是碘剂，因而T、T应该最有价值。",
+      "answer": "D"
+    }
+  ]
+}

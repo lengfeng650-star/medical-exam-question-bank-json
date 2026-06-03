@@ -1,0 +1,74 @@
+{
+  "id": "723",
+  "title": "生物化学（3）",
+  "total": 5,
+  "chapter_total": 59,
+  "actual_total": 59,
+  "questions": [
+    {
+      "index": 1,
+      "title": "生物体内氨基酸脱氨基的主要方式为",
+      "options": [
+        "A.氧化脱氨基",
+        "B.还原脱氨基",
+        "C.直接脱氨基",
+        "D.转氨基",
+        "E.联合脱氨基"
+      ],
+      "analysis": "本题要点是氨基酸的脱氨基作用。氨基酸脱氨基作用的形式有氧化脱氨基作用、转氨基作用、联合脱氨基作用及嘌呤核苷酸循环，其中联合脱氨基作用是氨基酸脱氨基的主要方式。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "不出现于蛋白质中的氨基酸是",
+      "options": [
+        "A.半胱氨酸",
+        "B.胱氨酸",
+        "C.瓜氨酸",
+        "D.精氨酸",
+        "E.赖氨酸"
+      ],
+      "analysis": "瓜氨酸是一种非蛋白质氨基酸，它主要参与尿素循环（鸟苷酸循环），是尿素合成过程中的一个中间产物。它不出现在天然蛋白质的氨基酸序列中。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "哺乳类动物体内氨的主要去路是",
+      "options": [
+        "A.渗入肠道",
+        "B.在肝中合成尿素",
+        "C.经肾泌氨随尿排出",
+        "D.生成谷氨酰胺",
+        "E.合成非必需氨基酸"
+      ],
+      "analysis": "氨在体内的主要代谢去路是合成尿素。这一过程主要发生在肝脏，通过鸟氨酸循环将氨转化为无毒的尿素。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "参与核苷酸组成的主要碱基不包括",
+      "options": [
+        "A.腺嘌呤",
+        "B.鸟嘌呤",
+        "C.黄嘌呤",
+        "D.胞嘧啶",
+        "E.胸腺嘧啶"
+      ],
+      "analysis": "参与核苷酸组成的主要碱基有5种，属于嘌呤类化合物的碱基有腺嘌呤和鸟嘌呤，属于嘧啶类化合物的碱基有胞嘧啶、尿嘧啶和胸腺嘧啶。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "三羧酸循环最重要的生理意义是",
+      "options": [
+        "A.产生CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/2.jpg' style='max-width:98%; width:auto;'>供机体生物合成需要",
+        "B.产生H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/2.jpg' style='max-width:98%; width:auto;'>O供机体利用",
+        "C.脂肪合成的主要途径",
+        "D.消除乙酰辅酶A，防止其在体内堆积",
+        "E.糖、脂肪和蛋白质彻底氧化的共同途径"
+      ],
+      "analysis": "三羧酸循环是由线粒体内一系列反应构成的循环反应系统。糖、脂肪、蛋白质在体内的分解代谢最终都将产生乙酰CoA,然后进入三羧酸循环进行氧化供能。所以三羧酸循环最重要的生理意义是糖、脂肪和蛋白质彻底氧化的共同途径。",
+      "answer": "E"
+    }
+  ]
+}

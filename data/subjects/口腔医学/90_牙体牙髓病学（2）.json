@@ -1,0 +1,74 @@
+{
+  "id": "90",
+  "title": "牙体牙髓病学（2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "脱色疗法常使用的药物为",
+      "options": [
+        "A.40%氧化脲",
+        "B.40%过氧化氢",
+        "C.30%氧化脲",
+        "D.30%过氧化氢",
+        "E.30%过氧化氢+40%氧化脲"
+      ],
+      "analysis": "过氧化氢是最常见的漂白剂。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "根面龋患龋率最高的人群为",
+      "options": [
+        "A.儿童",
+        "B.青少年",
+        "C.成年人",
+        "D.老年人",
+        "E.40岁以上男性人群"
+      ],
+      "analysis": "老年人牙龈退缩，根面外露，较易发生根面龋。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "下列各项中，哪一项不是深龋的临床表现",
+      "options": [
+        "A.冷热刺激痛",
+        "B.对酸甜食物敏感",
+        "C.偶尔自发痛",
+        "D.食物嵌塞痛",
+        "E.牙髓活力测试正常"
+      ],
+      "analysis": "深龋主要表现为冷、热和化学刺激产生疼痛，应注意其与牙髓炎的鉴别。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "下列窝洞属于G．V．Black分类法中Ⅰ类洞的是",
+      "options": [
+        "A.下颌磨牙<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_口腔医学/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_口腔医学/images/yahe.jpg' style='max-width:98%; width:auto;'>面洞",
+        "B.下磨牙颊沟龋",
+        "C.上前牙腭面洞",
+        "D.A+B",
+        "E.A+B+C"
+      ],
+      "analysis": "Ⅰ类洞为发生在所有牙面发育点隙裂沟的龋损所备成的窝洞。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "第三、四代粘接剂对牙本质的固位作用产生于",
+      "options": [
+        "A.微机械嵌合",
+        "B.化合键",
+        "C.分子间引力",
+        "D.氢键",
+        "E.范德华力"
+      ],
+      "analysis": "釉质经酸处理后，由光滑表面变成具有高表面自由能的蜂窝状表面，低黏度树脂借助毛细管作用渗入微孔中，然后聚合，形成树脂-釉质的微机械嵌合。",
+      "answer": "A"
+    }
+  ]
+}

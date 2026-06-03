@@ -1,0 +1,74 @@
+{
+  "id": "10",
+  "title": "卫生统计学（1）",
+  "total": 5,
+  "chapter_total": 115,
+  "actual_total": 115,
+  "questions": [
+    {
+      "index": 1,
+      "title": "计量资料配对t检验的无效假设(双侧检验)可写为(  )",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_575.png' src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_575.png' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_576.png' src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_576.png' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_577.png' src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_577.png' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_578.png' src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_578.png' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_579.png' src='https://h5.img.zhukao.com.cn/M/人评/M_人评_医院管理(中级)/images/KSB_579.png' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "配对t检验是对每对数据的差值进行检验，理论上，若两处理无差别，则差值d的总体均数μd应为0.",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "实验设计的基本原则(  )",
+      "options": [
+        "A.随机化、重复、设置对照",
+        "B.随机化、盲法、配对",
+        "C.重复、随机化、配对",
+        "D.齐同、均衡、随机化",
+        "E.随机化、盲法、设置对照"
+      ],
+      "analysis": "医学统计学中实验设计的基本原则包括随机、重复、对照。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "关于基于秩次的非参数检验，下列说法错误的是(  )。",
+      "options": [
+        "A.符号秩和检验中，差值为零不参加编秩",
+        "B.两样本比较的秩和检验方法中的正态近似法为参数检验",
+        "C.当符合正态假定时，非参数检验犯Ⅱ类错误的概率较参数检验大",
+        "D.当样本足够大时，秩和分布近似正态",
+        "E.秩和检验适用于检验等级资料、可排序资料和分布不明资料的差异"
+      ],
+      "analysis": "A选项正确，符号秩和检验（Wilcoxon signed-rank test）中，差值为零的数据不提供排序信息，故不参与编秩。B选项错误，两样本比较的秩和检验中的正态近似法是在样本量较大时，利用正态分布近似计算P值的一种方法，但其本质仍属于非参数检验，而参数检验需基于特定的总体分布假设（如t检验要求正态分布），因此“正态近似法为参数检验”的说法不正确。C选项正确，当数据符合正态假定时，参数检验（如t检验）的效能（power）高于非参数检验，因此非参数检验犯Ⅱ类错误（即假阴性）的概率更大。D选项正确，根据中心极限定理，当样本量足够大时，秩和统计量的分布近似正态分布。E选项正确，秩和检验不依赖数据的分布形式，适用于等级资料、可排序资料以及分布未知或不满足参数检验条件的资料。综上，错误的是B选项。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "描述偏态分布资料的离散趋势宜选用的方法是(  )。",
+      "options": [
+        "A.极差",
+        "B.标准差",
+        "C.变异系数",
+        "D.四分位数间距",
+        "E.方差"
+      ],
+      "analysis": "偏态分布资料通常不服从正态分布，存在不对称性，可能包含异常值或极端值。描述此类资料的离散趋势时，宜选用稳健的统计量，避免受异常值或分布形状的过度影响。四分位数间距（IQR）是上四分位数与下四分位数之差，反映了中间50%数据的离散程度，对异常值不敏感，适用于偏态分布资料。其他选项中，极差（A）受极端值影响大，稳定性差；标准差（B）和方差（E）均基于均值计算，适用于正态分布或对称分布资料，对偏态分布敏感；变异系数（C）是标准差与均值的比值，可用于比较不同单位或均数的资料，但也假设数据分布相对对称。因此，描述偏态分布资料的离散趋势宜选用四分位数间距。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "在成组设计两样本比较的秩和检验中，如编秩次时遇实测值相同，但分属于两组，则应(  )。",
+      "options": [
+        "A.依顺序编秩",
+        "B.弃去不计",
+        "C.以实测值作为秩次",
+        "D.与邻近数值合并，再重新编秩",
+        "E.取其平均秩次"
+      ],
+      "analysis": "秩和检验是一种非参数检验方法，用于比较两个独立样本的分布是否相同。编秩时，需将两组数据混合后从小到大排序，并赋予秩次。当出现相同实测值（即“结”）时，无论这些相同值是否属于同一组，都应取这些相同值所占位置序号的平均数作为它们的秩次（称为“平均秩次”）。例如，两个相同值分别位于第3和第4位，则两者的秩次均为(3+4)/2=3.5。这种做法能避免因随意编秩引入的偏差，确保检验结果的准确性。其他选项均不符合秩和检验的编秩规则：A（依顺序编秩）会人为夸大差异；B（弃去不计）会损失信息；C（以实测值作为秩次）混淆了原始值与秩次；D（与邻近数值合并）非标准统计方法。",
+      "answer": "E"
+    }
+  ]
+}

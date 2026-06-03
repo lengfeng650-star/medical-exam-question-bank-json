@@ -1,0 +1,74 @@
+{
+  "id": "233",
+  "title": "理化检验技术（综合1）",
+  "total": 5,
+  "chapter_total": 79,
+  "actual_total": 79,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列分子和离子中，电子数相同的一组是",
+      "options": [
+        "A.NH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB3.jpg' style='max-width:98%; width:auto;'>和Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "B.CO和Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian.jpg' style='max-width:98%; width:auto;'>",
+        "C.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' style='max-width:98%; width:auto;'>和Mg<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2jia.jpg' style='max-width:98%; width:auto;'>",
+        "D.CO和Al<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB3jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB3jia.jpg' style='max-width:98%; width:auto;'>",
+        "E.CO和Mg<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2jia.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "上述各分子和离子的电子数分别为：NH为10，Na为10，CO为14，Cl为18，CO为22，Mg为10，Al为10。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "在葡萄糖酸钙、碳酸钙、柠檬酸钙、乳酸钙、磷酸氢钙中，含钙量最多的钙盐是",
+      "options": [
+        "A.葡萄糖酸钙",
+        "B.柠檬酸钙",
+        "C.碳酸钙",
+        "D.磷酸氢钙",
+        "E.乳酸钙"
+      ],
+      "analysis": "碳酸钙中钙在分子量中的比例最高。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "用固体吸收剂管采样时，湿度可影响其最大采样体积。湿度增大引起最大采样体积",
+      "options": [
+        "A.成正比增大",
+        "B.不变",
+        "C.成指数增大",
+        "D.减小",
+        "E.不确定"
+      ],
+      "analysis": "湿度增大严重影响固体吸收剂的穿透容量和采样效率，使采样体积减小。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下列关于平行测定结果准确度与精密度的描述正确的是(    )。",
+      "options": [
+        "A.精密度高则没有随机误差",
+        "B.精密度高表明方法的重现性好",
+        "C.精密度高则准确度一定高",
+        "D.偶然误差不影响准确度",
+        "E.存在系统误差则精密度一定不高"
+      ],
+      "analysis": "准确度是指得到的测定结果与真实值之间的接近程度。精密度是指使用同种备用样品进行重复测定所得到的结果之间的重现性。测量精确度高，是指偶然误差与系统误差都比较小，这时测量数据比较集中在真值附近。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "化学定性分析对照试验的目的是",
+      "options": [
+        "A.检查试剂和试验用水",
+        "B.检查试验用具",
+        "C.检查试剂和反应条件",
+        "D.检查样品预处理",
+        "E.检查操作过程"
+      ],
+      "analysis": "对照试验：就是比对标准物质的测定，来矫正或判定实际样品的测定结果的准确性，目的是判定可比性，有没有显著差异。故选C，检验试剂和反应条件。",
+      "answer": "C"
+    }
+  ]
+}

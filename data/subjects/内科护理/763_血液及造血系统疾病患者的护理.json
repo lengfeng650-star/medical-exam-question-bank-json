@@ -1,0 +1,74 @@
+{
+  "id": "763",
+  "title": "血液及造血系统疾病患者的护理",
+  "total": 5,
+  "chapter_total": 118,
+  "actual_total": 118,
+  "questions": [
+    {
+      "index": 1,
+      "title": "再生障碍性贫血诊断最有力的证据是",
+      "options": [
+        "A.血象三系减低",
+        "B.有贫血、出血和感染",
+        "C.骨髓涂片呈增生不良、巨核细胞缺如",
+        "D.肝脾淋巴结不肿大",
+        "E.网织红细胞减少"
+      ],
+      "analysis": "再生障碍性贫血是一种由多种原因引起的骨髓造血功能衰竭征，其骨髓象可见巨核细胞明显减少或缺如，典型血象呈正细胞正色素性贫血、全血细胞减少，但三系细胞减少的程度不同，是诊断再生障碍性贫血最有力的证据。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "可引起再生障碍性贫血的病毒最主要是",
+      "options": [
+        "A.EB病毒",
+        "B.流感病毒",
+        "C.麻疹病毒",
+        "D.风疹病毒",
+        "E.肝炎病毒"
+      ],
+      "analysis": "病毒感染：各型肝炎病毒、EB病 毒 、巨细胞病毒、登革热病毒、微小病毒B19等均可引起再障 。其中以病毒性肝炎与再障的关系较明确，主要与丙型肝炎有关，其次是乙型肝炎，临床 上又称为病毒性肝炎相关性再障，预后较差。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "营养性巨幼红细胞性贫血的骨髓象最有特征性的改变是",
+      "options": [
+        "A.幼红细胞胞浆发育落后于胞核",
+        "B.幼红细胞巨幼变",
+        "C.网状细胞增生",
+        "D.粒细胞形态不受影响",
+        "E.细胞浆嗜碱性增强"
+      ],
+      "analysis": "骨髓象骨髓增生活跃，以红系增生为主，可见各阶段巨幼红细胞；贫血越严重，红系 细胞与巨幼红细胞的比例越高；细胞核发育晚于细 质（胞浆），称 “核幼浆老”现象。粒系可 见巨中、晚幼粒细胞，巨杆状核粒细胞，成熟粒细胞分叶过多；巨核细胞体积增大，分叶过多。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "患者，女，32岁。消化性溃疡3年。血象：血红蛋白90g/L，红细胞3.8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/SB12.jpg' style='max-width:98%; width:auto;'>/L，确诊为缺铁性贫血，此病的原因是",
+      "options": [
+        "A.蛋白丢失",
+        "B.慢性失血",
+        "C.营养不良",
+        "D.基因缺陷",
+        "E.缺维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB12.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "慢性失血是成年人缺铁性贫血最常见和最重要的病因，如消化性溃疡出血、痔出血、月经过多、钩虫病等。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "不属于营养性巨幼细胞贫血中维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB12.jpg' style='max-width:98%; width:auto;'>缺乏原因的是",
+      "options": [
+        "A.摄入不足",
+        "B.需要量增加",
+        "C.吸收障碍",
+        "D.供给不足",
+        "E.丢失过多"
+      ],
+      "analysis": "叶酸和B缺乏原因：①摄入量不足，与偏食、婴幼儿喂养不当、加热煮沸过度有关。②需要量增加，供给不足如婴幼儿、妊娠、哺乳期妇女。③吸收不良，利用障碍如小肠病变、使用抗叶酸药物等。",
+      "answer": "E"
+    }
+  ]
+}

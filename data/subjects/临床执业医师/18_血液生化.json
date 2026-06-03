@@ -1,0 +1,74 @@
+{
+  "id": "18",
+  "title": "血液生化",
+  "total": 5,
+  "chapter_total": 21,
+  "actual_total": 21,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于血红素合成的叙述，正确的是",
+      "options": [
+        "A.合成原料为脂肪酸、甘氨酸、Fe<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SB2jia.jpg' style='max-width:98%; width:auto;'>",
+        "B.中间产物转变主要经过加水、加氢反应",
+        "C.合成部位是细胞核",
+        "D.ALA合酶的辅酶NADH",
+        "E.ALA合酶是血红素合成的限速酶"
+      ],
+      "analysis": "血红素的合成过程可分为4步，第一步和最后一步反应在线粒体内进行，其他反应在胞液中进行。合成原料有琥珀酰CoA、甘氨酸、Fe，限速酶为ALA合酶，辅酶为磷酸吡哆醛，中间产物转变主要经过脱水、加氢反应。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "在血清蛋白电泳中，泳动最慢的蛋白质是",
+      "options": [
+        "A.清蛋白",
+        "B.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' style='max-width:98%; width:auto;'>球蛋白",
+        "C.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB2.jpg' style='max-width:98%; width:auto;'>球蛋白",
+        "D.β球蛋白",
+        "E.γ球蛋白"
+      ],
+      "analysis": "通过电泳可将血清蛋白质分为5条区带，从阳极端到阴极端开始依次为清蛋白、α球蛋白、α球蛋白、β球蛋白和γ球蛋白。清蛋白分子量小，所带电荷相对较多，在电场中最先向阳极泳动；γ球蛋白分子量大，泳动速度最慢。答案选E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "不属于APP的物质是",
+      "options": [
+        "A.转铁蛋白",
+        "B.CRP",
+        "C.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' style='max-width:98%; width:auto;'>抗胰蛋白酶",
+        "D.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' style='max-width:98%; width:auto;'>酸性蛋白",
+        "E.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB2.jpg' style='max-width:98%; width:auto;'>酸性蛋白"
+      ],
+      "analysis": "APP为急性时相蛋白质，是在急性炎症或损伤时，有些血浆蛋白水平会升高。包括C-反应蛋白(CRP)、α-抗胰蛋白酶、结合珠蛋白、α酸性蛋白和纤维蛋白原等。不包括转铁蛋白。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "成熟红细胞的主要供能物质是",
+      "options": [
+        "A.糖原",
+        "B.葡萄糖",
+        "C.脂酸",
+        "D.氨基酸",
+        "E.脂肪"
+      ],
+      "analysis": "成熟红细胞除质膜和胞质外，无其他细胞器，其代谢比一般细胞单纯。葡萄糖是其主要能量物质。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "成熟红细胞获得能量的唯一途径是",
+      "options": [
+        "A.糖有氧氧化",
+        "B.脂代谢",
+        "C.磷酸戊糖途径",
+        "D.磷脂代谢",
+        "E.糖酵解"
+      ],
+      "analysis": "成熟红细胞缺乏细胞器，不能进行糖的有氧氧化，只能利用葡萄糖进行无氧酵解供能。糖酵解是红细胞获得能量的唯一途径，红细胞内的糖酵解途径还存在侧支循环2，3-二磷酸甘油酸旁路，虽也供能，但其主要功能是调节血红蛋白的运氧功能。红细胞内磷酸戊糖途径主要是产生NADPH+H，该途径是产生NADPH的唯一途径。NADPH使红细胞免遭外源性和内源性氧化剂的损害。成熟红细胞不能从头合成脂肪酸，但膜脂的不断更新是红细胞生存的必要条件。",
+      "answer": "E"
+    }
+  ]
+}

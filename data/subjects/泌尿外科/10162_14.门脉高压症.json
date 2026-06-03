@@ -1,0 +1,74 @@
+{
+  "id": "10162",
+  "title": "14.门脉高压症",
+  "total": 5,
+  "chapter_total": 156,
+  "actual_total": 156,
+  "questions": [
+    {
+      "index": 1,
+      "title": "门静脉的正常压力范围是",
+      "options": [
+        "A.5~9cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "B.5~12cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "C.13~24cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "D.10~25cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "E.20~30cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O"
+      ],
+      "analysis": "门静脉正常压力13~24cmHO,超过29cmHO为门静脉高压。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "有关门静脉高压症，以下描述正确的是",
+      "options": [
+        "A.门静脉平均压约25cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "B.门静脉正常压力比肝静脉压高10cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "C.门静脉高压时，压力大都增至25~30cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_泌尿外科/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "D.肝静脉压力梯度(HVPG)不超过12mmHg时，食管-胃底曲张静脉很少破裂出血",
+        "E.门静脉高压时其属支压力较门静脉主干逐渐增高"
+      ],
+      "analysis": "门静脉平均压18cmHO，比肝静脉压高5~9cmHO,门静脉高压时,压力大都增至30~50cmHO,肝静脉压力梯度(HVPG)不超过12mmHg时，食管-胃底曲张静脉很少破裂出血，门静脉及其属支无静脉瓣。因此，门静脉高压时可通过其属支测定门静脉压力。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "有关门静脉系统组成的描述，正确的是",
+      "options": [
+        "A.门静脉主干由脾静脉、肠系膜下静脉汇合而成",
+        "B.门静脉主干由肠系膜上静脉、肠系膜下静脉汇合而成",
+        "C.门静脉主干由肠系膜上、下静脉和脾静脉汇合而成",
+        "D.胃冠状静脉不属于门静脉属支",
+        "E.正常情况下脾静脉血流量约占门静脉的80%"
+      ],
+      "analysis": "门静脉主干由肠系膜上静脉、肠系膜下静脉和脾静脉汇合而成，其中约20%的血液来自脾静脉。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "下列属于门静脉系统的静脉血管是",
+      "options": [
+        "A.直肠下静脉",
+        "B.卵巢静脉",
+        "C.肾上腺静脉",
+        "D.髂内静脉",
+        "E.肠系膜下静脉"
+      ],
+      "analysis": "直肠下静脉汇入髂内静脉，肾上腺静脉、卵巢静脉汇入肾静脉，最后均汇入下腔静脉回流至右心，不属于门静脉系统。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "门静脉高压症的侧支循环包括",
+      "options": [
+        "A.胃底、食管下段交通支、肠系膜血管交通支",
+        "B.直肠下端、肛管交通支、肠系膜血管交通支",
+        "C.前腹壁交通支、肠系膜上血管交通支",
+        "D.腹膜后交通支、肠系膜下血管交通支",
+        "E.直肠下端、肛管交通支、胃底、食管下段交通支"
+      ],
+      "analysis": "门静脉高压症的主要侧支循环不包括肠系膜血管交通支。",
+      "answer": "E"
+    }
+  ]
+}

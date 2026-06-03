@@ -1,0 +1,74 @@
+{
+  "id": "461",
+  "title": "MRI（4）",
+  "total": 5,
+  "chapter_total": 103,
+  "actual_total": 103,
+  "questions": [
+    {
+      "index": 1,
+      "title": "女，41岁，阵发性头痛伴恶心、呕吐20余天，MRI影像如图，最可能的诊断为   (   )\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/TJ-04971.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/TJ-04971.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/TJ-04972.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/TJ-04972.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/TJ-04973.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/TJ-04973.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/TJ-04974.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/TJ-04974.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.双侧筛窦息肉",
+        "B.双侧筛窦炎",
+        "C.双侧筛窦未见明显异常",
+        "D.双侧筛窦真菌感染",
+        "E.双侧筛窦过敏性炎症"
+      ],
+      "analysis": "患者为41岁女性，主要症状为阵发性头痛伴恶心、呕吐20余天。头痛位于前额或眶周区域常见于筛窦炎，因筛窦位于眼眶内侧和颅底，炎症可刺激邻近硬脑膜或通过神经反射引起头痛，严重时可能引发颅内压增高样症状（如恶心、呕吐）。MRI影像（常规T1、T2及增强序列）通常显示双侧筛窦黏膜弥漫性或局限性增厚，T2WI呈高信号（水肿），增强后黏膜明显强化，窦腔内可见液性信号或软组织影，窦壁骨质一般完整。筛窦息肉多为单侧或局限性隆起病灶，病程较长；真菌感染常伴有点状钙化或特征性低信号；过敏性炎症多与过敏史相关，黏膜水肿更显著但强化较弱；未见明显异常与症状不符。因此，结合临床与影像，最可能诊断为双侧筛窦炎。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "下面哪项不是肺部及纵隔MRI扫描技术",
+      "options": [
+        "A.相关准备安装心电门控或周围门控",
+        "B.若使用呼吸门控技术，将呼吸感应器置于患者胸部",
+        "C.线圈体部相控阵线圈、体线圈",
+        "D.扫描技术常规做横断及斜冠状方位",
+        "E.多采用快速序列屏气采集，或采用呼吸门控技术采集"
+      ],
+      "analysis": "本题考察肺部及纵隔MRI扫描技术的非正确操作。 A. 正确。心电门控或周围门控常用于减少心脏搏动伪影，是相关准备的一部分。 B. 错误。使用呼吸门控技术时，呼吸感应器（如呼吸门控带）应置于患者腹部（通常为上腹部），以更准确地监测呼吸运动周期，置于胸部不合适。 C. 正确。体部相控阵线圈或体线圈是常用的接收线圈，以获得足够的信噪比和覆盖范围。 D. 正确。常规扫描方位包括横断位和斜冠状位（平行于气管及大血管走行方向），有利于显示纵隔及肺门结构。 E. 正确。为减少呼吸运动伪影，常采用快速序列屏气采集，或使用呼吸门控技术进行同步采集。 因此，不属于肺部及纵隔MRI扫描技术正确描述的是B选项。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "用SE序列时血流信号低的原因是   (   )",
+      "options": [
+        "A.血管平行于切层面",
+        "B.血管垂直或近乎垂直切面",
+        "C.湍流",
+        "D.流速引起去相位",
+        "E.以上全对"
+      ],
+      "analysis": "在自旋回波（SE）序列中，血流信号低的原因包括： 1. **血管平行于切层面**：血液在成像层面内停留时间较长，部分血液可能经历多次射频激发而产生饱和效应，同时流动的血液也可能在回波采集时已流出层面，导致信号降低。 2. **血管垂直或近乎垂直切面**：血液快速流出成像层面，在施加90°和180°脉冲之间或180°脉冲至回波采集期间流出，导致信号丢失（流空效应）。 3. **湍流**：血流方向、速度紊乱，引起质子失相位，信号衰减。 4. **流速引起去相位**：即使层流状态下，速度梯度也会导致质子横向磁化相位分散，信号减弱。 因此，A、B、C、D均为SE序列血流信号低的正确原因，故答案为E（以上全对）。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "结合水的运动频率接近于Larmor频率，因此相对于自由水其   (   )",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>弛豫慢，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>值短",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>弛豫慢，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>值长",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>弛豫快，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>值短",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>弛豫快，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>值长",
+        "E.以上均不是"
+      ],
+      "analysis": "在MRI中，弛豫时间受水分子运动频率的影响。Larmor频率是原子核在静磁场中的进动频率。当水分子的运动频率接近Larmor频率时，能量传递效率最高，弛豫速率最快。结合水因与生物大分子（如蛋白质）相互作用，其运动频率降低，接近Larmor频率，因此T1弛豫效率高，弛豫加快，T1值缩短；而自由水运动频率远高于Larmor频率，弛豫效率低，T1弛豫慢，T1值长。故相对于自由水，结合水的T1弛豫快，T1值短，选项C正确。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "与部分容积效应无关的内容是哪个   (   )",
+      "options": [
+        "A.质子密度差别大的易发生",
+        "B.高信号的小病灶位于低信号中",
+        "C.低信号的小病灶位于高信号中",
+        "D.薄层可改善",
+        "E.改变选层位置可改善"
+      ],
+      "analysis": "部分容积效应是指MRI成像中，当一个扫描层厚内包含两种或以上不同信号强度的组织时，所测得的信号为这些组织信号的平均值，导致小病灶信号被周围组织信号“稀释”而显示不清。 - **A选项错误**：部分容积效应的发生主要取决于组织间的信号强度差异，信号强度受质子密度、T1值、T2值、流动效应等多种因素共同影响，并非单纯由质子密度差别决定。 - **B选项正确**：高信号小病灶位于低信号背景中，病灶信号易被周围低信号平均而显示不清，是部分容积效应的典型表现。 - **C选项正确**：低信号小病灶位于高信号背景中，同样易被周围高信号平均而掩盖。 - **D选项正确**：采用薄层扫描可减少层厚内不同组织的混合，从而减轻部分容积效应。 - **E选项正确**：改变选层位置可使病灶位于层面中心，避免处于边缘与周围组织混合，也能改善部分容积效应。 因此，与部分容积效应无关的选项是A。",
+      "answer": "A"
+    }
+  ]
+}

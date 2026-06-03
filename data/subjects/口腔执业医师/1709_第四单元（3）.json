@@ -1,0 +1,74 @@
+{
+  "id": "1709",
+  "title": "第四单元（3）",
+  "total": 5,
+  "chapter_total": 130,
+  "actual_total": 130,
+  "questions": [
+    {
+      "index": 1,
+      "title": "一患者戴用全口义齿1周，主诉咬合疼痛，定位不明确。检查：黏膜未见红肿或溃疡部位，基托边缘伸展合适，做正中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/YS465_3_0_1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/YS465_3_0_1.jpg' style='max-width:98%; width:auto;'>咬合时，上颌义齿有明显扭转，问题是（）",
+      "options": [
+        "A.基托不密合",
+        "B.基托翘动",
+        "C.侧方<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/YS465_3_0_1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/YS465_3_0_1.jpg' style='max-width:98%; width:auto;'>早接触",
+        "D.前伸<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/YS465_3_0_1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/YS465_3_0_1.jpg' style='max-width:98%; width:auto;'>干扰",
+        "E.正中关系有误"
+      ],
+      "analysis": "患者在做正中咬合时，上颌义齿有明显扭转，所以正中有问题，当患者做侧方咬合时如出现明显扭转、动度则说明侧方有干扰。这也是在临床上选磨的步骤，先选磨正中的早接触，再选磨侧方的干扰，最后选择前伸的干扰的选磨。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "与大气压力作用无关的是（）",
+      "options": [
+        "A.基托与黏膜的接触面积",
+        "B.基托与黏膜的密合度",
+        "C.义齿边缘封闭效果",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/YS465_3_0_1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/YS465_3_0_1.jpg' style='max-width:98%; width:auto;'>力大小",
+        "E.以上都对"
+      ],
+      "analysis": "大气压力：全口义齿基托边缘与周围的软组织始终保持紧密的接触，形成良好的边缘封闭，使空气不能进入基托与黏膜之间，在基托黏膜之间形成负压，在大气压力作用下，基托和组织密贴而使义齿获得固位。没有良好的边缘封闭就无大气压力作用可言。大气压力跟基托与黏膜的接触面积成正比。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "关于嵌体洞斜面的预备叙述正确的是（）",
+      "options": [
+        "A.斜面预备可以增加嵌体的密合性和封闭性",
+        "B.斜面预备可以去除洞缘无基釉，预防釉质折断",
+        "C.预备成45°斜面，宽度约1.5mm",
+        "D.斜面预备可以防止黏固剂溶解，减少微渗漏发生",
+        "E.以上都对"
+      ],
+      "analysis": "嵌体洞斜面的预备：斜面预备可以增加嵌体的密合性和封闭性；斜面预备可以去除洞缘无基釉，预防釉质折断；预备成45°斜面，宽度约1.5mm；斜面预备可以防止粘固剂溶解，减少微渗漏发生。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "舌下腺囊肿治疗中错误的是",
+      "options": [
+        "A.摘除舌下腺",
+        "B.口外型需从口外入路",
+        "C.口外型术后需加压包扎",
+        "D.囊壁可不摘除",
+        "E.舌下腺摘除后需放引流物"
+      ],
+      "analysis": "舌下腺摘除后不需放置引流。根治舌下腺囊肿的方法是切除舌下腺。口外型可在颌下区作切口也可行口内切口切除舌下腺。口外型将囊腔内的囊液吸净后要在颌下区加压包扎。舌下腺囊肿的囊壁可不完全去除，残留部分囊壁不致造成复发。 【该题针对“口外软组织囊肿★,综合（口外）”知识点进行考核】",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "不会影响全冠就位的情况是（  ）",
+      "options": [
+        "A.预备体有倒凹",
+        "B.全冠边缘短",
+        "C.铸造收缩",
+        "D.蜡型变形",
+        "E.邻接紧"
+      ],
+      "analysis": "全冠边缘短，不会造成就位困难，但是影响美观，易形成继发龋。",
+      "answer": "B"
+    }
+  ]
+}

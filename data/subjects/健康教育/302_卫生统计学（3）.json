@@ -1,0 +1,74 @@
+{
+  "id": "302",
+  "title": "卫生统计学（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "疾病统计中，“基本死因”的选择依据是",
+      "options": [
+        "A.死者最严重的疾病",
+        "B.死者最后发生的疾病",
+        "C.导致死亡的最重要的致死原因",
+        "D.死者同时患有的多种疾病",
+        "E.诊断明确的疾病"
+      ],
+      "analysis": "当死者患有多种疾病和损伤时，需选择一种最重要的致死原因作为基本死因，并按ICD-10归类规则分类，这是死因正确分类的基础，并非单纯依据疾病严重程度或发生顺序。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "残疾患病率的分子是",
+      "options": [
+        "A.残疾患者人数",
+        "B.时期内新发生的残疾病例数",
+        "C.接受治疗的残疾患者人数",
+        "D.治愈的残疾患者人数",
+        "E.检查人数"
+      ],
+      "analysis": "残疾患病率是指残疾患者人数与检查人数的比值（以100%为基数），属于频率型指标，分子为残疾患者人数，反映某一时点人群中残疾的现患情况。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "等级资料的变量值特征是",
+      "options": [
+        "A.定量的数值，有度量单位",
+        "B.互不相容的类别，无程度差异",
+        "C.互不相容的类别，有程度差异",
+        "D.连续变化的数值",
+        "E.离散的数值，无度量单位"
+      ],
+      "analysis": "等级资料（有序分类变量资料）的变量值是定性的，表现为互不相容的类别，且各类别之间存在程度上的差别；定量的数值、有度量单位是定量变量的特征，互不相容的类别且无程度差异是无序分类变量的特征，连续变化或离散的数值均属于定量变量的表现形式，故正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "若随机变量X服从参数为μ（μ>0）的Poisson分布，则其取值为非负整数X的概率由以下哪个公式描述？",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301756.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301756.png' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301802.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301802.png' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301806.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301806.png' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301807.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301807.png' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301808.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_健康教育/images/202512301808.png' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "Poisson分布是描述单位时间、空间内稀有事件发生次数的离散型概率分布。与其他分布的区分：选项D是二项分布的概率公式，描述n次独立试验中成功次数X的概率分布。选项E是正态分布的概率密度函数公式，描述连续型变量的分布。选项B和C均存在指数或阶乘位置的错误，不符合Poisson分布的定义。因此，描述Poisson分布概率的正确公式是A。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "人口性别比的定义是",
+      "options": [
+        "A.女性人口与男性人口的比值",
+        "B.男性人口与女性人口的比值",
+        "C.某年龄组男性人口与女性人口的比值",
+        "D.男性人口占总人口的百分比",
+        "E.女性人口占总人口的百分比"
+      ],
+      "analysis": "人口的性别比特指男性人口与女性人口的比值，是描述人口性别结构的核心指标，不同于性别构成比（某性别人口占总人口的百分比）。",
+      "answer": "B"
+    }
+  ]
+}

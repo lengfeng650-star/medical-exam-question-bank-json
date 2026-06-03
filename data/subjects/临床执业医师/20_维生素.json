@@ -1,0 +1,74 @@
+{
+  "id": "20",
+  "title": "维生素",
+  "total": 5,
+  "chapter_total": 12,
+  "actual_total": 12,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于维生素缺乏症的叙述，不正确的是",
+      "options": [
+        "A.维生素A缺乏--夜盲症",
+        "B.维生素D缺乏--软骨病",
+        "C.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' style='max-width:98%; width:auto;'>缺乏--脚气病",
+        "D.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB6.jpg' style='max-width:98%; width:auto;'>缺乏--口角炎",
+        "E.以上均不正确"
+      ],
+      "analysis": "口角炎是维生素B缺乏所致。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "在体内经肠道吸收后，几乎全部用于辅酶A合成的维生素是",
+      "options": [
+        "A.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' style='max-width:98%; width:auto;'>",
+        "B.烟酸",
+        "C.泛酸",
+        "D.核黄素",
+        "E.乙酸"
+      ],
+      "analysis": "泛酸在肠内被吸收后，经磷酸化并获得巯基乙胺而生成4-磷酸泛酰巯基乙胺，后者是辅酶A及酰基载体蛋白(ACP)的组成部分。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "关于Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SB2jia.jpg' style='max-width:98%; width:auto;'>的生理作用，正确的是",
+      "options": [
+        "A.增加神经肌肉兴奋性，增加心肌兴奋性",
+        "B.增加神经肌肉兴奋性，降低心肌兴奋性",
+        "C.降低神经肌肉兴奋性，增加心肌兴奋性",
+        "D.降低神经肌肉兴奋性，降低心肌兴奋性",
+        "E.降低神经肌肉兴奋性，增加骨骼兴奋性"
+      ],
+      "analysis": "Ca作为激素作用的第二信使调节细胞的功能，如肌肉的收缩、腺体的分泌、物质代谢、电解质转运及细胞生长等。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "血钙中直接发挥生理作用的物质为",
+      "options": [
+        "A.草酸钙",
+        "B.血浆蛋白结合钙",
+        "C.磷酸氢钙",
+        "D.氯离子",
+        "E.钙离子"
+      ],
+      "analysis": "血钙主要是指血浆钙，一般以结合钙和离子钙两种形式存在。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "不易发生脚气病的人群是",
+      "options": [
+        "A.高糖饮食人群",
+        "B.长期饮酒人群",
+        "C.食用粗谷粗粮人群",
+        "D.食用高度精细加工米面人群",
+        "E.以上都不正确"
+      ],
+      "analysis": "脚气病是由于缺乏维生素B。维生素B主要存在于种子外皮及胚芽中，加工过于精细的谷物容易造成维生素B丢失。",
+      "answer": "C"
+    }
+  ]
+}

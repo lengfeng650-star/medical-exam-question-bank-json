@@ -1,0 +1,69 @@
+{
+  "id": "107",
+  "title": "2016年真题",
+  "total": 5,
+  "chapter_total": 178,
+  "actual_total": 178,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列关于机体内环境稳态的描述，错误的是（　　）。",
+      "options": [
+        "A.稳态是一种动态平衡",
+        "B.稳态的维持是机体自我调节的结果",
+        "C.稳态调节中都有一个调定点",
+        "D.稳态是指细胞内液理化性质基本恒定"
+      ],
+      "analysis": "ABC三项，内环境稳态的维持是机体自我调节的结果，稳态并非固定不变，而是可在一定范围内保持动态平衡。维持稳态最重要的调节方式是负反馈调节，负反馈调节都有一个调定点。D项，稳态为机体内环境即细胞外液理化性质的基本恒定。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "在引起和维持细胞内外Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>、K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>不对等分布中起重要作用的膜蛋白是（　　）。",
+      "options": [
+        "A.载体",
+        "B.离子泵",
+        "C.膜受体",
+        "D.通道"
+      ],
+      "analysis": "维持细胞内外Na、K不对等分布中起作用的膜蛋白为钠泵，钠泵是哺乳动物细胞膜中普遍存在的离子泵。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "神经细胞的静息电位为－70mV，Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>平衡电位为＋60mV，Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>的电化学驱动力则为（　　）。",
+      "options": [
+        "A.－130mV",
+        "B.－10mV",
+        "C.＋10mV",
+        "D.＋130mV"
+      ],
+      "analysis": "钠离子的电化学驱动力＝静息电位－钠离子的平衡电位＝－70mV－（＋60mV）＝－130mV。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "风湿热时，红细胞沉降率加快的原因是（　　）。",
+      "options": [
+        "A.红细胞表面积/体积比增大",
+        "B.血浆白蛋白、卵磷脂含量增高",
+        "C.血浆纤维蛋白原、球蛋白含量增高",
+        "D.红细胞本身发生病变"
+      ],
+      "analysis": "A项，红细胞表面积/体积比与红细胞的可塑变形性有关，而与红细胞的沉降率无关。B项，血浆中白蛋白、卵磷脂的含量增多时可减慢红细胞沉降率。C项，血浆中纤维蛋白原、球蛋白的含量增高时，可加速红细胞沉降率。D项，红细胞沉降率与血浆成分有关，而与红细胞本身无关。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "阿司匹林通过减少TXA<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/XB2.jpg' style='max-width:98%; width:auto;'>合成而抗血小板聚集的作用环节是（　　）。",
+      "options": [
+        "A.抑制COX",
+        "B.抑制TXA2合成酶",
+        "C.抑制PGI2合成酶",
+        "D.抑制PLA2"
+      ],
+      "analysis": "阿司匹林可抑制COX（环加氧酶）而减少TXA（血栓烷A）的生成。",
+      "answer": "A"
+    }
+  ]
+}

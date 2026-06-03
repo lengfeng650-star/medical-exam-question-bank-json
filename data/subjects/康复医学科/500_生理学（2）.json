@@ -1,0 +1,74 @@
+{
+  "id": "500",
+  "title": "生理学（2）",
+  "total": 5,
+  "chapter_total": 77,
+  "actual_total": 77,
+  "questions": [
+    {
+      "index": 1,
+      "title": "伤害性刺激作用于皮肤时引起钝痛的过程是（　　）。",
+      "options": [
+        "A.痛觉第二阶段，属于Aδ纤维兴奋",
+        "B.痛觉的第一阶段，属于Aδ纤维兴奋",
+        "C.痛觉的第一阶段，属于C纤维兴奋",
+        "D.痛觉第二阶段，属于C纤维兴奋",
+        "E.痛觉第三阶段，属于Aδ和C纤维兴奋"
+      ],
+      "analysis": "从伤害性刺激到痛觉的产生，是经历一个短暂的不同性质的感觉过程，以皮肤感觉为例子，从触觉到锐痛的过程是痛觉的第一阶段，属于Aδ纤维兴奋，钝痛的出现为痛觉第二阶段，属于C纤维兴奋。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "以下关于突触后抑制，说法不正确的是（　　）。",
+      "options": [
+        "A.是由突触前末梢释放抑制性递质引起的",
+        "B.一个兴奋性神经元不能直接引起突触后神经元抑制",
+        "C.突触后膜产生部分去极化变化",
+        "D.突触后膜产生超极化变化",
+        "E.可分为回返性抑制和传入性抑制两种"
+      ],
+      "analysis": "C项，突触后膜产生去极化变化是突触前抑制的特点。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "下列不属于补体作用的是（　　）。",
+      "options": [
+        "A.炎症介质作用",
+        "B.溶菌和细胞毒作用",
+        "C.调理和免疫黏附作用",
+        "D.中和毒素作用",
+        "E.溶解某些病毒作用"
+      ],
+      "analysis": "补体的生物学作用包括：①细胞毒及溶菌、杀菌作用；②调理作用；③免疫黏附作用；④炎症介质作用；⑤中和及溶解病毒作用。体液中的抗体与相应抗原结合，从而发挥中和毒素和病毒作用，所以中和毒素是抗体的作用。因此答案选D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下列哪种细胞分泌胰岛素？（　　）",
+      "options": [
+        "A.胰岛α细胞和β细胞",
+        "B.胰腺腺细胞",
+        "C.胰岛β细胞",
+        "D.胰岛α细胞",
+        "E.胰腺腺细胞和α细胞"
+      ],
+      "analysis": "胰岛细胞主要有胰岛α细胞和胰岛β细胞。胰岛α细胞约占胰岛细胞的20%，分泌胰高血糖素。胰岛β细胞占胰岛细胞的60%～70%，分泌胰岛素。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "细胞膜内外的Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' style='max-width:98%; width:auto;'>和K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' style='max-width:98%; width:auto;'>浓度差的形成和维持是由于（　　）。",
+      "options": [
+        "A.膜在安静时K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' style='max-width:98%; width:auto;'>通透性大",
+        "B.膜在兴奋时Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' style='max-width:98%; width:auto;'>通透性增大",
+        "C.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' style='max-width:98%; width:auto;'>、K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' style='max-width:98%; width:auto;'>易化扩散的结果",
+        "D.膜上Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' style='max-width:98%; width:auto;'>-K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_康复医学科/images/SB＋.jpg' style='max-width:98%; width:auto;'>泵的作用",
+        "E.膜上ATP的作用"
+      ],
+      "analysis": "细胞膜上有Na-K泵的存在，它受到细胞膜内外Na和K浓度的精确控制，经常不断地将胞内多余的Na泵出和胞外多余的K泵入，从而形成和维持着细胞膜内外的正常Na和K的浓度差。",
+      "answer": "D"
+    }
+  ]
+}

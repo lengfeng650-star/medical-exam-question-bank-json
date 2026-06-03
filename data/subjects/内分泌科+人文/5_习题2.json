@@ -1,0 +1,74 @@
+{
+  "id": "5",
+  "title": "习题2",
+  "total": 5,
+  "chapter_total": 102,
+  "actual_total": 102,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，女，26岁，妊娠16周，心慌、怕热、多汗、易饿4周，查体：BP130/60mmHg，中等体型，皮肤潮红，手有细颤，轻度突眼，甲状腺弥漫性Ⅱ度肿大，血管杂音（+），心率110次/分。下列检查对确诊该患者为甲状腺功能亢进症最有意义的是",
+      "options": [
+        "A.血清TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "B.血清TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB4.jpg' style='max-width:98%; width:auto;'>",
+        "C.血清rT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "D.血清FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB131.jpg' style='max-width:98%; width:auto;'>I摄取率"
+      ],
+      "analysis": "血清TT、血清TT受TBG影响；血清FT、FT不受TBG影响，能直接反应甲状腺功能状态。血清TT为T在外周血的代谢产物，I摄取率用于甲状腺毒症病因的鉴别。故选D。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "患者，女，26岁，妊娠16周，心慌、怕热、多汗、易饿4周。查体：BP130/60mmHg，中等体型，皮肤潮红，手有细颤，轻度突眼，甲状腺弥漫性Ⅱ度肿大，血管杂音（+），心率110次/分，TSH5.0（正常范围0.27～4.20下同）MIU/ml，FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' style='max-width:98%; width:auto;'>13.34（2.0～4.4）pg/ml、FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB4.jpg' style='max-width:98%; width:auto;'>5.18（0.93～1.70）pg/ml诊断为妊娠合并甲状腺功能亢进症。甲亢的治疗选用",
+      "options": [
+        "A.甲状腺大部切除术",
+        "B.核素<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB131.jpg' style='max-width:98%; width:auto;'>I",
+        "C.丙基硫氧嘧啶",
+        "D.大剂量心得安",
+        "E.复方碘溶液"
+      ],
+      "analysis": "妊娠期甲亢治疗的目的是使母体达到轻微甲亢或甲状腺功能正常上限，并预防胎儿甲亢或甲减，药物首选丙基硫氧嘧啶，但剂量不宜过大，妊娠期甲亢一般不做手术，如需手术，一般在妊娠4～6个月进行。故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "患者，女，15岁，烦躁、怕热、多汗，体重减轻2个月。查体：BP120/60mmHg，体型偏瘦，皮肤潮湿，手有细颤，轻微突眼，甲状腺弥漫性Ⅰ度大，质地软，无触痛，可闻及轻度血管杂音，心率：108次/分，经甲状腺功能检查确诊为Graves病。首选的治疗是",
+      "options": [
+        "A.普萘洛尔",
+        "B.碘剂",
+        "C.丙硫氧嘧啶",
+        "D.核素<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB131.jpg' style='max-width:98%; width:auto;'>I",
+        "E.甲状腺大部切除"
+      ],
+      "analysis": "15岁，年轻患者，甲状腺弥漫性Ⅰ度大，质地软，无触痛。轻度甲亢，首选药物治疗。故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "原发甲状腺功能减退症最早出现异常的是",
+      "options": [
+        "A.血TSH",
+        "B.血总T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "C.血游离T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "D.血总T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB4.jpg' style='max-width:98%; width:auto;'>",
+        "E.血游离T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/XB4.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "血清TSH（sTSH或uTSH）升高为原发性甲状腺功能减退症的最早表现；如TSH升高而T、T正常，可能为亚临床甲减。采脐血或新生儿血或妊娠第22周羊水测sTSH，尤有助新生儿和胎儿甲减症的诊断。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "病人发生甲状腺功能亢进时，其摄取率2小时至少超过",
+      "options": [
+        "A.15%",
+        "B.20%",
+        "C.25%",
+        "D.30%",
+        "E.35%"
+      ],
+      "analysis": "病人发生甲状腺功能亢进时，其I摄取率2h至少超过25%，使吸收峰前移，故可通过碘吸收率来诊断甲状腺功能亢进。",
+      "answer": "C"
+    }
+  ]
+}

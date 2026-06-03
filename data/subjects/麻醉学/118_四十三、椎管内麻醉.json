@@ -1,0 +1,74 @@
+{
+  "id": "118",
+  "title": "四十三、椎管内麻醉",
+  "total": 5,
+  "chapter_total": 176,
+  "actual_total": 176,
+  "questions": [
+    {
+      "index": 1,
+      "title": "脊髓麻醉时对心血管系统的影响主要是由于  (    )",
+      "options": [
+        "A.血容量的改变",
+        "B.节后交感神经阻滞",
+        "C.体位改变",
+        "D.禁食水的影响",
+        "E.节前交感神经阻滞"
+      ],
+      "analysis": "脊髓麻醉通过将局麻药注入蛛网膜下腔，阻滞脊神经根的传导。交感神经纤维（节前纤维）从脊髓胸腰段（T1-L2）发出，经前根进入交感神经节，脊髓麻醉直接阻断这些节前纤维，导致交感张力降低，引起外周血管扩张、静脉回流减少和心输出量下降，从而产生低血压等心血管影响。其他选项如血容量改变、体位等可能加剧低血压，但非根本原因；节后交感神经纤维位于神经节之后，不在脊髓麻醉直接作用范围内。因此，主要机制为节前交感神经阻滞。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "下列有关全脊髓麻醉的叙述不正确的是  (    )",
+      "options": [
+        "A.心率减慢",
+        "B.呼吸停止",
+        "C.上肢能自主活动",
+        "D.神志消失",
+        "E.心搏停止"
+      ],
+      "analysis": "全脊髓麻醉是椎管内麻醉时局部麻醉药误入蛛网膜下腔引起的严重并发症，导致脊髓广泛阻滞。交感神经被阻滞后，血管扩张、血压下降，反射性引起心率减慢（A正确）。运动神经阻滞波及肋间肌和膈肌，导致呼吸停止（B正确）。严重低血压和缺氧可致脑缺血，引起神志消失（D正确），甚至因心肌缺氧和迷走神经亢进导致心搏停止（E正确）。由于阻滞平面常高达颈段，上肢运动神经亦被阻滞，因此上肢不能自主活动，故C选项错误。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "关于脑脊液，叙述不正确的是  (    )",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/10.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/10.gif' style='max-width:98%; width:auto;'>平面约15ml",
+        "B.脊蛛网膜下隙内约25～30ml",
+        "C.脑脊液pH为7.35",
+        "D.成人脑脊液量为120～150ml",
+        "E.脑脊液成分主要为蛋白质"
+      ],
+      "analysis": "1. **A选项：“T10平面约15ml”的表述不规范，且缺乏标准数据支持。脑脊液在脊髓蛛网膜下隙中连续分布，通常描述其总量（约25-30ml），而非特定胸椎平面的孤立容量，因此该说法不准确。2. **B选项：正确。成人脊蛛网膜下隙内的脑脊液量约为25-30ml，是脑脊液总量的一部分。3. **C选项：正确。脑脊液的pH值约为7.35，略低于动脉血的7.40，相对稳定。4. **D选项：正确。成人脑脊液总量约为120-150ml，分布于脑室系统、脑池和蛛网膜下隙。5. **E选项：不正确。脑脊液的主要成分是水（占99%以上），其余为无机盐、葡萄糖、微量蛋白质等。蛋白质含量仅为15-45mg/100ml（0.015%-0.045%），远非主要成分。因此，E选项的表述存在根本性错误。综上，本题要求选出“不正确的”叙述，E选项的错误最为明确和严重。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "关于脑脊液的生化，下列哪项错误  (    )",
+      "options": [
+        "A.脑脊液似淋巴液，有少量红细胞",
+        "B.pH为7.4",
+        "C.葡萄糖450mg/L",
+        "D.比重1.00<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/3.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/3.gif' style='max-width:98%; width:auto;'>～1.009",
+        "E.蛋白质100～250mg/L"
+      ],
+      "analysis": "本题考察脑脊液正常生化指标。正常脑脊液为无色透明液体，不含红细胞或仅含极微量（穿刺损伤时可见）。A项称“有少量红细胞”不符合正常生理情况，故为错误选项。其他选项均为正确描述：B项，脑脊液pH值约为7.31-7.34，接近7.4；C项，脑脊液葡萄糖正常值为2.5-4.5mmol/L（约合450-810mg/L），450mg/L在正常范围内；D项，脑脊液比重正常为1.003-1.009；E项，脑脊液蛋白质正常值成人约为150-450mg/L（腰池），儿童较低，100-250mg/L可视为儿童参考范围或正常偏低值，因此该描述基本正确。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "关于脑脊液压力，下列哪项错误  (    )",
+      "options": [
+        "A.老年人和脱水病人偏低",
+        "B.坐位时200～300mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0",
+        "C.血液渗透压改变和脑脊膜感染时降低",
+        "D.平卧位&lt;100mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>O，随呼吸波动在10mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>O之间",
+        "E.侧卧位在70～170mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0，儿童为40～100mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>O"
+      ],
+      "analysis": "脑脊液压力正常值侧卧位为70～180 mmH₂O，儿童偏低。A项正确，老年人和脱水患者血容量减少，压力偏低；B项正确，坐位时重力作用使压力升至200～300 mmH₂O；C项错误，血液渗透压改变如高渗状态可能使压力降低，但脑脊膜感染（如脑膜炎）时因炎性渗出和水肿，压力通常升高；D项正确，平卧位压力多低于100 mmH₂O，呼吸波动约10 mmH₂O；E项正确，侧卧位成人70～170 mmH₂O，儿童40～100 mmH₂O。因此C项描述不准确，为错误选项。",
+      "answer": "C"
+    }
+  ]
+}

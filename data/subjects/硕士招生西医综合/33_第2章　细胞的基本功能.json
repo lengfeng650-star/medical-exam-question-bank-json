@@ -1,0 +1,69 @@
+{
+  "id": "33",
+  "title": "第2章　细胞的基本功能",
+  "total": 5,
+  "chapter_total": 62,
+  "actual_total": 62,
+  "questions": [
+    {
+      "index": 1,
+      "title": "葡萄糖或氨基酸逆浓度梯度跨细胞膜转运的方式是（　　）。",
+      "options": [
+        "A.继发性主动转运",
+        "B.经载体易化扩散",
+        "C.经通道易化扩散",
+        "D.原发性主动转运"
+      ],
+      "analysis": "A项，葡萄糖和氨基酸在小肠黏膜上皮的吸收以及在肾小管上皮被重吸收的过程，神经递质在突触间隙被神经末稍重摄取的过程，甲状腺上皮细胞的聚碘过程，细胞普遍存在的Na-H交换和Na-Ca交换等过程，均属于继发性主动转运。BC两项，经载体易化扩散和经通道易化扩散都是顺浓度梯度跨细胞膜转运物质。D项，原发性主动转运是指细胞在特殊的蛋白质介导下消耗能量，将物质从浓度低一侧转运到高浓度一侧的过程。如钠离子、钾离子等的运输。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "单纯扩散、易化扩散和主动转运的共同点是（　　）。",
+      "options": [
+        "A.无饱和性",
+        "B.要消耗能量",
+        "C.需要膜蛋白的介导",
+        "D.转运的主要是小分子物质"
+      ],
+      "analysis": "小分子物质的跨膜转运方式是单纯扩散、易化扩散或主动转运；大分子物质的跨膜转运方式是胞吐作用或胞吞作用。A项，易化扩散和主动转运由于存在载体蛋白的参与，载体蛋白的数量有限，故有饱和性；B项，单纯扩散和易化扩散无需消耗能量；C项，单纯扩散无需膜蛋白的介导。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SB2.jpg' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>通过细胞膜的转运方式主要为（　　）。",
+      "options": [
+        "A.单纯扩散和易化扩散",
+        "B.易化扩散和主动转运",
+        "C.单纯扩散和主动转运",
+        "D.易化扩散和胞吐作用"
+      ],
+      "analysis": "Ca可经钙泵进行主动转运，也可经钙通道进行易化扩散。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "关于Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>跨细胞膜转运的方式，下列哪项描述正确？（　　）",
+      "options": [
+        "A.以单纯扩散为主要方式",
+        "B.以易化扩散为次要方式",
+        "C.有单纯扩散和易化扩散两种方式",
+        "D.有易化扩散和主动转运两种方式"
+      ],
+      "analysis": "Na逆浓度梯度进行跨膜转运的过程为主动转运的过程（钠-钾泵）；Na顺浓度梯度或电位梯度的跨膜转运过程为经通道的易化扩散过程（钠通道）。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "在跨膜物质转运中，转运体和载体转运的主要区别是（　　）。",
+      "options": [
+        "A.转运体转运需直接耗能",
+        "B.转运速率有明显差异",
+        "C.转运体转运没有饱和现象",
+        "D.转运体可同时转运多种物质"
+      ],
+      "analysis": "转运体和载体具有相似的转运机制，转运速率也在同一水平，都会出现饱和现象，但转运体一般同时转运两种或多种的物质，而载体具有选择性。",
+      "answer": "D"
+    }
+  ]
+}

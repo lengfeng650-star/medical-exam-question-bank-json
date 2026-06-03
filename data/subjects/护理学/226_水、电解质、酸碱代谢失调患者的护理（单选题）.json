@@ -1,0 +1,74 @@
+{
+  "id": "226",
+  "title": "水、电解质、酸碱代谢失调患者的护理（单选题）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "维持细胞内液渗透压的重要离子是",
+      "options": [
+        "A.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "B.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "C.Mg<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "D.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "E.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/~2+.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "细胞内液主要是K+，细胞外主要是Na+、Mg+和Ca+。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "下列酸碱失衡中，以呼吸深而快为特征的是",
+      "options": [
+        "A.代谢性酸中毒",
+        "B.混合性碱中毒",
+        "C.呼吸性酸中毒",
+        "D.呼吸性碱中毒",
+        "E.代谢性碱中毒"
+      ],
+      "analysis": "代谢性酸中毒最明显的症状是出现深而快的呼吸，呼吸频率有时可高达每分钟50次。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "反映体液量是否补足的最简单指征是",
+      "options": [
+        "A.皮肤弹性",
+        "B.心肺体征",
+        "C.血压、脉搏",
+        "D.患者精神状态",
+        "E.尿量及其比重"
+      ],
+      "analysis": "尿量及其比重是反映体液量是否补足的最简单指征，一般婴儿应维持在 10 毫升,小儿 20 毫升, 成人 30 毫升以上。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "等渗性脱水时应",
+      "options": [
+        "A.先给生理盐水，再给葡萄糖液",
+        "B.补给等量的等渗盐水和葡萄糖液",
+        "C.在缺水症状基本纠正后，给适量的电解质液",
+        "D.先给适量高渗盐水，以初步缓解其电解质失调",
+        "E.先给葡萄糖液，再给生理盐水"
+      ],
+      "analysis": "等渗性脱水时应补给等量的等渗盐水和葡萄糖液。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "临床上等渗性脱水的最常见原因为",
+      "options": [
+        "A.水分摄入不足",
+        "B.消化液长期慢性丢失",
+        "C.补充等渗溶液过多",
+        "D.水分丢失过多",
+        "E.消化液的急性丧失"
+      ],
+      "analysis": "等渗性缺水的原因是消化液的急性丧失，如肠外瘘、大量呕吐等。体液丧失于第三间隙，如腹腔内或腹膜后感染、肠梗阻、烧伤等。",
+      "answer": "E"
+    }
+  ]
+}

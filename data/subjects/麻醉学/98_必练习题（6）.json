@@ -1,0 +1,74 @@
+{
+  "id": "98",
+  "title": "必练习题（6）",
+  "total": 5,
+  "chapter_total": 97,
+  "actual_total": 97,
+  "questions": [
+    {
+      "index": 1,
+      "title": "凡是全麻药作用于中枢的某个部位都能降低眼内压，该作用部位是",
+      "options": [
+        "A.中脑",
+        "B.间脑",
+        "C.延髓",
+        "D.端脑",
+        "E.小脑"
+      ],
+      "analysis": "全麻药对眼内压的影响各不相同。凡作用于间脑的全麻药，均有可能降低眼内压，如硫喷妥钠及其他巴比妥类药便作用在间脑，并松弛眼外肌，可改善房水排出，使眼内压降低。故选B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "在术前对病人进行呼吸功能评估中，经肺功能检查发现病人肺活量与预计比值(FVC％)正常，而第一秒呼吸率(FEV<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/1.0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/1.0.jpg' style='max-width:98%; width:auto;'>％)低于正常，表明病人存在",
+      "options": [
+        "A.限制性通气功能障碍",
+        "B.阻塞性通气功能障碍",
+        "C.吸气性呼吸困难",
+        "D.混合性通气功能障碍",
+        "E.部分膈神经麻痹"
+      ],
+      "analysis": "限制性和吸气性呼吸困难表现为FVC％降低、FEV％正常，混合性通气障碍和部分膈神经麻痹表现为FVC％、FEV％均减低，故选择B。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "关于改良的Mallampati气道分级评定，根据图形进行判断，正确的是\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/YZ156_120_10_1.png' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/YZ156_120_10_1.png' style='max-width:98%; width:auto;'>\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/YZ156_120_10_2.png' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/YZ156_120_10_2.png' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.图A为Ⅰ级、图B为Ⅲ级",
+        "B.图A为Ⅱ级、图B为Ⅳ级",
+        "C.图A为Ⅱ级、图B为Ⅲ级",
+        "D.图A为Ⅲ级、图B为Ⅳ级",
+        "E.图A为Ⅰ级、图B为Ⅳ级"
+      ],
+      "analysis": "改良的Mallampati气道分级评定如图所示：Ⅰ级可见软腭、咽腭弓、悬雍垂；Ⅱ级可见软腭、咽腭弓、悬雍垂部分被舌根挡住；Ⅲ级仅见软腭；Ⅳ级未见软腭。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "PACU是以下何种名称的缩写",
+      "options": [
+        "A.加强监护病房",
+        "B.麻醉门诊",
+        "C.麻醉准备间",
+        "D.麻醉后苏醒室",
+        "E.麻醉ICU"
+      ],
+      "analysis": "PACU是麻醉后苏醒室(post-anesthesia care unit)的缩写。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "经鼻清醒气管内插管局部表面麻醉时，那种局麻药兼有鼻黏膜血管收缩作用",
+      "options": [
+        "A.0.25％利多卡因",
+        "B.4％可卡因",
+        "C.2％～4％利多卡因",
+        "D.1％丁卡因",
+        "E.0.5％普鲁卡因"
+      ],
+      "analysis": "清醒插管时均应行局部麻醉，可用枪式喷雾器把局麻药分次间断喷至口腔或鼻腔粘膜，注意用量以免中毒。鼻腔宜用 4%可卡因1-2ml，兼有粘膜血管收缩作用。故选B。",
+      "answer": "B"
+    }
+  ]
+}

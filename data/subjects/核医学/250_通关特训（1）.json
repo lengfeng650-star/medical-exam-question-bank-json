@@ -1,0 +1,74 @@
+{
+  "id": "250",
+  "title": "通关特训（1）",
+  "total": 5,
+  "chapter_total": 95,
+  "actual_total": 95,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，男，78岁，既往高血压、前列腺增生、肾功能不全病史，再发颜面水肿6天，盆腔MRI和泌尿系彩超示：双肾轻巾度积水，双侧输尿管扩张，双侧输尿管下段梗阻，前列腺癌可疑。血肾功能：BUN19.16mmol/L，Cr779.1μmol／L，抗感染、护肾、血透析、双肾微造瘘治疗后，但左肾造瘘管引流不畅，肾功能好转：BUN14.01mmol／L，Cr259.2mmol／L。选用何种核医学检查来对患者进行辅助诊断",
+      "options": [
+        "A.肾静态显像",
+        "B.膀胱尿反流显像",
+        "C.阴囊显像",
+        "D.肾上腺髓质显像",
+        "E.肾动态显像"
+      ],
+      "analysis": "3.已经用多种其他的影像技术对患者进行了初步的诊断。了解了梗阻的部位及积水的程度，现选用Tc-DTPA进行肾动态显像就是为了了解两个肾脏各自的滤过功能，以确定治疗的最佳方案。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "患者，男，78岁，既往高血压、前列腺增生、肾功能不全病史，再发颜面水肿6天，盆腔MRI和泌尿系彩超示：双肾轻巾度积水，双侧输尿管扩张，双侧输尿管下段梗阻，前列腺癌可疑。血肾功能：BUN19.16mmol/L，Cr779.1μmol／L，抗感染、护肾、血透析、双肾微造瘘治疗后，但左肾造瘘管引流不畅，肾功能好转：BUN14.01mmol／L，Cr259.2mmol／L。常用的显像剂为",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-MAA",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-MDP",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-DMSA",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-DTPA",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-MIBI"
+      ],
+      "analysis": "3.已经用多种其他的影像技术对患者进行了初步的诊断。了解了梗阻的部位及积水的程度，现选用Tc-DTPA进行肾动态显像就是为了了解两个肾脏各自的滤过功能，以确定治疗的最佳方案。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "患者，男，78岁，既往高血压、前列腺增生、肾功能不全病史，再发颜面水肿6天，盆腔MRI和泌尿系彩超示：双肾轻巾度积水，双侧输尿管扩张，双侧输尿管下段梗阻，前列腺癌可疑。血肾功能：BUN19.16mmol/L，Cr779.1μmol／L，抗感染、护肾、血透析、双肾微造瘘治疗后，但左肾造瘘管引流不畅，肾功能好转：BUN14.01mmol／L，Cr259.2mmol／L。为该患者选择该显像的目的为",
+      "options": [
+        "A.了解肾积水程度",
+        "B.排除占位病变",
+        "C.确诊前列腺病变",
+        "D.确定梗阻部位",
+        "E.了解分肾功能"
+      ],
+      "analysis": "3.已经用多种其他的影像技术对患者进行了初步的诊断。了解了梗阻的部位及积水的程度，现选用Tc-DTPA进行肾动态显像就是为了了解两个肾脏各自的滤过功能，以确定治疗的最佳方案。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "患者女性，48岁，反复低热并盗汗1个月。查体：双侧颈部锁骨上可及多发淋巴结，无压痛，双侧腋窝多发肿大淋巴结，饮酒后出现淋巴结疼痛。心肺检查(-)。血常规无异常。B超示腹膜后及双侧腹股沟区多发肿大淋巴结。PPD试验阴性，ESR45mm／L，肿瘤标志物C12均在正常水平。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~67.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~67.jpg' style='max-width:98%; width:auto;'>Ga显像示双侧颈部锁骨上、双侧腋窝、腹膜后及双侧腹股沟多发淋巴结，上述淋巴结放射性分布异常浓聚。该病例最可能的诊断是",
+      "options": [
+        "A.急性淋巴结炎",
+        "B.结节病",
+        "C.淋巴结结核",
+        "D.白血病",
+        "E.恶性淋巴瘤"
+      ],
+      "analysis": "PPD阴性，不支持结核性淋巴结炎的诊断。血常规无异常，不支持白血病的诊断。双侧颈部、双侧腋窝、腹膜后及双侧腹股沟多发淋巴结，且饮酒后出现淋巴结疼痛，Ga显像示上述淋巴结放射性异常浓聚，可诊断为恶性淋巴瘤。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "患者女性，48岁，反复低热并盗汗1个月。查体：双侧颈部锁骨上可及多发淋巴结，无压痛，双侧腋窝多发肿大淋巴结，饮酒后出现淋巴结疼痛。心肺检查(-)。血常规无异常。B超示腹膜后及双侧腹股沟区多发肿大淋巴结。PPD试验阴性，ESR45mm／L，肿瘤标志物C12均在正常水平。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~67.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学/images/~67.jpg' style='max-width:98%; width:auto;'>Ga显像示双侧颈部锁骨上、双侧腋窝、腹膜后及双侧腹股沟多发淋巴结，上述淋巴结放射性分布异常浓聚。若行进一步确诊，临床应首选的检查方法足",
+      "options": [
+        "A.LDH水平测定",
+        "B.EB病毒抗体检测",
+        "C.淋巴结活检",
+        "D.胸腹部增强CT",
+        "E.PPD试验"
+      ],
+      "analysis": "淋巴结活检提供组织病理学诊断证据。",
+      "answer": "C"
+    }
+  ]
+}

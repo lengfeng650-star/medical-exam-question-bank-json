@@ -1,0 +1,74 @@
+{
+  "id": "592",
+  "title": "胃液和十二指肠引流液检验",
+  "total": 5,
+  "chapter_total": 7,
+  "actual_total": 7,
+  "questions": [
+    {
+      "index": 1,
+      "title": "胃管吸取的D液是指",
+      "options": [
+        "A.十二指肠液",
+        "B.胃液",
+        "C.肝胆管液",
+        "D.胆囊液",
+        "E.胆总管液"
+      ],
+      "analysis": "胃管吸取的D液是指十二指肠液。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "常以BAO升高为特征的是下列哪种疾病",
+      "options": [
+        "A.萎缩性胃炎",
+        "B.胃癌",
+        "C.胃溃疡恢复期",
+        "D.胃溃疡发作期",
+        "E.胃泌素瘤"
+      ],
+      "analysis": "本题考查胃酸分泌量测定的临床意义。由于影响胃酸分泌的因素很多，故胃酸分泌量测定的特异性较差。胃泌素瘤时，BAO＞15mmol／h,MAO＞30mmol／h，且BAO／MAO＞0.6。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "高峰胃酸排量是指",
+      "options": [
+        "A.MAO",
+        "B.BAO",
+        "C.PAO",
+        "D.BAO／MAO",
+        "E.PAO／MAO"
+      ],
+      "analysis": "高峰胃酸排量是指PAO。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "晚期胃癌患者胃液呈",
+      "options": [
+        "A.酸味",
+        "B.发酵味",
+        "C.氨味",
+        "D.恶臭味",
+        "E.粪臭味"
+      ],
+      "analysis": "晚期胃癌患者胃液呈恶臭味。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "正常空腹胃液呈",
+      "options": [
+        "A.咖啡色",
+        "B.灰白色",
+        "C.棕褐色",
+        "D.无色透明",
+        "E.黄绿色"
+      ],
+      "analysis": "正常胃液为无色透明液体，不含有血液、胆汁，无食物残渣。",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "166",
+  "title": "八、泌尿系统和男性生殖系统肿瘤",
+  "total": 5,
+  "chapter_total": 110,
+  "actual_total": 110,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于肾癌的流行病学统计，下列正确的是(　　)。",
+      "options": [
+        "A.美洲发病率最高",
+        "B.与摄入脂肪过高无关",
+        "C.高发年龄以50～60岁居多",
+        "D.农村高于城市",
+        "E.占全身恶性肿瘤的10%"
+      ],
+      "analysis": "肾癌的发病率随着医学的发展和平均寿命的延长，较以往要高，城市高于农村，与摄入脂肪过高有关，占全身恶性肿瘤的3%。高发年龄50～60岁，男：女为2：1，在瑞典和冰岛发病率最高，亚洲和非洲发病率较低。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "患者男性，66岁，反复无痛性肉眼血尿3周，CT图像如下，最有可能的诊断是(　　)。\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/2EB_Js6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/2EB_Js6.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/2z9_GsJ.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/2z9_GsJ.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/ngL_TNa.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/ngL_TNa.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/x9H_gC2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/x9H_gC2.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.肾癌",
+        "B.肾盂癌",
+        "C.肾脓肿",
+        "D.肾错构瘤",
+        "E.肾囊肿"
+      ],
+      "analysis": "反复无痛性肉眼血尿，右肾4cm肿块，平扫等密度，动脉期明显强化，静脉期不均匀强化，典型肾癌。肾囊肿增强不强化，肾错构瘤平扫是混杂密度，常可见脂肪。肾盂癌不发生在皮质，同时向内生长。肾脓肿病史不符合，同时是环形强化。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "患者男性，60岁，无痛性全程肉眼血尿，伴尿频症状，尿脱落细胞学见：癌细胞。行膀胱镜示：膀胱颈、三角区见褐色团块状结节，表面有溃疡，边缘隆起水肿。该患者最适合的手术方式是(　　)。",
+      "options": [
+        "A.膀胱部分切除术",
+        "B.经尿道膀胱肿瘤切除术",
+        "C.膀胱切开肿瘤切除术",
+        "D.根治性膀胱全切除术",
+        "E.膀胱部分切除术+盆腔淋巴结清扫术"
+      ],
+      "analysis": "患者为老年男性，无痛性全程肉眼血尿伴尿频，尿脱落细胞学检出癌细胞，膀胱镜见膀胱颈及三角区团块状结节伴溃疡、边缘隆起水肿，提示肿瘤恶性度高且可能浸润肌层。膀胱三角区及颈部分布输尿管开口及尿道内口，解剖位置特殊，部分切除易影响功能且难以彻底切除肿瘤。根治性膀胱全切除术是肌层浸润性膀胱癌（尤其三角区肿瘤）的标准治疗，可完整切除膀胱及邻近组织，降低复发风险。其他术式如经尿道切除适用于非肌层浸润性癌，部分切除不适合三角区肿瘤，故D为最佳选择。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "患者女性，56岁，因肉眼血尿就诊，行肾脏彩超及CT发现右肾实质性占位，大小约3cm，左肾结石，轻度肾盂积水。该患者适合的手术方式是(　　)。",
+      "options": [
+        "A.单纯全肾切除术",
+        "B.根治性肾切除术",
+        "C.保留肾单位手术+淋巴结清扫术",
+        "D.部分肾切除术",
+        "E.保留肾单位手术"
+      ],
+      "analysis": "患者为56岁女性，右肾发现3cm实质性占位（考虑肾细胞癌可能），同时左肾存在结石伴轻度肾盂积水，提示左肾功能可能受损。对于局限性肾癌，肿瘤直径≤4cm（T1a期）首选保留肾单位手术（如部分肾切除术或肿瘤剜除术），其优势在于最大限度保留健侧肾功能，降低慢性肾病风险。本例对侧肾脏已有病变，更需保护右肾功能，故保留肾单位手术最为适宜。其他选项中，单纯全肾切除术或根治性肾切除术创伤较大，易导致肾功能不全，不适用于小肿瘤；淋巴结清扫术仅在高危患者中推荐，非本例必需；部分肾切除术虽属保留肾单位手术的一种，但选项E表述更全面，符合当前治疗指南。因此，正确答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "最常见的膀胱恶性肿瘤的病理类型是(　　)。",
+      "options": [
+        "A.尿路上皮癌",
+        "B.腺癌",
+        "C.鳞癌",
+        "D.黏液腺癌",
+        "E.透明细胞癌"
+      ],
+      "analysis": "最常见的膀胱恶性肿瘤的病理类型是尿路上皮癌，占95%以上，且绝大多数是移行细胞乳头状肿瘤，鳞癌和腺癌各占20A～3%。",
+      "answer": "A"
+    }
+  ]
+}

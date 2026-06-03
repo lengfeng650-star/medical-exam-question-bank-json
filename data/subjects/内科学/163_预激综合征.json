@@ -1,0 +1,22 @@
+{
+  "id": "163",
+  "title": "预激综合征",
+  "total": 1,
+  "chapter_total": 1,
+  "actual_total": 1,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于预激综合征心电图特征的描述，不正确的是（）",
+      "options": [
+        "A.QRS波群起始部有delta波",
+        "B.PR间期&lt;0.12s",
+        "C.PJ间期延长",
+        "D.大多有继发性ST-T改变",
+        "E.QRS波群增宽≥0.12s"
+      ],
+      "analysis": "典型预激综合征的心电图特征为：PR间期&lt;0.12s；QRS波群起始部有delta波，QRS波群增宽；PJ间期一般正常(&lt;0.27s)；大多有继发性ST-T改变。",
+      "answer": "C"
+    }
+  ]
+}

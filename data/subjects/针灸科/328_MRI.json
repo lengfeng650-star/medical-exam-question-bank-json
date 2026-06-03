@@ -1,0 +1,74 @@
+{
+  "id": "328",
+  "title": "MRI",
+  "total": 5,
+  "chapter_total": 49,
+  "actual_total": 49,
+  "questions": [
+    {
+      "index": 1,
+      "title": "选出MRI不如CT的项目",
+      "options": [
+        "A.少量新鲜出血",
+        "B.黑色素瘤定性",
+        "C.可显示视神经、眼外肌",
+        "D.检查无痛苦",
+        "E.可显示眶内软组织结构"
+      ],
+      "analysis": "对于少量新鲜出血，CT较MRI敏感。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "女性，53岁，右侧肢体活动不灵1天余。查体：伸舌右偏，右上下肢肌力3~4级，右侧病理征(+)，MRI检查如图，最可能的诊断为\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_86_16.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_86_16.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.脑出血",
+        "B.脑梗死",
+        "C.脑炎",
+        "D.脑胶质瘤",
+        "E.脑转移瘤"
+      ],
+      "analysis": "老年女性，右侧肢体活动不灵1天。MRITWI呈稍低信号，TWI呈高信号，DWI呈明显高信号，诊断为脑梗死（急性期）。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "男性，36岁，外伤后头痛6天，MRI平扫如图，最可能的诊断为\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_87_18.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_87_18.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.蛛网膜下腔出血",
+        "B.脑梗死",
+        "C.脑炎",
+        "D.脑内血肿",
+        "E.脑肿瘤"
+      ],
+      "analysis": "外伤史，MRI图像上沿着小脑幕见条片状短T长T信号灶，夹杂有长T、短T信号，考虑亚急性蛛网膜下腔出血。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "女性，49岁，发作性头晕4小时余。查体：神清语利，颅神经（-），高血压病史5年。CT及MRI检查如图，最可能的诊断为\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_87_20.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_87_20.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.脑梗死",
+        "B.脑出血",
+        "C.脑胶质瘤",
+        "D.脑囊虫病",
+        "E.海绵状血管瘤"
+      ],
+      "analysis": "CT示左颞叶斑点状钙化灶，MRITWI为混杂信号、TWI呈爆米花样状高信号，周围环绕一圈低信号带（含铁血黄素沉积），为E较典型表现。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "女，23岁，闭经1年余，MRI检查如图，最可能的诊断为\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_88_23.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_中医针灸/images/YZ435_88_23.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.脑膜瘤",
+        "B.表皮样囊肿",
+        "C.颅咽管瘤",
+        "D.蛛网膜囊肿",
+        "E.垂体瘤"
+      ],
+      "analysis": "①闭经1年余；②蝶鞍内团块状稍长T、长T信号灶，视交叉受压上抬，增强扫描不均匀明显强化。以上可提示垂体瘤的诊断。",
+      "answer": "E"
+    }
+  ]
+}

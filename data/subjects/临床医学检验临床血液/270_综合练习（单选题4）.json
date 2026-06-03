@@ -1,0 +1,74 @@
+{
+  "id": "270",
+  "title": "综合练习（单选题4）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "凝血酶原时间延长可见于下述疾病，但哪项除外（   ）",
+      "options": [
+        "A.严重肝病",
+        "B.维生素K缺乏症",
+        "C.纤维蛋白原缺乏",
+        "D.阻塞性黄疸",
+        "E.血友病"
+      ],
+      "analysis": "凝血酶原时间延长主要见于因子Ⅱ、Ⅴ、Ⅶ、Ⅹ减少及纤维蛋白原明显减少和血中抗凝物质增多。如肝脏病（肝脏是合成上述凝血因子的场所）；维生素K缺乏（因子Ⅱ、Ⅶ、Ⅹ合成需要维生素K）；使用双香豆素（维生素K拮抗剂）和肝素等抗凝物质以后；弥散性血管内凝血DIC（凝血因子消耗，抗凝物增加）。血友病患者APTT延长，BT、PT、TT均正常。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "血小板膜糖蛋白Ⅱb/Ⅲa（GPⅡb/Ⅲa）复合物与下列哪种血小板功能有关（   ）",
+      "options": [
+        "A.黏附功能",
+        "B.聚集功能",
+        "C.分泌功能",
+        "D.凝血功能",
+        "E.血块收缩功能"
+      ],
+      "analysis": "血小板聚集是指血小板与血小板之间相互黏附形成血小板团块的功能，参与的主要因素有：诱导剂、GPⅡb/Ⅲa复合物、纤维蛋白原、Ca离子。诱导剂有：ADP、胶原、凝血酶、肾上腺素、花生四烯酸。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "血小板和血管壁的相互作用中，生理作用完全相反的调控系统是下列哪一对（   ）",
+      "options": [
+        "A.TXA<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' style='max-width:98%; width:auto;'>，PGI<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.TXB<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' style='max-width:98%; width:auto;'>，PGI<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.PGG<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' style='max-width:98%; width:auto;'>，PGD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.TXB<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' style='max-width:98%; width:auto;'>，PGE<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.TXA<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验/images/XB2.jpg' style='max-width:98%; width:auto;'>，HHT"
+      ],
+      "analysis": "TXA是腺苷酸环化酶的重要抑制剂，使cAMP生成减少，促进血小板聚集和血管收缩；PGI是腺苷酸环化酶的重要兴奋剂，使cAMP生成增加，从而抑制血小板聚集和扩张血管。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "完成血小板黏附功能所需条件是（   ）",
+      "options": [
+        "A.血小板数量增多",
+        "B.微血管壁的结构正常",
+        "C.GPⅠb和vWF含量正常以及内皮下层组织成分的存在",
+        "D.血浆总蛋白，血液电解质浓度及pH值均正常",
+        "E.GPⅡb和vWF含量正常以及内皮下层组织成分存在"
+      ],
+      "analysis": "血小板黏附功能是指血小板粘着于血管内皮下组分或其他异物表面功能，参与的主要因素有：胶原、vWF、GPⅠb/Ⅸ复合物、GPⅠa/Ⅱa复合物。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "活化蛋白C（APC）能灭活下列哪些因子（   ）",
+      "options": [
+        "A.因子Ⅴ和Ⅷa",
+        "B.因子Ⅶa和Ⅹa",
+        "C.因子Ⅸa和Ⅸa",
+        "D.ATⅢ和肝素辅因子Ⅱ",
+        "E.因子Ⅴa和Ⅹa"
+      ],
+      "analysis": "APC在PS的辅助下，形成FPS-APC-磷脂复合物，该复合物可以灭活FVa、FⅧa；抑制FⅩa与血小板膜磷脂的结合；激活纤溶系统；增强AT-Ⅲ与凝血酶的结合。",
+      "answer": "A"
+    }
+  ]
+}

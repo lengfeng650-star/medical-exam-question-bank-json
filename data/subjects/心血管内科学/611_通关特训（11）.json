@@ -1,0 +1,74 @@
+{
+  "id": "611",
+  "title": "通关特训（11）",
+  "total": 5,
+  "chapter_total": 90,
+  "actual_total": 90,
+  "questions": [
+    {
+      "index": 1,
+      "title": "新冠肺炎属于",
+      "options": [
+        "A.细菌性肺炎",
+        "B.病毒性肺炎",
+        "C.真菌性肺炎",
+        "D.非典型病原体所致肺炎",
+        "E.支原体肺炎"
+      ],
+      "analysis": "新冠肺炎由新型冠状病毒引起，属于病毒性肺炎。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "诊断有机磷中毒的最重要指标为",
+      "options": [
+        "A.阿托品试验阳性",
+        "B.血胆碱酯酶活力降低",
+        "C.确切的接触史",
+        "D.毒蕈碱样和烟碱样症状",
+        "E.呕吐物有大蒜味"
+      ],
+      "analysis": "有机磷中毒确诊主要依据实验室检查结果：血液胆碱酯酶活性的测定是诊断 OPI（有机磷中毒）中毒的特异性实验指标，对判断中毒程度、疗效和预后极为重要。以正常人血ChE（胆碱酯酶）活力值作为100%，急性OPI中毒时，ChE活力值在50%～70%为轻度中毒，30%～50%为中度中毒，30%以下为重度中毒。对长期OPI接触者，血ChE活力值测定可作为生化监测指标。血清胆碱酯酶活性的恢复与中毒缓解程度相平行，可作为病情的动态监测指标。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "狼疮性肾炎最为严重的病理类型为",
+      "options": [
+        "A.系膜增生",
+        "B.微小病变",
+        "C.局灶硬化",
+        "D.弥漫增生",
+        "E.膜性肾炎"
+      ],
+      "analysis": "狼疮性肾炎的病理分型基于国际肾脏病学会/肾脏病理学会（ISN/RPS）标准，其中弥漫增生型（对应IV型）被视为最严重的类型。此型表现为超过50%的肾小球弥漫性受累，内皮细胞和系膜细胞显著增生，伴有大量免疫复合物沉积及炎症活动，常导致重度蛋白尿、血尿和肾功能快速下降，预后较差，易进展至终末期肾病。其他类型如系膜增生型（II型）病变较轻，局灶型（III型）仅部分肾小球受累，膜型（V型）虽可呈肾病综合征但进展相对缓慢。因此，临床中弥漫增生型需积极强化免疫抑制治疗以改善结局。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "患者女，38岁，2周前做过胆囊造影，现因心悸、多汗、消瘦及甲状腺肿大，拟明确甲亢诊断。下列哪项检查结果容易受干扰？",
+      "options": [
+        "A.甲状腺摄取<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB131.jpg' style='max-width:98%; width:auto;'>I率",
+        "B.FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB3.jpg' style='max-width:98%; width:auto;'>、FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB4.jpg' style='max-width:98%; width:auto;'>",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB3.jpg' style='max-width:98%; width:auto;'>、T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/XB4.jpg' style='max-width:98%; width:auto;'>",
+        "D.TSH",
+        "E.BMR"
+      ],
+      "analysis": "甲状腺摄取I率受多种食物及含碘药物（包括中药）或某些疾病的影响，均可以出现升高或降低，因此在判断其临床意义时需作全面分析，以免造成分析上的错误，影响诊断结果。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "患者男，25岁。10天前左臀疖肿，前天开始发热伴寒战、咳嗽、咳脓痰，3天来痰中带血，胸痛，血象：WBC 25×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，N 91%，胸片两肺有散在密度较淡的片状阴影，内有透光区及可疑气液平面。应考虑为",
+      "options": [
+        "A.金黄色葡萄球菌肺炎",
+        "B.肺炎链球菌肺炎",
+        "C.肺炎克雷伯杆菌肺炎",
+        "D.多发性肺囊肿并感染",
+        "E.肺结核"
+      ],
+      "analysis": "患者考虑为血源性金黄色葡萄球菌肺炎，X线特征为肺段或肺叶实变，早期形成空洞，或呈小叶状浸润，有单个或多发的液气囊腔以及阴影易变性。因此答案选A。",
+      "answer": "A"
+    }
+  ]
+}

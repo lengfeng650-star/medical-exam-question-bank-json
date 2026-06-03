@@ -1,0 +1,74 @@
+{
+  "id": "45",
+  "title": "生理学（综合考点）",
+  "total": 5,
+  "chapter_total": 47,
+  "actual_total": 47,
+  "questions": [
+    {
+      "index": 1,
+      "title": "胸膜腔内压等于",
+      "options": [
+        "A.大气压-跨气道压",
+        "B.大气压+跨肺压",
+        "C.大气压+跨胸壁压",
+        "D.大气压-肺回缩压",
+        "E.大气压+肺回缩压"
+      ],
+      "analysis": "此题是基本概念题，考查考生对胸膜腔内压的掌握。在正常情况下，胸膜腔内压低于大气压，等于大气压与肺回缩压之差。肺回编压与大气压方向相反，其与大气压的代数和即为胸膜腔内压，而选项E使胸膜腔内压成为正值显然是错误的。胸膜腔内压与跨气道压无直接关系，所以选项A是错误的。选项B和C提供的结果为正值，且跨肺压、跨胸壁压与胸膜腔内压无此种关系，所以均是错误的。胸膜腔内压=大气压一肺回缩压，所以选项D是正确的。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "在家兔动脉血压实验中，夹闭一侧颈总动脉引起全身动脉血压升高，其主要原因是",
+      "options": [
+        "A.血管容积减少，相对血容量增多",
+        "B.颈动脉窦受到牵拉刺激",
+        "C.颈动脉体受到牵拉刺激",
+        "D.颈动脉窦内压力降低",
+        "E.颈动脉体内压力降低"
+      ],
+      "analysis": "此题是结合动物实验的理解分析题，考查考生对减（降）压反射的理解。在家兔动脉血压实验中，夹闭一侧颈总动脉，由于颈动脉窦内压力降低对颈动脉窦的搏动性压力变化刺激减弱，颈动脉窦受到牵拉刺激减少，即减压反射传入冲动减少，产生升压效应而使全身动脉血压升高。颈动脉体是化学感受器而非压力感受器。所以正确答案应为D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "关于肾小管重吸收HC03的叙述，错误的是",
+      "options": [
+        "A.主要在近端小管重吸收",
+        "B.与H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/~+.jpg' style='max-width:98%; width:auto;'>的分泌有关",
+        "C.HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/z3-.jpg' style='max-width:98%; width:auto;'>是以CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/2.jpg' style='max-width:98%; width:auto;'>扩散的形式重吸收",
+        "D.HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/z3-.jpg' style='max-width:98%; width:auto;'>重吸收需碳酸酐酶的帮助",
+        "E.Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/~-.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/~-.jpg' style='max-width:98%; width:auto;'>的重吸收优先于HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/z3-.jpg' style='max-width:98%; width:auto;'>的重吸收"
+      ],
+      "analysis": "此题是理解判断题，考查考生对肾小管重吸收HCO的机制的理解。肾小管各段都能重吸收HCO，但主要在近端小管，滤液中约80%的HCO在近端小管被重吸收。小管液中HCO不易透过管腔膜，它与经Na-H交换分泌到管腔内的H结合成HCO，HCO迅速分解为CO和HO，这一反应需上皮细胞管腔膜表面的碳酸酐酶催化，生成的CO以单纯扩散的方式进入上皮细胞，在细胞内，CO和H又在碳酸酐酶的作用下结合成HCO，HCO又解离成HCO和H，H再以Na-H交换的形式被分泌到小管腔内，所以，HCO重吸收与H的分泌有关，并以CO扩散的形式进行，正因为如此，HCO的重吸收优先于Cl的重吸收。所以只有答案E符合题意。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "在上运动神经元和感觉完好情况下，右上腹壁反射消失提示",
+      "options": [
+        "A.右侧胸髓3～4节段病损",
+        "B.右侧胸髓5～6节段病损",
+        "C.右侧胸髓7～8节段病损",
+        "D.右侧胸髓9～10节段病损",
+        "E.右侧胸髓11～12节段病损"
+      ],
+      "analysis": "右上腹壁反射中枢位于右侧胸髓9～10节段，在上运动神经元和感觉完好情况下，右上腹壁反射消失意味着右侧胸髓9～10节段病损。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "当低温、缺氧或代谢障碍等因素影响Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/~+.jpg' style='max-width:98%; width:auto;'>-K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业医师/images/~+.jpg' style='max-width:98%; width:auto;'>泵活动时，可使细胞的",
+      "options": [
+        "A.静息电位增大，动作电位幅度减",
+        "B.静息电位减小，动作电位幅度增大",
+        "C.静息电位增大，动作电位幅度增大",
+        "D.静息电位减小，动作电位幅度减小",
+        "E.静息电位和动作电位幅度均不变"
+      ],
+      "analysis": "Na-K泵的作用是将细胞内多余的Na移出至膜外，将细胞外的K移人膜内，形成并维持膜内高K和膜外高Na的不均衡离子分布，这是形成细胞生物电活动的基础。Na-K泵是一种ATP酶，在低温、缺氧、代谢障碍时活动降低，从而影响细胞膜内、外离子的分布。静息电位是细胞内K外流形成的K平衡电位，若细胞内K减少，静息时细胞内K外流即减少，静息电位将降低；动作电位主要是细胞外Na内流，其峰值接近Na平衡电位，若膜外Na浓度降低时，Na内流减少，动作电位幅度减少，故本题应选D。",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "6",
+  "title": "习题3",
+  "total": 5,
+  "chapter_total": 103,
+  "actual_total": 103,
+  "questions": [
+    {
+      "index": 1,
+      "title": "从随机分组开始到肿瘤进展或死亡时间称为(    )。",
+      "options": [
+        "A.DFS",
+        "B.PFS",
+        "C.TTF",
+        "D.OS",
+        "E.TTP"
+      ],
+      "analysis": "TTP是指随机开始至肿瘤客观进展，不包括死亡。TTF是指随机开始至治疗终止时间，包括任何原因终止。如病情进展死亡，患者自行退出等。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/qDl_OSt.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_肿瘤放射治疗/images/qDl_OSt.jpg' style='max-width:98%; width:auto;'>／M检测点的核心是(    )。",
+      "options": [
+        "A.CyclinD",
+        "B.CyclinB1",
+        "C.CDK2",
+        "D.CDK4",
+        "E.cdc2"
+      ],
+      "analysis": "时相次序检测点可以确保细胞周期时相的严格次序和不重复性。G／M检测点的核心是cdc2，激活后的cdc2磷酸化是在M期起关键作用的底物蛋白，使细胞进入M期。CyclinB1在G／M转换点与cdc2形成CyclinB1／cdc2复合物，活化cdc2即有丝分裂促进因子MPF。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "不属于肝癌超声表现的是(    )。",
+      "options": [
+        "A.如果肿瘤内部有脂肪变性、肝窦扩张、出血、坏死、间质纤维变等，其内部回声可不均匀",
+        "B.肿瘤周边晕环的厚度约为肿瘤的1／10",
+        "C.肝癌一般可见强回声光团",
+        "D.肿瘤周边多可见低回声的晕环",
+        "E.肝癌在超声检查时，多为相对较均匀的低回声"
+      ],
+      "analysis": "肝癌一般可见低回声光团。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患者颈部淋巴结肿大时，下列可能性最小的疾病是(    )。",
+      "options": [
+        "A.甲状腺癌淋巴结转移",
+        "B.颅内肿瘤淋巴结转移",
+        "C.鼻咽癌淋巴结转移",
+        "D.肺癌淋巴结转移",
+        "E.淋巴瘤"
+      ],
+      "analysis": "脑组织缺少淋巴引流，转移到颈部淋巴结的极其罕见，多为沿着脑脊液的流动而播散。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列不属于霍奇金病的类型为(    )。",
+      "options": [
+        "A.混合细胞型",
+        "B.淋巴细胞减少型",
+        "C.淋巴细胞为主型",
+        "D.组织细胞型",
+        "E.结节硬化型"
+      ],
+      "analysis": "霍奇金病的病理类型包括：结节性淋巴细胞为主型，淋巴细胞减少型，结节硬化型，混合细胞型，富于淋巴细胞性经典型。",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "283",
+  "title": "放射治疗（单选题1）",
+  "total": 5,
+  "chapter_total": 77,
+  "actual_total": 77,
+  "questions": [
+    {
+      "index": 1,
+      "title": "鼻咽癌耳前野摆位时，下列部位不需挡铅的是(　　)。",
+      "options": [
+        "A.颅底",
+        "B.眼睛",
+        "C.脑干",
+        "D.喉",
+        "E.脊髓"
+      ],
+      "analysis": "正常骨TD50/5的剂量为10000cGy，高于鼻咽癌的放疗剂量。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "早期下咽癌首选的治疗方法是(　　)。",
+      "options": [
+        "A.热疗",
+        "B.手术治疗",
+        "C.化学治疗",
+        "D.放射治疗",
+        "E.分子靶向治疗"
+      ],
+      "analysis": "下咽解剖位置较特殊，手术与放疗在早期下咽癌治疗中的效果基本相似，但放射治疗能保证下咽，喉等器官的解剖结构的完整性，又可将易发生转移的部位包括在照射野内。因此，早期下咽癌的治疗还是以放疗占优势，应该首选放射治疗。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "喉的解剖位置在哪两椎体平面之间？(　　)",
+      "options": [
+        "A.颈4～颈6",
+        "B.颈1～颈3",
+        "C.颈3～颈5",
+        "D.颈2～颈4",
+        "E.颈5～颈7"
+      ],
+      "analysis": "喉位于颈前中央，成人相当于第4至第6颈椎椎体水平，喉结构主要由骨骼、黏膜和肌肉组成。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "下述关于唇癌放射治疗适应证的说法不正确的是(　　)。",
+      "options": [
+        "A.手术后局部复发，且不能或不愿意再次手术治疗者可行放疗",
+        "B.浅表的、仅占下唇1/3面积或T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>病变，希望获得较好的美容效果",
+        "C.浸润性病变(如浸润深度超过3cm)手术治疗较难获得满意的功能和美容效果，可首先行放疗治疗",
+        "D.累及口角或同时累及上下唇的病变治疗上可首选放射治疗",
+        "E.早期唇癌(cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1dao2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1dao2.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>)术后需常规补充局部放疗"
+      ],
+      "analysis": "唇癌是仅次于皮肤癌的最常见的头颈部肿瘤。病理上以高分化鳞癌多见，以局部侵犯为主，早期较少出现淋巴结转移。唇癌易早期发现，一般预后较好。唇癌(特别是局部中晚期)放射治疗可取的较好的近期美容效果和功能保留。早期唇癌单纯手术或放疗均可获得较高的治愈率，对于手术切缘阳性或切缘距肿瘤＜1cm需考虑术后放疗。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "患者男性，59岁，一侧咽喉部疼痛半年，放射至耳部，进食或饮水时疼痛加重，张口困难两天，体检发现右侧扁桃体区新生物。首先考虑可能是(　　)。",
+      "options": [
+        "A.舌癌",
+        "B.扁桃体癌",
+        "C.硬腭癌",
+        "D.颊黏膜癌",
+        "E.口底癌"
+      ],
+      "analysis": "咽喉部疼痛伴放射痛，进食加重，合并张口困难属典型的扁桃体癌症状。",
+      "answer": "B"
+    }
+  ]
+}

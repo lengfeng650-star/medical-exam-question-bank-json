@@ -1,0 +1,74 @@
+{
+  "id": "89",
+  "title": "考点特训（2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "原始细胞CD41阳性的急性白血病属FAB分类的",
+      "options": [
+        "A.ALL-L2",
+        "B.ALL-M6",
+        "C.ALL-M3",
+        "D.ALL-M7",
+        "E.ALL-M4"
+      ],
+      "analysis": "CD41为巨核细胞系分化发育过程中特异性标记，而根据中国急性白血病分型标准，巨核细胞白血病归于M7亚型。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "骨髓检查原始粒细胞＞80%，早幼粒细胞12%，中幼粒细胞3%，诊断",
+      "options": [
+        "A.急非淋白血病M1型",
+        "B.急非淋白血病M2a",
+        "C.急非淋白血病M2b",
+        "D.急非淋白血病M3型",
+        "E.以上都不正确"
+      ],
+      "analysis": "急非淋白血病M2a骨髓增生极度活跃或明显活跃，骨髓中原始粒细胞占30%～89%，并可见到早幼粒、中幼粒和成熟粒细胞＞10%。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "某患者骨髓有核细胞分类：原单核细胞87%，有核红细胞6%，其他细胞7%，应该诊断为",
+      "options": [
+        "A.AML-M4a",
+        "B.AML-M4c",
+        "C.AML-M5b",
+        "D.AML-M4b",
+        "E.AML-M5a"
+      ],
+      "analysis": "原单核细胞87%，有核红细胞6%，根据诊断标准可知应为M5a。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "嗜酸性粒细胞增多症外周血嗜酸性粒细胞绝对值大于下列哪一项",
+      "options": [
+        "A.＞0.1×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "B.＞0.2×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "C.＞0.3×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "D.＞0.4×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "E.＞0.5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L"
+      ],
+      "analysis": "正常成人外周血嗜酸性粒细胞占白细胞总数的0%～4%，其绝对值为(0.05～0.45)×10／L。如分类超过4%或绝对值超过0.45×10／L，称为嗜酸性粒细胞增多症。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "使纤维蛋白分解为纤维蛋白降解产物的是",
+      "options": [
+        "A.纤溶酶",
+        "B.抗凝血酶Ⅲ",
+        "C.膜蛋白酶",
+        "D.纤维蛋白单体",
+        "E.凝血酶"
+      ],
+      "analysis": "纤溶酶(PL)是一种丝氨酸蛋白酶，能降解纤维蛋白和纤维蛋白原。",
+      "answer": "A"
+    }
+  ]
+}

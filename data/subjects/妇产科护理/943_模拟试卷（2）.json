@@ -1,0 +1,74 @@
+{
+  "id": "943",
+  "title": "模拟试卷（2）",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者女性，28岁。G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/3.jpg' style='max-width:98%; width:auto;'>P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/0.jpg' style='max-width:98%; width:auto;'>，孕40周，因臀位行臀牵引术，胎儿娩出后5分钟突发阴道多量出血约400ml，检查血压100/60mmHg，脉率100次／分，宫底脐平，应选择的处理方式是",
+      "options": [
+        "A.静脉输注缩宫素",
+        "B.检查软产道有无损伤",
+        "C.行人工胎盘剥离术",
+        "D.按摩子宫",
+        "E.纱布填塞宫腔"
+      ],
+      "analysis": "人工胎盘剥离术的适应证包括胎盘滞留、胎盘剥离不全、胎儿娩出而胎盘未娩出时有活动性出血、前置胎盘或胎盘早期剥离伴活动性出血等。本例患者胎儿娩出后，活动性出血量大，已出现脉率增快，故应及时行人工胎盘剥离术，其他方法不奏效。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "医嘱：低浓度吸氧是指吸氧浓度低于 ( )",
+      "options": [
+        "A.35%",
+        "B.45%",
+        "C.50%",
+        "D.60%",
+        "E.40%"
+      ],
+      "analysis": "低浓度氧疗，又称控制性氧疗，是指吸氧浓度低于35%。这种氧疗适用于低氧血症伴二氧化碳潴留的患者，如慢性阻塞性肺疾病（COPD）、慢性呼吸衰竭等。由于此类患者呼吸中枢对二氧化碳的敏感性降低，依赖低氧刺激维持呼吸，若给予高浓度氧可能导致二氧化碳潴留加重，诱发肺性脑病。因此，氧疗需遵循低流量、低浓度原则，通常氧流量为1-2L/min，对应氧浓度约为25%-29%，一般不超过35%。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "坐骨结节间径的正常值应为  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/FKF-0357.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科护理/images/FKF-0357.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.10cm",
+        "B.12cm",
+        "C.12.5～13cm",
+        "D.7.5cm",
+        "E.8.5～9.5cm"
+      ],
+      "analysis": "坐骨结节间径，又称出口横径，是骨盆出口平面的重要径线。测量时，孕妇取仰卧位，两腿弯曲，双手抱膝，测量两坐骨结节内侧缘之间的距离。正常成年女性的坐骨结节间径为8.5～9.5cm。该径线反映骨盆出口横径的长度，是评估胎儿能否经阴道分娩的关键指标之一。若此径线小于8cm，需加测骨盆出口后矢状径，以综合判断出口大小。因此，本题正确选项为E（8.5～9.5cm）。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "梅毒的早期表现为",
+      "options": [
+        "A.外阴瘙痒",
+        "B.外阴肿块",
+        "C.皮肤黏膜损害",
+        "D.侵犯重要脏器",
+        "E.外阴色素脱失"
+      ],
+      "analysis": "梅毒的早期表现主要为皮肤黏膜损害，晚期能侵犯心血管、神经系统等重要脏器，造成劳动力丧失甚至死亡。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "真菌性阴道炎的白带特点是：",
+      "options": [
+        "A.豆渣样",
+        "B.血性白带",
+        "C.脓性白带",
+        "D.泡沫状",
+        "E.黄色水样"
+      ],
+      "analysis": "真菌性阴道炎病人表现为白带增多，外阴、阴道瘙痒、灼烧感，小便疼痛，外阴周围常发红、水肿。白带并不一定是阴道炎的突出症状，但水样白带直至凝乳状或软膏样白带均可出现。",
+      "answer": "A"
+    }
+  ]
+}

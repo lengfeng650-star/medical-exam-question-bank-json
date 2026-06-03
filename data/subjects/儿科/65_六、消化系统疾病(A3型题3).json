@@ -1,0 +1,74 @@
+{
+  "id": "65",
+  "title": "六、消化系统疾病(A3型题3)",
+  "total": 5,
+  "chapter_total": 42,
+  "actual_total": 42,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患儿，男，10岁，反复发作上腹部胀痛，饥饿时或夜间多发，曾发生过呕血和黑便。今晨突然上腹剧痛，体检上腹明显压痛，伴肌紧张。白细胞计数2.4×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L。该患儿最可能的诊断是",
+      "options": [
+        "A.急性胰腺炎",
+        "B.急性胆囊炎",
+        "C.右下肺炎",
+        "D.右膈下感染",
+        "E.十二指肠球部溃疡合并穿孔"
+      ],
+      "analysis": "患儿反复发作上腹部胀痛，饥饿时或夜间多发，曾发生过呕血和黑便，提示十二指肠溃疡可能性大今晨突然上腹痛，压痛明显伴肌紧张故该患儿最可能的诊断是十二指肠溃疡合并穿孔。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "患儿，男，10岁，反复发作上腹部胀痛，饥饿时或夜间多发，曾发生过呕血和黑便。今晨突然上腹剧痛，体检上腹明显压痛，伴肌紧张。白细胞计数2.4×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L。为明确诊断首先要进行",
+      "options": [
+        "A.血清淀粉酶测定",
+        "B.急诊钡餐造影",
+        "C.急性静脉胆道造影",
+        "D.腹部立位平片",
+        "E.腹腔穿刺"
+      ],
+      "analysis": "上一题考虑患儿十二指肠溃疡合并穿孔可能性大，为明确诊断应首先进行腹部立位平片，观察有无膈下游离气体征象。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "患儿，男，10岁，反复发作上腹部胀痛，饥饿时或夜间多发，曾发生过呕血和黑便。今晨突然上腹剧痛，体检上腹明显压痛，伴肌紧张。白细胞计数2.4×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L。下列适用于非手术治疗的是",
+      "options": [
+        "A.顽固性消化性溃疡合并穿孔",
+        "B.难治性缺铁性贫血",
+        "C.单纯性小穿孔",
+        "D.伴有幽门梗阻",
+        "E.伴有大出血"
+      ],
+      "analysis": "单纯性小穿孔可选择非手术治疗，其余4项为手术治疗的适应症。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患儿，8岁，反复呕吐伴胸骨后痛3个月，无呕血，无吞咽困难，无发热，无咳嗽。体格检查:精神佳，心肺听诊无异常，腹平软，肝脾无肿大。该患儿最可能的诊断",
+      "options": [
+        "A.胃食管反流",
+        "B.反流性食管炎",
+        "C.食管裂孔疝",
+        "D.贲门失弛缓症",
+        "E.慢性胃炎"
+      ],
+      "analysis": "反流性食管炎是胃食管反流的常见并发症。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患儿，8岁，反复呕吐伴胸骨后痛3个月，无呕血，无吞咽困难，无发热，无咳嗽。体格检查:精神佳，心肺听诊无异常，腹平软，肝脾无肿大。该患儿首选的检查",
+      "options": [
+        "A.钡餐造影",
+        "B.食管pH监测",
+        "C.胃镜",
+        "D.胸片",
+        "E.腹部B超"
+      ],
+      "analysis": "在上题的基础上，考虑反流性食管炎，首选胃镜检查明确食管黏膜炎症程度。",
+      "answer": "C"
+    }
+  ]
+}

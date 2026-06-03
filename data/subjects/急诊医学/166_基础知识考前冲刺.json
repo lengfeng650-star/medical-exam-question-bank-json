@@ -1,0 +1,74 @@
+{
+  "id": "166",
+  "title": "基础知识考前冲刺",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "支气管哮喘是指",
+      "options": [
+        "A.过敏体质",
+        "B.气道慢性炎症",
+        "C.支气管平滑肌痉挛",
+        "D.支气管平滑肌萎缩",
+        "E.慢性气道感染"
+      ],
+      "analysis": "支气管哮喘(bronchial asthma，简称哮喘)，是由多种细胞特别是肥大细胞、嗜酸性粒细胞和T淋巴细胞参与的慢性气道炎症。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "以下炎症介质和细胞因子中可作为脓毒症预后指标的是",
+      "options": [
+        "A.IL-10",
+        "B.IL-4",
+        "C.IL-1",
+        "D.IL-6",
+        "E.TNF-α"
+      ],
+      "analysis": "脓毒症是由感染引起的全身炎症反应综合征，炎症介质和细胞因子在其病理过程中发挥重要作用。IL-6 作为一种关键的促炎细胞因子，在脓毒症早期即迅速升高，其血浆浓度与疾病严重程度、器官功能损伤及患者死亡率显著相关，临床常将其作为评估脓毒症预后和监测治疗反应的重要指标。其他选项中，IL-10 和 IL-4 为抗炎因子，主要参与免疫调节，一般不作为预后指标；IL-1 和 TNF-α 虽也是重要促炎因子，但在预后评估中的稳定性和应用广泛性不及 IL-6。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "患者男，48岁。肠梗阻术后3天。实验室检查：血清[Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_急诊医学/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_急诊医学/images/SB＋.jpg' style='max-width:98%; width:auto;'>]130mmol/L，[K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_急诊医学/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_急诊医学/images/SB＋.jpg' style='max-width:98%; width:auto;'>]3mmol/L，[Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_急诊医学/images/SB－.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_急诊医学/images/SB－.jpg' style='max-width:98%; width:auto;'>]98mmol/L，BUN8mmol/L。应考虑与下列无关的因素是（　　）。",
+      "options": [
+        "A.补充了大量等渗盐水",
+        "B.电解质补充不足",
+        "C.补充了大量等渗糖水",
+        "D.补充了足量的钾盐",
+        "E.肾功能不全"
+      ],
+      "analysis": "患者血清[K]3mmol/L，为低钾血症，说明钾盐补充不足。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "椎基底动脉系统供应范围不包括以下哪种（　　）。",
+      "options": [
+        "A.丘脑",
+        "B.尾状核",
+        "C.脑干",
+        "D.小脑",
+        "E.大脑半球后2/5部分"
+      ],
+      "analysis": "椎基底动脉系统供应包括：丘脑、脑干、小脑、大脑半球后2/5部分，不包括尾状核。尾状核是由颈内动脉系统中的大脑前动脉深穿支和大脑中动脉深穿支供应的。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "男性，21岁。头晕、乏力1年余，经检查确诊为继发性再生障碍性贫血。引起继发性再障最常见病因是：",
+      "options": [
+        "A.电离辐射",
+        "B.氯霉素",
+        "C.抗肿瘤药物",
+        "D.病毒感染",
+        "E.阵发性睡眠性血红蛋白尿"
+      ],
+      "analysis": "继发性再生障碍性贫血的病因可能为病毒感染、药物及化学因素、长期接触放射性物质即物理因素，目前药物及化学因素是最常见的发病因素。",
+      "answer": "B"
+    }
+  ]
+}

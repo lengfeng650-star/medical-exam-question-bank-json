@@ -1,0 +1,74 @@
+{
+  "id": "10227",
+  "title": "内分泌激素测定",
+  "total": 5,
+  "chapter_total": 20,
+  "actual_total": 20,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于GnRH兴奋试验，下列说法错误的是",
+      "options": [
+        "A.上午8时静脉注射LHRH20μg(溶于5m生理盐水中)，于注射前、注射后的15、30、60、90分钟分别取静脉血2ml，测定促性腺激素含量",
+        "B.正常反应:注入GnRH后，LH值上升比基值升高2~3倍，高峰出现在注射后15~30分钟",
+        "C.活跃反应:高峰值比基值升高5倍",
+        "D.延迟反应:高峰出现时间迟于正常反应出现时间",
+        "E.无反应或低弱反应:注人GnRH后LH值没有变动，一直处于低水平或少有上升但不足2倍"
+      ],
+      "analysis": "GnRH实验具体操作和结果的正确解读，GnRH实验应是在上午8时注射LHRH100μg。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "关于雄激素的临床应用，下列错误的是",
+      "options": [
+        "A.协助诊断为分泌雄激素的卵巢肿瘤",
+        "B.判断多囊卵巢综合征",
+        "C.用于女性多毛症的病人",
+        "D.判断卵巢储备功能",
+        "E.判断有误肾上腺皮质增生或肿瘤"
+      ],
+      "analysis": "雄激素检查可用于协助诊断。但并不能作为判断卵巢储备功能的指标。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "关于雌激素结果的解读，正确的是",
+      "options": [
+        "A.雌激素(E)可分为雌酮(E<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB1.jpg' style='max-width:98%; width:auto;'>)、雌二醇(E<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB2.jpg' style='max-width:98%; width:auto;'>)及雌三醇(E<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB3.jpg' style='max-width:98%; width:auto;'>)，其中E<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB3.jpg' style='max-width:98%; width:auto;'>生物活性最强",
+        "B.对于女性，月经周期随机测定雌激素水平，雌激素越高，代表卵巢功能越强",
+        "C.雌激素水平无周期性变化，常见于无排卵性异常子宫出血，多囊卵巢综合征，绝经后子宫出血等疾病或症状",
+        "D.在多囊卵巢综合征的病人中，雌激素水平通常降低",
+        "E.在高泌乳素血症病人中，雌激素水平常高于正常"
+      ],
+      "analysis": "雌激素在正常女性中呈周期性变化，若无周期变化，代表无排卵，或卵巢无功能。在临床上，与无排卵相关的疾病或绝经后卵巢功能丧失的生理表现，雌激素无周期性变化。而多囊卵巢病人一般雌激素水平偏高；高泌乳素血症病人，雌激素水平偏低。雌激素家族中雌二醇生物活性最强。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "关于FSH与LH，下列说法错误的是",
+      "options": [
+        "A.FSH与LH日是由垂体分泌的促性腺激素",
+        "B.它们由下丘脑分泌的GnRH和性腺激素调节",
+        "C.它们收到来自于卵巢的雌激素与孕激素的反馈调节",
+        "D.它们为糖蛋白类激素",
+        "E.它们在女性月经周期中无周期性变化"
+      ],
+      "analysis": "FSH和LH经垂体分泌，有周期性变化，受GnRH调控，并受到来自于卵巢的雌孕激素的反馈调节。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "37岁，M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB2.jpg' style='max-width:98%; width:auto;'>白血病，骨髓移植术后6个月，移植后停经，孕2产1，查性腺激素如下:LH75.78IU/L，FSH168.02IU/L，E<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/XB2.jpg' style='max-width:98%; width:auto;'>14.14pg/ml，P0.23μg/L，PRL7.41μg/L，T0.09nmol/L。考虑诊断为",
+      "options": [
+        "A.正常激素",
+        "B.绝经",
+        "C.垂体功能减退",
+        "D.下丘脑性闭经",
+        "E.早发性卵巢功能减退"
+      ],
+      "analysis": "病人呈高促性腺激素性闭经表现，垂体促性腺激素升高，卵巢性激素降低，考虑为卵巢原因引起闭经病人病史明确，骨髓移植术前需要大剂量化疗，为化疗引起的卵巢功能衰退且病人37岁，不足40岁出现卵巢功能衰退，正确诊断为早发性卵巢功能减退。",
+      "answer": "E"
+    }
+  ]
+}

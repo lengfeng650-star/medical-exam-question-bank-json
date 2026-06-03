@@ -1,0 +1,69 @@
+{
+  "id": "29",
+  "title": "考前冲刺二",
+  "total": 5,
+  "chapter_total": 48,
+  "actual_total": 48,
+  "questions": [
+    {
+      "index": 1,
+      "title": "What do people really feel?\nThis has never been an easy thing for companies to 1.For one thing, emotions are inherently difficult to 2.For another, there’s often a 3 between what people say they feel and what they actually feel.\nA lot of companies use focus groups and surveys to 4 how people feel.Now, emotional AI technology can help businesses 5 the emotional reactions in real time—by decoding facial expressions, 6 voice patterns, monitoring eye movements, and measuring neurological immersion levels, 7.The ultimate 8 is a much better understanding of their customers—and even their employees.\n9 the subjective nature of emotions, emotional AI is especially prone to bias.For example, one study found that emotional analysis technology 10 more negative emotions to people of certain ethnicities than to others.Consider the consequences in the workplace, 11 an algorithm consistently identifying an individual as exhibiting negative emotions might 12 career progression.\nAI is often also not sophisticated enough to understand cultural differences 13 expressing and reading emotions, making it harder to draw 14 conclusions.For instance, a smile might mean one thing in Germany and 15 in Japan.16 these meanings can lead businesses to make wrong decisions.Imagine a Japanese tourist needing 17 while visiting a shop in Berlin.If the shop used emotion recognition to 18 which customers to support, the shop assistant might mistake their smile—19 of politeness back home—as an indication that they didn’t require help.\n20, if left unaddressed, conscious or unconscious emotional bias can perpetuate stereotypes and assumptions at an unprecedented scale.第（1）处选",
+      "options": [
+        "A.measure",
+        "B.determine",
+        "C.acknowledge",
+        "D.ignore"
+      ],
+      "analysis": "本文节选自Harvard Business Review: The Risks of Using AI to Interpret Human Emotions. 【答题思路】本空所在句的“This”指第一段“What do people really feel?”（人们真正的感受是什么？），由于人们的感受是主观抽象的，所以只有选项[B]填入符合语境及逻辑，本句意为：“人们真正的感受是什么”对于公司来说从来都不是一件容易确定的事情。选项[B]determine为正确选项。 【选项辨析】 选项[A]：测量。measure用作动词的基本意思是“测量”，指用某种工具或仪器测出某物在某方面的具体数据以便对其进行分分析，从而得出结论或完成任务，其宾语多为有形物质； 选项[B]：确定，决定； 选项[C]：承认，认可； 选项[D]：忽视。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "What do people really feel?\nThis has never been an easy thing for companies to 1.For one thing, emotions are inherently difficult to 2.For another, there’s often a 3 between what people say they feel and what they actually feel.\nA lot of companies use focus groups and surveys to 4 how people feel.Now, emotional AI technology can help businesses 5 the emotional reactions in real time—by decoding facial expressions, 6 voice patterns, monitoring eye movements, and measuring neurological immersion levels, 7.The ultimate 8 is a much better understanding of their customers—and even their employees.\n9 the subjective nature of emotions, emotional AI is especially prone to bias.For example, one study found that emotional analysis technology 10 more negative emotions to people of certain ethnicities than to others.Consider the consequences in the workplace, 11 an algorithm consistently identifying an individual as exhibiting negative emotions might 12 career progression.\nAI is often also not sophisticated enough to understand cultural differences 13 expressing and reading emotions, making it harder to draw 14 conclusions.For instance, a smile might mean one thing in Germany and 15 in Japan.16 these meanings can lead businesses to make wrong decisions.Imagine a Japanese tourist needing 17 while visiting a shop in Berlin.If the shop used emotion recognition to 18 which customers to support, the shop assistant might mistake their smile—19 of politeness back home—as an indication that they didn’t require help.\n20, if left unaddressed, conscious or unconscious emotional bias can perpetuate stereotypes and assumptions at an unprecedented scale.第（2）处选",
+      "options": [
+        "A.read",
+        "B.expose",
+        "C.vanish",
+        "D.tolerate"
+      ],
+      "analysis": "【答题思路】根据前后文可以推测出，此空所在句意为：一方面，情绪本身就难以解读。根据前后文，可以推断出此处选项[A]符合原文大意及逻辑，为正确选项。 【选项辨析】 选项[A]：解读，看透（想法或心思）； 选项[B]：揭露，揭发（不好或不道德的事情）。代入后语义不当，故排除； 选项[C]：突然不见，消失。代入后语义不当，故排除； 选项[D]：忍受。代入后语义不当，故排除。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "What do people really feel?\nThis has never been an easy thing for companies to 1.For one thing, emotions are inherently difficult to 2.For another, there’s often a 3 between what people say they feel and what they actually feel.\nA lot of companies use focus groups and surveys to 4 how people feel.Now, emotional AI technology can help businesses 5 the emotional reactions in real time—by decoding facial expressions, 6 voice patterns, monitoring eye movements, and measuring neurological immersion levels, 7.The ultimate 8 is a much better understanding of their customers—and even their employees.\n9 the subjective nature of emotions, emotional AI is especially prone to bias.For example, one study found that emotional analysis technology 10 more negative emotions to people of certain ethnicities than to others.Consider the consequences in the workplace, 11 an algorithm consistently identifying an individual as exhibiting negative emotions might 12 career progression.\nAI is often also not sophisticated enough to understand cultural differences 13 expressing and reading emotions, making it harder to draw 14 conclusions.For instance, a smile might mean one thing in Germany and 15 in Japan.16 these meanings can lead businesses to make wrong decisions.Imagine a Japanese tourist needing 17 while visiting a shop in Berlin.If the shop used emotion recognition to 18 which customers to support, the shop assistant might mistake their smile—19 of politeness back home—as an indication that they didn’t require help.\n20, if left unaddressed, conscious or unconscious emotional bias can perpetuate stereotypes and assumptions at an unprecedented scale.第（3）处选",
+      "options": [
+        "A.dishonesty",
+        "B.restriction",
+        "C.disconnect",
+        "D.separation"
+      ],
+      "analysis": "【答题思路】根据前后文可以推测出，该空所在句意为：另一方面，人们说出来的感受和他们实际的感受之间常常存在差异。选项[C]意为“断开连接；差异，缺乏联系”，符合语境及逻辑，为正确选项。 【选项辨析】 选项[A]：不诚实，欺诈。强调不诚实的行为，代入后语义不当，故排除； 选项[B]：限制，约束。代入后语义不当，故排除； 选项[D]：分开，分隔。代入后语义不当，故排除。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "What do people really feel?\nThis has never been an easy thing for companies to 1.For one thing, emotions are inherently difficult to 2.For another, there’s often a 3 between what people say they feel and what they actually feel.\nA lot of companies use focus groups and surveys to 4 how people feel.Now, emotional AI technology can help businesses 5 the emotional reactions in real time—by decoding facial expressions, 6 voice patterns, monitoring eye movements, and measuring neurological immersion levels, 7.The ultimate 8 is a much better understanding of their customers—and even their employees.\n9 the subjective nature of emotions, emotional AI is especially prone to bias.For example, one study found that emotional analysis technology 10 more negative emotions to people of certain ethnicities than to others.Consider the consequences in the workplace, 11 an algorithm consistently identifying an individual as exhibiting negative emotions might 12 career progression.\nAI is often also not sophisticated enough to understand cultural differences 13 expressing and reading emotions, making it harder to draw 14 conclusions.For instance, a smile might mean one thing in Germany and 15 in Japan.16 these meanings can lead businesses to make wrong decisions.Imagine a Japanese tourist needing 17 while visiting a shop in Berlin.If the shop used emotion recognition to 18 which customers to support, the shop assistant might mistake their smile—19 of politeness back home—as an indication that they didn’t require help.\n20, if left unaddressed, conscious or unconscious emotional bias can perpetuate stereotypes and assumptions at an unprecedented scale.第（4）处选",
+      "options": [
+        "A.forecast",
+        "B.remember",
+        "C.express",
+        "D.understand"
+      ],
+      "analysis": "【答题思路】根据首段我们可以推断出，该空所在句意为：许多公司利用焦点小组和调查去理解人们的感受。选项[D]“理解”符合此处语境，故D项正确。 【选项辨析】 选项[A]：预言，预测。代入后为“预测感受”，语义得当，但与前后文逻辑不符，故排除； 选项[B]：记得，记起。代入后语义及逻辑不当，故排除； 选项[C]：表达。代入后语义及逻辑不当，故排除；",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "What do people really feel?\nThis has never been an easy thing for companies to 1.For one thing, emotions are inherently difficult to 2.For another, there’s often a 3 between what people say they feel and what they actually feel.\nA lot of companies use focus groups and surveys to 4 how people feel.Now, emotional AI technology can help businesses 5 the emotional reactions in real time—by decoding facial expressions, 6 voice patterns, monitoring eye movements, and measuring neurological immersion levels, 7.The ultimate 8 is a much better understanding of their customers—and even their employees.\n9 the subjective nature of emotions, emotional AI is especially prone to bias.For example, one study found that emotional analysis technology 10 more negative emotions to people of certain ethnicities than to others.Consider the consequences in the workplace, 11 an algorithm consistently identifying an individual as exhibiting negative emotions might 12 career progression.\nAI is often also not sophisticated enough to understand cultural differences 13 expressing and reading emotions, making it harder to draw 14 conclusions.For instance, a smile might mean one thing in Germany and 15 in Japan.16 these meanings can lead businesses to make wrong decisions.Imagine a Japanese tourist needing 17 while visiting a shop in Berlin.If the shop used emotion recognition to 18 which customers to support, the shop assistant might mistake their smile—19 of politeness back home—as an indication that they didn’t require help.\n20, if left unaddressed, conscious or unconscious emotional bias can perpetuate stereotypes and assumptions at an unprecedented scale.第（5）处选",
+      "options": [
+        "A.capture",
+        "B.postpone",
+        "C.control",
+        "D.compare"
+      ],
+      "analysis": "【答题思路】根据前后文可以推测出，该空所在句意为：现在，情绪人工智能技术可以帮助企业实时捕捉情绪反应。选项[A]“俘获，捕捉”符合语义及逻辑，为正确选项。 【选项辨析】 选项[B]：推迟，延缓。代入后与原文不符，故排除； 选项[C]：控制。代入后与原文不符，故排除； 选项[D]：比较。代入后与原文不符，故排除。",
+      "answer": "A"
+    }
+  ]
+}

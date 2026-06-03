@@ -1,0 +1,74 @@
+{
+  "id": "241",
+  "title": "牙体牙髓科（单选题5）",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者上颌前磨牙近中面深龋，探敏，冷测一过性疼痛，去除刺激可缓解，诊断为深龋，备洞时患者极其敏感，该牙当日的最佳处理方案为",
+      "options": [
+        "A.氧化锌丁香油糊剂安抚",
+        "B.双层垫底后充填",
+        "C.银汞充填",
+        "D.玻璃离子水门汀充填",
+        "E.根管治疗"
+      ],
+      "analysis": "有明显激发痛的深龋应先安抚治疗，待症状缓解后再垫底充填。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "患者，男性，63岁，左下第一磨牙磨耗重，现出现自发痛，拟行根管治疗，根管治疗的步骤为",
+      "options": [
+        "A.根管预备和充填",
+        "B.根管预备、根管消毒和根管充填",
+        "C.根管清理、根管消毒和根管充填",
+        "D.机械预备、根管消毒和根管充填",
+        "E.根管清理、根管预备和根管充填"
+      ],
+      "analysis": "基础知识题。根管治疗步骤为根管预备、根管消毒和根管充填。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "患者，男性，37岁，左上颌后牙自发痛放散至头面部5天，在社区医院将左上第一磨牙开髓引流未见明显缓解，来诊。检查：左上第一磨牙<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>面开髓孔，左上第一磨牙及第二前磨牙牙体未见龋坏及牙周病变，叩痛(+)，冷热刺激敏感，不松动，对<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>未见明显异常。该患者最可能患哪种疾病",
+      "options": [
+        "A.残髓炎",
+        "B.急性上颌窦炎",
+        "C.三叉神经痛",
+        "D.急性牙髓炎",
+        "E.可复性牙髓炎"
+      ],
+      "analysis": "患者无引起疼痛的患牙，且左上第一磨牙开髓后疼痛未缓解，可排除牙体疾患。无\\'扳机点\\'，可排除三叉神经痛。所以最可能的诊断为急性上颌窦炎。急性上颌窦炎可牵涉相应的上颌后牙的牙髓神经引起\\'牙痛\\'，疼痛可放射至头面部。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "患者，男，67岁，右下侧切牙根管治疗过程中，发现根管内有钙化物阻挡，根管预备时可选择的药物是",
+      "options": [
+        "A.2%氯胺-T溶液",
+        "B.3%过氧化氢溶液",
+        "C.15%HCl溶液",
+        "D.17%EDTA溶液",
+        "E.2%次氯酸钠溶液"
+      ],
+      "analysis": "EDTA可软化根管壁的牙本质，用于根管狭窄、钙化的化学预备。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "患者，男性，48岁，左下后牙咬硬物时，偶可引起明显疼痛半年余，近两天进冷热食物疼痛较重，要求治疗。查：左下第一磨牙<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>面磨耗重，舌尖陡高，探诊敏感，远中可见隐裂，冷测(+)，刺激去除后持续数秒，叩痛(±)。该牙的治疗方案应为",
+      "options": [
+        "A.调<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>",
+        "B.脱敏",
+        "C.备洞充填",
+        "D.全冠修复",
+        "E.牙髓治疗后全冠修复"
+      ],
+      "analysis": "浅表的隐裂无明显症状且牙髓活力正常的可行调治疗。题中该患牙冷刺激去除后疼痛仍持续数秒，表明该牙已有牙髓病，故应在调的前提下行牙髓治疗，而后全冠修复。",
+      "answer": "E"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "555",
+  "title": "营养性疾病",
+  "total": 5,
+  "chapter_total": 30,
+  "actual_total": 30,
+  "questions": [
+    {
+      "index": 1,
+      "title": "反映骨钙化最灵敏的指标是",
+      "options": [
+        "A.1，25-（OH）<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' style='max-width:98%; width:auto;'>D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "B.血钙",
+        "C.尿钙",
+        "D.骨碱性磷酸酶",
+        "E.血碱性磷酸酶"
+      ],
+      "analysis": "骨碱性磷酸酶（BALP）是成骨细胞活性的特异性标志物，在骨钙化过程中直接参与矿化，其水平升高可灵敏反映骨形成状态，如佝偻病、骨软化症等疾病早期即可出现变化。其他指标中，1,25-(OH)₂D₃主要调节钙磷代谢；血钙和尿钙受多重因素影响，稳定性差；血碱性磷酸酶来源广泛（如肝、骨），特异性较低。因此，骨碱性磷酸酶是反映骨钙化最灵敏的指标。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "维生素D的激素性活性物质是",
+      "options": [
+        "A.维生素D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "B.24，25-（OH）2D3",
+        "C.维生素D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.1，25-（OH）<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB2.jpg' style='max-width:98%; width:auto;'>D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "E.25-（OH）D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_儿科/images/XB3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "维生素D需在体内经两次羟化才具有激素样活性。首先在肝脏转化为25-羟基维生素D₃（25-(OH)D₃），随后在肾脏近端小管经1α-羟化酶作用生成1,25-二羟基维生素D₃（1,25-(OH)₂D₃）。1,25-(OH)₂D₃是维生素D的活性形式，可作用于肠道、骨骼及肾脏，调节钙磷平衡，发挥类似激素的生理效应。其他选项中，维生素D₂、D₃为前体物质，无直接活性；25-(OH)D₃是主要循环形式，但活性较弱；24,25-(OH)₂D₃为代谢产物，生理作用有限。因此，本题正确答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "下列哪项不是营养不良的病因",
+      "options": [
+        "A.摄入不足",
+        "B.消耗量过多",
+        "C.消化吸收障碍",
+        "D.缺乏锻炼",
+        "E.需要量过多"
+      ],
+      "analysis": "营养不良的病因主要涉及营养摄入、吸收、利用和消耗的失衡。选项A“摄入不足”直接导致能量或营养素缺乏；B“消耗量过多”见于疾病（如感染、肿瘤）或代谢亢进状态，使营养消耗增加；C“消化吸收障碍”因胃肠道疾病影响营养吸收；E“需要量过多”发生在生长发育期、妊娠哺乳等生理或病理需求增加时。而D“缺乏锻炼”与营养摄入和代谢无直接因果关系，缺乏锻炼可能影响体成分和能量平衡，但不会直接导致营养缺乏，因此不属于营养不良的病因。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "4～6个月龄小儿食物中铁的来源可为",
+      "options": [
+        "A.动物肝脏",
+        "B.瘦肉",
+        "C.蛋黄",
+        "D.配方米粉",
+        "E.家制米粉"
+      ],
+      "analysis": "4～6个月龄婴儿对铁的需求增加，因母乳或普通配方奶中铁含量可能不足，需通过辅食补充。强化铁的配方米粉是此阶段首选的铁来源，因其经过营养强化，铁含量适宜且易于婴儿消化吸收，符合婴幼儿喂养指南建议。动物肝脏、瘦肉和蛋黄虽含铁丰富，但通常建议在6个月后逐步引入，以避免过敏风险或消化负担；家制米粉未强化铁，铁含量较低，不能有效满足婴儿需求。因此，本题答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "维生素A的主要食物来源不包括",
+      "options": [
+        "A.肝",
+        "B.乳类食品",
+        "C.豆制品",
+        "D.蛋黄",
+        "E.深色蔬菜"
+      ],
+      "analysis": "维生素A的主要食物来源分为两类：一是动物性食物，如肝、乳类食品和蛋黄，它们富含视黄醇（直接维生素A）；二是植物性食物，如深色蔬菜（如胡萝卜、菠菜），它们富含β-胡萝卜素，在人体内可转化为维生素A。豆制品（如豆腐、豆浆）虽营养丰富，但维生素A含量很低，不属于其主要来源。因此，本题答案为C。",
+      "answer": "C"
+    }
+  ]
+}

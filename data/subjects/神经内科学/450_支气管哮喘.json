@@ -1,0 +1,74 @@
+{
+  "id": "450",
+  "title": "支气管哮喘",
+  "total": 5,
+  "chapter_total": 74,
+  "actual_total": 74,
+  "questions": [
+    {
+      "index": 1,
+      "title": "支气管哮喘患者以哪种呼吸困难为主？",
+      "options": [
+        "A.吸气性呼吸困难",
+        "B.呼气性呼吸困难",
+        "C.混合性呼吸困难",
+        "D.劳力性呼吸困难",
+        "E.静息呼吸困难"
+      ],
+      "analysis": "支气管哮喘典型症状为发作性伴有哮鸣音的呼气性呼吸困难。因此答案选B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "控制哮喘气道高反应性最有效的药物是",
+      "options": [
+        "A.胆碱能受体拮抗剂",
+        "B.糖皮质激素",
+        "C.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经内科/images/XB2.jpg' style='max-width:98%; width:auto;'>受体激动剂",
+        "D.抗生素",
+        "E.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经内科/images/XB2.jpg' style='max-width:98%; width:auto;'>受体阻滞剂"
+      ],
+      "analysis": "目前认为气道炎症是导致气道高反应性的重要机制之一，当气道受到变应原或其他刺激后，由于多种炎症细胞、炎症介质和细胞因子参与，气道上皮和上皮内神经的损害而导致气道高反应性。B项，糖皮质激素主要作用机制是抑制炎症细胞的迁移和活化，抑制细胞因子的生成，抑制炎症介质的释放。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "男，20岁，因重度哮喘发作住院治疗缓解，出院后推荐其长期使用的药物是",
+      "options": [
+        "A.抗生素",
+        "B.强的松",
+        "C.开瑞坦",
+        "D.吸入激素",
+        "E.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经内科/images/XB2.jpg' style='max-width:98%; width:auto;'>受体激动剂"
+      ],
+      "analysis": "吸入型糖皮质激素由于其局部抗炎作用强、全身不良反应少，已成为目前哮喘长期治疗的首选药物。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "中度持续发作的支气管哮喘患者应用糖皮质激素的原则是",
+      "options": [
+        "A.长期口服5～10mg强的松",
+        "B.长期吸入二丙酸倍氯米松＜500μg/d",
+        "C.长期吸入二丙酸倍氯米松500～1000μg/d",
+        "D.间断吸入激素加长期应用支气管扩张剂",
+        "E.静脉滴注琥珀酸氢化可的松"
+      ],
+      "analysis": "中度持续发作的哮喘应采用低至中等剂量的糖皮质激素和长效β受体激动剂。二丙酸倍氯米松的低剂量为200～500μg/d，中剂量为500～1000μg/d。注：B项，为轻度哮喘吸入二丙酸倍氯米松的每日剂量。E项，为治疗重度哮喘的方案。因此答案选C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "女，34岁，进入刚装修好的房屋，突然心慌、胸闷、大汗、呼吸困难。既往曾有类似情况发生。根据病人情况初步诊断为",
+      "options": [
+        "A.支气管哮喘",
+        "B.急性肺炎",
+        "C.变态反应性吸入性肺炎",
+        "D.慢性支气管炎",
+        "E.支气管炎"
+      ],
+      "analysis": "根据患者既往类似发作病史及突发心慌、胸闷、大汗、呼吸困难等症状体征，怀疑患者因接触过敏原导致哮喘的发生。因此答案选A。",
+      "answer": "A"
+    }
+  ]
+}

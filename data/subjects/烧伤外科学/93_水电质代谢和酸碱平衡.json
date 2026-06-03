@@ -1,0 +1,74 @@
+{
+  "id": "93",
+  "title": "水电质代谢和酸碱平衡",
+  "total": 5,
+  "chapter_total": 52,
+  "actual_total": 52,
+  "questions": [
+    {
+      "index": 1,
+      "title": "等渗性缺水的常见原因是",
+      "options": [
+        "A.水分大量丧失",
+        "B.入水量不足",
+        "C.慢性肠梗阻",
+        "D.胃肠道消化液急性丧失",
+        "E.大创面慢性渗液"
+      ],
+      "analysis": "等渗性缺水常见于消化液大量丧失，如腹泻、肠梗阻、呕吐，这些常见的缺失的液体成分与细胞外液的成分基本相同。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "等渗性缺水输入大量等渗盐水，会出现",
+      "options": [
+        "A.高K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_烧伤外科/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_烧伤外科/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "B.高氯性酸中毒",
+        "C.低氯性碱中毒",
+        "D.低钾性碱中毒",
+        "E.血钠过高"
+      ],
+      "analysis": "由于使用过多的含氯盐类药物，以致血内Cl增多，HCO减少，引起高氯性酸中毒。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "静脉快速输入1000ml生理盐水，血浆渗透压将",
+      "options": [
+        "A.降低",
+        "B.升高",
+        "C.不变",
+        "D.先升高后降低",
+        "E.先降低后升高"
+      ],
+      "analysis": "生理盐水为等渗。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "低钾血症最早的表现是",
+      "options": [
+        "A.口苦",
+        "B.恶心、呕吐",
+        "C.肌无力",
+        "D.肠麻痹",
+        "E.心电图出现T波降低、变宽、倒置等"
+      ],
+      "analysis": "低钾血症最早的表现是肌无力。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "低钠血症的最早表现为",
+      "options": [
+        "A.软弱无力",
+        "B.腱反射减退",
+        "C.肠麻痹",
+        "D.心动过缓",
+        "E.不断恶心、呕吐"
+      ],
+      "analysis": "血Na低，可引起应激性减退，软弱无力为最早表现。",
+      "answer": "A"
+    }
+  ]
+}

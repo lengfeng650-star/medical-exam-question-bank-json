@@ -1,0 +1,48 @@
+{
+  "id": "10139",
+  "title": "显微根管再治疗和根管外科手术",
+  "total": 3,
+  "chapter_total": 3,
+  "actual_total": 3,
+  "questions": [
+    {
+      "index": 1,
+      "title": "口腔科手术显微镜的结构包括（　　）。",
+      "options": [
+        "A.支架系统",
+        "B.照明系统",
+        "C.光学放大系统",
+        "D.附件",
+        "E.以上都对"
+      ],
+      "analysis": "口腔科手术显微镜一般由支架系统、光学放大系统、照明系统和附件四部分组成。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "男，40岁，右上前牙龈瘘管1年余。检查：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/67b21139-c6d6-43dc-b9ec-81a58efcea1c.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/67b21139-c6d6-43dc-b9ec-81a58efcea1c.png' style='max-width:98%; width:auto;'>为烤瓷冠修复体，外形及边缘良好，唇侧牙龈黏膜近根尖处有一瘘管口，X线片示<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/67b21139-c6d6-43dc-b9ec-81a58efcea1c.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/67b21139-c6d6-43dc-b9ec-81a58efcea1c.png' style='max-width:98%; width:auto;'>为桩冠修复，根充物致密，但欠填约2mm，根尖周有直径5mm的X线透射区。该主诉牙的治疗应选择（　　）。",
+      "options": [
+        "A.重做根管充填",
+        "B.瘘管冲洗上药",
+        "C.瘘管搔刮术",
+        "D.根尖手术",
+        "E.拔除患牙"
+      ],
+      "analysis": "D项，根尖手术适用于不能用常规方法进行根管治疗术的病例，例如根管治疗术失败而无法去原有根管充填物或已做桩冠，或根管弯曲、断械等。一般只用于前牙、前磨牙。根据题意，患牙唇侧牙龈黏膜近根尖处有一瘘管口，根尖周有直径5mm的X线透射区。可选择根尖手术治疗患牙。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "根管外科手术的禁忌证是（　　）。",
+      "options": [
+        "A.根管治疗或再治疗失败",
+        "B.牙周支持组织过少",
+        "C.牙根重度弯曲",
+        "D.需要通过探查手术明确诊断",
+        "E.根管重度钙化"
+      ],
+      "analysis": "ACDE四项都是根管外科手术的适应证。B项，严重的牙周病变，如牙周支持组织过少，牙周袋深或牙齿松动明显，是根管外科手术的禁忌证。",
+      "answer": "B"
+    }
+  ]
+}

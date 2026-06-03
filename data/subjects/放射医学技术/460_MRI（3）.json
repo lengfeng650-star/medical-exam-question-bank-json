@@ -1,0 +1,74 @@
+{
+  "id": "460",
+  "title": "MRI（3）",
+  "total": 5,
+  "chapter_total": 105,
+  "actual_total": 105,
+  "questions": [
+    {
+      "index": 1,
+      "title": "使用磁共振对比剂合并哪项技术最有利于病灶的显示   (   )",
+      "options": [
+        "A.呼吸门控技术",
+        "B.心电门控技术",
+        "C.预饱和技术",
+        "D.梯度运动相位重聚技术",
+        "E.脂肪抑制技术"
+      ],
+      "analysis": "在磁共振增强扫描中，对比剂可使病灶信号增高，但人体内脂肪组织在T1加权像上也呈高信号，容易掩盖病灶或降低对比。脂肪抑制技术选择性抑制脂肪信号，从而使增强的病灶在低信号脂肪背景中更突出，显著提高检出率。其他选项解析如下：A呼吸门控与B心电门控主要用于减少呼吸或心跳产生的运动伪影；C预饱和技术常用于抑制血流或特定区域信号，减少流动伪影；D梯度运动相位重聚技术主要用于补偿匀速运动引起的相位误差，减少运动伪影。这些技术虽能改善图像质量，但直接提升增强病灶显示效果的作用不如脂肪抑制技术。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "高浓度顺磁造影剂对质子弛豫时间的影响为   (   )",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>缩短，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' style='max-width:98%; width:auto;'>改变不大",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>缩短，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' style='max-width:98%; width:auto;'>延长",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>延长，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' style='max-width:98%; width:auto;'>缩短",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>缩短，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' style='max-width:98%; width:auto;'>缩短",
+        "E.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>延长，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' style='max-width:98%; width:auto;'>延长"
+      ],
+      "analysis": "顺磁造影剂含有未成对电子，能产生局部磁场波动，与质子发生偶极-偶极相互作用，从而加速质子弛豫过程。具体机制为：促进纵向磁化恢复，缩短T1弛豫时间；同时加速横向磁化衰减，缩短T2弛豫时间。在高浓度下，T1和T2均缩短，但T2缩短效应可能更显著，导致T2加权像信号降低。因此，高浓度顺磁造影剂对质子弛豫时间的影响是T1缩短、T2缩短，对应选项D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "下面对肝胆脾MRI扫描技术的描述正确的是",
+      "options": [
+        "A.相关准备检查前空腹12小时，训练病人屏气",
+        "B.需将呼吸门控感应器安放在上胸部正中",
+        "C.腹部增强扫描一般采用动态增强扫描",
+        "D.增强扫描采用顺磁性对比剂Gd-EOD",
+        "E.成像序列为2D-FLASH-SE"
+      ],
+      "analysis": "肝胆脾 MRI 扫描前通常需禁食 4～6 小时，以减少胃肠蠕动伪影；呼吸门控感应器应置于患者腹部呼吸动度最大处；动态增强扫描可清晰显示肝脏及其他腹部脏器的血流灌注特点，是腹部增强 MRI 的常规方法；目前肝胆特异性对比剂如 Gd-EOB-DTPA 常用于肝脏扫描，可同时进行动态增强及肝胆期成像；常用序列包括 T2 加权成像、T1 加权同反相位、多期动态增强等，其中梯度回波序列（如 FLASH）及自旋回波序列（SE）均可根据需要进行选用。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "下面对泌尿生殖系统MRI扫描技术的描述错误的是",
+      "options": [
+        "A.肾脏及肾上腺以T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>WI＋FS(2D－FLASH＋FS)序列突出显示肾及肾上腺的形态学",
+        "B.以重T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' style='max-width:98%; width:auto;'>WI＋FS（重T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' style='max-width:98%; width:auto;'>WI－TSE＋FS）及True-FISP序列显示肾病变",
+        "C.以HASTE-T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB2.jpg' style='max-width:98%; width:auto;'>WI或TIR-T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB1.jpg' style='max-width:98%; width:auto;'>WI序列显示肾上腺病变",
+        "D.生殖系统检查时，膀胱需高度充盈",
+        "E.有金属避孕环者，须先取出后才能做生殖系统MR检查"
+      ],
+      "analysis": "A正确：T1WI+FS（脂肪抑制）序列能有效抑制腹膜后脂肪信号，突出显示肾脏和肾上腺的轮廓与解剖细节，2D-FLASH为梯度回波序列，常用于T1加权成像。 B正确：重T2WI+FS（如TSE序列）能突出显示肾脏囊性病变或积水，True-FISP序列对液体敏感，可用于显示肾实质和集合系统病变。 C正确：HASTE-T2WI（快速重T2加权）能清晰显示肾上腺形态和病变，TIR-T1WI（反转恢复T1加权）如STIR序列可用于抑制脂肪、显示肾上腺病变。 D错误：生殖系统（如前列腺、子宫、卵巢）MRI检查时，膀胱需适度充盈（有尿意即可），过度充盈可能引起患者不适、产生运动伪影，并可能压迫盆腔器官，影响观察。 E基本正确：金属避孕环在MRI强磁场中可能产生伪影、位移或发热风险，通常建议取出后再检查，但非绝对（如非铁磁性或固定环可酌情处理），临床实践中多要求取出以确保安全和图像质量。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "若欲单视角观察心动周期，宜采用   (   )",
+      "options": [
+        "A.2D-TOF",
+        "B.3D-TOF",
+        "C.2D-PC",
+        "D.3D-PC",
+        "E.黑血法"
+      ],
+      "analysis": "2D-PC（二维相位对比）法基于血流的相位变化，能够提供血流速度和方向信息。结合心电图（ECG）门控技术，可在心动周期的多个时相采集数据，生成电影序列，从而在单一视角下动态观察心动周期内血流的演变过程，常用于心脏电影成像和血流动力学评估。其他选项中，A和B的TOF（时间飞跃）法主要用于血管解剖成像，对慢血流敏感度低，不适用于动态观察；D的3D-PC法虽可定量三维血流，但数据采集和处理较复杂，通常不用于单视角动态观察；E的黑血法通过抑制血流信号突出解剖结构，适用于静态成像，不能观察动态血流。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "10195",
+  "title": "妊娠合并肝脏疾病",
+  "total": 5,
+  "chapter_total": 20,
+  "actual_total": 20,
+  "questions": [
+    {
+      "index": 1,
+      "title": "妊娠期急性脂肪肝诊断的金标准是",
+      "options": [
+        "A.肝酶升高",
+        "B.乙肝表面抗原阳性",
+        "C.肝脏活检",
+        "D.血糖降低",
+        "E.胆红素升高"
+      ],
+      "analysis": "妊娠期急性脂肪肝(AFP)是妊娠期严重并发症，母儿死亡率高，早期诊断并及时处理至关重要。有下列表现者应考虑妊娠期急性脂肪肝的可能性:①妊娠晚期出现无诱因的恶心、呕吐、乏力、上腹痛；②妊娠晚期出现肝功能损害并排除其他肝脏疾病；③妊娠晚期出现皮肤黄染症状；④妊娠晚期高血压疾病病人伴有凝血功能障碍或低血糖。妊娠期脂肪肝的诊断目前无统一的诊断标准。此病诊断金标准为肝脏活检，肝脏活检可见肝脏微泡变性。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "妊娠合并丙肝，母血中丙肝RNA超过多少时，才会发生母婴传播",
+      "options": [
+        "A.超过10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB6.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB6.jpg' style='max-width:98%; width:auto;'>/ml",
+        "B.超过10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB4.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB4.png' style='max-width:98%; width:auto;'>/ml",
+        "C.超过10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB3.jpg' style='max-width:98%; width:auto;'>/ml",
+        "D.超过10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB5.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB5.jpg' style='max-width:98%; width:auto;'>/ml",
+        "E.超过10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SB2.jpg' style='max-width:98%; width:auto;'>/ml"
+      ],
+      "analysis": "妊娠合并丙肝时，母血中丙肝RNA超过10/ml时，才会发生母婴传播。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "妊娠合并乙型肝炎正确的治疗是",
+      "options": [
+        "A.妊娠早期保胎",
+        "B.妊娠中期需终止妊娠",
+        "C.分娩期具有出血倾向，警惕产后出血",
+        "D.重症肝炎容易出血，尽量选择阴道分娩",
+        "E.无论病情如何进展，孕28周后应及早终止妊娠"
+      ],
+      "analysis": "妊娠合并乙型肝炎，应根据病情选择是否保胎和终止妊娠的时机。乙肝病人极具出血倾向，无论何种方式分娩，都有产后出血风险。重症肝炎因病情危重应尽量选择剖宫产尽快结束妊娠，不适合阴道分娩。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "病毒性肝炎对妊娠的影响，下列正确的是",
+      "options": [
+        "A.凝血因子合成减少",
+        "B.血浆醛固酮水平降低",
+        "C.仅重症肝炎发生产后出血",
+        "D.妊娠期肝炎病人的死亡率同非孕期",
+        "E.病毒性肝炎不增加胎儿畸形的发生，但流产早产率增加"
+      ],
+      "analysis": "肝炎病人肝脏合成能力降低，凝血因子多由肝脏生成，故肝类病人凝血因子合成减少，无论肝炎的严重程度如何，都容易发生产后出血。病毒性肝炎并不增加流产早产率，也不会对血浆醛固酮水平产生影响。妊娠合并肝炎由于孕期的特殊性及孕期用药限制，其死亡率高于非孕期。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "妊娠合并乙型肝炎对母儿的影响，下列不正确的是",
+      "options": [
+        "A.容易发生早产",
+        "B.孕妇乙肝表面抗原阳性，新生儿全部阳性",
+        "C.发生于妊娠早期时可加重妊娠反应",
+        "D.孕晚期发生急性乙型肝炎，可导致70%的婴儿感染",
+        "E.孕早期患乙型肝炎，胎儿畸形发生率约增加2倍"
+      ],
+      "analysis": "妊娠合并乙型肝炎，新生儿不一定感染，出生后需要接种乙肝疫苗和乙肝免疫球蛋白。",
+      "answer": "B"
+    }
+  ]
+}

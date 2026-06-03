@@ -1,0 +1,74 @@
+{
+  "id": "9",
+  "title": "单选题3",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "有关血脑屏障的结构基础的描述错误的是",
+      "options": [
+        "A.脑毛细血管的周围有一层胶质界膜，对大分子物质有屏障作用",
+        "B.脑毛细血管内皮的外面有一层连续的基膜，构成血脑屏障的第二道隔膜",
+        "C.脑毛细血管内皮细胞还具有嗜脂性，溶解于脂性物质中的物质易于通过血脑屏障，水溶性物质不易通过",
+        "D.脑毛细血管内皮细胞有吞饮小泡，具备主动转运高分子物质和低分子离子化合物的功能",
+        "E.脑毛细血管内皮细胞的质膜无窗孔，细胞间紧密连接成一整体，内皮细胞间间隙直径小，只有小分子量的物质才有可能通过"
+      ],
+      "analysis": "脑毛细血管内皮细胞没有或很少有吞饮小泡，因而不具备主动转运高分子物质和低分子离子化合物的功能。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "利用单克隆抗体技术建立放射免疫和免疫放射分析法，目前获得人单克隆抗体的最好方法是",
+      "options": [
+        "A.通过EB病毒（EBV)转化",
+        "B.人-人杂交瘤技术",
+        "C.人-鼠杂交瘤获得HMcAb",
+        "D.基因工程制备HMcAb",
+        "E.EBV转化-杂交瘤技术合二为一制备HMcAb"
+      ],
+      "analysis": "基因工程的迅速发展使其成为人单克隆抗体的最佳来源。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "下列放射性核素中LET（传能线密度）最大的是",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~131.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~131.jpg' style='max-width:98%; width:auto;'>I",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~125.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~125.jpg' style='max-width:98%; width:auto;'>I",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~32.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~32.jpg' style='max-width:98%; width:auto;'>P",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~188.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~188.jpg' style='max-width:98%; width:auto;'>Rb",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~211.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~211.jpg' style='max-width:98%; width:auto;'>At"
+      ],
+      "analysis": "α射线的LET大于β射线、俄歇电子和内转换电子的LET，而上述核素中只有At为α射线发射体。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "下列何种显像剂不是脑灌注显像剂",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-ECD",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~123.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~123.jpg' style='max-width:98%; width:auto;'>I-IMP",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~133.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~133.jpg' style='max-width:98%; width:auto;'>Xe",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~15.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~15.jpg' style='max-width:98%; width:auto;'>O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-HMPAO"
+      ],
+      "analysis": "O是脑氧代谢显像剂。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "下列哪个因素可以最显著的引起脑血管舒张",
+      "options": [
+        "A.二氧化碳分压增高",
+        "B.氧分压升高",
+        "C.氢离子浓度升高",
+        "D.局部温度升高",
+        "E.氧分压下降"
+      ],
+      "analysis": "二氧化碳分压增高是使脑血管舒张、血管阻力下降、脑血流量增加的最显著的影响因素。",
+      "answer": "A"
+    }
+  ]
+}

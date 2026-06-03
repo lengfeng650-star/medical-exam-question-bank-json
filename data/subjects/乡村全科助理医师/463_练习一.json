@@ -1,0 +1,74 @@
+{
+  "id": "463",
+  "title": "练习一",
+  "total": 5,
+  "chapter_total": 295,
+  "actual_total": 295,
+  "questions": [
+    {
+      "index": 1,
+      "title": "已经生育过神经管畸形儿的孕妇，为预防神经管畸形，推荐服用的叶酸量是",
+      "options": [
+        "A.0.4mg/d",
+        "B.0.8mg/d",
+        "C.1.2mg/d",
+        "D.3mg/d",
+        "E.4mg/d"
+      ],
+      "analysis": "既往生育过神经管缺陷胎儿或服用抗癫痫药者，建议用药4mg/d。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "扩张型心肌病的最主要特征是",
+      "options": [
+        "A.心肌收缩期泵功能衰竭",
+        "B.心肌舒张期泵功能衰竭",
+        "C.呼吸困难",
+        "D.附壁血栓",
+        "E.心房纤颤"
+      ],
+      "analysis": "心肌收缩期泵功能衰竭为扩张型心肌病的最主要特征。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "支气管扩张的好发部位是",
+      "options": [
+        "A.左肺上叶",
+        "B.右肺上叶",
+        "C.左肺上叶和右肺上叶",
+        "D.左肺舌段",
+        "E.左肺下叶"
+      ],
+      "analysis": "支气管扩张多见于两肺下叶，且左下叶较右下叶多见。因为左下叶支气管细长，与主气管的夹角大，且受心脏血管压迫，引流不畅，易发生感染。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "示指屈肌腱鞘炎扩散时，首先引起",
+      "options": [
+        "A.鱼际间隙感染",
+        "B.桡侧滑液囊炎",
+        "C.尺侧滑液囊炎",
+        "D.掌中间隙感染",
+        "E.食指脓性指头炎"
+      ],
+      "analysis": "手掌深部间隙感染分为掌中间隙与鱼际间隙的感染。掌中间隙感染多是中指和无名指的腱鞘炎蔓延而引起；鱼际间隙感染则因示指腱鞘感染后引起，也可因直接刺伤而发生感染。致病菌多为金黄色葡萄球菌。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "使用局麻药时，下列何种情况易发生惊厥",
+      "options": [
+        "A.辅助全麻药",
+        "B.尽量使用低浓度局麻药",
+        "C.局麻药中加用肾上腺素",
+        "D.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_乡村全科助理医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_乡村全科助理医师/images/XB2.jpg' style='max-width:98%; width:auto;'>蓄积",
+        "E.局麻药在安全剂量内"
+      ],
+      "analysis": "使用麻醉药后呼吸受到抑制，CO蓄积产生惊厥。",
+      "answer": "D"
+    }
+  ]
+}

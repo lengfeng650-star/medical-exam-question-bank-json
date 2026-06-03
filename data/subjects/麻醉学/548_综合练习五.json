@@ -1,0 +1,74 @@
+{
+  "id": "548",
+  "title": "综合练习五",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "哪项不是气管拔管后负压性肺水肿的临床特征",
+      "options": [
+        "A.缺氧",
+        "B.呼吸音粗",
+        "C.皮肤出血点",
+        "D.血压升高",
+        "E.咳粉红色泡沫痰"
+      ],
+      "analysis": "皮肤出血点不出现在肺水肿。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "哌替啶用于产妇，宜在胎儿娩出前(  )使用。",
+      "options": [
+        "A.2h以内",
+        "B.2h以上",
+        "C.4h以上",
+        "D.4h以内",
+        "E.1h以上"
+      ],
+      "analysis": "哌替啶用于产妇应在胎儿娩出前1小时内或4小时以上使用为宜。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "眼科手术时可引起心动过缓甚至停搏的反射是(  )",
+      "options": [
+        "A.瞳孔对光反射",
+        "B.眼一心反射",
+        "C.眨眼反射",
+        "D.眼睑反射",
+        "E.主动脉弓和颈动脉窦的压力感受性反射"
+      ],
+      "analysis": "眼一心反射即眼球及球后组织，通过睫状神经和三叉神经眼支，传人到中枢延髓迷走神经核，再通过迷走神经传出至心肌。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-061.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-061.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.静脉应用镇吐药",
+        "B.机械通气治疗",
+        "C.增加吸人氧浓度至60%",
+        "D.加强抗感染",
+        "E.应用呋塞米"
+      ],
+      "analysis": "本例患者出现脉搏、血氧饱和度迅速下降，可能是因为呕吐物误吸引起的通气换气功能障碍，应立即给予机械通气治疗。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "蛛网膜下腔阻滞后血压下降的处理应先考虑",
+      "options": [
+        "A.间羟胺5～10mg",
+        "B.麻黄碱15mg，iv",
+        "C.阿托品0.25mg，iv",
+        "D.快速输液200～300ml",
+        "E.肾上腺素0.3mg，iv"
+      ],
+      "analysis": "血管舒张，回血血量减少，加大输液就可以。",
+      "answer": "D"
+    }
+  ]
+}

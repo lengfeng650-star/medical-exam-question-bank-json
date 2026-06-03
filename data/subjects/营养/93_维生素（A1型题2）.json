@@ -1,0 +1,74 @@
+{
+  "id": "93",
+  "title": "维生素（A1型题2）",
+  "total": 5,
+  "chapter_total": 63,
+  "actual_total": 63,
+  "questions": [
+    {
+      "index": 1,
+      "title": "维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_营养学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_营养学/images/XB1.jpg' style='max-width:98%; width:auto;'>又称（　　）。",
+      "options": [
+        "A.硫胺素",
+        "B.尼克酸",
+        "C.叶酸",
+        "D.烟酸",
+        "E.核黄素"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "缺乏维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_营养学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_营养学/images/XB1.jpg' style='max-width:98%; width:auto;'>对胃肠道的作用表现不包括（　　）。",
+      "options": [
+        "A.恶心",
+        "B.维持体内正常代谢",
+        "C.使胃肠蠕动减慢",
+        "D.腺体分泌减少",
+        "E.食欲减退"
+      ],
+      "analysis": "维生素B缺乏时，胆碱酯酶活性增强，乙酰胆碱水解加速，因而胃肠蠕动缓慢，腺体分泌减少，食欲减退。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_营养学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_营养学/images/XB2.jpg' style='max-width:98%; width:auto;'>主要来源于（　　）。",
+      "options": [
+        "A.水果",
+        "B.谷物",
+        "C.蔬菜类",
+        "D.动物内脏",
+        "E.调味品类"
+      ],
+      "analysis": "动物性食品，尤以动物内脏如肝、肾、心肌等维生素B含量最高；其次是蛋类、奶类；大豆和各种绿叶蔬菜也含有一定数量，其他植物性食物含量较低。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "烟酸缺乏不会出现（　　）典型症状。",
+      "options": [
+        "A.皮炎",
+        "B.消化不良",
+        "C.腹泻",
+        "D.贫血",
+        "E.痴呆"
+      ],
+      "analysis": "烟酸缺乏可引起癞皮病。如不及时治疗，则可出现皮炎、腹泻和痴呆。此三系统症状被称为癞皮病3D症状。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "下列有关玉米中烟酸的说法，错误的是（　　）。",
+      "options": [
+        "A.含量并不低",
+        "B.为结合型",
+        "C.用酸处理容易被机体利用",
+        "D.色氨酸含量低",
+        "E.用碱处理容易被机体利用"
+      ],
+      "analysis": "玉米含烟酸并不低，甚至高于小麦粉，但以玉米为主食的人群容易发生癞皮病。其原因如下：①玉米中的烟酸为结合型，不能被人体吸收利用。②色氨酸含量低。如果用碱处理玉米，可将结合型的烟酸水解成为游离型的烟酸，而易被机体利用。",
+      "answer": "C"
+    }
+  ]
+}

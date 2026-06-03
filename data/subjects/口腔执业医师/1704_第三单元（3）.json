@@ -1,0 +1,74 @@
+{
+  "id": "1704",
+  "title": "第三单元（3）",
+  "total": 5,
+  "chapter_total": 139,
+  "actual_total": 139,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，女性，56岁。洗澡时无意发现一颈部肿物来就诊，诉曾有过腹泻，心慌，抽搐等症状，但未在意，查见：其颜面潮红，实验室检查其血钙较低。则该患者可能患有（  ）",
+      "options": [
+        "A.甲状腺脓肿",
+        "B.甲状腺髓样癌",
+        "C.甲亢",
+        "D.甲状腺炎",
+        "E.以上都不对"
+      ],
+      "analysis": "甲状腺髓样癌可出现低血钙，并引起心慌、抽搐、颜面潮红等临床表现。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "上颌牙列中牙周膜面积由大到小的排列顺序是",
+      "options": [
+        "A.76543",
+        "B.67345",
+        "C.67453",
+        "D.76345",
+        "E.67543"
+      ],
+      "analysis": "牙周膜面积反映牙的支持能力，是选择固定桥基牙最重要的指标。磨牙牙周膜面积>尖牙牙周膜面积>前磨牙牙周膜面积，而磨牙中第一磨牙牙周膜面积大于第二磨牙牙周膜面积。因此，上颌牙牙周膜面积从大到小的排列顺序为67345。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "单根牙近根尖1/3折断时，取根应采用的器械是",
+      "options": [
+        "A.根尖挺",
+        "B.丁字挺",
+        "C.根钳",
+        "D.根挺",
+        "E.直挺"
+      ],
+      "analysis": "对于断面在牙颈部或更高时用根钳拔出，但对于断面低于牙槽嵴则需要牙挺，所以C错误，高位断牙选择直挺，低位断牙使用根挺，根尖1/3折断选用根尖挺，题目描述符合根尖挺的使用条件，所以A正确，D、E错误，丁字挺不用于牙根的拔除，所以B不选，故本题选A。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "判断对刃<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/牙+合.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/牙+合.jpg' style='max-width:98%; width:auto;'>时下颌应处于",
+      "options": [
+        "A.正中关系",
+        "B.息止<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/牙+合.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/牙+合.jpg' style='max-width:98%; width:auto;'>位",
+        "C.正中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/牙+合.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/牙+合.jpg' style='max-width:98%; width:auto;'>位",
+        "D.肌位",
+        "E.非正中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/牙+合.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/牙+合.jpg' style='max-width:98%; width:auto;'>关系"
+      ],
+      "analysis": "对刃为在正中位时，上下颌切牙彼此切缘相对，或以颊尖相对。在口腔检查、诊断和治疗时，应以牙尖交错位为基准位，因为在一定时期内，牙尖交错位相对稳定，临床可以重复确定。正中位是一种牙尖交错位，因此C正确。故本题选C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "患者，男，75岁。口腔内多数牙冷、热刺激酸痛数月，无自发性疼痛，3个月前曾因鼻咽癌颌面和颈部接受过放射治疗。检查见口腔内多数牙牙颈部环状龋损，探诊酸痛，叩诊（-），温度刺激疼痛明显，刺激去除后症状立即消失。该患者最可能的诊断是",
+      "options": [
+        "A.静止龋",
+        "B.继发龋",
+        "C.放射性龋",
+        "D.线性牙釉质龋",
+        "E.潜行性龋"
+      ],
+      "analysis": "猛性龋：是一类在发病和临床表现上具有特殊性的多发性龋病，表现为在短期内（6～12月）全口牙齿或多个牙齿、多个牙面同时患龋其中因头颈部放疗导致的猛性龋又称为放射性龋，是猛性龋的一种类型。",
+      "answer": "C"
+    }
+  ]
+}

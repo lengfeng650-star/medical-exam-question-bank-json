@@ -1,0 +1,74 @@
+{
+  "id": "315",
+  "title": "模拟试题二",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列对清道夫受体的叙述，错误的是",
+      "options": [
+        "A.清道夫受体分布于胎盘、肝、脾等处的单核巨噬细胞系统",
+        "B.对氧化型LDL具有高亲和力",
+        "C.促使脂蛋白之间转移胆固醇",
+        "D.是LDL受体途径以外的脂质摄取途径",
+        "E.受体具有跨膜结构域"
+      ],
+      "analysis": "清道夫受体的作用是使脂质摄入胞内。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "生物膜含量最多的脂类是",
+      "options": [
+        "A.三酰甘油",
+        "B.胆固醇",
+        "C.糖脂",
+        "D.磷脂",
+        "E.脂肪酸"
+      ],
+      "analysis": "生物膜为磷脂双层结构。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "脂肪动员的关键酶是",
+      "options": [
+        "A.组织细胞中的三酰甘油酶",
+        "B.组织细胞中的甘油二酯脂肪酶",
+        "C.组织细胞中的甘油一酯脂肪酶",
+        "D.组织细胞中的激素敏感性脂肪酶",
+        "E.脂蛋白脂肪酶"
+      ],
+      "analysis": "在病理或饥饿条件下，储存在脂肪细胞中的脂肪被脂肪酶逐步水解为有利脂酸(FFA)及甘油并释放入血以供其他组织氧化利用，该过程称为脂肪动员。在脂肪动员中，脂肪细胞内激素敏感性脂肪酶(HSL)起决定作用，它是脂肪分解的限速酶。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "脂肪酸彻底氧化的产物是",
+      "options": [
+        "A.乙酰CoA",
+        "B.脂酰CoA",
+        "C.丙酰CoA",
+        "D.乙酰CoA及FADH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' style='max-width:98%; width:auto;'>、NAD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SBjia.jpg' style='max-width:98%; width:auto;'>+H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "E.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' style='max-width:98%; width:auto;'>O、CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' style='max-width:98%; width:auto;'>及释出的能量"
+      ],
+      "analysis": "脂肪酸氧化是体内能量的重要来源，以软脂酸为例，进行7次β-氧化，生成7分子FADH，7分子NADHH及8分子的乙酰CoA.1mol软脂酸最终彻底氧化共生成HO，CO及979kJ的热量。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "脂肪酸合成过程中，脂酰基的载体是",
+      "options": [
+        "A.CoA",
+        "B.肉碱",
+        "C.ACP",
+        "D.丙二酰CoA",
+        "E.草酸乙酸"
+      ],
+      "analysis": "从乙酰CoA及丙二酰CoA合成长链脂肪酸，实际上是一个重复加成反应过程，每次延长2个碳原子，脂酰基的载体是丙二酰CoA.",
+      "answer": "D"
+    }
+  ]
+}

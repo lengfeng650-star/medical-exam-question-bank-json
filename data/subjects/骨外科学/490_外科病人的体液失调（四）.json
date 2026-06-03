@@ -1,0 +1,74 @@
+{
+  "id": "490",
+  "title": "外科病人的体液失调（四）",
+  "total": 5,
+  "chapter_total": 29,
+  "actual_total": 29,
+  "questions": [
+    {
+      "index": 1,
+      "title": "低钾血症的心电图表现不包括",
+      "options": [
+        "A.T波低平",
+        "B.出现U波",
+        "C.高而尖的T波",
+        "D.T波倒置",
+        "E.Q-T间期延长"
+      ],
+      "analysis": "低钾血症典型的心电图表现是：早期出现T波降低、变平或倒置，随后出现ST段降低、Q-T间期延长和U波。出现高而尖的T波是高钾血症的典型心电图表现。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "肾脏调节酸碱平衡的机制中，不包括以下哪一项",
+      "options": [
+        "A.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' style='max-width:98%; width:auto;'>-Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' style='max-width:98%; width:auto;'>交换",
+        "B.HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjianXB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjianXB3.jpg' style='max-width:98%; width:auto;'>重吸收",
+        "C.分泌NH3与H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' style='max-width:98%; width:auto;'>结合成NH4<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' style='max-width:98%; width:auto;'>排出",
+        "D.分泌HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjianXB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjianXB3.jpg' style='max-width:98%; width:auto;'>",
+        "E.尿的酸化排H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/SBjia.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "肾脏重吸收HCO，不能分泌HCO。故答案应选D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "关于人体体液分布哪项是错误的",
+      "options": [
+        "A.体液可分为细胞内液与细胞外液二部分",
+        "B.体液占体重的比例，一般男性大于女性",
+        "C.新生儿体液可占体重的80%",
+        "D.细胞外液占体重的35%～40%",
+        "E.细胞外液包括血浆与组织间液"
+      ],
+      "analysis": "细胞内液占体重的35%～40%。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "维持细胞外液渗透压的阳离子主要是",
+      "options": [
+        "A.Mg<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "B.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "C.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "D.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "E.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/~+.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "细胞外液（包括血浆和组织间液）的渗透压主要由晶体渗透压决定，其中阳离子起关键作用。钠离子（Na⁺）是细胞外液中含量最高的阳离子，正常浓度约为135-145 mmol/L，它通过主动转运和水分调节，维持细胞内外渗透压平衡，从而影响体液分布和细胞功能。其他阳离子如钾离子（K⁺）主要分布于细胞内液；镁离子（Mg²⁺）和钙离子（Ca²⁺）浓度较低，多参与酶活性和信号传导；氢离子（H⁺）则主要调节酸碱平衡。因此，Na⁺是维持细胞外液渗透压的主要阳离子。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "高血钾时心电图的特点是(  )。",
+      "options": [
+        "A.T波低平，QT时间延长",
+        "B.T波低平，QT时间缩短",
+        "C.T波低平，QT时间正常",
+        "D.T波高尖，QT时间正常",
+        "E.T波高尖，QT时间缩短"
+      ],
+      "analysis": "高血钾时，细胞外钾离子浓度升高，影响心肌细胞动作电位的复极过程。钾离子外流加速，导致复极加快，在心电图上表现为T波高尖，呈特征性“帐篷状”改变。同时，由于复极速度加快，QT间期（代表心室除极和复极的总时间）通常正常或缩短，而非延长。因此，高血钾的典型心电图特点是T波高尖伴QT时间缩短。其他选项中的T波低平或QT时间延长不符合高血钾的病理生理改变。",
+      "answer": "E"
+    }
+  ]
+}

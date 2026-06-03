@@ -1,0 +1,74 @@
+{
+  "id": "83",
+  "title": "考点特训（8）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列关于厌氧菌培养的操作中不正确的是",
+      "options": [
+        "A.标本采集应严格无菌操作，严禁接触空气",
+        "B.中段尿可以做厌氧菌培养",
+        "C.尽量使用新鲜培养基，应进行预还原",
+        "D.液体培养基煮沸10分钟即可驱除溶解氧，立即接种标本",
+        "E.怀疑厌氧菌感染时，每份标本至少接种3个血平板，分别置于有氧、无氧及5%～10%CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床微生物检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床微生物检验/images/XB2.jpg' style='max-width:98%; width:auto;'>环境中培养，以判断病原菌对氧气需求如何"
+      ],
+      "analysis": "中段尿不可做厌氧菌培养，膀胱穿刺尿可做厌氧菌培养。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "以下关于厌氧菌标本采集与送检的描述中错误的是",
+      "options": [
+        "A.封闭性脓肿应使用针管抽取，采集前应严格消毒皮肤",
+        "B.女性生殖道标本厌氧培养，应进行后穹隆穿刺抽取",
+        "C.下呼吸道分泌物厌氧培养，应采集气管、支气管吸取物",
+        "D.尿标本厌氧培养，应采集耻骨上穿刺尿",
+        "E.若使用棉拭子采集厌氧培养标本，应使用厌氧运输培养基运送"
+      ],
+      "analysis": "气管、支气管吸取物不能用于厌氧培养，如进行下呼吸道分泌物培养应采取经皮肺穿刺。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "艰难梭菌感染后，应选用下列哪种药物治疗",
+      "options": [
+        "A.红霉素",
+        "B.氯霉素",
+        "C.甲硝唑",
+        "D.青霉素",
+        "E.四环素"
+      ],
+      "analysis": "厌氧菌感染常用的抗生素有卡那霉素及甲硝唑等。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "下面不能用于厌氧培养的方法是",
+      "options": [
+        "A.厌氧罐培养法",
+        "B.厌氧气袋法",
+        "C.气体喷射法",
+        "D.厌氧手套箱培养法",
+        "E.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床微生物检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床微生物检验/images/XB2.jpg' style='max-width:98%; width:auto;'>培养箱培养法"
+      ],
+      "analysis": "C02培养箱用于培养兼性菌，而不能培养专性厌氧菌，其他4种方法均可用于厌氧菌培养。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "以下属于革兰阴性厌氧球菌的是",
+      "options": [
+        "A.小韦荣球菌",
+        "B.黑色消化球菌",
+        "C.不解糖消化链球菌",
+        "D.星座链球菌",
+        "E.滕黄微球菌"
+      ],
+      "analysis": "小韦荣球菌是革兰阴性厌氧球菌，黑色消化球菌和不解糖消化链球菌是革兰阳性厌氧球菌，星座链球菌和滕黄微球菌是革兰阳性需氧球菌。",
+      "answer": "A"
+    }
+  ]
+}

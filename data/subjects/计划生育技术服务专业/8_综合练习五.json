@@ -1,0 +1,74 @@
+{
+  "id": "8",
+  "title": "综合练习五",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "精液不液化或液化延迟，可能提示(　　)。",
+      "options": [
+        "A.精囊腺功能低下",
+        "B.射精管梗阻",
+        "C.后尿道炎症",
+        "D.前列腺功能障碍",
+        "E.附睾尾梗阻"
+      ],
+      "analysis": "精液液化时间是指新排出的精液由胶胨转变为自由流动状态所需的时间。有关精液凝固与液化的过程极其复杂，有相当多的物质参与，如前列腺与精囊分泌物等都可能影响其时间长短，此外也受温度影响。在室温下，正常精液排出后60分钟内液化。前列腺炎时，由于其功能影响，导致液化时间延长，甚至不液化，不液化可抑制精子活动力，而影响生育能力。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "射出精液不凝固提示(　　)。",
+      "options": [
+        "A.附睾炎",
+        "B.射精管阻塞",
+        "C.附睾梗阻",
+        "D.前列腺炎",
+        "E.前列腺肿瘤"
+      ],
+      "analysis": "精液的凝固与精囊腺有关，它能分泌一种蛋白样物质，使精液凝固。如果精液射出后呈水样不凝固，或呈半液化状态表现为凝固不全，均属精液凝固障碍。正常时射入阴道的精液呈凝冻状，不会外流；而不凝固呈液态的精液则很快会从阴道中流出，从而造成精子数的减少，这就易造成不育或低育。况且精液凝固障碍也是由于精囊腺的炎症或其他异常引起，精液中的果糖等成分也可能减少，因而也会影响精子的运动。如果是精液量很少且又不凝固，则可能是射精管和精囊腺先天性缺失或射精管阻塞所致，这时常发现为无精子症。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "男性生殖系统多普勒超声检查主要用于探查(　　)。",
+      "options": [
+        "A.炎症、增生、结石",
+        "B.囊肿、肿瘤",
+        "C.损伤",
+        "D.出血",
+        "E.血流量、血流方向、性质、速度以及计算阻力指数"
+      ],
+      "analysis": "B超检查对肾上腺肿瘤、肾占位性病变、肾积水、肾囊肿、尿路结石、膀胱肿瘤、前列腺、睾丸疾患等均有重要诊断价值，它对病变的分辨率较CT为低，但其探查方向灵活，操作简易，价廉，可多次重复检查。彩色多普勒B超显象可以清楚地显示肾血管灌注情况，可以监测肾移植术后移植肾的血液灌注情况。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "按照WH0标准成年男子精子密度应不少于(　　)。",
+      "options": [
+        "A.20×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB8.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB8.jpg' style='max-width:98%; width:auto;'>/mL",
+        "B.20×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB7.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB7.jpg' style='max-width:98%; width:auto;'>/mL",
+        "C.10×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB6.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB6.jpg' style='max-width:98%; width:auto;'>/L/mL",
+        "D.40×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB6.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB6.jpg' style='max-width:98%; width:auto;'>/L/mL",
+        "E.20×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB6.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_计划生育/images/SB6.jpg' style='max-width:98%; width:auto;'>/L/mL"
+      ],
+      "analysis": "1992年WH0所颁订的“正常精液标准”如下：液化时间：室温下，60分钟以内；颜色：均匀的灰白色；精液量：2.0 mL以上；pH：7.2～8.0；精子浓度：20×10/L/mL以上；精子存活率：75％以上是活的；精子活力：50％以上属于a与b级(按照精液质量的优劣依次为a、b、c、d或25％以上属于a级。精子形态：30％以上为正常；白血球：少于1×10/L/mL；液化时间：刚取出的精液为凝胶状，但在室温下60分钟内即完全液化。液化不完全会影响精子活动性。颜色：正常精液颜色为均匀的灰乳色，颜色太清澈，可能精子浓度太低。精液量：一次射精的量正常为2～6 mL之间。精液过多常是因为精囊发炎；精液过少可能是前列腺或精囊慢性炎症的结果。精子浓度：利用精子计数器计算，正常的精子浓度1mL至少2千万个以上(20×10/LmL)；精子活动力：一般分为四级：a级：快速前进；b级：缓慢前进；c级：原地摆动；d级：不动。正常的精子活动性至少50％为a与b级，或25％属于a级；精子形态：正常的精子形态，头部是卵圆形的，长4.0～5.5μm，宽1μm。顶体占整个头部的40％～70％，且没有颈部、中段或尾部的异常。通常需经进一步的固定染色处理后才能正确分析。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "男性，25岁，不洁性生活后5天，尿道口有深黄色脓性分泌物溢出，尿意窘迫，排尿结束时出现针刺样疼痛，尿频，夜间有阴茎痛性勃起。初步印象为淋病性尿道炎，最特异的实验室诊断检查是(　　)。",
+      "options": [
+        "A.尿道分泌物涂片革兰染色",
+        "B.PCR",
+        "C.淋球菌培养",
+        "D.免疫荧光检测",
+        "E.沉淀镜检"
+      ],
+      "analysis": "男性尿道炎，分泌物为黄脓性，首先考虑淋菌感染。淋球菌培养是淋病性尿道炎最直接、最灵敏、最特异的检测方法。",
+      "answer": "C"
+    }
+  ]
+}

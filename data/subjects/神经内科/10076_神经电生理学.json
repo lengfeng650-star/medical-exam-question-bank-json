@@ -1,0 +1,74 @@
+{
+  "id": "10076",
+  "title": "神经电生理学",
+  "total": 5,
+  "chapter_total": 59,
+  "actual_total": 59,
+  "questions": [
+    {
+      "index": 1,
+      "title": "与GBS不符的电生理表现是（　　）。",
+      "options": [
+        "A.远端运动神经传导潜伏期延长",
+        "B.传导速度减慢",
+        "C.重复电刺激后波幅逐渐减低",
+        "D.F波异常",
+        "E.异常波形离散"
+      ],
+      "analysis": "GBS电生理检查提示远端运动神经传导潜伏期延长、传导速度减慢、F波异常、传导阻滞、异常波形离散等。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "测定H反射时，记录电位置于（　　）。",
+      "options": [
+        "A.神经干",
+        "B.肌腱",
+        "C.胫骨后肌肌腹",
+        "D.比目鱼肌肌腹",
+        "E.腓肠肌肌腹"
+      ],
+      "analysis": "H反射是利用较小电量刺激神经，冲动经感觉神经纤维向上传导至脊髓，再经单一突触连接传入下运动神经元而引发肌肉电活动。电极放置：刺激电极置于腘窝胫神经处，记录电极置于腓肠肌肌腹。临床用于吉兰-巴雷综合征、腰椎病、腰骶神经根病变的诊断。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "过度换气是临床上常用的诱发方法之一，下列叙述错误的是（　　）。",
+      "options": [
+        "A.安静、闭目连续做3分钟的深呼吸",
+        "B.引起脑电图改变的直接原因是低碳酸血症",
+        "C.对高度怀疑癫痫患者，3分钟无阳性结果可适当延长至5分钟",
+        "D.检查时患者应采取坐位或站位，否则不易观察到轻微失张力发作",
+        "E.无论患者何种状态均应做过度换气诱发"
+      ],
+      "analysis": "昏迷病人无法完成过度换气试验，故下列病人不能进行过度换气试验，包括急性脑卒中、近期颅内出血、大血管严重狭窄和伴有TIA、确诊的Moyamoya病、颅内压增高、严重心肺疾病、镰状细胞病及临床情况危重的病人。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "患儿，男，5岁。难治性癫痫，部分发作或继发全身性发作，长程VEEG监测，如下图，请判断异常波分布的形式为（　　）。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_神经内科/images/1c9363da-c5ff-4e0a-b749-f8ccff7e56e7.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_神经内科/images/1c9363da-c5ff-4e0a-b749-f8ccff7e56e7.png' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.广泛性",
+        "B.弥漫性",
+        "C.多灶性",
+        "D.局灶性",
+        "E.一侧性"
+      ],
+      "analysis": "在两个或两个以上不相邻的部位且不在同一时间出现的特殊脑波，为多灶性。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "患儿，男，9岁。病毒脑炎恢复期，长程VEEG监测，思睡期脑电图如下，请判断异常波分布的形式为（　　）。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_神经内科/images/234a6e96-a23e-4412-a6a9-e3ecb17ea852.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_神经内科/images/234a6e96-a23e-4412-a6a9-e3ecb17ea852.png' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.广泛性",
+        "B.弥漫性",
+        "C.多灶性",
+        "D.对称性",
+        "E.局灶性"
+      ],
+      "analysis": "图中慢波活动出现在双侧半球的各个区域，波幅、频率、波形不固定，呈非持续性不对称及不同步的脑电活动，其分布为弥漫性。",
+      "answer": "B"
+    }
+  ]
+}

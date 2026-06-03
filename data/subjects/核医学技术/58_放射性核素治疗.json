@@ -1,0 +1,74 @@
+{
+  "id": "58",
+  "title": "放射性核素治疗",
+  "total": 5,
+  "chapter_total": 111,
+  "actual_total": 111,
+  "questions": [
+    {
+      "index": 1,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' style='max-width:98%; width:auto;'>I－MIBG治疗肾上腺素能肿瘤常用剂量为（　　）。",
+      "options": [
+        "A.3.7～7.4MBq",
+        "B.37～74MBq",
+        "C.370～740MBq",
+        "D.3.7～11.1GBq",
+        "E.74～111GBq"
+      ],
+      "analysis": "I－MIBG的用量一般采用一次性固定剂量法，在3.7～11.1GBq（100～300mCi）之间。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' style='max-width:98%; width:auto;'>I治疗甲状腺功能亢进症的原理，描述正确的是（　　）。",
+      "options": [
+        "A.131I治疗甲亢是利用其释放出的β射线发挥作用",
+        "B.131I能被甲状腺被动性摄取",
+        "C.131I通过抑制TPO的活性达到治疗的目的",
+        "D.131I仅被功能增高的甲状腺细胞摄取",
+        "E.99mTc与131I具有相似的治疗效果"
+      ],
+      "analysis": "I能被甲状腺高度选择性吸收，其在甲状腺内衰变发射β射线对甲状腺组织发挥内照射治疗作用，使甲状腺激素生成减少、甲状腺功能亢进缓解或治愈。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "增强DTC转移灶摄取<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' style='max-width:98%; width:auto;'>I能力的措施除外（　　）。",
+      "options": [
+        "A.注射rhTSH",
+        "B.口服泼尼松",
+        "C.口服氢氯噻臻",
+        "D.禁食含碘食物",
+        "E.日服碳酸锂"
+      ],
+      "analysis": "增强DTC转移灶摄取I能力的措施有提高TSH水平（注射rhTSH）、降低体内碘池（禁食含碘食物、口服利尿药）、延长DTC病灶内I的滞留时间（口服碳酸锂）。。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "发射俄歇电子韵放射性核素发挥最大治疗作用的衰变位置是（　　）。",
+      "options": [
+        "A.组织间液",
+        "B.靠近DNA",
+        "C.胞浆内",
+        "D.细胞膜上",
+        "E.线粒体"
+      ],
+      "analysis": "俄歇电子的射程＜10nm，只有靠近DNA时才能发挥最大治疗作用。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "甲亢<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' style='max-width:98%; width:auto;'>I治疗前的准备工作包括（　　）。",
+      "options": [
+        "A.精神紧张给予镇静剂",
+        "B.停止服用影响甲状腺摄131I的药物和食物",
+        "C.心律过快给予β阻滞剂",
+        "D.血、尿常规检查",
+        "E.以上都对"
+      ],
+      "analysis": "病情较重者，可先用抗甲状腺药物治疗，病情减轻后再进行I治疗。",
+      "answer": "E"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "297",
+  "title": "九、分娩期并发症妇女的护理",
+  "total": 5,
+  "chapter_total": 5,
+  "actual_total": 5,
+  "questions": [
+    {
+      "index": 1,
+      "title": "某33岁孕妇，G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/3.jpg' style='max-width:98%; width:auto;'>P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/0.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/0.jpg' style='max-width:98%; width:auto;'>孕37周，破水4小时急诊来院，测血压110／75mmHg，儿头高浮，胎心100次／分，最适宜的处理是",
+      "options": [
+        "A.立即行B超检查",
+        "B.嘱孕妇自行办理入院手续",
+        "C.吸氧，左侧卧位",
+        "D.急诊室观察",
+        "E.平车推病人入产房，即行阴道检查"
+      ],
+      "analysis": "由题干知按脐带脱垂原则处理。妊娠足月，有脐带脱垂诱因存在时，要警惕发生脐带脱垂可能。临产后进行胎心监护。宫缩时胎心率减慢，间歇时恢复缓慢或不规则，破膜后胎心率突然变慢，脐带脱垂的可能性很大，应立即做肛指或阴道检查。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "产妇恶露持续性深红色，应怀疑",
+      "options": [
+        "A.宫腔感染",
+        "B.胎盘残留",
+        "C.会阴部软组织损伤",
+        "D.宫缩乏力",
+        "E.凝血功能障碍"
+      ],
+      "analysis": "宫腔感染时恶露表现为有臭味，腹部有压痛，并伴有发热，查血象可看到白细胞总数升高。胎盘残留恶露表现为出血量时多时少，并夹血块，并伴有阵阵腹痛。会阴软组织损伤恶露表现为血液呈鲜红色，能自凝。凝血功能障碍产后子宫持续出血不断，血液不凝，止血困难。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "产后出血是指",
+      "options": [
+        "A.胎儿娩出后2小时内阴道出血量超过500ml",
+        "B.胎儿娩出后24小时内阴道出血量超过500ml",
+        "C.胎盘娩出后2小时内阴道出血量超过500ml",
+        "D.胎盘娩出后24小时内阴道出血量超过500ml",
+        "E.产后阴道出血量超过500ml"
+      ],
+      "analysis": "产后出血：胎儿娩出后24小时内出血量超过500ml。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "某孕妇G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/1.jpg' style='max-width:98%; width:auto;'>P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/0.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/0.jpg' style='max-width:98%; width:auto;'>孕40周，头位。临产18小时，宫口开大8cm，出现'头盆不称'，2小时无进展，催产素静脉点滴产程仍无进展，由基层转诊入院，初步诊断为'子宫破裂'。此时患者最适宜的处理方法是",
+      "options": [
+        "A.输血输液观察",
+        "B.迅速阴道助产娩出死胎",
+        "C.即行阴道内诊，以明确破口部位及大小",
+        "D.即刻剖宫取胎，同时行子宫次全切除术",
+        "E.剖宫产术后，对破口小、时间短、无感染者可行修补术"
+      ],
+      "analysis": "子宫破裂处理原则：无论胎儿是否存活，均应积极抢救休克，同时迅速剖宫取出胎儿，抢救产妇生命。若为第一胎，破口小且整齐，感染轻微，可行裂口修补术。故选E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "胎膜早破的后果是",
+      "options": [
+        "A.早产",
+        "B.感染",
+        "C.母体活动受限",
+        "D.脐带脱垂",
+        "E.胎儿宫内窘迫"
+      ],
+      "analysis": "对胎儿影响胎膜早破时常诱发早产，早产儿易发生呼吸窘迫综合征。出生后易发生新生儿吸入性肺炎。脐带脱垂、胎儿窘迫、胎儿及新生儿颅内出血及感染，严重者可导致败血症危及胎儿和新生儿生命。",
+      "answer": "D"
+    }
+  ]
+}

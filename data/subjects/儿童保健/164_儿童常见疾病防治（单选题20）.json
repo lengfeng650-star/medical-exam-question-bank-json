@@ -1,0 +1,74 @@
+{
+  "id": "164",
+  "title": "儿童常见疾病防治（单选题20）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于完全性大动脉转位，下列错误的是(  )",
+      "options": [
+        "A.发绀出现早，多在1月内出现",
+        "B.易出现充血性心力衰竭",
+        "C.多在出生后有明显心脏杂音",
+        "D.合并动脉导管未闭时上肢发绀较下肢重",
+        "E.心前区可闻及单一响亮的第二心音"
+      ],
+      "analysis": "【解析】完全性大动脉转位，生后心脏可无明显杂音，但有单一响亮的第二心音，是出自靠近胸壁的主动脉瓣关闭音。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "原发性免疫缺陷病的共同临床表现不包括(  )",
+      "options": [
+        "A.反复、严重、持久的感染",
+        "B.易患肿瘤",
+        "C.易患自身免疫性疾病",
+        "D.湿疹",
+        "E.营养不良"
+      ],
+      "analysis": "【解析】①反复和慢性感染；②肿瘤和自身免疫性疾病；③其他：湿疹、先天性心脏病、低钙、惊厥等。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "G-6-PD缺陷的病人，使用下列哪一种药物不会引起溶血性贫血的危险(  )",
+      "options": [
+        "A.丙磺舒",
+        "B.阿司匹林",
+        "C.安替比林",
+        "D.喹啉",
+        "E.氨苄西林"
+      ],
+      "analysis": "【解析】对于伯氨喹型药物性溶血性贫血(G-6-PD缺陷的一种类型)，服用某些具有氧化特性的药物可引起的急性溶血，此类药物包括：抗疟药（伯氨喹、奎宁等），镇痛退热药（阿司匹林、安替比林等），硝基呋喃类，磺胺类药，砜类药，萘苯胺，大剂量维生素K，丙磺舒等。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "关于'差异性发绀'，下列错误的是(  )",
+      "options": [
+        "A.发生在动脉导管未闭",
+        "B.发生在完全性大动脉转位",
+        "C.肺动脉压超过主动脉压",
+        "D.下半身发绀",
+        "E.右上肢正常"
+      ],
+      "analysis": "【解析】动脉导管未闭患儿，当肺动脉压力超过主动脉压时，产生肺动脉血流逆向分流入降主动脉，患儿表现为下半身发绀，左上肢有轻度发绀，右上肢正常，称为'差异性发绀'。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患儿，女，1.5个月。第1胎，35周早产。出生体重2.5kg，生后人工喂养，食欲佳，二便正常。现体重3.5kg，口唇稍苍白，心、肺无特殊，肝肋下2cm，脾肋下刚及。血红蛋白90g/L，红细胞数2.8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/~12.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/~12.jpg' style='max-width:98%; width:auto;'>/L白细胞数7×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/~9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/~9.jpg' style='max-width:98%; width:auto;'>/L，中性粒细胞0.35，淋巴细胞0.65，血小板150×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/~9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/~9.jpg' style='max-width:98%; width:auto;'>/L，网织红细胞0.002，最可能的诊断为(  )",
+      "options": [
+        "A.生理性溶血",
+        "B.缺铁性贫血",
+        "C.生理性贫血",
+        "D.先天性红细胞再生障碍性贫血",
+        "E.营养性混合性贫血"
+      ],
+      "analysis": "【解析】患儿系早产儿，1.5个月大，是缺铁性贫血的高发年龄和高发人群，有贫血的临床表现和化验检查，病史未提示其他系统异常，故应诊断为缺铁性贫血。",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "130",
+  "title": "人体解剖学与生理学（2）",
+  "total": 5,
+  "chapter_total": 85,
+  "actual_total": 85,
+  "questions": [
+    {
+      "index": 1,
+      "title": "连接中耳和咽部的管道是",
+      "options": [
+        "A.蜗管",
+        "B.咽鼓管",
+        "C.前庭阶",
+        "D.鼓阶",
+        "E.鼓室"
+      ],
+      "analysis": "咽鼓管连接中耳鼓室和咽部，使鼓室与外界大气压保持平衡，有利于鼓膜的振动。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "关于肺的描述，下列哪项是错误的",
+      "options": [
+        "A.大体呈圆锥形",
+        "B.具有一尖",
+        "C.具有一底",
+        "D.具有肋面、纵隔面和膈面",
+        "E.具有前缘、后缘、中缘三缘"
+      ],
+      "analysis": "肺近圆锥形，每侧肺都分为一尖、一底、三面和三缘，即肺尖、肺底、肋面、纵隔面和膈面，以及三个面交界处的前、后、下三个缘。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "参与构成胃黏膜保护屏障的主要离子是",
+      "options": [
+        "A.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "B.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "C.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "D.HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/z3-.jpg' style='max-width:98%; width:auto;'>",
+        "E.Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~-.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "黏液-碳酸氢盐屏障可防止胃酸和胃蛋白酶对胃黏膜的侵蚀，起到有效的保护作用。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "关于食管的叙述，以下错误的是",
+      "options": [
+        "A.全长有三个狭窄",
+        "B.穿膈肌食管裂孔",
+        "C.颈部位于气管前方",
+        "D.上端与咽喉部相连",
+        "E.可分为颈部、胸部、腹部三部分"
+      ],
+      "analysis": "食管：是消化管道的一部分，上连于咽，沿脊柱椎体下行，穿过膈肌的食管裂孔通入胃，全长约25厘米。依食管的行程可将其分为颈部、胸部和腹部三段。故无错别字，指的是食管的颈部。气管位于食管的前方，故c错误选c。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "肺循环起于",
+      "options": [
+        "A.肺泡周围的毛细血管网",
+        "B.左心房",
+        "C.左心室",
+        "D.右心房",
+        "E.右心室"
+      ],
+      "analysis": "肺循环血液由右心室搏出，在肺部进行气体交换后，再经肺静脉进入左心房。",
+      "answer": "E"
+    }
+  ]
+}

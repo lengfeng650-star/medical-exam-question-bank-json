@@ -1,0 +1,74 @@
+{
+  "id": "18",
+  "title": "习题15",
+  "total": 5,
+  "chapter_total": 101,
+  "actual_total": 101,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下关于呼吸功监测，理解错误的是",
+      "options": [
+        "A.生理功是克服弹性阻力和气道阻力所做的功",
+        "B.附加功是克服呼吸设备阻力负荷所做的功",
+        "C.肺弹性阻力包括胸肺顺应性和组织黏性",
+        "D.可用于监测呼吸功增加的原因",
+        "E.可采用食管气囊导管插入食管内的方法测压"
+      ],
+      "analysis": "肺弹性阻力指胸肺顺应性，气道阻力和组织黏性属于非弹性阻力。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "有关呼气末二氧化碳监测技术，叙述错误的是",
+      "options": [
+        "A.正常的PetCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>波形一般分为四相",
+        "B.Ⅲ相为呼气平台，为混合肺泡气，平台终点为呼气末气流，即PetCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>值",
+        "C.Ⅰ相几乎不含二氧化碳",
+        "D.PetCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>逐渐增高反映通气过度",
+        "E.节律可反映呼吸中枢功能"
+      ],
+      "analysis": "呼气末二氧化碳可监测通气功能，PetCO逐渐增高反映通气不足。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "以下哪项因素不会影响SpO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>的准确性",
+      "options": [
+        "A.高铁血红蛋白血症",
+        "B.低体温",
+        "C.低灌注",
+        "D.电极受外来光影响",
+        "E.年龄"
+      ],
+      "analysis": "影响SpO的准确性的因素包括有：存在异常血红蛋白，血管内有色物质，组织低灌注和低温，测量电极暴露于外来光之中，指甲异常等。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "关于血气分析操作过程和方法错误的是",
+      "options": [
+        "A.可选择双侧股动脉、桡动脉、足背动脉、肱动脉为穿刺点",
+        "B.以穿刺点为中心的直径3cm进行消毒",
+        "C.可采用肝素抗凝的注射器",
+        "D.穿刺成功时可见颜色鲜红的动脉血顶入注射器",
+        "E.采血后需将注射器在两手掌之间转动，混匀抗凝血并静置30分钟后送检"
+      ],
+      "analysis": "采血后需将注射器在两手掌之间转动，混匀抗凝血并立即送检。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "以下哪项不是床旁胸片的适应证",
+      "options": [
+        "A.明确气管插管位置",
+        "B.明确深静脉导管位置",
+        "C.机械通气患者突发气促",
+        "D.严重休克",
+        "E.大量胸腔积液"
+      ],
+      "analysis": "床边胸片无绝对禁忌证，但严重血流动力学不稳定的患者应谨慎搬动。",
+      "answer": "D"
+    }
+  ]
+}

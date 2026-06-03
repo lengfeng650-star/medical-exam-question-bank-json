@@ -1,0 +1,74 @@
+{
+  "id": "814",
+  "title": "考前冲刺（7）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "女性，72岁，有冠心病病史多年，本次因右下肺炎入院。凌晨突然出现烦躁、呼吸困难、发绀，尤以卧位时明显，HR130次/分，两肺湿啰音，PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>58mmHg，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>31mmHg，胸片示两肺渗出样改变，右下肺斑片状影。目前最可能出现哪一种并发症  (    )",
+      "options": [
+        "A.急性左心衰",
+        "B.支气管哮喘",
+        "C.急性呼吸窘迫综合征",
+        "D.肺梗死",
+        "E.气胸"
+      ],
+      "analysis": "患者为老年女性，有冠心病病史，本次因右下肺炎入院。凌晨突发烦躁、呼吸困难、发绀，且卧位时加重（提示端坐呼吸），心率增快（130次/分），两肺湿啰音（肺水肿体征），动脉血气示低氧血症（PaO₂ 58mmHg）和低碳酸血症（PaCO₂ 31mmHg，提示过度通气），胸片见两肺渗出样改变（符合心源性肺水肿影像），右下肺斑片状影为肺炎表现。综合以上，患者符合在冠心病基础上，由肺部感染诱发急性左心衰竭（心源性肺水肿）的表现。 其他选项不符：B. 支气管哮喘通常以哮鸣音为主，无湿啰音，且多无心脏病史；C. 急性呼吸窘迫综合征（ARDS）多有明确诱因，但常无心衰基础，且低氧血症更顽固，胸片呈弥漫性渗出；D. 肺梗死常有胸痛、咯血、循环不稳等表现，影像学可见楔形阴影；E. 气胸常有突发胸痛、患侧呼吸音减弱或消失，胸片可见气胸线。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "多发性骨髓瘤患者出现咳嗽，咳痰，气急，胸片检查发现病变后行CT检查如图，最可能的诊断为  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-18691.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-18691.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-18692.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-18692.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.肺部感染",
+        "B.肺转移瘤",
+        "C.两肺结核",
+        "D.肺淀粉样变性",
+        "E.骨髓瘤转移肺部"
+      ],
+      "analysis": "多发性骨髓瘤患者由于单克隆免疫球蛋白轻链沉积，可继发淀粉样变性，肺部受累时出现咳嗽、咳痰、气急等症状。CT影像（图未显示，但据典型表现）可能显示多发结节、间质浸润、支气管血管束增厚等特征，符合肺淀粉样变性表现。肺部感染CT常为斑片状模糊影；肺转移瘤多为多发球形灶，边界清晰；两肺结核CT可见渗出、增殖、空洞等多形态病变；骨髓瘤直接肺部浸润罕见且影像无特异性。因此，结合多发性骨髓瘤病史及CT，最可能诊断为肺淀粉样变性。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "24岁男性，咳嗽咳痰鼻塞流涕5天，支气管镜如图，可能的诊断是  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-0636.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-0636.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.出血",
+        "B.正常",
+        "C.支气管扩张",
+        "D.急性支气管炎",
+        "E.支气管内膜结核"
+      ],
+      "analysis": "急性支气管炎多由病毒或细菌感染引起，常继发于上呼吸道感染。患者表现为咳嗽、咳痰，可伴鼻塞、流涕等上呼吸道症状。支气管镜检查可直接观察支气管黏膜病变，在急性支气管炎中，镜下典型表现为黏膜弥漫性充血、水肿，表面附着黏液性或脓性分泌物，管腔通畅。其他选项：A出血，可见于炎症、创伤等，但非独立疾病；B正常，患者有明显症状，镜下应有异常；C支气管扩张，镜下可见支气管壁破坏、管腔持续性扩张，常伴大量脓痰，病史较长；E支气管内膜结核，由结核分枝杆菌感染引起，镜下可见溃疡、肉芽肿、瘢痕狭窄等，常伴低热、盗汗等结核中毒症状。结合患者急性起病及症状，最可能诊断为急性支气管炎。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "男性，72岁，感胸痛就诊，胸片检查如图，最可能的诊断是  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22071.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22071.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22072.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22072.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.胸腔积液",
+        "B.血行播散型肺结核",
+        "C.肺转移瘤",
+        "D.细支气管肺泡癌",
+        "E.结核瘤"
+      ],
+      "analysis": "患者为72岁老年男性，因胸痛就诊。胸片检查（图像提示）应显示双肺多发大小不等的圆形结节影，边界清晰，以中下肺野分布为主，符合肺转移瘤的典型影像学表现。老年患者出现胸痛及肺部多发结节，需高度警惕肺转移瘤，常由其他部位恶性肿瘤（如肝癌、胃癌、结直肠癌、肾癌等）血行转移所致。鉴别诊断：A胸腔积液通常表现为肋膈角变钝或大片致密影；B血行播散型肺结核表现为双肺弥漫、均匀分布的粟粒状阴影；D细支气管肺泡癌（现称浸润性腺癌）可表现为孤立结节或弥漫性磨玻璃影、实变影；E结核瘤多为单发球形病灶，常伴有钙化或卫星灶。结合患者年龄及症状，肺转移瘤可能性最大。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "21岁，近2个月来咳嗽，痰中带血丝，午后手心足底发热，盗汗、心悸，胸部CT见图，最可能的诊断是  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13261.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13261.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13262.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13262.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.右上肺炎",
+        "B.右肺脓肿",
+        "C.右上肺癌性空洞形成",
+        "D.继发性肺结核空洞形成",
+        "E.肺囊肿"
+      ],
+      "analysis": "患者为21岁青年，慢性病程近2个月，主要症状包括咳嗽、痰中带血丝，以及午后手心足底发热、盗汗、心悸等结核中毒症状。结合胸部CT（图像未显示，但根据临床经验推测），继发性肺结核空洞形成是好发于青年人的慢性感染，常见于上叶尖后段或下叶背段，影像学上可显示空洞及卫星灶。选项分析：A.右上肺炎多为急性起病，常有高热、咳嗽、咳脓痰，但无长期盗汗及午后低热；B.右肺脓肿多有高热、大量脓臭痰，病程急，与结核慢性过程不符；C.右上肺癌性空洞形成多见于老年人，常有吸烟史，临床表现为刺激性咳嗽、消瘦，但少见结核中毒症状；E.肺囊肿多为先天性，常无症状，继发感染时可有发热、咳嗽，但无典型结核中毒症状。因此，本题最可能的诊断是D。",
+      "answer": "D"
+    }
+  ]
+}

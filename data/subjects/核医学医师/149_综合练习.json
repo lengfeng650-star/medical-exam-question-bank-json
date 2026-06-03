@@ -1,0 +1,74 @@
+{
+  "id": "149",
+  "title": "综合练习",
+  "total": 5,
+  "chapter_total": 71,
+  "actual_total": 71,
+  "questions": [
+    {
+      "index": 1,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_核医学医师/images/wszc-hyx-jc-zl-0015.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_核医学医师/images/wszc-hyx-jc-zl-0015.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.早期显像",
+        "B.全身显像",
+        "C.阴性显像",
+        "D.动态显像",
+        "E.阳性显像"
+      ],
+      "analysis": "病灶部位的放射性活度高于正常脏器组织的显像称为阳性显像，又称“热区”显像。心肌梗死显像中梗死心肌显影，而正常心肌不显影，是阳性显像的典型代表。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "PET显像的分辨率明显优于SPECT。通常其空间分辨率可达()。",
+      "options": [
+        "A.2cm",
+        "B.4～5mm",
+        "C.0.1～0.5mm",
+        "D.1～2mm",
+        "E.3cm"
+      ],
+      "analysis": "PET的空间分辨率优于SPECT，可以达到4～5mm。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "核医学的定义是()。",
+      "options": [
+        "A.研究核技术在医学中的应用及其理论",
+        "B.研究核技术在疾病诊断中的应用",
+        "C.研究核素在治疗中的应用",
+        "D.研究放射性药物在机体的代谢",
+        "E.研究核技术在基础医学中的应用"
+      ],
+      "analysis": "备选答案B、C、D和E项部分反映了核医学的定义，只有A项最全面地描述了核医学的内容。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "核素功能测定与下面无关的是()。",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_核医学医师/images/wszc-hyx-jc-zl-0001.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_核医学医师/images/wszc-hyx-jc-zl-0001.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_核医学医师/images/wszc-hyx-jc-zl-0002.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_核医学医师/images/wszc-hyx-jc-zl-0002.jpg' style='max-width:98%; width:auto;'>",
+        "C.心功能测定",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_核医学医师/images/wszc-hyx-jc-zl-0003.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_核医学医师/images/wszc-hyx-jc-zl-0003.jpg' style='max-width:98%; width:auto;'>",
+        "E.前庭功能的测定"
+      ],
+      "analysis": "核素脏器功能与血流量测定包括心肌血流量测定、脑血流量、肝血流指数、有效肾血流量、肾小球滤过率等。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "下列对于仪器最佳条件选择的描述中，不正确的一项是()。",
+      "options": [
+        "A.在动态采集时，为提高检测的灵敏度，宜选用较大的矩阵(如256×256)",
+        "B.仪器是否处于最佳工作状态",
+        "C.放射性活度足够时，对于静态采集来说，宜选用较大矩阵(如256×256)",
+        "D.显像检查前必须确定采集的矩阵，每帧采集的时间及计数等",
+        "E.显像检查前必须确定每帧采集的时间"
+      ],
+      "analysis": "在动态采集时，为提高检测的灵敏度，宜选用较小的矩阵(如64×64)。",
+      "answer": "A"
+    }
+  ]
+}

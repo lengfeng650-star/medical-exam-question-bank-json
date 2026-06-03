@@ -1,0 +1,74 @@
+{
+  "id": "171",
+  "title": "生殖系统与乳腺",
+  "total": 5,
+  "chapter_total": 38,
+  "actual_total": 38,
+  "questions": [
+    {
+      "index": 1,
+      "title": "检查输卵管通畅的首选方法是",
+      "options": [
+        "A.输卵管通液",
+        "B.输卵管通气",
+        "C.宫腔镜",
+        "D.子宫输卵管造影",
+        "E.B超检查"
+      ],
+      "analysis": "造影剂通过宫腔注入输卵管，从而显示输卵管腔内情况，是检查输卵管通畅的首选方法。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "不是乳腺癌征象的是",
+      "options": [
+        "A.乳头内陷",
+        "B.皮肤呈橘皮样改变",
+        "C.肿块边缘光滑，见透明晕",
+        "D.成簇的钙化",
+        "E.肿块呈毛刺状"
+      ],
+      "analysis": "肿块边缘光滑，见透明晕是乳腺纤维腺瘤的X线征象。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "有关乳腺摄影的叙述，错误的是",
+      "options": [
+        "A.屏气曝光",
+        "B.需要加压",
+        "C.使用高速增感屏",
+        "D.常规摄取斜侧位和轴位",
+        "E.依发育期确定曝光条件"
+      ],
+      "analysis": "乳腺摄影追求高分辨率，所以不能使用高速增感屏。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "前列腺常用的扫描模式和层厚、层距是",
+      "options": [
+        "A.高分辨率扫描模式，层厚、层距5mm",
+        "B.软组织扫描模式，层厚、层距5mm",
+        "C.标准扫描模式，层厚、层距5mm",
+        "D.软组织扫描模式，层厚、层距10mm",
+        "E.标准扫描模式，层厚、层距10mm"
+      ],
+      "analysis": "前列腺常用的扫描采用软组织扫描模式，必要时可用5mm层厚、层距扫描。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列关于子宫平滑肌瘤的叙述，哪一项不正确",
+      "options": [
+        "A.肌瘤可发生于黏膜下、肌层内或浆膜下",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/1.jpg' style='max-width:98%; width:auto;'>WI比子宫肌肉信号低",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/2.jpg' style='max-width:98%; width:auto;'>WI则明显高于子宫肌肉信号",
+        "D.变性的肌瘤则信号不均匀．可有钙化、脂肪变性或坏死产生相应信号改变",
+        "E.直径超过10cm的肿瘤，恶变可能性增大"
+      ],
+      "analysis": "子宫肌瘤TWI常为低信号。",
+      "answer": "C"
+    }
+  ]
+}

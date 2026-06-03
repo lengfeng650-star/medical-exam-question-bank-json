@@ -1,0 +1,74 @@
+{
+  "id": "385",
+  "title": "考前综合练习25",
+  "total": 5,
+  "chapter_total": 93,
+  "actual_total": 93,
+  "questions": [
+    {
+      "index": 1,
+      "title": "角膜映光Hirchberg法检查时发现反光点落在瞳孔的边缘，则该眼视轴偏斜(    )",
+      "options": [
+        "A.15°或30<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' style='max-width:98%; width:auto;'>",
+        "B.20°或40<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' style='max-width:98%; width:auto;'>",
+        "C.10°或20<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' style='max-width:98%; width:auto;'>",
+        "D.25°或40<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' style='max-width:98%; width:auto;'>",
+        "E.5°或10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/~△.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "双眼角膜反光点在角膜中央，正位；反光点在瞳孔缘，斜视角约为15°；反光点在瞳孔缘与角膜缘中间，斜视角约为25°～30°；反光点在角膜缘，斜视角约为45°;1°≈2。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "左眼内直肌麻痹时复视像分离的最大方向在(    )",
+      "options": [
+        "A.左下方",
+        "B.右下方",
+        "C.右侧方",
+        "D.右上方",
+        "E.正上方"
+      ],
+      "analysis": "复视像分离的最大方向在左眼内直肌的作用方向上，即右侧。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "A型外斜手术中如没有发现斜肌亢进，应做直肌转位(    )",
+      "options": [
+        "A.内直肌向上移位",
+        "B.内直肌向下移位",
+        "C.外直肌向下移位",
+        "D.下斜肌转位",
+        "E.上斜肌转位"
+      ],
+      "analysis": "无斜肌亢进的A-V征手术：内直肌向尖端移位，外直肌向开口方向移位。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "一两岁患儿斜颈视物，如何用最简便的方法鉴别眼性斜颈与先天性斜颈(    )",
+      "options": [
+        "A.同视机检查",
+        "B.屈光检查",
+        "C.遮盖单眼",
+        "D.骨科检查",
+        "E.视力检查"
+      ],
+      "analysis": "眼性斜颈遮盖一眼后，头位改善或消失。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "屈光参差性弱视的叙述不正确的是(    )",
+      "options": [
+        "A.屈光度较高的眼可以形成弱视",
+        "B.屈光度低的眼可以形成弱视",
+        "C.屈光参差性弱视是单眼弱视",
+        "D.屈光性弱视是由于两眼的相互作用和形觉剥夺引起的",
+        "E.中度的近视性屈光参差一般不形成弱视"
+      ],
+      "analysis": "屈光参差性弱视是单眼弱视，屈光度低的眼不形成弱视。",
+      "answer": "B"
+    }
+  ]
+}

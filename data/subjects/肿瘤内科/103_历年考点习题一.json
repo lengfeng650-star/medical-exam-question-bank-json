@@ -1,0 +1,74 @@
+{
+  "id": "103",
+  "title": "历年考点习题一",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "治疗计划设计的含义不应包括  (    )",
+      "options": [
+        "A.确定整个治疗方案的全过程",
+        "B.医生对治疗方案的要求和实现",
+        "C.计划的确认与检查",
+        "D.动优化评估",
+        "E.治疗机执行计划方案"
+      ],
+      "analysis": "治疗计划设计的含义不应包括确定整个治疗方案的全过程，故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "哪项是错误的高LET特点  (    )",
+      "options": [
+        "A.直接杀伤比例较高",
+        "B.间接杀伤低",
+        "C.相对生物效应(RBE)大",
+        "D.对剂量改变的影响不显著",
+        "E.氧增强比较低"
+      ],
+      "analysis": "高LET其物理特点是具有Bragg峰型剂量曲线，生物特点是相对生物效应高，氧增强比低。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "原子核外电子分布在不同的壳层，从内层到外层，每层最多可容纳的电子数分别是  (    )",
+      "options": [
+        "A.2，18，8，32",
+        "B.2，8，18，32",
+        "C.8，2，18，32",
+        "D.32，18，8，2",
+        "E.18，32，2，8"
+      ],
+      "analysis": "原子核外电子分布在不同的壳层，从内层到外层，每层最多可容纳的电子数分别是2，8，18，32。故选B。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "不符合髓样癌特征的是  (    )\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤内科(包括内、外)/images/ZL-0543.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤内科(包括内、外)/images/ZL-0543.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.来源于腺上皮",
+        "B.癌巢呈实体性，无腺腔形成",
+        "C.癌细胞多",
+        "D.可见淋巴细胞浸润",
+        "E.纤维间质丰富"
+      ],
+      "analysis": "髓样癌特征的是纤维间间质成分少，故选E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "对乳腺癌患者进行内乳区照射时，内乳参考点的位置为  (    )",
+      "options": [
+        "A.中线旁3cm，皮下2cm",
+        "B.中线旁3cm，皮下3cm",
+        "C.中线旁4cm，皮下2cm",
+        "D.中线旁3cm，皮下4cm",
+        "E.中线旁4cm，皮下3cm"
+      ],
+      "analysis": "对乳腺癌患者进行内乳区照射时，内乳参考点的位置为中线旁3cm，皮下3cm。",
+      "answer": "B"
+    }
+  ]
+}

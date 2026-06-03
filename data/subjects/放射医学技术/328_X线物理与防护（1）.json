@@ -1,0 +1,74 @@
+{
+  "id": "328",
+  "title": "X线物理与防护（1）",
+  "total": 5,
+  "chapter_total": 121,
+  "actual_total": 121,
+  "questions": [
+    {
+      "index": 1,
+      "title": "比释动能率的国际单位是",
+      "options": [
+        "A.R／s",
+        "B.Gy／s",
+        "C.Rein／s",
+        "D.Sv／s",
+        "E.Rad／s"
+      ],
+      "analysis": "比释动能（kerma）是指不带电电离粒子在单位质量介质中释放的所有带电粒子的初始动能之和，其国际单位是戈瑞（Gy），1 Gy = 1 J/kg。比释动能率是单位时间内的比释动能，因此国际单位是戈瑞每秒（Gy/s）。选项A的R/s是照射量率的单位（伦琴每秒）；选项C的Rein/s可能是rem/s的误写，但rem是剂量当量的旧单位；选项D的Sv/s是剂量当量率的单位（希沃特每秒）；选项E的Rad/s是吸收剂量的旧单位（拉德每秒），且非国际单位制。因此，只有B选项符合比释动能率的国际单位。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "影响X射线“质”的因素是（　　）。",
+      "options": [
+        "A.滤过",
+        "B.管电压",
+        "C.高压波形",
+        "D.以上都是",
+        "E.以上都不是"
+      ],
+      "analysis": "X射线的“质”表示其穿透能力，即硬度。主要影响因素包括：1. 管电压（kV）：决定X射线光子的最大能量，电压越高，线质越硬；2. 滤过：采用滤过片可吸收低能成分，提高平均能量，使线质变硬；3. 高压波形：不同波形（如单相、三相、高频）影响X射线能谱分布，从而改变线质。因此，A、B、C均为正确选项，故选择D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "下列转换正确的是",
+      "options": [
+        "A.1R=2.58×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(放射医学技术)/images/SBjian4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(放射医学技术)/images/SBjian4.jpg' style='max-width:98%; width:auto;'>C/kg",
+        "B.1C/kg=2.58×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(放射医学技术)/images/SBjian4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(放射医学技术)/images/SBjian4.jpg' style='max-width:98%; width:auto;'>R",
+        "C.1R=1C/kg",
+        "D.1R=3.87×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(放射医学技术)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(放射医学技术)/images/SB3.jpg' style='max-width:98%; width:auto;'>C/kg",
+        "E.1C/kg=3.87×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(放射医学技术)/images/SBjian3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(放射医学技术)/images/SBjian3.jpg' style='max-width:98%; width:auto;'>R"
+      ],
+      "analysis": "照射量的单位伦琴（R）与库仑每千克（C/kg）的换算关系为：1 R = 2.58 × 10^{-4} C/kg（即1伦琴照射量使1千克干燥空气产生2.58×10^{-4}库仑的电荷）。选项A正确表述了这一关系；选项B错误，应为1 C/kg ≈ 3.876×10^3 R；选项C错误，两者不等价；选项D错误，系数和指数均不正确；选项E错误，应为1 C/kg ≈ 3.876×10^3 R。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "人体对X线照射低感受性的组织是（　　）。",
+      "options": [
+        "A.造血组织",
+        "B.淋巴组织",
+        "C.神经组织",
+        "D.口腔黏膜",
+        "E.毛细血管"
+      ],
+      "analysis": "人体对X线照射低感受性的组织是脂肪组织、神经组织、结缔组织。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "关于光学密度值的叙述，错误的是（　　）。",
+      "options": [
+        "A.是一个常用对数值",
+        "B.是一个无量纲的值",
+        "C.大小取决于Ag多少",
+        "D.与观片灯强弱有关",
+        "E.也可以称为黑化度"
+      ],
+      "analysis": "AE两项，照片阻光率的对数值称作照片的光学密度值，用D表示，密度也称黑化度。B项，密度值是一个对数值，无量纲。CD两项，D值的大小由照片吸收光能的黑色银粒子多少决定，与观片灯的强弱无关。",
+      "answer": "D"
+    }
+  ]
+}

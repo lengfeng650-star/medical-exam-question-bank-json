@@ -1,0 +1,74 @@
+{
+  "id": "569",
+  "title": "生理学（2）",
+  "total": 5,
+  "chapter_total": 109,
+  "actual_total": 109,
+  "questions": [
+    {
+      "index": 1,
+      "title": "幼年缺乏激素可以引起'呆小症'，该激素是",
+      "options": [
+        "A.生长素",
+        "B.甲状腺素",
+        "C.甲状旁腺素",
+        "D.醛固酮",
+        "E.胰岛素"
+      ],
+      "analysis": "呆小症，又称克汀病，是由于幼年时期甲状腺激素分泌不足所引起的疾病。甲状腺激素对中枢神经系统和骨骼的生长发育至关重要，缺乏时会导致智力低下、身材矮小、面容呆滞等典型症状。因此，幼年缺乏甲状腺素是引起呆小症的直接原因。其他选项中：生长素缺乏引起侏儒症（智力正常）；甲状旁腺素缺乏影响钙磷代谢；醛固酮缺乏与肾上腺皮质功能减退相关；胰岛素缺乏导致糖尿病。这些激素的缺乏均不会导致呆小症。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "骨骼肌兴奋收缩耦联中起关键作用的离子是",
+      "options": [
+        "A.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "B.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "C.Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SBjian.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SBjian.jpg' style='max-width:98%; width:auto;'>",
+        "D.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SB2jia.jpg' style='max-width:98%; width:auto;'>",
+        "E.Mg<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/SB2jia.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "骨骼肌兴奋收缩耦联是指肌细胞膜兴奋与肌肉收缩之间的连接过程。其关键步骤是动作电位沿横管系统传导至肌浆网，触发终末池释放钙离子（Ca²⁺）。Ca²⁺与肌钙蛋白结合，使原肌球蛋白构象改变，暴露肌动蛋白上的结合位点，进而引发肌球蛋白横桥与肌动蛋白相互作用，通过肌丝滑行机制产生收缩。其他离子如Na⁺和K⁺主要参与动作电位的产生和传导，Cl⁻与静息膜电位维持相关，Mg²⁺作为酶辅因子，但它们均不直接介导兴奋与收缩的耦联。因此，Ca²⁺在这一过程中起核心作用。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "合成ADH的部位是",
+      "options": [
+        "A.近端小管上皮细胞",
+        "B.肾小管球旁细胞",
+        "C.远端小管上皮细胞",
+        "D.垂体",
+        "E.下丘脑视上核和室旁核"
+      ],
+      "analysis": "抗利尿激素是由下丘脑的视上核和室旁核的神经细胞分泌的肽类激素，经下丘脑—垂体束到达神经垂体后叶后释放出来。其主要作用是提高远曲小管和集合管对水的通透性，促进水的吸收，是尿液浓缩和稀释的关键性调节激素。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "体温处于最低的时间是",
+      "options": [
+        "A.清晨2～6时",
+        "B.上午6～8时",
+        "C.下午1～6时",
+        "D.晚8～12时",
+        "E.午夜"
+      ],
+      "analysis": "一般清晨2～6时体温最低，午后1～6时最高。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "关于肠上皮细胞从肠腔吸收葡萄糖的叙述，正确的是",
+      "options": [
+        "A.属于单纯扩散",
+        "B.属于易化扩散",
+        "C.属于原发性主动转运",
+        "D.与小肠上皮细胞主动吸收Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~+.jpg' style='max-width:98%; width:auto;'>有关",
+        "E.与小肠上皮细胞主动吸收Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~2+.jpg' style='max-width:98%; width:auto;'>有关"
+      ],
+      "analysis": "由细胞膜上转运蛋白介导，逆电化学势能差，药物由低浓度侧向高浓度侧的转运称为主动转运。小肠黏膜细胞依赖Na依赖型葡萄糖转运蛋白摄入葡萄糖，这是一个主动耗能的过程，同时伴有Na的转运。",
+      "answer": "D"
+    }
+  ]
+}

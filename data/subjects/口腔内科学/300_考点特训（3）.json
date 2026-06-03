@@ -1,0 +1,74 @@
+{
+  "id": "300",
+  "title": "考点特训（3）",
+  "total": 5,
+  "chapter_total": 77,
+  "actual_total": 77,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列水门汀的固化为放热反应的是",
+      "options": [
+        "A.氧化锌丁香酚水门汀",
+        "B.磷酸锌水门汀",
+        "C.聚羧酸锌水门汀",
+        "D.氢氧化钙水门汀",
+        "E.玻璃离子水门汀"
+      ],
+      "analysis": "磷酸锌水门汀的凝固反应是粉、液混合后，反应生成不溶于水的磷酸锌以及被包裹的残留氧化物而凝固，反应放热。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "建<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' style='max-width:98%; width:auto;'>初期上、下颌第一磨牙的关系为",
+      "options": [
+        "A.中性<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' style='max-width:98%; width:auto;'>",
+        "B.近中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' style='max-width:98%; width:auto;'>",
+        "C.远中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' style='max-width:98%; width:auto;'>",
+        "D.正中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' style='max-width:98%; width:auto;'>",
+        "E.以上都不是"
+      ],
+      "analysis": "建初期，上、下颌第一磨牙的关系为远中，到第二乳磨牙脱落后，下颌第一磨牙逐渐向近中移动，成为中性。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "牙槽骨中的固有牙槽骨又称为",
+      "options": [
+        "A.松质骨",
+        "B.束骨",
+        "C.环形骨板",
+        "D.骨小梁",
+        "E.皮质骨"
+      ],
+      "analysis": "固有牙槽骨中埋有大量外源性胶原纤维，所以又称为束骨",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "遗传性乳光性牙本质的患者，釉质易从牙本质表面脱落是由于",
+      "options": [
+        "A.牙本质小管排列紊乱",
+        "B.牙本质钙化差或未钙化",
+        "C.髓腔缩小或闭塞",
+        "D.釉质钙化差或未钙化",
+        "E.釉质牙本质界呈直线状"
+      ],
+      "analysis": "遗传性乳光牙本质是牙本质结构异常的一种类型，是一种常染色体显性遗传性疾病。萌出时患牙外形正常，但呈乳光的琥珀样外观。组织学检查可见，釉质牙本质界呈直线而非波浪形，近釉质牙本质界的罩牙本质结构正常，其余牙本质结构改变，小管数目减少，方向紊乱，并存在无小管的牙本质区。因此，正确答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "使口内保持中性，避免损伤口腔组织是唾液的",
+      "options": [
+        "A.缓冲作用",
+        "B.溶媒作用",
+        "C.稀释作用",
+        "D.冲洗作用",
+        "E.中和作用"
+      ],
+      "analysis": "唾液能够清洗滞留在口腔及牙缝里的食物残渣，保持口腔和牙齿的清洁，不给细菌以藏身之地。其所含的硫氰酸盐离子和溶菌酶，均可将细菌破坏。当进食有害和刺激性强的食物时，引起唾液大量分泌，来稀释这些食物，保护口腔。",
+      "answer": "E"
+    }
+  ]
+}

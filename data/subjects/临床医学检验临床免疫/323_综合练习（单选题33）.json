@@ -1,0 +1,74 @@
+{
+  "id": "323",
+  "title": "综合练习（单选题33）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患儿男，9岁。水肿、血尿10天，进行性少尿8天，10天前晨起发现双眼睑水肿，尿色发红。8天前尿色变浅，但尿量进行性减少，查体：T36.9℃，R24次／min，BP145／80mmHg，发育正常，营养中等，重病容，精神差，结膜稍苍白，巩膜无黄染。化验尿蛋白(++)、镜检白细胞(+)／HP、红细胞(++)／HP，补体C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB3.jpg' style='max-width:98%; width:auto;'>0.48g／L，ASO800IU／L。最可能的诊断是",
+      "options": [
+        "A.急性肾小球肾炎",
+        "B.肾病综合征",
+        "C.肾小管间质病变",
+        "D.肾出血",
+        "E.病毒性肾炎"
+      ],
+      "analysis": "患者临床表现有血尿、蛋白质、水肿，这些，表现均符合急性肾小球肾炎的诊断。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "肾小管重吸收受损可检出的蛋白质不包括",
+      "options": [
+        "A.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB1.jpg' style='max-width:98%; width:auto;'>-微球蛋白",
+        "B.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' style='max-width:98%; width:auto;'>-巨球蛋白",
+        "C.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' style='max-width:98%; width:auto;'>-微球蛋白",
+        "D.溶菌酶",
+        "E.视黄醇结合蛋白"
+      ],
+      "analysis": "小分子量(小于40kD)蛋白质，如α-微球蛋白、β-微球蛋白、溶菌酶和视黄醇结合蛋白可自由经肾小球滤过，绝大部分被肾小管重吸收，肾小管重吸收功能受损尿中可出现上述蛋白质。α-巨球蛋白分子量极大，正常不会被肾小球滤过，肾小管重吸收受损时不会在尿中出现。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "肾病综合征时血浆蛋白质浓度不降低的是",
+      "options": [
+        "A.清蛋白",
+        "B.铜蓝蛋白",
+        "C.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB2.jpg' style='max-width:98%; width:auto;'>-巨球蛋白",
+        "D.前清蛋白",
+        "E.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/XB1.jpg' style='max-width:98%; width:auto;'>-酸性糖蛋白"
+      ],
+      "analysis": "肾病综合征时中分子量及高分子量蛋白质均可经受损的肾小球滤过膜滤过而丢失，但α-巨球蛋白分子量极大(715kD)，在肾小球滤过膜损伤的情况下也不能滤过，通常尿中出现α-巨球蛋白表明泌尿道有出血现象(肾后性血尿)。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患者，男性，65岁。腰痛入院，血红蛋白60g／L，尿蛋白2g／L，本周蛋白(+)。这种尿蛋白常出现在",
+      "options": [
+        "A.多发性骨髓瘤",
+        "B.慢性肾衰竭",
+        "C.重链病",
+        "D.骨髓增生异常综合征",
+        "E.急性肾小球肾炎"
+      ],
+      "analysis": "溢出性蛋白尿是指血液循环中出现了大量以中、小分子量为主的异常蛋白质(如游离轻链)，经肾小球滤过后，原尿中的含量超过了肾小管最大重吸收能力，而大量出现在尿液中形成的蛋白尿(如本周蛋白尿)，本周蛋白常见于多发性骨髓瘤。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "患者男性，21岁，咽部不适3周，水肿、尿少1周，轻咳，无发热，自服诺氟沙星不见好。近1周感双腿发胀，双眼睑水肿，晨起时明显，同时尿量减少，尿色较红。检查尿蛋白(++)，RBC(+++’)，WBC偶见。发病以来精神、食欲可，轻度腰酸、乏力，无尿频、尿急、尿痛。尿蛋白(+++)，RBC(+)～(++)。可能诊断为",
+      "options": [
+        "A.急性肾小球肾炎",
+        "B.肾病综合征",
+        "C.肾小管间质病变",
+        "D.慢性肾小球肾炎",
+        "E.尿路感染"
+      ],
+      "analysis": "此患者蛋白尿、血尿、水肿均符合急性肾小球肾炎的诊断。",
+      "answer": "A"
+    }
+  ]
+}

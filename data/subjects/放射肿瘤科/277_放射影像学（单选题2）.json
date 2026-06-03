@@ -1,0 +1,74 @@
+{
+  "id": "277",
+  "title": "放射影像学（单选题2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于肿瘤复发及放射性肺炎的说法，错误的是",
+      "options": [
+        "A.放射性肺炎急性期的病理反应主要为渗出",
+        "B.放射性肺炎急性期MRI表现为T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>WI低或中等信号，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>WI高信号",
+        "C.放射性肺炎急性期与肿瘤复发不易鉴别",
+        "D.放射性肺炎慢性期与肿瘤复发不易鉴别",
+        "E.肿瘤在MRIT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>WI呈略高信号"
+      ],
+      "analysis": "放射性肺炎为放射治疗所引起的非感染性炎症，其急性期病理改变为渗出，MRI表现为TWI低或中等信号，TWI呈高信号。慢性期随纤维组织增生，TWI信号逐渐降低，而肿瘤复发在TWI为高信号，据此可鉴别慢性放射性肺炎与放疗后肿瘤复发。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "不属于进行MRI检查适应证的是",
+      "options": [
+        "A.脑肿瘤",
+        "B.脊髓病变",
+        "C.脑血管病变",
+        "D.肺气肿",
+        "E.主动脉夹层"
+      ],
+      "analysis": "肺气肿平片即可诊断，MRI对诊断肺气肿效果不好。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "诊断中央型肺癌，MRI在哪一方面不如CT",
+      "options": [
+        "A.确定纵隔内及肺门肿大淋巴结",
+        "B.显示肺门部小肿块",
+        "C.区分肺癌和肺炎及肺不张",
+        "D.确定肺门部与支气管的关系",
+        "E.显示支气管壁增厚、破坏，管腔狭窄、阻塞等"
+      ],
+      "analysis": "ABCD均为MRI的优势，但在显示支气管壁增厚、破坏，管腔狭窄、阻塞等方面MRI不如CT。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "正常情况下胸部MRI不能显示的结构是",
+      "options": [
+        "A.胸腺",
+        "B.皮肤",
+        "C.胸膜",
+        "D.气管",
+        "E.食管"
+      ],
+      "analysis": "胸膜是肺实质与纵隔、胸壁及横膈之间的界面，胸部MRI正常情况下胸膜不能显示。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "MRI表现为患侧横膈抬高的疾病，应排除",
+      "options": [
+        "A.肺不张",
+        "B.膈神经麻痹",
+        "C.张力性气胸",
+        "D.胸膜粘连",
+        "E.腹部巨大肿块"
+      ],
+      "analysis": "张力性气胸及肺气肿可引起膈肌下降，肺不张、胸膜粘连、膈神经麻痹、膈下脓肿、腹水、腹部肿物等均可引起膈肌升高。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "96",
+  "title": "必练习题（4）",
+  "total": 5,
+  "chapter_total": 93,
+  "actual_total": 93,
+  "questions": [
+    {
+      "index": 1,
+      "title": "ASA关于全麻病人的基本监测标准不包括",
+      "options": [
+        "A.吸入氧浓度和脉搏氧饱和度",
+        "B.呼气末二氧化碳浓度",
+        "C.心电图监测和体温",
+        "D.血压和脉搏",
+        "E.中心静脉压"
+      ],
+      "analysis": "美国麻醉医师协会(ASA)制定的《基本的麻醉监测标准》规定全麻病人应监测：吸入氧浓度、脉搏氧饱和度、呼气末二氧化碳浓度、心电图、血压和脉搏、体温。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "1846年在哈佛大学麻省总医院当众演示乙醚麻醉获得成功的是",
+      "options": [
+        "A.Simpson",
+        "B.Morton",
+        "C.Page",
+        "D.Koller",
+        "E.Snow"
+      ],
+      "analysis": "1846年在哈佛大学麻省总医院当众演示乙醚麻醉获得成功的是Morton。所以选B。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "常用吸入麻醉药MAC的大小顺序依次为  (    )",
+      "options": [
+        "A.氧化亚氮>氟烷>七氟烷>异氟烷>恩氟烷",
+        "B.氧化亚氮>七氟烷>恩氟烷>异氟烷>氟烷",
+        "C.恩氟烷>异氟烷>七氟烷>氟烷>氧化亚氮",
+        "D.异氟烷>氟烷>恩氟烷>七氟烷>氧化亚氮",
+        "E.氧化亚氮>异氟烷>氟烷>恩氟烷>七氟烷"
+      ],
+      "analysis": "氟烷MAC值0.74、异氟烷MAC值1.15、恩氟烷MAC值1.68、七氟烷MAC值2.05、氧化亚氮MAC值104。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "常用吸入麻醉药血/气分配系数大小顺序依次为  (    )",
+      "options": [
+        "A.恩氟烷>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' style='max-width:98%; width:auto;'>O>氟烷>七氟烷>异氟烷",
+        "B.异氟烷>恩氟烷>七氟烷>氟烷>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' style='max-width:98%; width:auto;'>O",
+        "C.氟烷>恩氟烷>异氟烷>七氟烷>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' style='max-width:98%; width:auto;'>O",
+        "D.N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' style='max-width:98%; width:auto;'>O>七氟烷>恩氟烷>异氟烷>氟烷",
+        "E.氟烷>恩氟烷>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_麻醉/images/2.jpg' style='max-width:98%; width:auto;'>O>异氟烷>七氟烷"
+      ],
+      "analysis": "氟烷血/气分配系数2.5、恩氟烷血/气分配系数1.8、异氟烷血/气分配系数1.4、七氟烷血/气分配系数0.65、氧化亚氮血/气分配系数0.47。所以氟烷>恩氟烷>异氟烷>七氟烷>N2O。所以选C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "MAC与麻醉效能的关系为  (    )",
+      "options": [
+        "A.MAC愈小，麻醉效能愈强",
+        "B.MAC愈小，麻醉效能愈弱",
+        "C.MAC与麻醉效能无明显关系",
+        "D.MAC与组织溶解度有关",
+        "E.MAC愈大，麻醉效能愈强"
+      ],
+      "analysis": "吸入麻醉药的麻醉强度常用最低肺泡气有效浓度(MAC)表示，是指在一个大气压下，吸入麻醉药气体和纯氧同时吸入时，50%的患者对切皮刺激无体动反应时的肺泡气浓度，MAC越小，其麻醉效能越强。所以选A。",
+      "answer": "A"
+    }
+  ]
+}

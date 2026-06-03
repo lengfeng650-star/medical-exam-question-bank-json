@@ -1,0 +1,74 @@
+{
+  "id": "237",
+  "title": "考前冲刺(二)第二单元",
+  "total": 5,
+  "chapter_total": 147,
+  "actual_total": 147,
+  "questions": [
+    {
+      "index": 1,
+      "title": "与必需脂肪酸生理功能无关的是",
+      "options": [
+        "A.参与血红蛋白的合成",
+        "B.是组织细胞的组成成分",
+        "C.参与脂质代谢",
+        "D.是合成前列腺素的前体物",
+        "E.有降低血栓形成和血小板黏结作用"
+      ],
+      "analysis": "必需脂肪酸不参与血红蛋白的合成。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "患者自诉全身疲乏，下肢沉重无力，伴有四肢末端蚁走感，肌肉酸痛。患者长期吃精白米面，生化检查卯P效应在16％以上，其可能缺乏哪种营养素",
+      "options": [
+        "A.蛋白质",
+        "B.维生素A",
+        "C.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业助理医师/images/1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业助理医师/images/1.jpg' style='max-width:98%; width:auto;'>",
+        "D.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业助理医师/images/2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_公卫执业助理医师/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "E.维生素C"
+      ],
+      "analysis": "患者的症状符合干性脚气病，加之长期吃精白米面(维生素B在粮谷类外层含量高)和TPP效应大于16％，可确定为维生素B缺乏。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "目前将职业性致癌物分三类，即",
+      "options": [
+        "A.确认致癌物、可疑致癌物和潜在致癌物",
+        "B.人类致癌物、动物致癌物和其他致癌物",
+        "C.人类致癌物、动物致癌物和可疑致癌物",
+        "D.人类致癌物、动物致癌物和潜在致癌物",
+        "E.确认致癌物、可疑致癌物和非致癌物"
+      ],
+      "analysis": "根据动物实验和流行病学研究结果，职业致癌物分为三类，即确认致癌物、可疑致癌物和潜在致癌物。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "大气污染监测每年采样季节和次数至少是",
+      "options": [
+        "A.春夏两季各一次",
+        "B.夏秋两季各一次",
+        "C.冬夏两季各一次",
+        "D.冬夏两季各两次",
+        "E.一年四季各一次"
+      ],
+      "analysis": "冬季最冷、夏季最热，这对污染物在大气中的扩散有一定影响。所以大气污染监测，至少一年两季，即冬、夏两季各一次。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "确定职业性肿瘤病因的主要依据应来自",
+      "options": [
+        "A.病例分析",
+        "B.细胞学检查",
+        "C.病理学检查",
+        "D.动物实验",
+        "E.流行病学调查"
+      ],
+      "analysis": "确定职业肿瘤病因单靠临床观察、实验研究尚显不足，必须通过流行病学调查在人群中取得证据，这是识别和判定某种物质具有致癌作用最确切的证据。",
+      "answer": "E"
+    }
+  ]
+}

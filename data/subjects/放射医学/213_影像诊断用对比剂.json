@@ -1,0 +1,48 @@
+{
+  "id": "213",
+  "title": "影像诊断用对比剂",
+  "total": 3,
+  "chapter_total": 3,
+  "actual_total": 3,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于CT增强扫描，错误的叙述是",
+      "options": [
+        "A.注入对比剂后进行的CT扫描称为增强扫描",
+        "B.增强就是增加组织之间对X线的吸收差",
+        "C.增强扫描的实质是加大X线照射量的扫描",
+        "D.增强后形成的图像对比度增加",
+        "E.增强扫描提高了病变的检出率和诊断率"
+      ],
+      "analysis": "CT增强扫描可增加组织之间对X线的吸收差，从而增强体内需观察组织或物体的对比度。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "关于特殊CT造影增强法，以下错误的叙述是",
+      "options": [
+        "A.脑池造影CT，对比剂可分为阳性非离子性水溶性碘对比剂及阴性对比剂空气",
+        "B.脑室造影CT，脑室注入对比剂后6h进行CT扫描",
+        "C.关节造影CT，多用于肩关节和膝关节",
+        "D.脊髓造影CT，要在对比剂注入4～6h之后再行CT扫描",
+        "E.以上都是错误的"
+      ],
+      "analysis": "A~D描述均正确。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "高浓度顺磁对比剂对质子弛豫时间的影响为",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' style='max-width:98%; width:auto;'>缩短，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' style='max-width:98%; width:auto;'>改变不大",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' style='max-width:98%; width:auto;'>缩短，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' style='max-width:98%; width:auto;'>延长",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' style='max-width:98%; width:auto;'>延长，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' style='max-width:98%; width:auto;'>缩短",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' style='max-width:98%; width:auto;'>缩短，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' style='max-width:98%; width:auto;'>缩短",
+        "E.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB1.jpg' style='max-width:98%; width:auto;'>延长，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学/images/XB2.jpg' style='max-width:98%; width:auto;'>延长"
+      ],
+      "analysis": "顺磁性对比剂Gd-DTPA浓度较低时，由于机体组织的T弛豫时间较长，故对比剂对组织的T弛豫时间影响较大。但随着其浓度增加，T缩短效应渐趋明显，当Gd-DTPA浓度大大高于临床剂量，T缩短效应非常显著，以致其T增强掩盖了T增强作用，此时若采用T或T加权成像，含对比剂部分组织则表现为低信号。",
+      "answer": "D"
+    }
+  ]
+}

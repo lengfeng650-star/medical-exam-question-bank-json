@@ -1,0 +1,74 @@
+{
+  "id": "165",
+  "title": "八十一、血气监测",
+  "total": 5,
+  "chapter_total": 17,
+  "actual_total": 17,
+  "questions": [
+    {
+      "index": 1,
+      "title": "有关组织的氧供，以下叙述哪项不当  (    )",
+      "options": [
+        "A.每克血红蛋白完全与氧结合，可携带1.34ml的氧",
+        "B.呼吸空气时，每100ml血液中仅能溶解氧约0.3ml",
+        "C.组织供氧直接取决于血氧饱和度的高低",
+        "D.血氧分压与组织供氧情况有直接关系",
+        "E.PO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>系指溶解在血浆中的氧所产生的压力"
+      ],
+      "analysis": "组织的氧供是一个复杂的过程，涉及氧的运输、释放和利用。选项A：每克血红蛋白完全与氧结合可携带约1.34ml氧，这是血红蛋白的氧结合系数，符合生理学数据，正确。选项B：呼吸空气（海平面）时，氧在血液中的物理溶解量很小，每100ml血液约溶解0.3ml氧，正确（尽管有错别字）。选项C：血氧饱和度反映血红蛋白与氧结合的百分比，但组织供氧还取决于氧输送量（心输出量×动脉血氧含量）和组织氧提取率，因此不能简单认为直接取决于血氧饱和度，此叙述不当。选项D：血氧分压是驱动氧向组织扩散的关键因素，与组织供氧情况有直接关系，正确。选项E：PO₂（氧分压）是指溶解在血浆中的氧分子所产生的压力，这是其正确定义，正确。综上，不当的叙述为C。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "血氧饱和度(SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>或SAT)的概念，以下哪项错误  (    )",
+      "options": [
+        "A.SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>与Hb和氧的结合能力有关",
+        "B.SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>的高低与Hb量的多少呈正比",
+        "C.SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>与PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>在一定范围内呈线性相关",
+        "D.SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>=(Hb氧含量/Hb氧容量)×100%",
+        "E.SpO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>与SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>呈显著相关，相关系数为0.90～0.98"
+      ],
+      "analysis": "血氧饱和度(SaO₂)指血红蛋白与氧结合的百分比，即SaO₂=(Hb氧含量/Hb氧容量)×100%。选项A正确，SaO₂与Hb和氧的结合能力有关，受氧分压、温度、pH等因素影响。选项B错误，SaO₂是相对值，与Hb量无关，贫血患者Hb量减少但SaO₂可正常。选项C正确，SaO₂与PaO₂的关系呈氧解离曲线，在PaO₂ 60~100mmHg范围内近似线性相关。选项D正确，是SaO₂的定义公式。选项E正确，脉搏血氧饱和度(SpO₂)与SaO₂呈显著相关，相关系数0.90~0.98。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "有关肺的外呼吸，以下叙述哪一项是错误的  (    )",
+      "options": [
+        "A.外呼吸的主要环节包括肺的通气与换气功能",
+        "B.单位时间内气体的弥散量取决于弥散面积，肺泡膜厚度以及两侧的分压差",
+        "C.aDO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>是对肺通气或换气功能衰竭进行鉴别的重要指标之一",
+        "D.肺的换气功能指的是肺泡膜两侧的气体交换",
+        "E.O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>的弥散力要比CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>大20倍左右"
+      ],
+      "analysis": "肺的外呼吸包括肺通气（气体进出肺泡的过程）和肺换气（肺泡与血液之间的气体交换），因此选项A正确。单位时间内气体的弥散量取决于弥散面积、肺泡膜厚度及两侧分压差，符合Fick弥散定律，选项B正确。肺泡-动脉氧分压差（A-aDO₂）是评估肺换气效率的重要指标，有助于鉴别通气与换气功能衰竭，选项C正确。肺换气即肺泡膜两侧的气体交换，选项D正确。由于CO₂的脂溶性高，其弥散能力约为O₂的20倍，因此O₂的弥散力实际上比CO₂小，选项E将两者关系颠倒，故错误。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "血氧含量与下列哪项因素无关  (    )",
+      "options": [
+        "A.血氧分压",
+        "B.血红蛋白含量",
+        "C.温度",
+        "D.高钾血症",
+        "E.pH和PCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "血氧含量是指血液中氧气的总量，包括与血红蛋白结合的氧和溶解在血浆中的氧。其影响因素主要有：①血氧分压：决定氧气溶解量和血红蛋白氧饱和度；②血红蛋白含量：直接决定结合氧的量；③温度、pH和PCO₂：通过影响氧解离曲线，改变血红蛋白与氧的亲和力，从而影响氧饱和度。高钾血症是血液钾离子浓度升高，属于电解质紊乱，主要影响神经肌肉和心脏功能，与氧气的运输和结合无直接关联，因此不影响血氧含量。本题答案为D，符合生理学原理。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "脉搏血氧饱和度仪的原理和使用，下述哪项不恰当  (    )",
+      "options": [
+        "A.不论氧分压多高，SpO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>均能反映PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>的变化",
+        "B.如严重低氧，当氧饱和度低于70%时，其测定数据可能不准确",
+        "C.因肢体活动发生接触不良时也可能有误读",
+        "D.基本原理是血红蛋白吸收光线的能力与其含氧浓度的相关性",
+        "E.仪器包括光电感受器、微处理机和显示器三部分"
+      ],
+      "analysis": "脉搏血氧饱和度仪（SpO₂）基于氧合血红蛋白和还原血红蛋白对特定波长光线吸收差异的原理（选项D正确）。SpO₂与动脉氧分压（PaO₂）的关系受氧解离曲线影响：当PaO₂较高时，曲线进入平台期，SpO₂接近100%，此时PaO₂的变化不会引起SpO₂的明显改变，因此选项A“不论氧分压多高，SpO₂均能反映PaO₂的变化”不恰当。选项B正确，因仪器在SpO₂低于70%时准确性下降；选项C正确，运动伪影可导致误读；选项E正确，描述了仪器的基本组成。故本题答案为A。",
+      "answer": "A"
+    }
+  ]
+}

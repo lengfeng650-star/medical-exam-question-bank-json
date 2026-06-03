@@ -1,0 +1,74 @@
+{
+  "id": "6",
+  "title": "酶",
+  "total": 5,
+  "chapter_total": 42,
+  "actual_total": 42,
+  "questions": [
+    {
+      "index": 1,
+      "title": "酶的必需基团是指",
+      "options": [
+        "A.酶的辅酶部分",
+        "B.与酶催化功能有关的基团",
+        "C.一些金属离子",
+        "D.酶蛋白的肽键",
+        "E.酶蛋白的表面电荷"
+      ],
+      "analysis": "与酶活性有关的基团称为酶的必需基团，可位于活性中心内和活性中心外。活性中心内的必需基团有催化基团和结合基团。催化基团使底物分子不稳定，形成过渡态，并最终将其转化为产物。结合基团与底物分子相结合，将其固定于酶的活性中心。活性中心外的必需基团为维持酶活性中心的空间构象所必需，B正确，其他选项皆错，故选B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "下列辅酶含有维生素PP的是",
+      "options": [
+        "A.FAD",
+        "B.NADP<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "C.COQ",
+        "D.FMN",
+        "E.FH4"
+      ],
+      "analysis": "NADP是一种辅酶，称为还原型辅酶Ⅱ(NADPH)，学名烟酰胺腺嘌呤二核苷磷酸，在很多生物体内的化学反应中起递氢体的作用。而NADP是NADPH的氧化形式，常常存在于糖类代谢过程中，是维生素PP的活性形式。故选B。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "关于酶的叙述正确的是",
+      "options": [
+        "A.所有的酶都含有辅酶或辅基",
+        "B.都只能在体内起催化作用",
+        "C.酶是的本质是蛋白质或RNA",
+        "D.都能增大化学反应的平衡常数加速反应的进行",
+        "E.酶不是由活细胞产生"
+      ],
+      "analysis": "酶是由活细胞产生的、对其底物具有高度特异性和高度催化效能的蛋白质或RNA，故选项C正确，选项B、E描述错误。按其分子组成的不同，可分为单纯酶和结合酶，仅含有蛋白质的称为单纯酶；结合酶则由酶蛋白和辅助因子组成，故选项A描述错误。酶是通过降低反应活化能的机制来加快化学反应速度的，故选线D描述错误。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "由氨基酸残基构成的酶是",
+      "options": [
+        "A.单体酶",
+        "B.单纯酶",
+        "C.寡聚酶",
+        "D.串联酶",
+        "E.复合酶"
+      ],
+      "analysis": "由氨基酸残基构成的酶是单纯酶。仅具有三级结构的酶称为单体酶。由多个相同或不同的亚基以非共价键连接组成的酶称寡聚酶。一些多酶体系在进化过程中由于基因融合，多种不同催化功能存在于多肽链中，这类酶称为多功能酶或串联酶。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "含有维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB2.jpg' style='max-width:98%; width:auto;'>的辅酶是",
+      "options": [
+        "A.FMN",
+        "B.NADP<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "C.FMN<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "D.CoA",
+        "E.NAD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SBjia.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "FMN（黄素腺嘌呤单核苷酸）系由核黄素、核醇及磷酸组成。维生素B2即核黄素。含有维生素B2的辅酶是FMN。",
+      "answer": "A"
+    }
+  ]
+}

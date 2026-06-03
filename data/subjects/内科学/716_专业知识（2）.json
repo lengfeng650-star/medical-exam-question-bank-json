@@ -1,0 +1,74 @@
+{
+  "id": "716",
+  "title": "专业知识（2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "有关垂体瘤的论述，下列哪项是错误的",
+      "options": [
+        "A.ACTH瘤常为微腺瘤，引起Cushing病",
+        "B.单一糖蛋白激素β亚单位具有生物活性",
+        "C.促性腺激素瘤少见，可引起性腺功能亢进",
+        "D.停经-泌乳综合征多为PRI瘤所致",
+        "E.Nelson综合征多为嗜碱性细胞瘤，双肾上腺切除后发生"
+      ],
+      "analysis": "促性腺激素瘤主要临床表现为性腺功能减退症。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "以下哪种激素是通过G蛋白耦联受体发挥其生物效应的",
+      "options": [
+        "A.雌二醇",
+        "B.GH",
+        "C.促肾上腺皮质激素",
+        "D.表皮生长激素",
+        "E.类固醇"
+      ],
+      "analysis": "通过G蛋白耦联受体发挥其生物效应的有以下几种激素：黄体生成素、促肾上腺皮质激素、促甲状腺激素等。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "肝硬化门脉高压的临床表现，不包括下列哪项",
+      "options": [
+        "A.食管静脉曲张",
+        "B.痔静脉曲张",
+        "C.腹壁静脉扩张",
+        "D.下腔静脉曲张",
+        "E.胃底静脉曲张"
+      ],
+      "analysis": "肝硬化肝功能减退表现为全身症状如周身乏力，消化系统症状如食欲减低、出血倾向，内分泌紊乱相关表现如蜘蛛痣、肝掌、男性乳房发育、黄疸等；肝硬化门脉高压的表现有门体侧支循环如食管胃底静脉曲张、痔核、腹壁静脉曲张、脾大、腹水。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下列各反射的神经支配哪一个是错误的",
+      "options": [
+        "A.膝反射（L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>～L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/4.jpg' style='max-width:98%; width:auto;'>）",
+        "B.提睾反射（L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/1.jpg' style='max-width:98%; width:auto;'>～L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>）",
+        "C.踝反射（S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/4.jpg' style='max-width:98%; width:auto;'>）",
+        "D.肛门反射（S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/4.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/5.jpg' style='max-width:98%; width:auto;'>）",
+        "E.肱二头肌反射（C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/5.jpg' style='max-width:98%; width:auto;'>～C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/6.jpg' style='max-width:98%; width:auto;'>）"
+      ],
+      "analysis": "踝反射是由S～S节段的神经支配的。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "急性白血病完全缓解时，体内白血病细胞数估计为",
+      "options": [
+        "A.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~5.jpg' style='max-width:98%; width:auto;'>～10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~6.jpg' style='max-width:98%; width:auto;'>",
+        "B.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~6.jpg' style='max-width:98%; width:auto;'>～10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~7.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~7.jpg' style='max-width:98%; width:auto;'>",
+        "C.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~6.jpg' style='max-width:98%; width:auto;'>～10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~8.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~8.jpg' style='max-width:98%; width:auto;'>",
+        "D.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~8.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~8.jpg' style='max-width:98%; width:auto;'>～10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~9.jpg' style='max-width:98%; width:auto;'>",
+        "E.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~9.jpg' style='max-width:98%; width:auto;'>～10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~10.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~10.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "达到CR后进入抗白血病治疗的第二阶段，即缓解后治疗,主要方法为化疗和HSCT。诱导缓解获CR后,体内的白血病细胞由发病时的1010-1012降至108-109,这些残留的白血病细胞称为微小残留病灶(MRD),MRD水平可预测复发,必须定期进行监测。",
+      "answer": "D"
+    }
+  ]
+}

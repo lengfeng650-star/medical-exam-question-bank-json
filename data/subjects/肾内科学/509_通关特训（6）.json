@@ -1,0 +1,74 @@
+{
+  "id": "509",
+  "title": "通关特训（6）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者男，40岁，乙状结肠术后1周，出现腹胀，呼吸困难。血气分析提示：pH 7.3，PCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/XB2 .jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/XB2 .jpg' style='max-width:98%; width:auto;'>45mmHg，PO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/XB2 .jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/XB2 .jpg' style='max-width:98%; width:auto;'>100mmHg，HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/XB3.jpg' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB－.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB－.jpg' style='max-width:98%; width:auto;'>17mmol/L。诊断为",
+      "options": [
+        "A.代偿性代谢性酸中毒",
+        "B.代偿性呼吸性酸中毒",
+        "C.失代偿性代谢性酸中毒",
+        "D.失代偿性呼吸性酸中毒",
+        "E.混合型酸中毒"
+      ],
+      "analysis": "pH＜7.35，失代偿期酸中毒，HCO3-下降，提示原发代谢性酸中毒。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "患者女，27岁，1型糖尿病。因感冒食量减少而中断胰岛素治疗4日。突发昏迷，Kussmaul呼吸，皮肤弹性差，脉细速，血压下降，尿量减少，血糖33.3mmol/L，血尿素氮、肌酐偏升高，白细胞15×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，中性粒细胞86%，尿糖、尿酮强阳性，诊断应考虑",
+      "options": [
+        "A.感染性休克",
+        "B.糖尿病酮症酸中毒昏迷",
+        "C.糖尿病肾病尿毒症昏迷",
+        "D.高渗性非酮症糖尿病昏迷",
+        "E.乳酸性酸中毒"
+      ],
+      "analysis": "患者为青年女性，有1型糖尿病病史，应激及停用胰岛素后病情急性加重，有脱水、酸中毒、意识障碍表现，血糖急剧升高，尿糖、尿酮强阳性，首先考虑糖尿病酮症酸中毒昏迷，因此答案选B。A项，感染性休克患者前期应有严重的感染病史。C项，患者血尿素氮、肌酐升高考虑与血容量不足肾前性因素有关，轻度升高达不到尿毒症标准，不能诊断糖尿病肾病尿毒症昏迷。D项，高渗性非酮症糖尿病昏迷多见于2型糖尿病患者，一般患者年龄偏大，以严重高血糖而无明显酮症酸中毒、血浆渗透压明显升高、严重失水及意识障碍为主要临床特征，血糖水平多超过33.3mmol/L。E项，乳酸性酸中毒多见于口服双胍类药物患者，尤其是老年体弱、伴有肝肾功能不全及严重缺氧的患者，表现为血清乳酸水平明显升高，一般无明显尿糖尿酮升高。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "患者女，19岁。弛张性发热7天，2天来两面颊部出现对称性、水肿性红斑，指端及甲周有红斑。化验：Hb 90g/L，WBC3.4×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，小便检查蛋白（＋＋＋），管型0～2/HP，ANA（＋），抗dsDNA抗体（＋），确诊为SLE，首选治疗是",
+      "options": [
+        "A.阿司匹林或其他非甾体消炎药",
+        "B.糖类皮质激素",
+        "C.羟氯喹",
+        "D.环磷酰胺",
+        "E.血浆置换"
+      ],
+      "analysis": "由病例可知，患者明确诊断为SLE，急性起病，小便检查蛋白（＋＋＋），短时间内出现肾损害，考虑狼疮性肾炎活动，急性期积极用药物诱导缓解，尽快控制病情活动，应首选糖皮质激素治疗。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "患者男，24岁，一向体健。某日晨醒时觉耳后痛，1天后口角歪向左侧，舌右侧味觉减退。他对响声感到非常不适，右眼经常有不适感。无复视、耳鸣、听力下降、肢体无力等。体检：右侧不能皱额、闭目。示齿时口角向左侧歪。在外耳道和耳郭发现疱疹。最正确的诊断是",
+      "options": [
+        "A.听神经瘤",
+        "B.Hunt综合征",
+        "C.多发性硬化",
+        "D.Tolosa综合征",
+        "E.Bell麻痹"
+      ],
+      "analysis": "由病例可知，患者青年男性，病前耳后疼痛，出现一侧周围性面瘫，外耳道和耳郭发现疱疹，晨醒时觉耳后痛，舌右侧味觉减退，应考虑面神经麻痹。面神经不同部位病变有不同的临床表现。如在膝状神经节病变除周围性面瘫、舌前2/3味觉障碍和听觉过敏，可有患侧乳突部疼痛、耳郭和外耳道感觉减退、外耳道或骨膜疱疹等，称Hunt综合征。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患者女，19岁，8月15日入院。1周前由安徽来沪，次日开始发冷、寒战、发热、头痛，体温时高时低，无一定规律性，有出汗。近2天发作1次高热，持续数小时伴头痛，热退后精神佳，可以进食，体温39℃。血象：白细胞6.5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，中性粒细胞0.6，淋巴细胞0.40，红细胞32×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/SB12.jpg' style='max-width:98%; width:auto;'>/L，血红蛋白100g/L。最可能的诊断是",
+      "options": [
+        "A.急性血吸虫病",
+        "B.伤寒",
+        "C.流行性乙型脑炎",
+        "D.疟疾",
+        "E.败血症"
+      ],
+      "analysis": "由病例可知，患者出现反复发作的间歇性寒战、高热、继之出大汗后缓解，可疑为疟疾。①疟疾主要流行于热带和亚热带，发病以夏秋季较多。患者发病前有疟疾流行区生活史，蚊子叮咬史，近期有输血史等。②疟疾的典型临床发作对诊断有很高的特异性。典型症疾的临床表现是间歇发作性寒战、高热、大量出汗，贫血和脾大。间歇发作的周期有一定规律性，如间日症为隔天发作一次，三日疟为隔2天发作一次。每次发作都经过寒战、高热，继之大汗热退的过程。一般较易与其他疾病相鉴别。",
+      "answer": "D"
+    }
+  ]
+}

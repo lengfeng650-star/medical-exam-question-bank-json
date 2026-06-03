@@ -1,0 +1,74 @@
+{
+  "id": "311",
+  "title": "四、消化系统肿瘤（3）",
+  "total": 5,
+  "chapter_total": 85,
+  "actual_total": 85,
+  "questions": [
+    {
+      "index": 1,
+      "title": "肿瘤标志物CEA在大肠癌的诊治中的作用有",
+      "options": [
+        "A.可以作为监测复发的指标",
+        "B.病期越晚，升高的可能性越大",
+        "C.CEA升高预后好",
+        "D.CEA升高表明疗效好",
+        "E.是特异性标志物"
+      ],
+      "analysis": "CEA检查不具有特异性的诊断价值，不适合作为普查或早期诊断，但对估计预后、监察疗效和复发方面具有一定的帮助。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "肝肿瘤患者血清甲胎蛋白阳性，可能是",
+      "options": [
+        "A.肝转移性胃癌",
+        "B.肝转移性肺癌",
+        "C.肝细胞肝癌",
+        "D.胆管上皮癌",
+        "E.肝血管瘤"
+      ],
+      "analysis": "AFP是原发性肝癌最灵敏、最特异的肿瘤标志物,血液中AFP浓度的检测对原发性肝癌的诊断有着特殊的临床意义。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "胃癌血道转移最常见的器官",
+      "options": [
+        "A.肝、脑",
+        "B.肝、胰",
+        "C.肝、肺",
+        "D.肝、骨",
+        "E.肝、卵巢"
+      ],
+      "analysis": "常见转移器官肝，肺，胰腺，骨。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "早期(T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/49O_q8u.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/49O_q8u.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/nHZ_TgG.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/nHZ_TgG.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/nHZ_TgG.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/nHZ_TgG.jpg' style='max-width:98%; width:auto;'>)高分化胃癌根治术后应进行",
+      "options": [
+        "A.辅助放疗",
+        "B.辅助联合内分泌治疗",
+        "C.辅助联合放化疗",
+        "D.辅助化疗",
+        "E.密切随诊"
+      ],
+      "analysis": "早期高分化胃癌通常指肿瘤局限于黏膜或黏膜下层（T1期），分化良好，恶性程度较低。根治术后若病理分期为T1N0M0，即无淋巴结转移和远处转移，患者复发风险极低，5年生存率超过90%。因此，术后通常不需要辅助化疗、放疗或联合治疗，因为这些治疗未能带来额外获益且可能增加不良反应。国际指南推荐对于此类低危患者采取密切随诊策略，定期进行胃镜、影像学检查及肿瘤标志物监测，以便早期发现可能的复发或新发病变，确保及时干预。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "胃癌根治术病理发现腹腔动脉淋巴结转移，其TNM分期为",
+      "options": [
+        "A.N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/Etg_7=A.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/Etg_7=A.jpg' style='max-width:98%; width:auto;'>",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/X=O_jb=.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/X=O_jb=.jpg' style='max-width:98%; width:auto;'>",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/IRV_EYl.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/IRV_EYl.jpg' style='max-width:98%; width:auto;'>",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/Etg_7=A.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/Etg_7=A.jpg' style='max-width:98%; width:auto;'>",
+        "E.M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/49O_q8u.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肿瘤内科学/images/49O_q8u.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "腹腔动脉淋巴结转移定为M。",
+      "answer": "E"
+    }
+  ]
+}

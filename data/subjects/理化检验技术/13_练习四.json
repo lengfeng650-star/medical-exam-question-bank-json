@@ -1,0 +1,74 @@
+{
+  "id": "13",
+  "title": "练习四",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在下列各种试剂中，用作缓冲溶液的是",
+      "options": [
+        "A.HC<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' style='max-width:98%; width:auto;'>H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' style='max-width:98%; width:auto;'>0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' style='max-width:98%; width:auto;'>+NaC<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' style='max-width:98%; width:auto;'>H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' style='max-width:98%; width:auto;'>0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "B.HCl+HC<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' style='max-width:98%; width:auto;'>H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' style='max-width:98%; width:auto;'>0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "C.NaOH+NH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/4.jpg' style='max-width:98%; width:auto;'>OH",
+        "D.HCl+NaCl",
+        "E.NaOH+NaCl"
+      ],
+      "analysis": "缓冲溶液由足够浓度的共轭酸碱对组成，A就是弱酸十其共轭碱。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "在下列阳离子中，能与氨形成络离子的是",
+      "options": [
+        "A.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "B.Fe<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "C.Sc<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~3+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~3+.jpg' style='max-width:98%; width:auto;'>",
+        "D.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "E.Cu<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~2+.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "氨分子中的氮原子拥有一对孤对电子，而铜离子又有空的电子轨道(4s，4p)，所以它们可以形成配位键，形成铜氨络离子。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "两容器大小同样，一个充满氢气，另一个充满二氧化碳，在常压下，它们含有同样的",
+      "options": [
+        "A.原子数",
+        "B.电子数",
+        "C.气体重量",
+        "D.中子数",
+        "E.分子数"
+      ],
+      "analysis": "同湿同压下，相同体积的任何气体都含有相同的分子数。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "下列化合物中表现得最强的氢键是",
+      "options": [
+        "A.NH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "B.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' style='max-width:98%; width:auto;'>0",
+        "C.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' style='max-width:98%; width:auto;'>S",
+        "D.HCl",
+        "E.HF"
+      ],
+      "analysis": "HF的半径较小。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "在一定条件下，能发生银镜反应，且与羟基丙醛互为同分异构体的是",
+      "options": [
+        "A.丙醛",
+        "B.甲酸",
+        "C.甲酸乙酯",
+        "D.葡萄糖",
+        "E.果糖"
+      ],
+      "analysis": "三个C，两个O。",
+      "answer": "C"
+    }
+  ]
+}

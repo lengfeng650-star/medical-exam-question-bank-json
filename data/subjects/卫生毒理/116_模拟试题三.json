@@ -1,0 +1,74 @@
+{
+  "id": "116",
+  "title": "模拟试题三",
+  "total": 5,
+  "chapter_total": 84,
+  "actual_total": 84,
+  "questions": [
+    {
+      "index": 1,
+      "title": "总和生育率的下降，可使婴儿死亡率",
+      "options": [
+        "A.无关",
+        "B.迅速下降",
+        "C.先下降后上升",
+        "D.略有影响",
+        "E.迅速上升"
+      ],
+      "analysis": "婴儿死亡率指婴儿自出生后到满1岁前的死亡概率。计算公式：IMR＝某年内死亡的婴儿数/相应的同地区活产数×1000‰，于总和生育率无关。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "关于泊松分布，错误的有",
+      "options": [
+        "A.泊松分布由均数唯一确定",
+        "B.泊松分布的均数越大，越接近正态分布",
+        "C.如果x<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/PjL_Ece.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/PjL_Ece.jpg' style='max-width:98%; width:auto;'>服从均数为μ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/PjL_Ece.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/PjL_Ece.jpg' style='max-width:98%; width:auto;'>的泊松分布，x<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' style='max-width:98%; width:auto;'>服从均数为μ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' style='max-width:98%; width:auto;'>的泊松分布，则x<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' style='max-width:98%; width:auto;'>＋x<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' style='max-width:98%; width:auto;'>服从均数为μ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/PjL_Ece.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/PjL_Ece.jpg' style='max-width:98%; width:auto;'>＋μ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_卫生毒理/images/NsK_Rdc.jpg' style='max-width:98%; width:auto;'> 的泊松分布",
+        "D.泊松分布的均数与标准差相等",
+        "E.二项分布中，n很大，π很小，则可用泊松分布近似二项分布"
+      ],
+      "analysis": "泊松分布有2个特征：①总体均数与总体方差相等，均为λ；②观察结果具有可加性。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "最高人民法院对审判工作中具有应用法律的问题所作的解释，属于哪种法律解释",
+      "options": [
+        "A.行政解释",
+        "B.立法解释",
+        "C.非正式解释",
+        "D.司法解释",
+        "E.学理解释"
+      ],
+      "analysis": "司法解释是国家最高司法机关对司法工作中具体应用法律问题所做的解释。司法解释分为最高人民法院的审判解释、最高人民检察院的检察解释和这两个机关联合作出的解释。审判解释和检察解释有原则性分歧时，应报请全国人大常委会解释或决定。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "不适合使用生命质量评价的疾病是",
+      "options": [
+        "A.病毒性感冒",
+        "B.糖尿病",
+        "C.慢性支气管炎",
+        "D.乳腺癌",
+        "E.高血压"
+      ],
+      "analysis": "生命质量评价：利用世界卫生组织生存质量测定量表练习测量个体与健康有关的生存质量。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "在动态数列分析指标中，本期水平与某一时期水平之比为",
+      "options": [
+        "A.增减速度",
+        "B.发展速度",
+        "C.环比发展速度",
+        "D.定基发展速度",
+        "E.定基增长速度"
+      ],
+      "analysis": "定基发展速度是指：在动态数列分析指标中，本期水平与某一时期水平之比。",
+      "answer": "D"
+    }
+  ]
+}

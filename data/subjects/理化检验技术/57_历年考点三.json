@@ -1,0 +1,74 @@
+{
+  "id": "57",
+  "title": "历年考点三",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "用HNO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/3.jpg' style='max-width:98%; width:auto;'>-H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/2.jpg' style='max-width:98%; width:auto;'>SO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/4.jpg' style='max-width:98%; width:auto;'>湿式消解法消解化妆品以测砷，下面的描述及注意事项中，属于原则性错误的有",
+      "options": [
+        "A.消解前，如样品含有乙醇等有机溶剂，应先将其挥发至近干",
+        "B.含有较多的甘油，消解时应特别注意安全",
+        "C.消解样品过程中，如发现样品液呈棕色，要及时添加硝酸，以防止样品炭化，否则会造成砷的损失",
+        "D.样品消解的终点是样品液澄清或微黄澄清",
+        "E.样品消解达终点后，冷至室温，定容"
+      ],
+      "analysis": "因氮氧化物有干扰，所以样品消解达终点后，应立即消除剩余的硝酸。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "在国标法中，维生素A的测定采用高效液相色谱<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~18.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/~18.jpg' style='max-width:98%; width:auto;'>C反相柱分离，紫外检测器检测，采用的定量方法是",
+      "options": [
+        "A.归一化法",
+        "B.内标法",
+        "C.外标法",
+        "D.标准加入法",
+        "E.以上都不对"
+      ],
+      "analysis": "在国标法中，维生素A的测定采用高效液相色谱（HPLC）C18反相柱分离、紫外检测器检测时，定量方法为外标法。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "使维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/12.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/12.jpg' style='max-width:98%; width:auto;'>保持相对稳定的条件是",
+      "options": [
+        "A.强碱",
+        "B.光照",
+        "C.中性溶液",
+        "D.酸性溶液",
+        "E.强酸"
+      ],
+      "analysis": "维生素B在强酸、强碱和光照下不稳定，在中性溶液和微酸性溶液中稳定。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "肺炎球菌的微生物学检查法主要有",
+      "options": [
+        "A.直接涂片镜检，分离培养和鉴定，Optochin敏感试验：类毒素试验",
+        "B.直接涂片镜检，分离培养和鉴定，Optochin敏感试验：内毒素试验",
+        "C.直接涂片镜检，分离培养和鉴定，Optochin敏感试验；外毒素试验",
+        "D.直接涂片镜检，分离培养和鉴定，Optochin敏感试验：药物敏感试验",
+        "E.直接涂片镜检，分离培养和鉴定，Optochin敏感试验；动物试验"
+      ],
+      "analysis": "肺炎球菌的微生物学检查法主要有直接涂片镜检，分离培养和鉴定，Optochin敏感试验，外毒素试验。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "水质监测采样点应设置在",
+      "options": [
+        "A.水源取水口",
+        "B.出厂水口",
+        "C.居民经常用水点处",
+        "D.出厂水口和管网末梢",
+        "E.水源取水口、出厂水口和居民经常用水点"
+      ],
+      "analysis": "水质监测采样点的设置应有代表性，比如水源取水口、出厂水口和居民经常用水点。",
+      "answer": "E"
+    }
+  ]
+}

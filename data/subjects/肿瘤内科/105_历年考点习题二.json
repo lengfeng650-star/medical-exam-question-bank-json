@@ -1,0 +1,74 @@
+{
+  "id": "105",
+  "title": "历年考点习题二",
+  "total": 5,
+  "chapter_total": 89,
+  "actual_total": 89,
+  "questions": [
+    {
+      "index": 1,
+      "title": "正确描述模拟机CT和CT模拟功能的是  (    )",
+      "options": [
+        "A.模拟机CT的有效扫描射野比CT机大",
+        "B.模拟机CT由于结构简单，X线管的负荷比CT机小",
+        "C.由于模拟机CT的有效扫描射野比CT机大，故而模拟机CT在同一时间内扫描层数比CT机多",
+        "D.由于模拟机CT的有效扫描射野比CT机大，故而模拟机CT比CT机扫描层间薄",
+        "E.由于模拟机CT扫描层数多，故而要比CT机的三维(3D)图像重建好"
+      ],
+      "analysis": "模拟机CT的有效扫描射野比CT机大，故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "疼痛程度数字评估法  (    )",
+      "options": [
+        "A.用于比较不同病人的疼痛程度",
+        "B.不可信，由于疼痛是病人的主观感受",
+        "C.应该反复应用于癌症疼痛病人及疼痛治疗期的疼痛评估",
+        "D.最好由医生评估",
+        "E.最好由护士评估"
+      ],
+      "analysis": "疼痛程度数字评估法应该反复应用于癌症疼痛病人及疼痛治疗期的疼痛评估，故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "癌变的启动阶段的特征是  (    )",
+      "options": [
+        "A.癌向身体其他部位转移",
+        "B.细胞克隆选择和增生",
+        "C.体细胞突变",
+        "D.基因表达异常",
+        "E.细胞凋亡"
+      ],
+      "analysis": "癌变的启动阶段的特征是体细胞突变，故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "细胞周期启动的调控点主要是在哪一期  (    )",
+      "options": [
+        "A.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤内科(包括内、外)/images/0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤内科(包括内、外)/images/0.jpg' style='max-width:98%; width:auto;'>",
+        "B.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤内科(包括内、外)/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤内科(包括内、外)/images/1.jpg' style='max-width:98%; width:auto;'>",
+        "C.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤内科(包括内、外)/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤内科(包括内、外)/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "D.S",
+        "E.M"
+      ],
+      "analysis": "细胞周期启动的调控点主要是G1期，故选B。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列哪项是乳腺癌TNN分期中的N2 (    )",
+      "options": [
+        "A.癌瘤>2cm",
+        "B.有锁骨上淋巴结转移",
+        "C.同侧腋窝淋巴结肿大与周围粘连",
+        "D.同侧腋窝淋巴结肿大可推动",
+        "E.同侧胸骨旁淋巴结转移"
+      ],
+      "analysis": "同侧腋窝淋巴结肿大与周围粘连是乳腺癌TNN分期中的N2，故选C。",
+      "answer": "C"
+    }
+  ]
+}

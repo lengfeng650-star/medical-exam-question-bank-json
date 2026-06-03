@@ -1,0 +1,74 @@
+{
+  "id": "262",
+  "title": "治疗药物检测与个体化药物治疗（2）",
+  "total": 5,
+  "chapter_total": 47,
+  "actual_total": 47,
+  "questions": [
+    {
+      "index": 1,
+      "title": "有效剂量与中毒剂量接近的药物是",
+      "options": [
+        "A.地高辛",
+        "B.甲氨蝶呤",
+        "C.替考拉宁",
+        "D.雷公藤多苷",
+        "E.利培酮"
+      ],
+      "analysis": "有效剂量与中毒剂量接近的药物是地高辛。故选A",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "一级消除动力学药物单剂静脉注射时，消除速率常数（k）与药物消除半衰期（t<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' style='max-width:98%; width:auto;'>）的关系是",
+      "options": [
+        "A.k=0.693/t<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' style='max-width:98%; width:auto;'>",
+        "B.k=t<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' style='max-width:98%; width:auto;'>/0.693",
+        "C.k=0.5/t<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' style='max-width:98%; width:auto;'>",
+        "D.k=t<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' style='max-width:98%; width:auto;'>/0.5",
+        "E.k=0.693t<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1chuyi2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "一级动力学的基本方程是 dc/dt=-Ke*Cp。故选A",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "卡马西平中毒的血药浓度为",
+      "options": [
+        "A.＞15μg/ml",
+        "B.＞25μg/ml",
+        "C.＞50μg/ml",
+        "D.＞100μg/ml",
+        "E.＞150μg/ml"
+      ],
+      "analysis": "卡马西平中毒的血药浓度是15ug/ml以上。故选择A。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "无须进行治疗药物监测（TDM）的情况是",
+      "options": [
+        "A.使用治疗指数低、安全范围窄的药物时",
+        "B.长期用药时",
+        "C.合并用药时",
+        "D.药物本身具有客观而简便的效应指标时",
+        "E.婴幼儿、老年人用药时"
+      ],
+      "analysis": "在下列情况下，通常需要进行TDM: (1)药物的有效血浓度范围狭窄。(2)同一剂量可能出现较大的血药浓度差异的药物。(3)具有非线性药代动力学特性的药物。(4)肝肾功能不全或衰竭的患者使用主要经过肝代谢消除(利多卡因，茶碱等)或肾排泄(氨基糖苷类抗生素等)的药物时，以及胃肠道功能不良的患者口服某些药物时。(5)长期用要的患者，依从性差，不按医嘱用药;或者某些药物长期使用后产生耐药性;或诱导肝药酶的活性而引起药效降低升高，以及原因不明的药效变化。(6)怀疑患者药物中毒。(7)合并用药产生相互作用而影响疗效时。(8)药代动力学的个体差异很大。(9)常规剂量下出现毒性反应。(10)当病人的血浆蛋白含量低时，需要测定血中游离药物的浓度，如苯妥英钠。故选D",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "关于治疗药物监测，叙述错误的是",
+      "options": [
+        "A.定量测定血药浓度",
+        "B.便于实现给药个体化",
+        "C.常用的英文缩写是TDM",
+        "D.是临床药学服务的重要内容",
+        "E.原则上，临床应用药物均应监测"
+      ],
+      "analysis": "治疗药物监测（therapeuticdrugmonitoring,简称TDM）是指在临床进行药物治疗过程中，观察药物疗效的同时，定时采集患者的血液（有时采集尿液、唾液等液体），测定其中的药物浓度，探讨药物的体内过程，以便根据患者的具体情况，以药动学和药效学基础理论为指导，借助先进的分析技术与电子计算机手段，并利用药代动力学原理和公式，使给药方案个体化。故选E",
+      "answer": "E"
+    }
+  ]
+}

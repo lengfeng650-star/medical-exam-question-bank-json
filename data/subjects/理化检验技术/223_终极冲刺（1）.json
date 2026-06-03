@@ -1,0 +1,74 @@
+{
+  "id": "223",
+  "title": "终极冲刺（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "采集样品时，采样员在现场应做些什么工作",
+      "options": [
+        "A.签封样品和做好采样记录并签字",
+        "B.采样和签封样品",
+        "C.采样和做好采样记录并签字",
+        "D.签封样品和输送样品至实验室",
+        "E.签封样品和保存样品"
+      ],
+      "analysis": "采样员在现场应按检测标准要求采样、签封样品和做好采样记录并签字。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "吸光度A＝0时，透光率T应为",
+      "options": [
+        "A.0%",
+        "B.10%",
+        "C.100%",
+        "D.50%",
+        "E.∝"
+      ],
+      "analysis": "吸光度是透光率的负对数。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "糖精钠易溶解在什么溶剂中",
+      "options": [
+        "A.乙醚",
+        "B.苯",
+        "C.盐酸稀溶液",
+        "D.水",
+        "E.乙醇"
+      ],
+      "analysis": "糖精钠易溶解在水中。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "在分光光度法中，吸光度和透光度的关系是",
+      "options": [
+        "A.A=lgT",
+        "B.A=-lgT",
+        "C.A=-lg(1／T)",
+        "D.A=ln(1／T)",
+        "E.A=lnT"
+      ],
+      "analysis": "A=-lgT=K?b?c，此即Lam-bert-Beer定律数学表达式。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "50gNaNO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/T10000679.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(理化检验技术)/images/T10000679.jpg' style='max-width:98%; width:auto;'>溶于水并稀释至250ml，则此溶液的质量浓度是",
+      "options": [
+        "A.50g／L",
+        "B.100g／L",
+        "C.200g／L",
+        "D.250g／L",
+        "E.25g／L"
+      ],
+      "analysis": "50g／250ml=200g／L。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "5",
+  "title": "习题2",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "腰椎穿刺禁忌证是",
+      "options": [
+        "A.颈部抵抗",
+        "B.后颅窝肿瘤",
+        "C.椎间盘突出",
+        "D.突发的头痛",
+        "E.双下肢无力"
+      ],
+      "analysis": "后颅窝肿瘤腰穿时易诱发脑疝",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "面神经炎急性期使用皮质激素治疗的机制是",
+      "options": [
+        "A.减轻面神经水肿",
+        "B.抑制免疫反应",
+        "C.抗细菌",
+        "D.抗病毒",
+        "E.抗过敏"
+      ],
+      "analysis": "糖皮质激素能减轻神经水肿",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "属于抗凝药物的是",
+      "options": [
+        "A.肝素",
+        "B.尿激酶",
+        "C.降纤酶",
+        "D.阿司匹林",
+        "E.双嘧达莫"
+      ],
+      "analysis": "肝素是抗凝药物",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "左侧偏瘫、右眼外展不能和右侧周围性面肌瘫痪，病灶定位于",
+      "options": [
+        "A.右侧内囊",
+        "B.右侧中脑",
+        "C.左侧脑桥",
+        "D.右侧脑桥",
+        "E.右侧延髓"
+      ],
+      "analysis": "外展神经核和面神经核位于脑桥",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "男性，30岁，双下肢进行性无力和上腹部以下感觉丧失2天，伴随小便潴留。检查：体温37.2℃，双上肢肌力正常，双下肢肌力0级。肌张力低下，腱反射未引出。胸<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_神经内科/images/XB5.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_神经内科/images/XB5.jpg' style='max-width:98%; width:auto;'>以下深浅感觉丧失。其诊断首先考虑为",
+      "options": [
+        "A.重症肌无力",
+        "B.周期性瘫痪",
+        "C.急性横贯性脊髓炎",
+        "D.急性脊髓硬膜外脓肿",
+        "E.吉兰-巴雷综合征"
+      ],
+      "analysis": "有感觉障碍平面提示病灶位于脊髓",
+      "answer": "C"
+    }
+  ]
+}

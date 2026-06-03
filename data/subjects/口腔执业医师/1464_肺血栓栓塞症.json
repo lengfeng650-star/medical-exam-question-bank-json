@@ -1,0 +1,35 @@
+{
+  "id": "1464",
+  "title": "肺血栓栓塞症",
+  "total": 2,
+  "chapter_total": 2,
+  "actual_total": 2,
+  "questions": [
+    {
+      "index": 1,
+      "title": "女，60岁。乳腺癌根治术后3天，大便后起立时突感呼吸困难，随即意识丧失，呼吸及大动脉搏动消失。立即给予心肺复苏，呼吸道吸出血性液体。最可能的情况是",
+      "options": [
+        "A.心源性休克",
+        "B.急性心肌梗死",
+        "C.自发性气胸",
+        "D.乳腺癌肺转移",
+        "E.肺血栓栓塞"
+      ],
+      "analysis": "根据患者表现考虑为肺血栓栓塞症。高龄、外科手术后、长期卧床等为肺血栓栓塞症的高危因素，呼吸困难、咯血、晕厥为肺血栓栓塞常见的症状，故本题选E。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "男，47岁。扩张型心肌病10年，活动后喘憋进行性加重，因病卧床半年。下床排便后喘憋突然加重1小时。查体：R30次／分，BP90/60mmHg，口唇发绀，右下肺可闻及少许湿啰音，心界向左扩大，心率90次／分，律齐，心音低钝，P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/XB2.jpg' style='max-width:98%; width:auto;'>亢进，双下肢无水肿。心电图示右束支传导阻滞。血气分析示PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/XB2.jpg' style='max-width:98%; width:auto;'>48mmHg，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/XB2.jpg' style='max-width:98%; width:auto;'>35mmHg。该患者喘憋突然加重的最可能的原因是",
+      "options": [
+        "A.急性心包炎",
+        "B.肺血栓栓塞症",
+        "C.急性心肌梗死",
+        "D.心绞痛",
+        "E.肺炎"
+      ],
+      "analysis": "创伤／骨折、外科手术后、因各种原因的制动／长期卧床、高龄等为血栓栓塞症的危险因素。患者有长期卧床史，下床排便突发喘憋并进行性加重，并有呼吸加快，血压低，缺氧表现，结合其P亢进、右束支传导阻滞、低氧血症，考虑为肺血栓栓塞症。患者无发热、咳嗽咳痰等，可排除肺炎，不选E。急性心肌梗死、心绞痛和急性心包炎都有典型的心电图改变，不选A、C、D。故本题选B。",
+      "answer": "B"
+    }
+  ]
+}

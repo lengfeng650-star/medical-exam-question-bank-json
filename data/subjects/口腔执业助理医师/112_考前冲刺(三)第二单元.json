@@ -1,0 +1,74 @@
+{
+  "id": "112",
+  "title": "考前冲刺(三)第二单元",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "某男，32岁，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS143_220-1_Ⅲ_14_114.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS143_220-1_Ⅲ_14_114.jpg' style='max-width:98%; width:auto;'>缺失，拟以<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_76_94_01.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_76_94_01.jpg' style='max-width:98%; width:auto;'>为基牙做单端固定桥，一般不适用于",
+      "options": [
+        "A.缺牙隙大",
+        "B.缺牙隙小",
+        "C.前牙浅覆",
+        "D.前牙开",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_76_94_01.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_76_94_01.jpg' style='max-width:98%; width:auto;'>有邻面浅龋"
+      ],
+      "analysis": "缺牙间隙大，则修复后桥体受力大，可能对基牙造成损伤，不宜选择单端固定桥修复。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103.jpg' style='max-width:98%; width:auto;'>缺失，余留牙正常。局部义齿基牙应选",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_A.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_A.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_B.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_B.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_C.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_C.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_D.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_D.jpg' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_E.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业助理医师/images/YS152_77_103_E.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "首先选择邻近缺隙的牙为主要基牙，然后在非缺隙侧选择两个基牙形成面式固位，三个基牙越分散，固位和稳定的效果越好。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "一般情况下Kennedy的分类依据是",
+      "options": [
+        "A.义齿的支持方式",
+        "B.牙齿缺损的形式",
+        "C.基牙数目",
+        "D.缺隙部位及鞍基与基牙的关系",
+        "E.支点线形式"
+      ],
+      "analysis": "一般情况下肯氏的分类依据是缺隙部位及鞍基与基牙的关系。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "某男性患者，65岁，全口失牙，要求修复。修复前医师首先应询问",
+      "options": [
+        "A.患者对全口义齿修复的过程是否了解",
+        "B.希望义齿所能达到的效果",
+        "C.患者对义齿价格的态度",
+        "D.患者使用旧义齿的情况",
+        "E.患者患有哪些系统性疾病"
+      ],
+      "analysis": "修复前首先应询问患者希望义齿所能达到的效果。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列不属于窝洞抗力形的是",
+      "options": [
+        "A.盒状洞形",
+        "B.窝洞的外形",
+        "C.倒凹",
+        "D.阶梯",
+        "E.洞深"
+      ],
+      "analysis": "窝洞抗力形不包括倒凹。",
+      "answer": "C"
+    }
+  ]
+}

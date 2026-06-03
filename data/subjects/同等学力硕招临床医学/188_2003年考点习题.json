@@ -1,0 +1,73 @@
+{
+  "id": "188",
+  "title": "2003年考点习题",
+  "total": 5,
+  "chapter_total": 147,
+  "actual_total": 147,
+  "questions": [
+    {
+      "index": 1,
+      "title": "胃排空速度最慢的物质是（　　）。",
+      "options": [
+        "A.糖",
+        "B.蛋白质",
+        "C.脂肪",
+        "D.糖与蛋白质混合物",
+        "E.糖、蛋白质和脂肪混合物"
+      ],
+      "analysis": "在三大营养物质当中，糖类排空最快，蛋白质次之，脂类最慢。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "肾小球滤过率是指（　　）。",
+      "options": [
+        "A.两侧肾脏每分钟生成的超滤液量",
+        "B.一侧肾脏每分钟生成的超滤液量",
+        "C.两侧肾脏每分钟生成的尿液量",
+        "D.一侧肾脏每分钟生成的尿液量",
+        "E.两侧肾脏每分钟的血浆流量"
+      ],
+      "analysis": "每分钟两侧肾生成的超滤液量称为肾小球滤过率。肾小球滤过率和肾血浆流量的比值称为滤过分数。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "视远物时，平行光线聚焦于视网膜前的眼称为（　　）。",
+      "options": [
+        "A.远视眼",
+        "B.近视眼",
+        "C.散光眼",
+        "D.斜视眼",
+        "E.正视眼"
+      ],
+      "analysis": "近视的发生是由于眼球前后径过长（轴性近视）或折光系统的折光能力过强（屈光性近视），故远处物体发出的平行光线被聚焦在视网膜的前方，在视网膜上形成模糊的图像。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "治疗甲亢危象时，抑制外周组织T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_同等学力临床医学/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_同等学力临床医学/images/XB4.jpg' style='max-width:98%; width:auto;'>转换为T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_同等学力临床医学/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_同等学力临床医学/images/XB3.jpg' style='max-width:98%; width:auto;'>的药物是（　　）。",
+      "options": [
+        "A.PTU",
+        "B.复方碘液",
+        "C.β受体阻滞剂",
+        "D.肾上腺糖皮质激素"
+      ],
+      "analysis": "β受体阻滞剂（如普萘洛尔）可阻断甲状腺激素对心脏的刺激作用和抑制外周组织T向T转换。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "脊休克产生的原因是（　　）。",
+      "options": [
+        "A.横断脊髓的损伤性刺激",
+        "B.外伤所致的代谢紊乱",
+        "C.血管破裂出血",
+        "D.断面以下脊髓失去高位中枢的易化作用",
+        "E.丧失脑干网状结构易化区的作用"
+      ],
+      "analysis": "脊髓突然横断，失去与高位中枢的联系，断面以下脊髓暂时丧失反射活动能力而进入无反应状态，这种现象称为脊休克。其原因是脊髓失去了高位中枢的易化作用；其特点为：反射活动暂时丧失，随意运动永久丧失。",
+      "answer": "D"
+    }
+  ]
+}

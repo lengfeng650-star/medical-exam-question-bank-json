@@ -1,0 +1,74 @@
+{
+  "id": "486",
+  "title": "中药一考点特训（8）",
+  "total": 5,
+  "chapter_total": 110,
+  "actual_total": 110,
+  "questions": [
+    {
+      "index": 1,
+      "title": "图中所示中药为狗脊的是",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145311.png' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145311.png' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145401.png' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145401.png' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145445.png' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145445.png' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145542.png' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145542.png' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145706.png' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业药师(中药)/images/20240725145706.png' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "A选项所示的中药为狗脊；B选项所示的中药为草乌；C选项所示的中药为川乌；D选项所示的中药为川木香；E选项所示的中药为藁本。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "下列属于喷雾剂用药途径的是",
+      "options": [
+        "A.定量喷雾剂",
+        "B.多剂量喷雾剂",
+        "C.非定量喷雾剂",
+        "D.吸入喷雾剂",
+        "E.溶液型喷雾剂"
+      ],
+      "analysis": "本题考点是喷雾剂剂的分类。喷雾剂按用药途径可分为吸入喷雾剂、鼻用喷雾剂及用于皮肤、黏膜的非吸入喷雾剂。所以选择D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "体内代谢过程具有肝肠循环特征，且其血药浓度的药时曲线具有典型双峰现象的化合物是",
+      "options": [
+        "A.银杏内酯",
+        "B.黄芩苷",
+        "C.芦丁",
+        "D.杜鹃素",
+        "E.葛根素"
+      ],
+      "analysis": "①黄芩苷水解产物黄芩素A环上有三个相邻的羟基，该化合物在肝脏代谢酶的作用下，三个羟基可以发生葡萄糖醛酸化、硫酸化或甲基化的Ⅱ相代谢途径。黄芩素在小肠上皮细胞受到葡萄糖醛酸转移酶催化，可重新转化为葡萄糖醛酸的苷形式，即又可重新生成黄芩苷，这是黄芩苷肝肠循环的主要原因。②黄芩苷血药浓度的药时曲线具有典型的双峰现象。双峰现象：大鼠黄芩苷灌胃后，药物在胃和十二指肠上吸收，约10分钟出现第1个血药浓度峰，黄芩苷进入小肠后，较弱的透膜能力，造成了血药浓度逐渐下降，到达盲肠和结肠部位后，在肠道菌群作用下水解生成黄芩素，加速了黄芩素的吸收，黄芩素被吸收后，受到葡萄糖醛酸转移酶的作用，又生成黄芩苷，在3~4小时出现第2个血药浓度峰。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "不属于二萜类化合物的是",
+      "options": [
+        "A.穿心莲内酯",
+        "B.芫花酯",
+        "C.雷公藤内酯",
+        "D.莪术醇",
+        "E.银杏内酯"
+      ],
+      "analysis": "除莪术醇外，其他化合物均为二萜类衍生物。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "可作为泡腾片崩解剂的是",
+      "options": [
+        "A.酒石酸与碳酸钠",
+        "B.枸橼酸与碳酸钠",
+        "C.无机酸与碳酸钠",
+        "D.无机酸与碳酸氢钠",
+        "E.有机酸与碳酸氢钠"
+      ],
+      "analysis": "泡腾崩解剂为碳酸氢钠（或碳酸钠）与有机酸（枸橼酸或酒石酸等）组成的崩解剂，遇水产生二氧化碳气体而使片剂崩解。故正确答案是E。",
+      "answer": "E"
+    }
+  ]
+}

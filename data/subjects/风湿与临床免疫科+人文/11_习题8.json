@@ -1,0 +1,74 @@
+{
+  "id": "11",
+  "title": "习题8",
+  "total": 5,
+  "chapter_total": 106,
+  "actual_total": 106,
+  "questions": [
+    {
+      "index": 1,
+      "title": "女性，45岁，自觉清晨两手指间和掌指关节强直，4个月后运动时疼痛和肿胀。给予阿司匹林、其他的非固醇类抗炎药和金制剂等治疗均未见效，且病情渐恶化，出现乏力、食欲缺乏、体重减轻及不规律发热，两肘关节有运动障碍，血清γ-球蛋白升高，类风湿因子(++)，ESR 60 mm／1h，CRP升高应首选的治疗方法是",
+      "options": [
+        "A.类固醇",
+        "B.D-青霉胺",
+        "C.MTX+类固醇",
+        "D.关节手术",
+        "E.支持治疗"
+      ],
+      "analysis": "糖皮质激素适用于关节外症状者或有明显关节肿痛而不能为NSAID所控制者。病程已久或病情进展明显者宜同时用２种或２种以上的SAARD。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "女性，20岁。持续发热5天，面部出现水肿性皮损，伴膝、踝关节肿痛，下肢水肿，有散在瘀点。化验：ESR 100mm／1h，Hb 80g／L，网织红细胞0.10(10％)，Coombs试验(+)，血小板40×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_风湿与临床免疫科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_风湿与临床免疫科/images/SB9.jpg' style='max-width:98%; width:auto;'>／L，尿检：蛋白(++)，RBC 5～10／HP首选治疗是",
+      "options": [
+        "A.阿司匹林或其他非甾体消炎药",
+        "B.糖类皮质激素",
+        "C.氯喹",
+        "D.环磷酰胺",
+        "E.血浆置换"
+      ],
+      "analysis": "用较大剂量泼尼松，规律用药。无效者，宜及早加细胞毒类药物。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "女性，20岁。持续发热5天，面部出现水肿性皮损，伴膝、踝关节肿痛，下肢水肿，有散在瘀点。化验：ESR 100mm／1h，Hb 80g／L，网织红细胞0.10(10％)，Coombs试验(+)，血小板40×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_风湿与临床免疫科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_风湿与临床免疫科/images/SB9.jpg' style='max-width:98%; width:auto;'>／L，尿检：蛋白(++)，RBC 5～10／HP本例患者不会出现的血液学异常是",
+      "options": [
+        "A.血红蛋白减少",
+        "B.网织红细胞减少",
+        "C.白细胞减少",
+        "D.淋巴细胞减少",
+        "E.血小板减少"
+      ],
+      "analysis": "用较大剂量泼尼松，规律用药。无效者，宜及早加细胞毒类药物。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "女性，20岁。持续发热5天，面部出现水肿性皮损，伴膝、踝关节肿痛，下肢水肿，有散在瘀点。化验：ESR 100mm／1h，Hb 80g／L，网织红细胞0.10(10％)，Coombs试验(+)，血小板40×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_风湿与临床免疫科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_风湿与临床免疫科/images/SB9.jpg' style='max-width:98%; width:auto;'>／L，尿检：蛋白(++)，RBC 5～10／HP本例最可能的诊断是",
+      "options": [
+        "A.风湿热",
+        "B.慢性肾炎",
+        "C.SLE",
+        "D.自身免疫性溶血性疾病",
+        "E.ITP"
+      ],
+      "analysis": "用较大剂量泼尼松，规律用药。无效者，宜及早加细胞毒类药物。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "男性，42岁，2年前曾有双手指关节肿痛，经对症治疗后症状缓解。3个月前关节肿痛加重，并间断发热，体温37～38℃，伴乏力、气短，咳嗽不明显。体检：双手中指近指关节梭形肿胀，双腕压痛(+)，活动受限，右肘关节不能完全伸直，伸面有一个1cm×1cm皮下结节，胸X线片示右侧胸腔中等量积液，左侧胸腔少量积液，下肺纹理略粗，ESR 78mm/1h，CRP增高，RF高滴度阳性，ANA阴性该病人首选治疗方案是",
+      "options": [
+        "A.优甲乐替代治疗",
+        "B.胸腔穿刺，注射化疗药物",
+        "C.非甾体抗炎药",
+        "D.肾上腺皮质激素+甲氨蝶呤",
+        "E.异烟肼+利福平+乙胺丁醇"
+      ],
+      "analysis": "糖皮质激素适用于关节外症状者或有明显关节肿痛而不能为NSAID所控制者，慢作用抗风湿药具有缓解和阻止关节炎的作用。",
+      "answer": "D"
+    }
+  ]
+}

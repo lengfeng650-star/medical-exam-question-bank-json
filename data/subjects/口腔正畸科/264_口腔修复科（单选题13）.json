@@ -1,0 +1,74 @@
+{
+  "id": "264",
+  "title": "口腔修复科（单选题13）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，男，67岁。全口义齿修复后两周，其他情况良好，但咀嚼无力，检查：义齿固位好，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>关系正常，息止<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>间隙5mm。其主要原因为",
+      "options": [
+        "A.垂直距离过低",
+        "B.初戴不适应",
+        "C.基托边缘过长",
+        "D.后堤区封闭不良",
+        "E.咬合不平衡"
+      ],
+      "analysis": "垂直距离恢复过小，表现为面下1/3的距离减小、唇红部显窄、口角下垂、鼻唇沟变浅、颏部前突、息止颌间隙偏大（正常值为2～3mm）、咀嚼时肌紧张度减低、咀嚼时用力较大而咀嚼效能较低。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "患者，男，67岁。全口义齿修复后1周，固位情况良好，咀嚼时上颌义齿容易脱落，最可能的原因为",
+      "options": [
+        "A.唇系带附丽过高",
+        "B.硬区无缓冲",
+        "C.基托边缘过长",
+        "D.后堤区封闭不良",
+        "E.咬合不平衡"
+      ],
+      "analysis": "固位尚好，但在咀嚼食物时，义齿容易脱位，这是由于颌不平衡，牙尖有干扰，使义齿翘动，破坏了边缘封闭造成的；下颌磨牙后垫部位基托伸展过长，上颌平面较低也可以使义齿在咀嚼时脱位，答案选E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "患者，男，58岁。戴用全口义齿1周，主诉咀嚼费力，戴用时间较长后面部酸痛。检查：义齿固位好，基托边缘伸展适度，咬合关系正常，说话时有义齿撞击声，该患者义齿存在的问题是",
+      "options": [
+        "A.初戴不适应",
+        "B.垂直距离过高",
+        "C.垂直距离过低",
+        "D.息止<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>间隙过大",
+        "E.人工牙排列位置异常"
+      ],
+      "analysis": "垂直距离恢复得过大，表现为面部下1/3距离增大，上下唇张开，勉强闭合上下唇时，鼻唇沟变浅，颏部皮肤呈皱褶状，肌肉张力增大，容易出现肌肉疲劳感。息止颌间隙过小，说话和进食时可出现后牙相撞声，义齿容易脱位，咀嚼效能下降。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "全口义齿的固位与大气压力产生关系最密切的是",
+      "options": [
+        "A.牙槽嵴丰满度",
+        "B.基托边缘封闭",
+        "C.基托面积",
+        "D.黏膜厚度",
+        "E.咬合关系"
+      ],
+      "analysis": "全口义齿基托边缘与周围的软组织始终保持紧密的接触，形成良好的边缘封闭时，空气不能进入基托与黏膜之间，在基托黏膜之间形成负压。没有良好的边缘封闭就无大气压力作用而言。答案选B。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患者，女，60岁。戴全口义齿1天，说话时有'哨音'，其原因是",
+      "options": [
+        "A.基托后缘过长",
+        "B.基托后缘过短",
+        "C.前牙覆盖过大",
+        "D.下颌舌侧基托过厚，后牙偏舌侧",
+        "E.颌前牙舌侧光滑，前磨牙区牙弓过窄"
+      ],
+      "analysis": "哨音产生的原因是由于后部牙弓狭窄，尤其在前磨牙区，使舌活动间隙减小，舌活动受限，使舌背与腭面之间形成很小的空气逸出道变小；基托前部的腭面太光滑，前牙舌面过于光滑。",
+      "answer": "E"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "86",
+  "title": "特训习题（2）",
+  "total": 5,
+  "chapter_total": 101,
+  "actual_total": 101,
+  "questions": [
+    {
+      "index": 1,
+      "title": "已知甲地正常成年男子的红细胞数均数为480万/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_传染性疾病控制/images/~3.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_传染性疾病控制/images/~3.jpg' style='max-width:98%; width:auto;'>，标准差为41.0万/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_传染性疾病控制/images/~3.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_传染性疾病控制/images/~3.jpg' style='max-width:98%; width:auto;'>。现从该地随机抽取10名正常成年男子，测得其红细胞数均数为458.8万/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_传染性疾病控制/images/~3.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_传染性疾病控制/images/~3.jpg' style='max-width:98%; width:auto;'>，标准差为47.17万/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_传染性疾病控制/images/~3.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_传染性疾病控制/images/~3.jpg' style='max-width:98%; width:auto;'>。两均数不同的主要原因是",
+      "options": [
+        "A.个体差异",
+        "B.抽样误差",
+        "C.总体均数不同",
+        "D.测量误差和个体差异",
+        "E.抽样误差和总体均数不同"
+      ],
+      "analysis": "由于抽取的样本量相对于总体来说太小，因此两均数不同的主要原因是个体差异",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "某医生观察5种病人的阴道涂片，按巴氏细胞学分级(Ⅰ、Ⅱ、Ⅲ、Ⅳ、Ⅴ)的检查结果，拟比较这5种病人的细胞学分级有无程度上的差别，宜用",
+      "options": [
+        "A.t检验",
+        "B.μ检验",
+        "C.方差分析",
+        "D.卡方检验",
+        "E.秩和检验"
+      ],
+      "analysis": "比较分级(Ⅰ、Ⅱ、Ⅲ、Ⅳ、Ⅴ)资料，分级有无程度上的差别，宜用非参数检验",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "乙型肝炎患者血清中，检出抗-HBs，说明",
+      "options": [
+        "A.肝炎病毒在体内复制",
+        "B.获得免疫，疾病已恢复",
+        "C.病毒变异，仅查出抗-HBs",
+        "D.免疫耐受，病情迁延不愈",
+        "E.血清中可同时检出HBsg"
+      ],
+      "analysis": "乙型肝炎患者血清中检出抗-HBs，说明获得免疫，疾病已恢复",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "由于地球地质化学条件的区域性差异而使当地水、土壤或食物中某些元素含量过多或过少，从而影响当地居民摄入该元素的量，使居民体内该元素含量过多或过少，并引起疾病。该病被称为",
+      "options": [
+        "A.地方病",
+        "B.传染病",
+        "C.流行病",
+        "D.职业病",
+        "E.公害病"
+      ],
+      "analysis": "由于地球地质化学条件的区域性差异而使当地水、土壤或食物中某些元素含量过多或过少，从而影响当地居民摄入该元素的量，使居民体内该元素含量过多或过少，并引起疾病。该病被称为地方病",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "在下列疾病中，蜱类不能传播的是",
+      "options": [
+        "A.森林脑炎",
+        "B.乙型脑炎",
+        "C.Q热",
+        "D.莱姆病",
+        "E.野兔热"
+      ],
+      "analysis": "蚊子是乙型脑炎传播的主要媒介",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "433",
+  "title": "必练习题（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男性，70岁。慢性支气管炎病史15年，症状加重5天入院。动脉血气分析(呼吸空气)PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>65mmHg，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>58mmHg。其低氧血症的发生机制中下列哪一条不是主要的  (    )",
+      "options": [
+        "A.弥散量降低",
+        "B.通气分布不均和通气/血流比例失调",
+        "C.呼吸功和氧耗量增加",
+        "D.静-动脉血分流",
+        "E.肺泡通气量降低"
+      ],
+      "analysis": "慢性支气管炎肺功能主要表现为阻塞性通气功能障碍",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "慢性肺源性心脏病急性发作期应首选的治疗方法是",
+      "options": [
+        "A.抗感染",
+        "B.止咳化痰",
+        "C.吸氧",
+        "D.糖皮质激素",
+        "E.利尿"
+      ],
+      "analysis": "慢性肺源性心脏病（简称慢性肺心病）急性发作期常见的诱因是呼吸道感染，感染会加重气道炎症、分泌物增多，导致缺氧和二氧化碳潴留加剧，进一步引起肺动脉高压加重、右心负荷增加。因此，在急性发作期的治疗中，**抗感染**是首要和基础的治疗。其他选项如止咳化痰（B）、吸氧（C）、利尿（E）均为对症支持治疗，糖皮质激素（D）仅在特定情况（如合并严重支气管痉挛或炎症反应过度）下考虑使用，均非首选。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "支气管哮喘的本质是",
+      "options": [
+        "A.气道慢性炎症",
+        "B.气道高反应性",
+        "C.可逆性气流受限",
+        "D.不完全可逆的气流受限",
+        "E.对外界物质过敏性疾病"
+      ],
+      "analysis": "支气管哮喘是由多种细胞和细胞组分参与的气道慢性炎症性疾病，这种慢性炎症与气道高反应性相关，通常出现广泛而多变的可逆性气流受限，导致反复发作的喘息、气促、胸闷和（或）咳嗽等症状，多在夜间和（或）清晨发作、加剧，多数患者可自行缓解或经治疗缓解。故该题答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "肺动脉高压的诊断标准是（在海平面）",
+      "options": [
+        "A.静息状态下肺动脉平均压>25cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>O",
+        "B.静息状态下肺动脉平均压>25mmHg",
+        "C.静息状态下肺动脉平均压>30mmHg",
+        "D.运动状态下肺动脉平均压>25mmHg",
+        "E.运动状态下肺动脉平均压>30cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>O"
+      ],
+      "analysis": "肺动脉高压（PAH）的诊断标准基于海平面、静息状态下通过右心导管测量的肺动脉平均压（mPAP）。传统标准为mPAP≥25 mmHg（近年部分指南更新为＞20 mmHg，但考试常见标准仍为25 mmHg）。选项A单位错误，25 cmH₂O约合18.375 mmHg，低于标准；选项C数值过高（30 mmHg）；选项D和E涉及运动状态，且单位或数值错误。因此，正确答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "关于吸入性肺脓肿，下列哪项不正确",
+      "options": [
+        "A.多属厌氧菌为主的感染，一般细菌培养不易生长",
+        "B.好发于右上叶后段和左或右下叶的背段",
+        "C.X线胸片上可见空洞，其内壁凹凸不平，为偏心空洞",
+        "D.病后10日左右，可咳出大量恶臭脓痰",
+        "E.有效抗生素治疗不应少于8周"
+      ],
+      "analysis": "病原体经口、鼻、咽腔吸人致病，病原体多为厌氧菌。由于右主支气管较陡直，且管径较粗大，吸人物易进人右肺。仰卧位时，好发于上叶后段或下叶背段；坐位时好发于下叶后基底段，右侧卧位时，则好发于右上叶前段或后段。病原体多为厌氧菌。肺脓肿在各不同阶段病理改变很大，X线也有很大不同。急性期(在1周内)为大片致密模糊阴影，按叶段分布呈楔形，尖向肺门，外侧紧贴胸廓，纵隔或叶间胸膜面；在治疗下，阴影改变较快。当脓肿与支气管相通时，即出现空腔，由于引流支气管多不通畅，加上体位因素，脓液不能完全排出，片上常见液平面。因壁厚，加上周围仍有炎症，腔外有厚层，云雾状炎症浸润影，慢性的周围还有纤维化。空腔大小、形态不一，可呈圆形、椭圆形或不规则形，不少是多房的。故该题答案为C。",
+      "answer": "C"
+    }
+  ]
+}

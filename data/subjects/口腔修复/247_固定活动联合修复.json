@@ -1,0 +1,74 @@
+{
+  "id": "247",
+  "title": "固定活动联合修复",
+  "total": 5,
+  "chapter_total": 5,
+  "actual_total": 5,
+  "questions": [
+    {
+      "index": 1,
+      "title": "固定-可摘联合义齿的适应证不包括（　　）。",
+      "options": [
+        "A.多个前牙缺失且牙槽嵴吸收较多者",
+        "B.多个前牙缺失且牙槽嵴正常者",
+        "C.后牙缺失，两端基牙倾斜度较大，难以获得共同就位道者",
+        "D.后牙缺失，一端或两端基牙有牙髓病变，经根管治疗后，若对其预后不能十分肯定者",
+        "E.1或2个磨牙游离缺失者"
+      ],
+      "analysis": "固定-可摘联合义齿适用于缺牙数目较多，不能直接用固定义齿修复，而患者又希望义齿稳定性、功能性、美观性好于一般可摘局部义齿的情况下。B项不是其适应证。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "男，46岁。3年前行<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/a40e28c1-4f52-42c3-81c5-b95b4c7f2856.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/a40e28c1-4f52-42c3-81c5-b95b4c7f2856.png' style='max-width:98%; width:auto;'>固定义齿修复，目前咬合疼痛，义齿松动，要求重新固定义齿修复。检查：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/43a67c15-a491-4d76-ba61-7c2b8317a974.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/43a67c15-a491-4d76-ba61-7c2b8317a974.png' style='max-width:98%; width:auto;'>固定桥修复体已脱位，固位体为<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/64e384f9-79ce-47f4-b401-32dd5e3d9b11.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/64e384f9-79ce-47f4-b401-32dd5e3d9b11.png' style='max-width:98%; width:auto;'>，3/4全冠，基牙Ⅰ～Ⅱ度松动。固定义齿脱落的原因是（　　）。",
+      "options": [
+        "A.预备体固位形差",
+        "B.粘固剂被溶解",
+        "C.固定桥强度差",
+        "D.共同就位道不一致",
+        "E.两端固位力不一致"
+      ],
+      "analysis": "两端固位体的固位力相差悬殊，受到两端基牙运动的相互影响。“固位体为3/4冠，全冠”造成固定义齿松动原因应为两端固位力不一致。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "男，46岁。3年前行<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/a40e28c1-4f52-42c3-81c5-b95b4c7f2856.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/a40e28c1-4f52-42c3-81c5-b95b4c7f2856.png' style='max-width:98%; width:auto;'>固定义齿修复，目前咬合疼痛，义齿松动，要求重新固定义齿修复。检查：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/43a67c15-a491-4d76-ba61-7c2b8317a974.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/43a67c15-a491-4d76-ba61-7c2b8317a974.png' style='max-width:98%; width:auto;'>固定桥修复体已脱位，固位体为<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/64e384f9-79ce-47f4-b401-32dd5e3d9b11.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/64e384f9-79ce-47f4-b401-32dd5e3d9b11.png' style='max-width:98%; width:auto;'>，3/4全冠，基牙Ⅰ～Ⅱ度松动。基牙松动的主要原因是（　　）。",
+      "options": [
+        "A.固定桥强度不够",
+        "B.支持力不一致",
+        "C.桥体跨度过长",
+        "D.牙周储备力不足",
+        "E.基牙患牙周炎"
+      ],
+      "analysis": "牙周膜面积与基牙的牙周储备力呈正变关系，即牙周膜面积越大，牙周储备力越大。该患者牙周储备力不足。支持力弱，使基牙松动。因此答案选D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "男，46岁。3年前行<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/a40e28c1-4f52-42c3-81c5-b95b4c7f2856.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/a40e28c1-4f52-42c3-81c5-b95b4c7f2856.png' style='max-width:98%; width:auto;'>固定义齿修复，目前咬合疼痛，义齿松动，要求重新固定义齿修复。检查：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/43a67c15-a491-4d76-ba61-7c2b8317a974.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/43a67c15-a491-4d76-ba61-7c2b8317a974.png' style='max-width:98%; width:auto;'>固定桥修复体已脱位，固位体为<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/64e384f9-79ce-47f4-b401-32dd5e3d9b11.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/64e384f9-79ce-47f4-b401-32dd5e3d9b11.png' style='max-width:98%; width:auto;'>，3/4全冠，基牙Ⅰ～Ⅱ度松动。正确处置基牙的方法是（　　）。",
+      "options": [
+        "A.拔除两端基牙",
+        "B.拔除松动度大的基牙",
+        "C.牙周病治疗",
+        "D.根管治疗",
+        "E.采用全冠修"
+      ],
+      "analysis": "牙齿松动后应行牙周病治疗，但对于Ⅲ度松动的牙，应考虑拔除。A项，直接拔除基牙不可取。C项，行牙周病治疗，没有考虑松动因素，也不全面。D项，患牙无牙髓及根尖周病变，不需行根管治疗。E项，全冠修复适应证中无松动牙的修复。因此答案选B。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "男，46岁。3年前行<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/a40e28c1-4f52-42c3-81c5-b95b4c7f2856.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/a40e28c1-4f52-42c3-81c5-b95b4c7f2856.png' style='max-width:98%; width:auto;'>固定义齿修复，目前咬合疼痛，义齿松动，要求重新固定义齿修复。检查：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/43a67c15-a491-4d76-ba61-7c2b8317a974.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/43a67c15-a491-4d76-ba61-7c2b8317a974.png' style='max-width:98%; width:auto;'>固定桥修复体已脱位，固位体为<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/64e384f9-79ce-47f4-b401-32dd5e3d9b11.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔修复/images/64e384f9-79ce-47f4-b401-32dd5e3d9b11.png' style='max-width:98%; width:auto;'>，3/4全冠，基牙Ⅰ～Ⅱ度松动。最佳修复方案是（　　）。",
+      "options": [
+        "A.直接改为活动义齿修复",
+        "B.采用种植固定义齿修复",
+        "C.全冠修复基牙后再改为活动义齿修复",
+        "D.增加前端基牙数再行固定修复",
+        "E.增加前端基牙数目再行固定活动联合修复"
+      ],
+      "analysis": "患者因牙周储备力不足，故在重新制作修复体时考虑增加基牙数再行修复较佳。A项，直接改为活动义齿美观较差，且恢复咬合力不够。B项，种植固定义齿修复对松动基牙无治疗效果。C项，全冠修复对松动基牙无治疗效果。D项，增加前端基牙后再行固定修复虽然可行，但比较起增加前端基牙数且再行固定活动联合修复起来，E项更合理，可以有效地将力通过活动连接体的铰链运动，由黏膜分担一部分，从而减轻牙周膜的负担。",
+      "answer": "E"
+    }
+  ]
+}

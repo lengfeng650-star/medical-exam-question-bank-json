@@ -1,0 +1,74 @@
+{
+  "id": "473",
+  "title": "考前冲刺（10）",
+  "total": 5,
+  "chapter_total": 25,
+  "actual_total": 25,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下述不符合我国制定的重症肺炎标准的是",
+      "options": [
+        "A.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/2.jpg' style='max-width:98%; width:auto;'>/FiO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/2.jpg' style='max-width:98%; width:auto;'>&lt;400",
+        "B.BP&lt;90/60mmHg",
+        "C.少尿",
+        "D.胸片显示双侧或多肺叶受累，或48小时内病变扩大≥50%",
+        "E.意识障碍"
+      ],
+      "analysis": "我国重症肺炎诊断标准①意识障碍；②呼吸频率>30次／分；③PaU2~60mmHg、Pa02／nQ&lt;300，需行机械通气治疗；④血压&lt;90／60mnHgI；⑤胸片显示双侧或多肺叶受累，或人院48小时内病变扩大≥50％；⑥少尿：尿量&lt;20ml／h，或&lt;80ml／4h，或急性肾衰竭需要透析治疗。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "患者，女，55岁。2小时前上楼时突发胸骨后疼痛伴汗出，持续不缓解，既往无心脏疾病史。该患者以下酶学等检查可能阳性的是",
+      "options": [
+        "A.肌钙蛋白",
+        "B.乳酸脱氢酶",
+        "C.肌红蛋白",
+        "D.肌酸激酶同工酶",
+        "E.天门冬氨酸氨基转移酶"
+      ],
+      "analysis": "急性心肌梗死起病后出现最早的是肌红蛋白，肌钙蛋白在起病后3～4小时升高，CK-MB在起病后3～8小时升高，天门冬氨酸氨基转移酶起病后6～8小时升高，乳酸脱氢酶起病8～18小时升高。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "根据胸水的检查，请判断下列哪一种为渗出液",
+      "options": [
+        "A.外观淡黄色，蛋白含量&lt;25g/L",
+        "B.乳白色，甘油三酯含量>1.24mmol/L",
+        "C.胸腔积液细胞数3.5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/~6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/~6.jpg' style='max-width:98%; width:auto;'>/L，以淋巴细胞为主",
+        "D.比重>1.018，草黄色，黏蛋白试验阳性",
+        "E.清澈透明，静置不凝固"
+      ],
+      "analysis": "渗出液：颜色较深，呈草黄色、棕黄色或血性，可自行凝固。比重常大于1.018，黏蛋白试验阳性。漏出液：颜色较浅，一般呈无色或浅黄色，不凝固。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "男性，18岁。反复发作阵发性干咳2年，寒冷天气发作更频。今天发作时频频干咳，呼气时可闻干啰音，肺功能FEV<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/XB1.jpg' style='max-width:98%; width:auto;'>/FVC%60%，IgE水平增高。最可能的诊断是",
+      "options": [
+        "A.支气管扩张",
+        "B.肺结核",
+        "C.慢性支气管炎",
+        "D.支气管哮喘",
+        "E.支气管内膜结核"
+      ],
+      "analysis": "咳嗽变异性哮喘是以咳嗽为唯一症状的不典型哮喘。患者青年男性，发作时以咳嗽为主，肺功能FEV/FVC%＜70%，寒冷天气为哮喘发作诱因，故应考虑咳嗽变异性哮喘。因此答案选D。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "男性，18岁。反复发作阵发性干咳2年，寒冷天气发作更频。今天发作时频频干咳，呼气时可闻干啰音，肺功能FEV<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_消化内科/images/XB1.jpg' style='max-width:98%; width:auto;'>/FVC%60%，IgE水平增高。为明确诊断可采用下列何项检查措施？",
+      "options": [
+        "A.肺功能弥散试验",
+        "B.胸部X线照片",
+        "C.血气分析",
+        "D.支气管舒张试验",
+        "E.纤维支气管镜检查"
+      ],
+      "analysis": "支气管哮喘肺功能检查包括：①通气功能检测哮喘发作时呈阻塞性通气功能障碍表现；②支气管激发试验；③支气管舒张试验；④PEF及其变异率。因此答案选D。",
+      "answer": "D"
+    }
+  ]
+}

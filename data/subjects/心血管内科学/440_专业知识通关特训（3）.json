@@ -1,0 +1,74 @@
+{
+  "id": "440",
+  "title": "专业知识通关特训（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男，30岁，有风湿性心脏病史，发热2周，体温38.5℃左右，伴气促、乏力，体检：皮下可见出血点，主动脉瓣区双期杂音，肝肋下2cm，脾肋下可及，血红蛋白72g/L，最可能的诊断是(   )",
+      "options": [
+        "A.风湿性心脏病，心力衰竭",
+        "B.风湿性心脏病，亚急性感染性心内膜炎",
+        "C.再生障碍性贫血",
+        "D.病毒性心肌炎",
+        "E.二叶式主动脉瓣"
+      ],
+      "analysis": "患者有风湿性心脏病史，是感染性心内膜炎的高危因素。临床表现为发热、气促、乏力，体检发现皮下出血点（微栓塞表现）、主动脉瓣区双期杂音（提示瓣膜损害）、肝脾肿大，以及血红蛋白降低（贫血）。这些特征符合亚急性感染性心内膜炎的典型三联征：发热、心脏杂音和栓塞现象，同时贫血和脾肿大为常见伴随表现。其他选项不符：心力衰竭常无发热和出血点；再生障碍性贫血多无心脏杂音及脾肿大；病毒性心肌炎缺乏栓塞体征；二叶式主动脉瓣为先天性畸形，无感染及栓塞表现。因此，本题答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "男，40岁。1年前发生急性心梗，下列哪项对心肌坏死的诊断最可靠",
+      "options": [
+        "A.冠状T",
+        "B.低电压",
+        "C.T波高大",
+        "D.ST段压低",
+        "E.异常Q波"
+      ],
+      "analysis": "异常Q波是心肌坏死的可靠心电图指标，尤其在陈旧性心肌梗死中。它代表透壁性心肌坏死，表现为Q波宽度≥0.04秒或深度≥1/4 R波，且常持久存在。其他选项特异性较低：冠状T波常见于心肌缺血；低电压可能由心包积液、肥胖等引起；T波高大可见于高钾血症或急性心梗超急性期；ST段压低多提示心肌缺血，而非坏死。因此，异常Q波对心肌坏死的诊断最可靠。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "大咯血常发生于以下哪种情况(   )",
+      "options": [
+        "A.风湿性心脏病，二尖瓣狭窄并关闭不全",
+        "B.先天性心脏病，室间隔缺损",
+        "C.风湿性心脏病，二尖瓣狭窄并主动脉瓣狭窄",
+        "D.风湿性心脏病，二尖瓣关闭不全",
+        "E.风湿性心脏病，二尖瓣狭窄伴肺动脉高压"
+      ],
+      "analysis": "大咯血指一次性咯血量超过300ml或24小时内超过500ml。在风湿性心脏病中，二尖瓣狭窄时左心房血液流出受阻，导致左心房及肺静脉压力持续升高，引起肺淤血和肺静脉高压。长期肺静脉高压可使支气管静脉曲张，管壁变薄，一旦破裂即发生大咯血。当二尖瓣狭窄进一步进展，常继发肺动脉高压，肺动脉压力增高会加剧肺血管负荷和支气管静脉的淤血状态，从而显著增加大咯血的风险。其他选项如二尖瓣关闭不全或合并主动脉瓣狭窄等病变，虽可能引起咯血，但大咯血的发生率相对较低，并非最典型表现。因此，二尖瓣狭窄伴肺动脉高压是大咯血的常见临床情境。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "体循环淤血的最可靠体征为",
+      "options": [
+        "A.肝脏肿大及压痛",
+        "B.胸、腹腔积液",
+        "C.颈静脉曲张",
+        "D.双下肢水肿",
+        "E.静脉压升高"
+      ],
+      "analysis": "体循环淤血的核心病理生理改变是静脉系统压力增高，而静脉压升高是直接、客观反映这一状态的指标。通过测量中心静脉压或外周静脉压，可以获得定量数据，减少主观误差，特异性较高。其他体征如肝脏肿大、水肿或胸腹腔积液虽常见，但可能由多种病因引起，可靠性相对不足。因此，静脉压升高是诊断体循环淤血最可靠的体征。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "当二尖瓣瓣口面积为下列哪项数值后，即可导致严重血流动力学变化，临床出现明显症状",
+      "options": [
+        "A.&lt;2.5cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "B.&lt;1.5cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "C.&lt;1．0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "D.&lt;2．0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' style='max-width:98%; width:auto;'>",
+        "E.&lt;0.5cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/~2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "二尖瓣正常面积约为4-6 cm²。当瓣口面积减小至小于1.0 cm²时，即达到重度二尖瓣狭窄标准。此时左心房压力显著升高，导致肺静脉高压、肺淤血，跨瓣压差明显增大，心输出量下降，从而引发呼吸困难、乏力、咯血等典型症状，血流动力学严重紊乱。选项A（&lt;2.5 cm²）和D（&lt;2.0 cm²）多为轻度狭窄，症状不明显；选项B（&lt;1.5 cm²）属中度狭窄，症状较轻；选项E（&lt;0.5 cm²）虽更严重，但临床诊断重度狭窄及出现明显症状的临界值通常为1.0 cm²。因此，瓣口面积小于1.0 cm²是导致严重血流动力学变化的关键阈值。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "44",
+  "title": "心房肥大和心室肥大心电图",
+  "total": 5,
+  "chapter_total": 33,
+  "actual_total": 33,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列关于P波的描述，不正确的是",
+      "options": [
+        "A.P波切迹第一峰代表右心房除极",
+        "B.P波切迹第二峰代表左心房除极",
+        "C.P波切迹中间部分代表左、右心房共同除极",
+        "D.正常人P波峰间距不超过0.03s",
+        "E.P波峰间距>0.04s仅见于左心房肥大"
+      ],
+      "analysis": "左心房肥大表现为P波电压增高、时间增宽、峰间距>0.04s、电轴偏移和复极改变，这种改变不仅见于左心房肥大，也可见于心房负荷增加、房内阻滞等情况。近年，国际心电图指南建议使用术语'左心房异常'来代替'左心房肥大'更为合理。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "'肺型P波'可见于多种病理状态，但不包括",
+      "options": [
+        "A.右心房肥大",
+        "B.肺栓塞",
+        "C.右心房负荷增加",
+        "D.甲状腺功能减退",
+        "E.交感神经兴奋"
+      ],
+      "analysis": "右心房负荷增加、肺栓塞、房内阻滞、心房梗死、低钾血症、甲状腺功能亢进、交感神经兴奋等，均可引起'肺型P波'样心电图改变，应注意鉴别。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "'二尖瓣型P波'可见于多种病理状态，但不包括",
+      "options": [
+        "A.左心房肥大",
+        "B.右心功能不全",
+        "C.心房梗死",
+        "D.房间阻滞",
+        "E.慢性缩窄性心包炎"
+      ],
+      "analysis": "房间阻滞、左心房负荷增加、心房梗死、慢性缩窄性心包炎等，均可引起'二尖瓣型P波'样心电图改变。右心功能不全可出现'肺型P波'。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "关于左心室肥大心电图表现的描述错误的是",
+      "options": [
+        "A.面向左心室的导联QRS波群电压增高",
+        "B.QRS波群时限延长，但一般不超过0.11s",
+        "C.QRS波群电轴左偏，常超过-30°",
+        "D.左胸前导联可出现ST段下移及T波倒置",
+        "E.如果兼有QRS波群电压增高和ST-T改变，则左心室肥大的诊断很少有假阳性"
+      ],
+      "analysis": "左心室肥大的心电图表现为：①面向左心室的导联QRS波群电压增高；②QRS波群时限延长，但一般不超过0.11s;③QRS波群电轴轻度左偏，一般不超过-30°；④面向左心室的导联可出现继发性ST-T改变；⑤胸导联R波递增不良(V、V导联呈QS型)，左胸前导联Q波可缩小或消失；⑥U波倒置。如果同时有QRS波群电压增高和ST-T改变，则左心室肥大的诊断很少有假阳性。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "关于rS型右心室肥大心电图特征的表述，不正确的是",
+      "options": [
+        "A.常见于肺心病",
+        "B.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>导联均表现为rS型，不会出现QS型",
+        "C.肢体导联QRS波群低电压",
+        "D.可出现'肺型P波'",
+        "E.额面QRS心电轴右偏"
+      ],
+      "analysis": "rS型右心室肥大的心电图特征常表现为：V～V导联表现为rS型，但偶可呈QS型。",
+      "answer": "B"
+    }
+  ]
+}

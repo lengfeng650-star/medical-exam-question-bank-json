@@ -1,0 +1,74 @@
+{
+  "id": "188",
+  "title": "理化检验技术",
+  "total": 5,
+  "chapter_total": 83,
+  "actual_total": 83,
+  "questions": [
+    {
+      "index": 1,
+      "title": "淀粉属于哪一类糖",
+      "options": [
+        "A.双糖",
+        "B.单糖",
+        "C.多糖",
+        "D.还原糖",
+        "E.半乳糖"
+      ],
+      "analysis": "淀粉属于多糖。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "分光光度法是卫生检验中常用的分析方法。它的最低检出浓度一般是多少",
+      "options": [
+        "A.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian1.jpg' style='max-width:98%; width:auto;'>mg/L",
+        "B.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian2.jpg' style='max-width:98%; width:auto;'>mg/L",
+        "C.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian4.jpg' style='max-width:98%; width:auto;'>mg/L",
+        "D.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian7.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SBjian7.jpg' style='max-width:98%; width:auto;'>mg/L",
+        "E.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2.jpg' style='max-width:98%; width:auto;'>mg/L"
+      ],
+      "analysis": "分光光度法主要特点为：灵敏度高，可达10～10g／ml；准确度高，相对误差为2％一5％",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "标准状况下10.0L空气，在室温20℃和大气压1.013×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/VHw_9ep.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/VHw_9ep.jpg' style='max-width:98%; width:auto;'> Pa时的体积是",
+      "options": [
+        "A.9.3L",
+        "B.10.8L",
+        "C.10.0L",
+        "D.10.7L",
+        "E.10.6L"
+      ],
+      "analysis": "根据PV/T=K（K为常数）计算而来。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "根据酸碱质子理论，下列分子或离子中，既属于酸又属于碱的是",
+      "options": [
+        "A.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "B.NH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "C.NO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.CH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/XB3.jpg' style='max-width:98%; width:auto;'>COO",
+        "E.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2jianXB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(师)/images/SB2jianXB3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "HO可以接受质子成HO，也可以失去质子成OH。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "标定氰化钾标准溶液时，指示滴定终点的指示剂为",
+      "options": [
+        "A.试银灵",
+        "B.甲基橙",
+        "C.酚酞",
+        "D.铬黑T",
+        "E.钙试剂"
+      ],
+      "analysis": "用硝酸银(AgNO)标准溶液标定氰化钾标准溶液，以试银灵作指示剂，氰离子与银离子产生银氰络合物，稍过量的银离子与试银灵反应，使溶液由黄色变橙红色，即为终点。",
+      "answer": "A"
+    }
+  ]
+}

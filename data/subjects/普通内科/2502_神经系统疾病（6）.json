@@ -1,0 +1,74 @@
+{
+  "id": "2502",
+  "title": "神经系统疾病（6）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "如图箭头所示为大脑哪个部位 ( ) \n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19391.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19391.jpg' style='max-width:98%; width:auto;'>\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19392.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19392.jpg' style='max-width:98%; width:auto;'>\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19393.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19393.jpg' style='max-width:98%; width:auto;'>\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19394.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/2LC-19394.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.额叶",
+        "B.脑干",
+        "C.小脑",
+        "D.顶叶",
+        "E.枕叶"
+      ],
+      "analysis": "小脑位于大脑半球的后下方、脑干的背侧，占据后颅窝。其主要功能是维持身体平衡、调节肌张力和协调随意运动。在脑部解剖图像（如矢状面、冠状面或水平面）中，小脑通常呈现为分叶状结构，位于枕叶下方、脑干后方。本题图片中箭头所指区域具有小脑的形态特征，因此正确答案为C.小脑。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "全面强直-阵挛性发作治疗期间突然停药，可引起",
+      "options": [
+        "A.癫痫持续状态",
+        "B.失眠",
+        "C.失神发作",
+        "D.精神萎靡",
+        "E.抗癫痫用药量增加"
+      ],
+      "analysis": "全面强直-阵挛性发作是癫痫的常见类型，需长期规律服用抗癫痫药物（如苯妥英钠、丙戊酸钠等）。突然停药会使药物血药浓度迅速下降，打破神经元电活动平衡，导致发作阈值降低，可能诱发更频繁、更强烈的发作，甚至进展为癫痫持续状态（发作持续>5分钟或反复发作间期意识不恢复）。癫痫持续状态属于神经科急症，可致脑损伤或死亡，因此抗癫痫药物必须严格遵医嘱逐渐减停，避免突然中断。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "有心房纤颤和短暂性脑缺血发作病史的患者容易发生  (    )",
+      "options": [
+        "A.多发性腔梗",
+        "B.脑出血",
+        "C.栓塞性脑梗死",
+        "D.蛛网膜下隙出血",
+        "E.血栓形成性脑梗死"
+      ],
+      "analysis": "心房纤颤（房颤）时，心房收缩功能丧失，血液易在心房（尤其是左心耳）淤滞形成血栓。血栓脱落后随体循环进入脑动脉系统，引起动脉栓塞，导致栓塞性脑梗死。短暂性脑缺血发作（TIA）多由微栓塞或血流动力学障碍引发，常作为脑梗死的前兆，尤其房颤患者出现TIA时，栓塞性脑梗死的风险显著增高。选项A多发性腔梗通常与高血压小动脉硬化相关；B脑出血常见于高血压脑动脉病变或血管畸形；D蛛网膜下腔出血多因颅内动脉瘤或血管畸形破裂所致；E血栓形成性脑梗死主要与动脉粥样硬化斑块破裂、原位血栓形成有关。因此，结合房颤和TIA病史，最易发生栓塞性脑梗死。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "前角型瘫痪表现不正确的为  (    )",
+      "options": [
+        "A.常伴有感觉障碍",
+        "B.肌张力低下",
+        "C.肌肉萎缩",
+        "D.有肌纤维颤动",
+        "E.节段性瘫痪"
+      ],
+      "analysis": "前角型瘫痪是指脊髓前角运动神经元受损引起的瘫痪，属于下运动神经元瘫痪。其主要临床特点包括：肌张力低下（弛缓性瘫痪）、肌肉萎缩（因失去神经的营养作用）、肌纤维颤动（即肌束震颤，因失神经后肌纤维自发收缩）、节段性瘫痪（前角细胞按脊髓节段支配肌肉，损伤后导致相应节段肌肉瘫痪）。由于脊髓前角仅管理运动功能，感觉通路（如后角、后索等）未受影响，因此一般无感觉障碍。故选项A“常伴有感觉障碍”描述错误，为本题答案。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "急性横贯性脊髓炎最常损害的脊髓节段是",
+      "options": [
+        "A.圆锥部",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/3～5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通内科/images/3～5.jpg' style='max-width:98%; width:auto;'>节段",
+        "C.T7～10节段",
+        "D.颈膨大部",
+        "E.腰膨大部"
+      ],
+      "analysis": "急性横贯性脊髓炎是脊髓的急性炎症性疾病，可侵犯脊髓的任何节段，但临床统计显示最常累及胸段脊髓，特别是T3～5节段。原因主要与脊髓的血供特点有关：胸段脊髓（尤其是T4附近）是血供的薄弱区（主动脉分支的 watershed 区），易因缺血或炎症导致损伤；此外，胸段脊髓长度占比较大，受损概率相对较高。其他选项：A圆锥部（骶段脊髓）常见于脊髓圆锥综合征；C T7～10节段虽属胸段但非最常见；D颈膨大部（C5-T1）和E腰膨大部（L1-S2）分别为上肢和下肢神经支配的关键部位，虽可受累但发生率低于上胸段。因此，本题答案为B。",
+      "answer": "B"
+    }
+  ]
+}

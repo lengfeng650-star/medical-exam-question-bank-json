@@ -1,0 +1,74 @@
+{
+  "id": "42",
+  "title": "专业实践能力",
+  "total": 5,
+  "chapter_total": 53,
+  "actual_total": 53,
+  "questions": [
+    {
+      "index": 1,
+      "title": "失神发作首选药为（　　）。",
+      "options": [
+        "A.卡马西平",
+        "B.苯妥英钠",
+        "C.丙戊酸钠",
+        "D.乙琥胺",
+        "E.氯硝西泮"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "垂体瘤的CT表现不正确的是（　　）。",
+      "options": [
+        "A.蝶鞍扩大",
+        "B.鞍底下陷",
+        "C.瘤周水肿",
+        "D.肿瘤有强化",
+        "E.垂体柄移位"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "头颅CT示左颞叶内有一轮廓模糊的片状占位性病变，呈低密度，不均匀，周围可见脑水肿，中线结构右移，增强扫描呈不规则强化。最可能的诊断为（　　）。",
+      "options": [
+        "A.脑膜瘤",
+        "B.脑脓肿",
+        "C.脑内星形细胞瘤",
+        "D.脑炎",
+        "E.脑梗死"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "男性患者，15岁，面部有皮脂腺瘤，癫痫，智力低下，CT示双侧侧脑室体部室管膜下有钙化结节，诊断（　　）。",
+      "options": [
+        "A.囊虫病",
+        "B.结核瘤",
+        "C.结节性硬化",
+        "D.颅面血管瘤病",
+        "E.多发性硬化"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "某患者MRI检查示上颈段脊髓明显增粗、肿胀，病灶T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经电生理(脑电图)技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经电生理(脑电图)技术/images/XB1.jpg' style='max-width:98%; width:auto;'>WI呈略低信号，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经电生理(脑电图)技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经电生理(脑电图)技术/images/XB2.jpg' style='max-width:98%; width:auto;'>WI呈高信号，中央出现囊变区为T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经电生理(脑电图)技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经电生理(脑电图)技术/images/XB1.jpg' style='max-width:98%; width:auto;'>WI低信号、T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经电生理(脑电图)技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_神经电生理(脑电图)技术/images/XB2.jpg' style='max-width:98%; width:auto;'>WI明亮高信号，最可能的诊断为（　　）。",
+      "options": [
+        "A.髓内肿瘤",
+        "B.髓外硬膜内神经纤维瘤",
+        "C.髓外硬膜外转移瘤",
+        "D.脊髓血管畸形",
+        "E.脊髓转移瘤"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "A"
+    }
+  ]
+}

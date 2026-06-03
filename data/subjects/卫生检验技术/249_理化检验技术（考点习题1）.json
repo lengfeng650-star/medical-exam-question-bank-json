@@ -1,0 +1,74 @@
+{
+  "id": "249",
+  "title": "理化检验技术（考点习题1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "用甲醛肟分光光度法测定水中锰含量时，水中某些金属离子会与甲醛肟形成络合物，干扰锰的测定，加入盐酸羟胺和EDTA可减少干扰。下列不干扰锰测定的金属离子是",
+      "options": [
+        "A.砷",
+        "B.铜",
+        "C.铁",
+        "D.钴",
+        "E.镍"
+      ],
+      "analysis": "在甲醛肟分光光度法中，铁、铜、钴、 镍、钒、铈均与甲醛肟形成络合物，干扰测定。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "在高效液相色谱法中，梯度洗脱装置的作用是",
+      "options": [
+        "A.通过改变流动相的沸点，来提高分离度",
+        "B.通过改变流动相的温度，来提高分离度",
+        "C.通过改变流动相的表面张力，来提高分离度",
+        "D.通过改变流动相的折射率，来提高分离度",
+        "E.通过改变流动相的极性，来提高分离度"
+      ],
+      "analysis": "在高效液相色谱法中，梯度洗脱装置的作用是通过改变流动相的极性、离子强度或pH等，改变待测物的相对保留值，提高分离效率，缩短分析时间。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "用活性炭采集空气中苯，以0.2L/min(标准状况下)的流量采样10min，然后用1ml二硫化碳解吸，测得苯含量为0.02mg/ml，计算空气中苯浓度",
+      "options": [
+        "A.5mg/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "B.8mg/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "C.10mg/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "D.15mg/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "E.20mg/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "（0.02×1.0）÷（0.2×10）=0.01mg/L=10mg/m。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "在使用氟离子选择电极法测定样品中氟时，溶液的pH应为",
+      "options": [
+        "A.1～2",
+        "B.3～4",
+        "C.4～5",
+        "D.5～6",
+        "E.6～7"
+      ],
+      "analysis": "溶液的pH应为5～6，主要是消除氢氧根对测定的干扰。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "需要测定铅和镉的食品包装材料是",
+      "options": [
+        "A.搪瓷制食具容器",
+        "B.陶瓷制食具容器",
+        "C.橡胶制品",
+        "D.铝制食具容器",
+        "E.聚氯乙烯"
+      ],
+      "analysis": "需要测定铅和镉的食品包装材料是陶瓷制食具容器。",
+      "answer": "B"
+    }
+  ]
+}

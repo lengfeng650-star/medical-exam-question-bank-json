@@ -1,0 +1,74 @@
+{
+  "id": "45",
+  "title": "理化检验技术",
+  "total": 5,
+  "chapter_total": 31,
+  "actual_total": 31,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列各组物质均有剧毒的是",
+      "options": [
+        "A.硫化氢、红磷",
+        "B.氯化钡、硫酸钡",
+        "C.白磷、红磷",
+        "D.磷酸、偏磷酸",
+        "E.硫化氢、氟化氢"
+      ],
+      "analysis": "红磷：有毒无味，用于生产火柴，属低毒；白磷：剧毒；硫化氢：强烈的神经毒物；氟化氢：高毒。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "KMnO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/3m2_Yg3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/3m2_Yg3.jpg' style='max-width:98%; width:auto;'>＋HCl－KCI＋MnCl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' style='max-width:98%; width:auto;'>＋Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' style='max-width:98%; width:auto;'>＋H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' style='max-width:98%; width:auto;'>O在完全配平的反应式中Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_卫生检验技术(士)/images/Y5K_Ilz.jpg' style='max-width:98%; width:auto;'>的系数是",
+      "options": [
+        "A.5",
+        "B.1",
+        "C.8",
+        "D.4",
+        "E.3"
+      ],
+      "analysis": "2KMnO＋16HCl－2KCI＋2MnCl＋5Cl＋8HO。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "在待测荧光强度的溶液中加入重金属离子，通常会发生下列哪种现象",
+      "options": [
+        "A.荧光强度不变",
+        "B.荧光强度明显增加",
+        "C.荧光强度降低",
+        "D.荧光强度可能增加，也可能降低",
+        "E.荧光强度增加"
+      ],
+      "analysis": "荧光强度随金属离子原子序数增加而降低；随金属与配合物配位键的共价键性质而增加。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "在甲烷溴代时，加入大量的HBr，其反应速度将发生的变化是",
+      "options": [
+        "A.反应速度大大减慢",
+        "B.反应速度加快",
+        "C.反应速度无变化",
+        "D.反应速度减慢",
+        "E.反应速度大大加快"
+      ],
+      "analysis": "在甲烷溴代时，甲烷中一个或多个氢被溴（Br）所取代，产物中生成HBr，根据化学平衡的原理，当加入大量的HBr，其反应速度将大大减慢。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "不正确的说法是",
+      "options": [
+        "A.温度升高时，吸热化学反应速度加快",
+        "B.温度升高时，放热化学反应速度加快",
+        "C.温度降低时，放热化学反应速度加快",
+        "D.温度降低时，吸热化学反应速度减慢",
+        "E.温度升高时，放热化学反应速度减慢"
+      ],
+      "analysis": "温度对化学反应速度的影响。",
+      "answer": "B"
+    }
+  ]
+}

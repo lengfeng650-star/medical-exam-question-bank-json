@@ -1,0 +1,74 @@
+{
+  "id": "303",
+  "title": "考前冲刺（10）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，男性，59岁。慢性咳嗽20余年，3天前因感冒咳喘加重、发绀、发热，血气分析PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_内科护理/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_内科护理/images/XB2.jpg' style='max-width:98%; width:auto;'>45mmHg，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_内科护理/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_内科护理/images/XB2.jpg' style='max-width:98%; width:auto;'>>85mmHg，并伴有精神症状，间歇抽搐、扑翼样震颤，考虑诊断为",
+      "options": [
+        "A.呼吸衰竭",
+        "B.脑出血",
+        "C.代谢性酸中毒",
+        "D.肺性脑病",
+        "E.心力衰竭"
+      ],
+      "analysis": "现有呼吸困难、发绀、发热、血气分析PaO35mmHg，PaCO>70mmHg，有神经精神症状，呼衰是肯定有的，就此思路而言，是想要考查'肺性脑病'，不然不会专门描述病人有'神经精神症状'等表现。依此考虑为D。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "不是支气管哮喘发作诱因的是",
+      "options": [
+        "A.情绪紧张",
+        "B.环境温度变化",
+        "C.剧烈运动",
+        "D.体液潴留",
+        "E.呼吸道感染"
+      ],
+      "analysis": "支气管哮喘发病诱因：①呼吸道感染：病毒感染是哮喘发作的重要原因，尤以呼吸道合胞病毒、副流感病毒为甚。②非特异性刺激物：如烟、尘螨、花粉、化学气体、油漆等。③气候变化：如寒冷刺激、空气干燥、大风等。④药物：如阿司匹林、磺胺类药物等。⑤食物：如牛奶、鸡蛋、鱼虾、食品添加剂等。⑥其他：如过度兴奋、大哭大笑、剧烈运动等。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "风湿性瓣膜病二尖瓣狭窄病人，左房附壁血栓脱落最常见的栓塞部位是",
+      "options": [
+        "A.肺栓塞",
+        "B.脑栓塞",
+        "C.下肢静脉栓塞",
+        "D.上肢动脉栓塞",
+        "E.肠系膜动脉栓塞"
+      ],
+      "analysis": "20%的病人可发生体循环栓塞，以脑动脉栓塞最多见，其次可见于下肢动脉、肠系膜动脉、视网膜中央动脉等。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "医院感染漏报率应低于",
+      "options": [
+        "A.5%",
+        "B.10%",
+        "C.15%",
+        "D.20%",
+        "E.25%"
+      ],
+      "analysis": "医院应每年对监测资料进行评估，开展医院感染的漏报调查，调查样本量应不少于年监测患者数的10%，漏报率应低于20%。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "冠状动脉造影术后动脉穿刺部位需要按压",
+      "options": [
+        "A.5～10分钟",
+        "B.10～15分钟",
+        "C.15～20分钟",
+        "D.20～25分钟",
+        "E.25～30分钟"
+      ],
+      "analysis": "冠状动脉造影术后动脉穿刺处需要按压15～20分钟，以彻底止血，然后加压包扎予以沙袋压迫。",
+      "answer": "C"
+    }
+  ]
+}

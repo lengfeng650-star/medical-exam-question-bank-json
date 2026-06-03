@@ -1,0 +1,74 @@
+{
+  "id": "10101",
+  "title": "核物理基础",
+  "total": 5,
+  "chapter_total": 49,
+  "actual_total": 49,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列核素不是反应堆生产的是（　　）。",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB3.jpg' style='max-width:98%; width:auto;'>H",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB131.jpg' style='max-width:98%; width:auto;'>I",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB111.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB111.jpg' style='max-width:98%; width:auto;'>In",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB32.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB32.jpg' style='max-width:98%; width:auto;'>P",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB89.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB89.jpg' style='max-width:98%; width:auto;'>Sr"
+      ],
+      "analysis": "In由加速器生产。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "γ射线和X射线既是电磁波，又是（　　）。",
+      "options": [
+        "A.康普顿电子",
+        "B.电子",
+        "C.光子",
+        "D.光电子",
+        "E.自由电子"
+      ],
+      "analysis": "γ射线和X射线既是电磁波，又是光子。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "原子核是由（　　）。",
+      "options": [
+        "A.中子和电子组成",
+        "B.质子和光子组成",
+        "C.质子和电子组成",
+        "D.质子和中子组成",
+        "E.中子和光子组成"
+      ],
+      "analysis": "原子核是由质子和中子组成，H例外。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "一定量的<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB99m.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/SB99m.jpg' style='max-width:98%; width:auto;'>Tc经过3个半衰期后放射性活度为原来的（　　）。",
+      "options": [
+        "A.1/16",
+        "B.1/3",
+        "C.1/8",
+        "D.1/4",
+        "E.以上都不对"
+      ],
+      "analysis": "1个半衰期是1/2，2个半衰期是1/4，3个半衰期就是1/8。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "湮灭辐射又叫作（　　）。",
+      "options": [
+        "A.光电效应",
+        "B.轫致辐射",
+        "C.光化辐射",
+        "D.弹性散射",
+        "E.激发"
+      ],
+      "analysis": "湮灭辐射又称光化辐射。",
+      "answer": "C"
+    }
+  ]
+}

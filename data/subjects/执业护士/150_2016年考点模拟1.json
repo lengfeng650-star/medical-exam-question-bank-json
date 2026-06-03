@@ -1,0 +1,74 @@
+{
+  "id": "150",
+  "title": "2016年考点模拟1",
+  "total": 5,
+  "chapter_total": 97,
+  "actual_total": 97,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患儿女，6个月，因剧烈哭闹后出现右上腹触吸腊肠样包块，怀疑为肠套叠，该患儿首选的检查治疗是",
+      "options": [
+        "A.结肠镜检",
+        "B.空气灌肠",
+        "C.直肠活检",
+        "D.腹部CT",
+        "E.钡剂灌肠"
+      ],
+      "analysis": "肠套叠首选的检查方法是空气灌肠。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "患者女，36岁，当得知爱人溺水身亡后突然精神失常，当医生问'2+3=?'患者回答等于'6'。这种症状是",
+      "options": [
+        "A.作态",
+        "B.错构",
+        "C.遗忘",
+        "D.童样痴呆",
+        "E.Ganser综合征"
+      ],
+      "analysis": "Ganser综合征，描述的是一组精神状态，患者有轻度意识模糊、对提问问题能正确领悟，但经常给予近似的回答。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "患者女，25岁，发热3日，今晨起呼吸困难，鼻导管吸氧未见好转。查体：体温39℃，脉搏110次／分，呼吸28次／分，血压110/70mmHg。双肺闻及细湿啰音及管状呼吸音。动脉血气分析：PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业护士/images/2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业护士/images/2.jpg' style='max-width:98%; width:auto;'>50mmHg，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业护士/images/2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业护士/images/2.jpg' style='max-width:98%; width:auto;'>45mmHg。胸部X线：双肺可见密度增高的大片状阴影。临床诊断为急性呼吸窘迫综合征。最有效的通气方式是",
+      "options": [
+        "A.间歇正压通气",
+        "B.间歇指令通气",
+        "C.压力支持通气",
+        "D.持续气道正压通气",
+        "E.呼气末正压通气"
+      ],
+      "analysis": "急性呼吸窘迫综合征，最有效的通气方式是呼气末正压通气。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "患者女，55岁，自退休后，几乎不与朋友联系，对以前热衷的舞蹈也不感兴趣，对外界任何事物均不关心。该患者采用的退休适应方式是",
+      "options": [
+        "A.离退型",
+        "B.防御型",
+        "C.冷漠型",
+        "D.收缩型",
+        "E.重组型"
+      ],
+      "analysis": "患者退休后对任何事情都不感兴趣，不关心，其采用的退休适应方式是冷漠型。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "患者女，46岁，因患乳腺癌，右侧乳房切除术后一天，护士协助其更换上衣时应",
+      "options": [
+        "A.先脱患侧，先穿健侧",
+        "B.先脱患侧，先穿患侧",
+        "C.先脱健侧，先穿患侧",
+        "D.先脱健侧，先穿健侧",
+        "E.双侧衣袖同时穿上"
+      ],
+      "analysis": "对一侧肢体有损伤的患者，护士协助其换衣服时，应先脱健侧，再脱患侧；先穿患侧，再穿健侧。",
+      "answer": "C"
+    }
+  ]
+}

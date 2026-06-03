@@ -1,0 +1,74 @@
+{
+  "id": "40",
+  "title": "相关专业知识",
+  "total": 5,
+  "chapter_total": 65,
+  "actual_total": 65,
+  "questions": [
+    {
+      "index": 1,
+      "title": "Broca失语病变位于优势半球的（　　）区。",
+      "options": [
+        "A.额下回后部",
+        "B.颞上回后部",
+        "C.额中回后部",
+        "D.颞横回",
+        "E.顶叶"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "病灶侧外展神经及面神经瘫，对侧上下肢上运动神经元性瘫痪及中枢性舌下神经麻痹，为（　　）。",
+      "options": [
+        "A.Weber 综合征",
+        "B.Foville 综合征",
+        "C.Jackson 综合征",
+        "D.Millard-Gubler 综合征",
+        "E.Benedikt综合征"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "查体发现患者对别人和自己的话均不理解，发音清晰，语调正常，但错语较多，难以理解，最可能的失语是（　　）。",
+      "options": [
+        "A.Broca失语",
+        "B.Wernicke失语",
+        "C.皮质下失语",
+        "D.传导性失语",
+        "E.混合性失语"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "剪刀样步态见于（　　）。",
+      "options": [
+        "A.帕金森病",
+        "B.脑性瘫痪",
+        "C.脑血管病",
+        "D.腓总神经麻痹",
+        "E.小儿麻痹"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "成年人脑脊液总量为（　　）。",
+      "options": [
+        "A.80～100 mL",
+        "B.110～200 mL",
+        "C.180～300 mL",
+        "D.280～400 mL",
+        "E.400～600 mL"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    }
+  ]
+}

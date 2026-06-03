@@ -1,0 +1,74 @@
+{
+  "id": "49",
+  "title": "习题集一",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "某患者上下前牙切端垂直向间隙在3～5mm之间，应诊断为",
+      "options": [
+        "A.牙列拥挤Ⅱ度",
+        "B.Ⅱ度深覆<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' style='max-width:98%; width:auto;'>",
+        "C.Ⅱ度开<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' style='max-width:98%; width:auto;'>",
+        "D.Ⅲ度开<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' style='max-width:98%; width:auto;'>",
+        "E.Ⅰ度深覆盖"
+      ],
+      "analysis": "解析：按照上下切牙切缘间的垂直距离最为分度的标准，将开合分为三度： Ⅰ：上下切牙垂直分开3mm以内； Ⅱ：上下切牙垂直分开3-5mm； Ⅲ：上下切牙垂直分开5mm以上。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "口外矫形力下颌可接受的力值是",
+      "options": [
+        "A.340～450g",
+        "B.1200～1700g",
+        "C.800～1100g",
+        "D.600～700g",
+        "E.500～1000g"
+      ],
+      "analysis": "口外矫形力，一般上颌可接受每侧800~1100g的力值，而下颌每侧可接受1200~1700g的力值。故答案为D。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "口外矫形力上颌可接受的力值是",
+      "options": [
+        "A.300～400g",
+        "B.400～500g",
+        "C.600～700g",
+        "D.800～1100g",
+        "E.500～600g"
+      ],
+      "analysis": "口外矫形力，一般上颌可接受每侧800~1100g的力值，而下颌每侧可接受1200~1700g的力值。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "有关正常乳牙<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' style='max-width:98%; width:auto;'>特征的描述，哪项是错误的",
+      "options": [
+        "A.前牙覆盖很少，可有稍深的覆<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/牙合.jpg' style='max-width:98%; width:auto;'>",
+        "B.下颌乳尖牙的近中和远中可能有灵长间隙",
+        "C.3～6岁时，由于生长发育，乳牙列前部可能出间隙",
+        "D.上、下颌第二乳磨牙远中面之间以垂直型和近中型的关系较多",
+        "E.上颌乳尖牙的近中侧面与下颌乳尖牙的远中唇侧面相接触"
+      ],
+      "analysis": "正确答案是上颌乳尖牙的近中和远中可能有灵长间隙。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "咬下唇习惯易造成",
+      "options": [
+        "A.深覆盖",
+        "B.前牙开<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/WZyahe.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/WZyahe.jpg' style='max-width:98%; width:auto;'>",
+        "C.后牙反<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/WZyahe.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/WZyahe.jpg' style='max-width:98%; width:auto;'>",
+        "D.开<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/WZyahe.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/WZyahe.jpg' style='max-width:98%; width:auto;'>",
+        "E.下颌前突"
+      ],
+      "analysis": "咬下唇习惯：下唇处于上前牙舌侧和下前牙唇侧，使上前牙向唇侧倾斜移位出现牙间隙。阻碍下牙弓及下颌向前发育并压下前牙向舌侧倾斜移位呈拥挤状态，在上下前牙之间形成深覆盖。颜面表现为开唇露齿，上唇短而厚，上前牙前突和下颌后缩等症状。",
+      "answer": "A"
+    }
+  ]
+}

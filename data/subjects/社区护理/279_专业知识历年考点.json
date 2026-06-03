@@ -1,0 +1,74 @@
+{
+  "id": "279",
+  "title": "专业知识历年考点",
+  "total": 5,
+  "chapter_total": 76,
+  "actual_total": 76,
+  "questions": [
+    {
+      "index": 1,
+      "title": "卫生服务管理信息系统的管理不包括",
+      "options": [
+        "A.组织管理",
+        "B.技术管理",
+        "C.人才管理",
+        "D.薪金管理",
+        "E.设备管理"
+      ],
+      "analysis": "社区卫生服务管理信息系统的管理包括组织管理、技术管理、人才管理、设备管理。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "关于居家护理，描述正确的是",
+      "options": [
+        "A.居家护理是指在由家庭成员提供的护理",
+        "B.居家护理的直接对象是各年龄层的患者",
+        "C.居家护理的间接对象主要是患者的家属",
+        "D.居家护理主要适于家中无家属照顾的患者",
+        "E.居家护理的内容主要是技术性护理措施"
+      ],
+      "analysis": "居家护理是对需要照顾的个人及其家庭，在自己居家环境中获得定期的专业健康照顾和护理服务；居家护理的间接对象包括家属、主要照顾者、亲朋乃至整个社区；居家护理不适于家中无家属照顾的患者；居家护理的内容不只局限于技术性的护理措施，也包含疾病的一级、二级、三级预防保健。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "下列有关精神健康与精神障碍的叙述不正确的是",
+      "options": [
+        "A.精神活动的耐受力是指对长期精神刺激的抵抗能力",
+        "B.女性比男性更容易受暗示的影响",
+        "C.幻觉、妄想属于精神病性症状",
+        "D.神经症属于精神疾病",
+        "E.情感性精神障碍属于精神疾病"
+      ],
+      "analysis": "精神活动的耐受力是指对长期精神刺激的抵抗能力；接受暗示水平有性别差异，一般女性比男性更容易接受暗示。神经症、人格障碍、适应障碍属于轻性精神障碍，还没有到精神疾病程度；精神分裂症、情感性精神障碍属于精神疾病。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下列抗结核药不属于杀菌剂的是",
+      "options": [
+        "A.异烟肼",
+        "B.利福平",
+        "C.链霉素",
+        "D.吡嗪酰胺",
+        "E.乙胺丁醇"
+      ],
+      "analysis": "常用抗结核药物有全杀菌剂如异烟肼、利福平；半杀菌剂如链霉素、吡嗪酰胺；抑菌剂如乙胺丁醇。故不属于杀菌剂的是选项E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "某年某地某病患者N例，有n例患者接受了正规治疗，观察期内治愈患者n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/1.jpg' style='max-width:98%; width:auto;'>例，1年随访期内生存患者n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' style='max-width:98%; width:auto;'>例，死亡患者n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/3.jpg' style='max-width:98%; width:auto;'>例，下列关于该病统计指标的描述正确的是",
+      "options": [
+        "A.病死率=n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/3.jpg' style='max-width:98%; width:auto;'>/nXl00%",
+        "B.死亡率=n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/3.jpg' style='max-width:98%; width:auto;'>/N×100%",
+        "C.1年生存率=n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' style='max-width:98%; width:auto;'>/N×100%",
+        "D.治愈率=n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/1.jpg' style='max-width:98%; width:auto;'>／n×l00%",
+        "E.有效率=n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/1.jpg' style='max-width:98%; width:auto;'>／n×l00%"
+      ],
+      "analysis": "病死率=n/N×100%，故选项A错误；死亡率=n／该地该年平均人口数×100%，故选项B错误；1年生存率=n/n×100%，故选项C错误；治愈率=n／n×100%，故选项D正确；有效率一治疗有效的例数／n×100%，故选项E错误。",
+      "answer": "D"
+    }
+  ]
+}

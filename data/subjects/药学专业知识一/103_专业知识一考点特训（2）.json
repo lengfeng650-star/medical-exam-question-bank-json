@@ -1,0 +1,74 @@
+{
+  "id": "103",
+  "title": "专业知识一考点特训（2）",
+  "total": 5,
+  "chapter_total": 106,
+  "actual_total": 106,
+  "questions": [
+    {
+      "index": 1,
+      "title": "卡托普利抑制酶",
+      "options": [
+        "A.NA-K-ATP酶",
+        "B.碳酸酐酶",
+        "C.血管紧张素酶",
+        "D.胆碱酯酶",
+        "E.磷酸二酯酶"
+      ],
+      "analysis": "本题考查的是抗高血压药。血管紧张素转化酶抑制药(ACEI)本类药物有卡托普利、依那普利、西拉普利、福辛普利等。抑制血管紧张素转化酶(ACE)活性：①抑制血液循环及局部组织（心脏、血管等）中AngⅠ（血管紧张素Ⅰ）转化为AngⅡ(血管紧张素Ⅱ)，因而对抗AngⅡ收缩血管、醛固酮分泌增加等的不良作用。②抑制缓激肽降解，提高其血浓度。缓激肽具有扩血管、降低心脏负荷作用。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "治疗高血压危象选用",
+      "options": [
+        "A.心得安",
+        "B.硝普钠",
+        "C.依那普利",
+        "D.可乐定",
+        "E.氢氯噻嚷"
+      ],
+      "analysis": "本题考查的是抗高血压药。硝普钠：扩小动脉和小静脉，扩张全身小动脉、小静脉降低外周阻力，血压下降。降压作用强大、迅速而短暂。主要用于高血压危象、充血性心力衰竭和急性心肌梗死。不良反应主要与强烈血管扩张和血压降低有关，包括恶心、出汗、烦躁不安、呕吐和头痛。大剂量或连续使用，特别是肾功能不良时易发生中毒。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "甘露醇的作用",
+      "options": [
+        "A.抑制碳酸甘酶",
+        "B.与醛固酮受体结合",
+        "C.提高血浆褡透压产生组织脱水作用",
+        "D.NA<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjia.jpg' style='max-width:98%; width:auto;'>，CL<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjian.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjian.jpg' style='max-width:98%; width:auto;'>抑制剂",
+        "E.4NA<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjia.jpg' style='max-width:98%; width:auto;'>，K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjia.jpg' style='max-width:98%; width:auto;'>，2CL<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjian.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/SBjian.jpg' style='max-width:98%; width:auto;'>抑制剂"
+      ],
+      "analysis": "本题考查的是利尿药和脱水药。甘露醇药理作用1.脱水作用：静脉注射后，能迅速提高血浆渗透压，使组织间液向血浆转移而产生组织脱水作用，可降低颅内压和眼内压。2.利尿作用：组织脱水作用使血容量增加，肾小球滤过率提高。通过肾小管时又不被重吸收，增加肾小管腔渗透压，减少水重吸收而产生渗透性利尿作用。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "地高辛对心脏的作用不包括",
+      "options": [
+        "A.加强心肌收缩力",
+        "B.减慢心率",
+        "C.减慢传导",
+        "D.抑制左心室肥厚",
+        "E.降低自律性"
+      ],
+      "analysis": "本题考查地高辛的药理作用。地高辛可加强心肌收缩力、降低自律性、减慢心率及减慢传导，而抑制心室肥厚为血管紧张素转化酶抑制药的作用。故答案选D。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "通过阻断延脑催吐化学感受区(CTI)D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师西药（药学专业知识一）/images/XB2.jpg' style='max-width:98%; width:auto;'>受体而止吐的药物是",
+      "options": [
+        "A.多潘立酮",
+        "B.昂丹司琼",
+        "C.甲氧氯普胺",
+        "D.西沙必利",
+        "E.奥美拉唑"
+      ],
+      "analysis": "本题考查的是消化系统药。甲氧氯普胺（胃复安）：(1)阻断中枢延脑催吐化学感受区(CTZ)的D受体，产生强大的止吐作用。大剂量也作用于5-HT3受体。(2)阻断胃肠多巴胺受体，使幽门舒张，加速胃肠蠕动，缩短食物在消化道停留时间。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "491",
+  "title": "考前冲刺（9）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下述哪项检查对肺癌的病理分期最有价值？",
+      "options": [
+        "A.纵隔镜检查",
+        "B.电视胸腔镜检查",
+        "C.纤维支气管镜检查",
+        "D.派特(PET)检查",
+        "E.高分辨CT检查"
+      ],
+      "analysis": "此题难易适中。主要考“肺癌的病理分期”和纵隔镜的应用价值。派特(PET)检查和高分辨CT检查都是影像学检查，得不到病理结果，而纤维支气管镜一般仅用于对大气道肿物的活检，电视胸腔镜主要用于对肺周围型结节的诊断。肺癌病理分期的关键是纵隔淋巴结转移情况。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "COPD患者长期家庭氧疗的适应证为",
+      "options": [
+        "A.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤55mmHg或SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤88%",
+        "B.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤60mmHg或SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤90%",
+        "C.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤50mmHg或SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤90%",
+        "D.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤60mmHg或SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤88%",
+        "E.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤55mmHg或SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>≤90%"
+      ],
+      "analysis": "根据慢性阻塞性肺疾病全球倡议（GOLD）及中国《慢性阻塞性肺疾病诊治指南》，长期家庭氧疗的主要适应证为：患者在静息状态、呼吸空气时，动脉血氧分压（PaO₂）≤55 mmHg或动脉血氧饱和度（SaO₂）≤88%。若PaO₂为55-60 mmHg，但合并肺动脉高压、肺心病、心力衰竭或红细胞增多症等并发症，也可考虑氧疗。选项A（PaO₂≤55 mmHg或SaO₂≤88%）准确反映了这一标准，因此为正确答案。长期氧疗旨在纠正低氧血症，改善患者生存率及生活质量。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "男性，30岁。1年来阵发性血压升高，发作时有剧烈头痛，面色苍白，心动过速。平时血压正常且无症状，为明确病因。应首选哪项检查",
+      "options": [
+        "A.肾动脉造影",
+        "B.血浆肾素活性测定",
+        "C.24小时尿17-羟类固醇和17-酮类固醇测定",
+        "D.静脉肾盂造影",
+        "E.测定24小时尿儿茶酚胺和3-甲基-4羟苦杏仁酸"
+      ],
+      "analysis": "该患者表现为阵发性血压升高，伴剧烈头痛、面色苍白、心动过速，发作间期血压正常，高度提示嗜铬细胞瘤。嗜铬细胞瘤源于肾上腺髓质或交感神经节，过量分泌儿茶酚胺（如肾上腺素、去甲肾上腺素），导致阵发性高血压及交感神经兴奋症状。诊断首选检查是测定24小时尿儿茶酚胺及其代谢物3-甲基-4羟苦杏仁酸（VMA），因发作时儿茶酚胺释放入血，代谢后经尿排出，该检查敏感且特异性较高。其他选项：肾动脉造影用于肾血管性高血压；血浆肾素活性测定常用于肾素依赖性高血压；尿17-羟类固醇和17-酮类固醇用于评估肾上腺皮质功能；静脉肾盂造影用于肾脏结构异常。这些检查与本病症状不符，故E为正确答案。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "男性，48岁，间断腹痛、腹胀20余年，加重3个月，大便4～5次/天，略不成形。纳差，1个月内体重下降5kg。化验便潜血(±～+)。血Hb104g/L。确诊最佳手段",
+      "options": [
+        "A.血液生化",
+        "B.大便找瘤细胞",
+        "C.结肠镜",
+        "D.腹部CT",
+        "E.腹部超声"
+      ],
+      "analysis": "大便找瘤细胞很困难，结肠镜是发现结肠肿瘤的最佳选择。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "结核性腹膜炎患者，最有助于发现结核杆菌阳性率的方法是",
+      "options": [
+        "A.腹水培养法",
+        "B.腹水涂片法",
+        "C.细菌培养法",
+        "D.动物接种法",
+        "E.以上都不是"
+      ],
+      "analysis": "结核性腹膜炎普通细菌培养为阴性，结核分枝杆菌培养的阳性率很低，腹水动物接种阳性率可达50%以上，但时间较长。",
+      "answer": "D"
+    }
+  ]
+}

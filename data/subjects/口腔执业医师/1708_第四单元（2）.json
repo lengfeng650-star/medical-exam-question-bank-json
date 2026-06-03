@@ -1,0 +1,74 @@
+{
+  "id": "1708",
+  "title": "第四单元（2）",
+  "total": 5,
+  "chapter_total": 134,
+  "actual_total": 134,
+  "questions": [
+    {
+      "index": 1,
+      "title": "X线检查有（）",
+      "options": [
+        "A.X线牙片",
+        "B.X线曲面断层片",
+        "C.颞下颌关节X线侧位片",
+        "D.头颅定位片",
+        "E.以上都对"
+      ],
+      "analysis": "X线检查包括：X线牙片，X线曲面断层片，颞下颌关节X线侧位片，头颅定位片。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "固定连接体与基牙在近中或远中面的接触区面积不应小于（）",
+      "options": [
+        "A.1mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.2mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.3mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.4mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.5mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "固定连接体与基牙在近中或远中面的接触面积不应小于4mm，如小于4mm则固位能力大大下降。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "某女孩由妈妈带着到医院做窝沟封闭，经检查，大夫说不用做，因为该女孩的牙（）",
+      "options": [
+        "A.只有2颗患龋",
+        "B.等牙齿正畸后再做",
+        "C.窝沟不深自洁作用好",
+        "D.全口牙无龋",
+        "E.充填龋齿后再做"
+      ],
+      "analysis": "对于新生恒牙窝沟不深者无需做窝沟封闭。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "下列部位是使用可摘局部义齿最容易造成疼痛的部位，除了",
+      "options": [
+        "A.尖牙唇侧",
+        "B.牙槽嵴顶",
+        "C.上颌隆突",
+        "D.上颌结节颊侧",
+        "E.内斜嵴处"
+      ],
+      "analysis": "试题难度：中；患者戴用全口义齿后最易造成疼痛的是骨质突起的部位，该部位黏膜较薄、弹性差，不易缓冲力，所以容易出现戴牙后的疼痛。包括选项A、C、D、E所述的部位。而选项B的牙槽嵴顶表面有高度角化的复层鳞状上皮，其下有致密的黏膜下层，能承受咀嚼压力，该区是力主承托区，戴义齿后正常情况下不该出现疼痛，故正确答案应选B。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患者，女，35岁。左腭部肿块2年，无痛性肿块、生长缓慢，表面黏膜呈浅蓝色，触诊为实性，无结节，压迫无退缩，无症状。最可能的诊断是",
+      "options": [
+        "A.静脉畸形",
+        "B.黏液囊肿",
+        "C.黏液表皮样癌",
+        "D.多形性腺瘤",
+        "E.表皮样囊肿"
+      ],
+      "analysis": "黏液表皮样癌患者女性多于男性，发生于腮腺者居多，其次是腭部和下颌下腺，也可发生于其他小唾液腺，特别是磨牙后腺。位于腭部及磨牙后区的高分化黏液表皮样癌，有时可呈囊性，表面黏膜呈浅蓝色，应与囊肿相鉴别。在手术中可以发现，肿瘤常无包膜或包膜不完整，与周围腺体组织无明显界限。有时可见面神经与肿瘤粘连，甚至被肿瘤包裹，但很少出现面瘫症状。",
+      "answer": "C"
+    }
+  ]
+}

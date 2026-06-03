@@ -1,0 +1,74 @@
+{
+  "id": "610",
+  "title": "试题(单选题4)",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下关于双缩脲法测定总蛋白的错误说法是",
+      "options": [
+        "A.反应是在酸性溶液中进行的",
+        "B.双缩脲法是首选的常规方法",
+        "C.双缩脲法的优点是操作简单，重复性好",
+        "D.蛋白质的肽键与反应试剂形成络合物",
+        "E.反应中产生紫红色络合物"
+      ],
+      "analysis": "双缩脲法测定总蛋白的反应是在碱性溶液中进行的，除A外，其余选项均正确。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "关于聚丙烯酰胺凝胶电泳的说法错误的是",
+      "options": [
+        "A.是区带电泳的一种",
+        "B.是最早使用的电泳技术",
+        "C.聚丙烯酰胺凝胶具有分子筛的作用",
+        "D.分离血清蛋白质可以得到20种以上的组分",
+        "E.根据凝胶的形状可分为圆柱形和平板型两类"
+      ],
+      "analysis": "聚丙烯酰胺凝胶电泳是目前临床生物化学检验中最常用的电泳技术，而不是最早使用的电泳技术，其余选项均正确。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "下列对血清蛋白质正常范围叙述错误的是",
+      "options": [
+        "A.白蛋白正确范围为35～50g／L",
+        "B.球蛋白正确范围为大于60g／L",
+        "C.总蛋白正确范围为60～80g／L",
+        "D.白蛋白／球蛋白比值为1.5～2.5:1",
+        "E.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/1.jpg' style='max-width:98%; width:auto;'>抗胰蛋白酶范围为小于500g／L"
+      ],
+      "analysis": "球蛋白的含量是通过血清总蛋白测定值减去血清清蛋白测定值计算的。临床通常用A／G比值来衡量肝脏疾病的严重程度。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "关于β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' style='max-width:98%; width:auto;'>-微球蛋白叙述错误的是",
+      "options": [
+        "A.存在于所有有核细胞表面尿液",
+        "B.患炎症及肿瘤时血浆中浓度可降低",
+        "C.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' style='max-width:98%; width:auto;'>-微球蛋白主要用于监测肾小管功能",
+        "D.急性白血病有神经浸润时，脑脊液中β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' style='max-width:98%; width:auto;'>-微球蛋白可增高",
+        "E.肾移植后如排斥反应影响肾小管功能时，尿液β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' style='max-width:98%; width:auto;'>-微球蛋白可出现增高"
+      ],
+      "analysis": "β-微球蛋白在肾功能衰竭、炎症及肿瘤时血浆中浓度会升高，而不是降低。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "人体内主要运输铁的蛋白质是",
+      "options": [
+        "A.铁蛋白",
+        "B.肌红蛋白",
+        "C.转铁蛋白",
+        "D.血红蛋白",
+        "E.细胞色素类"
+      ],
+      "analysis": "转铁蛋白是血浆中主要运输铁的蛋白质，负责运载由消化道吸收的铁和由红细胞降解释放的铁。",
+      "answer": "C"
+    }
+  ]
+}

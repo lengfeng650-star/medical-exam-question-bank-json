@@ -1,0 +1,74 @@
+{
+  "id": "171",
+  "title": "二尖瓣狭窄",
+  "total": 5,
+  "chapter_total": 54,
+  "actual_total": 54,
+  "questions": [
+    {
+      "index": 1,
+      "title": "重度二尖瓣狭窄是指",
+      "options": [
+        "A.瓣口面积2．5cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' style='max-width:98%; width:auto;'>以下",
+        "B.瓣口面积3．0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' style='max-width:98%; width:auto;'>以下",
+        "C.瓣口面积2．0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' style='max-width:98%; width:auto;'>以下",
+        "D.瓣口面积1．5cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' style='max-width:98%; width:auto;'>以下",
+        "E.瓣口面积1．0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/~2.jpg' style='max-width:98%; width:auto;'>以下"
+      ],
+      "analysis": "正常成人二尖瓣口面积约为4-6 cm²。二尖瓣狭窄的严重程度根据瓣口面积划分：轻度狭窄面积＞1.5 cm²，中度狭窄面积为1.0-1.5 cm²，重度狭窄面积＜1.0 cm²。因此，本题中重度二尖瓣狭窄是指瓣口面积1.0 cm²以下，对应选项E。该标准是临床评估和治疗决策的重要依据，重度狭窄常引起显著症状和血流动力学异常，需及时干预。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "风湿性心脏病二尖瓣狭窄心房颤动电复律以下哪项是适应证",
+      "options": [
+        "A.出现心绞痛或晕厥",
+        "B.病程2年",
+        "C.高度房室传导阻滞",
+        "D.既往有病态窦房结综合征",
+        "E.左心房内径65mm"
+      ],
+      "analysis": "电复律用于心房颤动时，主要适应证为血流动力学不稳定或症状严重的患者。选项A中，出现心绞痛或晕厥表明房颤导致心肌缺血或脑灌注不足，需紧急恢复窦性心律以改善症状，因此是电复律的明确指征。选项B，病程2年属于长期房颤，复律成功率低且血栓风险高，通常不作为优选。选项C，高度房室传导阻滞是电复律的禁忌证，因电击可能加重传导障碍。选项D，既往有病态窦房结综合征的患者复律后可能无法维持窦性心律，易出现心动过缓，属禁忌。选项E，左心房内径65mm提示左心房显著扩大，复律后房颤复发率高，一般不作为适应证。综上，正确答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "二尖瓣狭窄最常见的心律失常是",
+      "options": [
+        "A.室性心律失常",
+        "B.房室传导阻滞",
+        "C.心房颤动",
+        "D.窦性心动过缓",
+        "E.阵发性室上性心动过速"
+      ],
+      "analysis": "二尖瓣狭窄时，左心房血液流出受阻，导致左心房压力持续增高、左心房扩大及心肌纤维化。这些改变使得左心房电活动不稳定，易于形成多个折返环路，从而引发心房颤动。临床统计表明，心房颤动是二尖瓣狭窄患者最常见的心律失常，尤其在病程中晚期发生率显著升高。其他选项如室性心律失常、房室传导阻滞等虽可见于心脏疾病，但并非二尖瓣狭窄的特征性表现。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "二尖瓣球囊成形术的适应证，错误的是",
+      "options": [
+        "A.年龄40岁",
+        "B.重度二尖瓣狭窄，心功能3级",
+        "C.瓣叶钙化病变累及腱索和乳头肌",
+        "D.合并轻度二尖瓣关闭不全",
+        "E.心房扩大"
+      ],
+      "analysis": "二尖瓣球囊成形术主要用于治疗有症状的重度二尖瓣狭窄，其适应证需满足瓣膜形态适合（如瓣叶柔韧、无严重钙化、无瓣下结构病变）且无禁忌证。选项C“瓣叶钙化病变累及腱索和乳头肌”属于禁忌证，因瓣下结构受累会导致手术效果差、并发症风险高，故该选项错误。选项A年龄40岁并非绝对禁忌；选项B重度二尖瓣狭窄伴心功能3级是典型适应证；选项D合并轻度二尖瓣关闭不全通常可谨慎考虑；选项E心房扩大是二尖瓣狭窄的常见表现，但不是手术直接适应证。因此本题答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "单纯二尖瓣狭窄时，下列说法不正确的是",
+      "options": [
+        "A.第一心音亢进是因为左心室收缩功能降低",
+        "B.可引起声嘶",
+        "C.不会引起左心室扩大",
+        "D.最早期症状为劳累性呼吸困难",
+        "E.可出现右心衰"
+      ],
+      "analysis": "在单纯二尖瓣狭窄中，第一心音亢进是由于舒张期左心室充盈减少，二尖瓣叶位置较低，收缩期关闭迅速、振动加大所致，与左心室收缩功能无关（左心室收缩功能通常正常）。选项B正确，因左心房扩大可压迫喉返神经引起声嘶（Ortner综合征）。选项C正确，狭窄主要导致左心房扩大，左心室充盈减少，故左心室不大。选项D正确，劳累性呼吸困难是肺淤血的早期典型症状。选项E正确，长期肺淤血可致肺动脉高压，最终引起右心衰。因此，说法不正确的是A。",
+      "answer": "A"
+    }
+  ]
+}

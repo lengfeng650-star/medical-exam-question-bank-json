@@ -1,0 +1,74 @@
+{
+  "id": "39",
+  "title": "心内科考点习题四",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患儿，男，4岁，体检发现胸骨左缘第3肋间可闻及收缩期杂音，超声心动图示心房间隔回声失落。其治疗原则是",
+      "options": [
+        "A.尽早手术",
+        "B.学龄前手术",
+        "C.12～18岁手术",
+        "D.18岁后手术",
+        "E.临床观察，不需要治疗"
+      ],
+      "analysis": "房间隔缺损最佳手术时间为学龄前。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "患者，男性，63岁。因剧烈胸痛2小时来院就诊。心电图示V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/1.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/1.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/3.jpg' style='max-width:98%; width:auto;'>有异常Q波，ST段弓背抬高，诊断为急性心肌梗死。其病变血管是",
+      "options": [
+        "A.右冠状动脉",
+        "B.左冠状动脉主干",
+        "C.左冠状动脉前降支",
+        "D.左冠状动脉回旋支",
+        "E.右冠状动脉圆锥支"
+      ],
+      "analysis": "根据心电图患者心肌梗死定位于前间隔。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "患者，女性，50岁，因持续性心前区闷痛2小时急诊。心电图检查：胸导联V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/1.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/1.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/3.jpg' style='max-width:98%; width:auto;'>出现QS波群，ST段弓背上抬3mm，并有频发室性期前收缩。对病人紧急处理除吸氧、镇痛外，应尽快使用的药物是",
+      "options": [
+        "A.毛花苷C",
+        "B.阿司匹林",
+        "C.利多卡因",
+        "D.普萘洛尔（心得安）",
+        "E.胺碘酮"
+      ],
+      "analysis": "心肌梗死患者有室性期前收缩应给予利多卡因治疗。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "以下关于急性纤维蛋白性心包炎胸痛描述正确的是",
+      "options": [
+        "A.卧位时减轻",
+        "B.前俯位时减轻",
+        "C.屏气时加重",
+        "D.疼痛不放射到其他部位",
+        "E.随渗液量的增多而加重"
+      ],
+      "analysis": "急性纤维蛋白性心包炎疼痛多在卧位、咳嗽、深吸气时加重，前倾位时减轻。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "以下关于慢性心房颤动的治疗原则错误的是",
+      "options": [
+        "A.维持窦律",
+        "B.改善心功能",
+        "C.预防血栓形成",
+        "D.控制心室率安静状态下在60～80次／分为宜",
+        "E.控制心室率运动状态下在90～110次／分为宜"
+      ],
+      "analysis": "持续或慢性心房颤动1年以上，复律后成功维持窦律的可能性很小。",
+      "answer": "A"
+    }
+  ]
+}

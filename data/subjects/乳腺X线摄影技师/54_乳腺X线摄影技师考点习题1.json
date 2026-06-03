@@ -1,0 +1,74 @@
+{
+  "id": "54",
+  "title": "乳腺X线摄影技师考点习题1",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "如图1所示属于哪种乳腺检查技术？（　　）（注；此题图片缺失，为了便于做题，特配此图。）<br>&lt;span style=\\'display:block;text-align:center;\\'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_乳腺技师/images/6ebdb529-75ba-440d-b656-fd3c30182127.png' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_乳腺技师/images/6ebdb529-75ba-440d-b656-fd3c30182127.png' style='max-width:98%; width:auto;'>&lt;/span>",
+      "options": [
+        "A.CT",
+        "B.MRI",
+        "C.红外线",
+        "D.乳腺X线导管造影",
+        "E.乳腺X线引导穿刺定位"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "乳腺平均腺体剂量的单位是（　　）。",
+      "options": [
+        "A.R",
+        "B.rad",
+        "C.mmAl",
+        "D.mGy",
+        "E.mAs"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "有关质量控制检测频率的叙述，错误的是（　　）。",
+      "options": [
+        "A.质量控制项目列出的频率是最低频率",
+        "B.质量控制最初的几个月必须加大检测频率",
+        "C.设备维修后要进行检测",
+        "D.更换乳腺技师后要加大检测频率",
+        "E.压迫器压力调整后要进行压迫检测"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "选择乳沟位（CV）的目的是（　　）。",
+      "options": [
+        "A.增加乳房后内深部病变的显示",
+        "B.有利于良、恶性病变的区分",
+        "C.用来对感兴趣区域内组织结构正常与异常的校准",
+        "D.显示乳房外侧部分的深部病变",
+        "E.与标准体位结合确定乳腺病变的定位"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "乳腺X线摄影中通常使用的剂量单位是（　　）。",
+      "options": [
+        "A.mSv",
+        "B.mGy",
+        "C.mrad",
+        "D.mR",
+        "E.mrem"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "422",
+  "title": "历年习题（3）",
+  "total": 5,
+  "chapter_total": 92,
+  "actual_total": 92,
+  "questions": [
+    {
+      "index": 1,
+      "title": "全口义齿排牙时，决定人工前牙长度的主要依据是",
+      "options": [
+        "A.患者的年龄",
+        "B.患者的面形",
+        "C.患者的面部皮肤颜色",
+        "D.颌间距的大小",
+        "E.患者的颌弓大小"
+      ],
+      "analysis": "全口义齿排牙时，决定人工前牙长度的主要应参照患者的面型，颌弓形态来排牙。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "关于颞下颌关节纤维性强直临床特点哪一项不对 ( )",
+      "options": [
+        "A.关节区无疼痛",
+        "B.开口型偏向患侧",
+        "C.进行性张口受限，可轻微地张口",
+        "D.患侧髁突活动明显减弱",
+        "E.常见于病变的晚期"
+      ],
+      "analysis": "颞下颌关节纤维性强直临床特点关节区无疼痛、开口型偏向患侧、进行性张口受限，可轻微地张口、患侧髁突活动明显减弱。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "一患者王某，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学/images/262_31_876.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学/images/262_31_876.jpg' style='max-width:98%; width:auto;'>缺失，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学/images/62_64_5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学/images/62_64_5.jpg' style='max-width:98%; width:auto;'>双臂卡可摘局部义齿修复1个月，义齿压痛，承托区黏膜弥补散性红肿。处理方法是",
+      "options": [
+        "A.调<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学/images/牙合.jpg' style='max-width:98%; width:auto;'>",
+        "B.基托重衬",
+        "C.调整卡坏",
+        "D.加大基托",
+        "E.重新设计，重新修复"
+      ],
+      "analysis": "缺失，双臂卡可摘局部义齿修复1个月，义齿压痛，承托区黏膜弥补散性红肿。处理方法是重新设计，重新修复。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "在进行牙髓失活的时候，应该注意的是",
+      "options": [
+        "A.穿髓孔清晰，较大",
+        "B.隔离口水，注意止血",
+        "C.暂封的时候不能加压",
+        "D.医嘱近期可能出现疼痛，并嘱复诊时间",
+        "E.以上都是"
+      ],
+      "analysis": "以上均是牙髓失活时注意事项。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "急性根尖脓肿时，脓液最佳引流途径是",
+      "options": [
+        "A.经龈沟引流",
+        "B.经牙周袋引流",
+        "C.经黏膜引流",
+        "D.经根管由龋洞引流",
+        "E.经牙槽骨由皮肤引流"
+      ],
+      "analysis": "由龋洞引流可以减轻炎症对根尖周组织的损伤。",
+      "answer": "D"
+    }
+  ]
+}

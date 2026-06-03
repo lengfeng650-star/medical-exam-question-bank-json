@@ -1,0 +1,74 @@
+{
+  "id": "11",
+  "title": "习题8",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "辅助通气(AV)适用于下列哪一种患者",
+      "options": [
+        "A.重症肌无力急性发作期",
+        "B.术中麻醉中机械通气",
+        "C.自主呼吸微弱的脑干出血",
+        "D.意识清醒的心源性肺水肿",
+        "E.以上都是"
+      ],
+      "analysis": "辅助通气(AV)适用于呼吸中枢驱动正常的患者，可减少镇静药使用及呼吸机对抗，而控制通气(CV)适用于严重呼吸抑制或伴呼吸暂停患者，如麻醉、中枢神经系统功能障碍、神经肌肉疾病等患者，故答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "机械通气时，能交替给予两种水平的气道正压的通气模式是",
+      "options": [
+        "A.BIPAP",
+        "B.SIMV",
+        "C.PSV",
+        "D.PSV+SIMV",
+        "E.CPAP"
+      ],
+      "analysis": "双向气道正压(BIPAP)模式是指在自主呼吸或机械通气时，能交替给予两种水平的气道正压的通气模式，本题考点为常见呼吸机通气模式的定义，答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "以间歇的PEEP释放对肺泡通气提供机械辅助的通气模式是",
+      "options": [
+        "A.BIPAP",
+        "B.SIMV",
+        "C.PSV",
+        "D.PRV",
+        "E.CPAP"
+      ],
+      "analysis": "压力释放通气(PRV)是以间歇的PEEP释放对肺泡通气提供机械辅助的通气模式，本题考点为呼吸机通气模式中其他模式的定义，答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "机械通气时气道平台压一般不宜超过",
+      "options": [
+        "A.20～25cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "B.25～30cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "C.30～35cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "D.35～40cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "E.40～45cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>O"
+      ],
+      "analysis": "机械通气时气道平台压一般不宜超过30～35cmHO，故答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "长时间较高条件正压机械通气的病人出现血氧下降、皮下气肿需警惕什么可能",
+      "options": [
+        "A.气管-食管瘘",
+        "B.张力性气胸",
+        "C.气管导管堵塞",
+        "D.ARDS",
+        "E.气压伤"
+      ],
+      "analysis": "长时间较高条件(高压力、高PEEP)正压机械通气由于长期气道压力高可致肺泡破裂，导致气压伤。临床表现因程度不同可表现为肺间质气肿、皮下气肿、纵隔气肿、心包积气、气胸等，这是正压通气的严重并发症，其他选项为干扰选项。答案为E。",
+      "answer": "E"
+    }
+  ]
+}

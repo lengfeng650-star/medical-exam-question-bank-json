@@ -1,0 +1,74 @@
+{
+  "id": "77",
+  "title": "五、麻醉与脑",
+  "total": 5,
+  "chapter_total": 52,
+  "actual_total": 52,
+  "questions": [
+    {
+      "index": 1,
+      "title": "当PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>在下述何范围时，CBF对CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>反应减弱  (    )",
+      "options": [
+        "A.&lt;25mmHg，>80mmHg",
+        "B.&lt;25mmHg，>100mmHg",
+        "C.&lt;30mmHg，>60mmHg",
+        "D.&lt;20mmHg，>120mmHg",
+        "E.以上均不是"
+      ],
+      "analysis": "脑血流量（CBF）对动脉血二氧化碳分压（PaCO₂）的变化高度敏感，主要通过脑血管舒缩来调节。生理状态下，PaCO₂升高使脑血管扩张，CBF增加；PaCO₂降低则使脑血管收缩，CBF减少。但这种调节能力有限：当PaCO₂过低（如＜25 mmHg）时，脑血管已接近最大收缩，进一步降低PaCO₂对CBF的影响减弱；当PaCO₂过高（如＞100 mmHg）时，脑血管已接近最大扩张，进一步升高PaCO₂对CBF的影响也减弱。因此，CBF对CO₂的反应在PaCO₂＜25 mmHg和＞100 mmHg时显著减弱。其他选项所给范围与生理学研究数据不符，故正确答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "脑血流低于时可引起脑电图改变  (    )",
+      "options": [
+        "A.10 ml/(100g·min)",
+        "B.34 ml/(100g·min)",
+        "C.15 ml/(100g·min)",
+        "D.31 ml/(100g·min)",
+        "E.22 ml/(100g·min)"
+      ],
+      "analysis": "脑血流（CBF）正常值为50-55 ml/(100g·min)，是维持脑细胞代谢和功能的基础。当CBF降至20-25 ml/(100g·min)时，脑组织出现缺血缺氧，神经元电活动异常，脑电图（EEG）可表现为慢波等改变；若CBF进一步降低至15 ml/(100g·min)以下，EEG可能严重抑制或平坦；低于10 ml/(100g·min)则可能导致神经元不可逆损伤。因此，引起EEG改变的初始阈值通常在20-25 ml/(100g·min)范围内，选项E（22 ml/(100g·min)）符合这一临界值，故为正确答案。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "急性颅内容积增加超过下列哪项颅内压开始升高  (    )",
+      "options": [
+        "A.7%",
+        "B.10%",
+        "C.5%",
+        "D.8%",
+        "E.6%"
+      ],
+      "analysis": "根据Monro-Kellie学说，颅腔是一个固定容积的腔隙，内容物包括脑组织、血液和脑脊液。当颅内容积急性增加时（如出血或水肿），初期可通过减少脑脊液和脑血流量来代偿，维持颅内压稳定。当代偿机制耗尽后，颅内压开始升高。一般认为，急性颅内容积增加超过约5%时，代偿能力达到极限，颅内压开始显著上升。因此，本题答案为C.5%。这一阈值体现了颅腔容积代偿的有限性，在临床实践中对早期识别颅内压增高具有重要意义。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "就神经生理学的观点：全麻药产生麻醉作用的部位是  (    )",
+      "options": [
+        "A.大脑皮质",
+        "B.小脑",
+        "C.脊髓",
+        "D.大脑灰质",
+        "E.脑干网状激活系统"
+      ],
+      "analysis": "全麻药通过抑制中枢神经系统产生麻醉作用，其中意识丧失是关键效应。从神经生理学观点看，脑干网状激活系统是维持觉醒和意识的核心结构，全麻药通过抑制该系统的功能，阻断感觉信息上行传导，导致意识消失。其他选项如大脑皮质、小脑、脊髓等虽也受全麻药影响，但并非产生麻醉作用（尤其意识丧失）的主要部位。大脑灰质是大脑皮质的组成部分，但表述不够精确。因此，本题正确答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "正常人侧卧位脑脊液压力为  (    )",
+      "options": [
+        "A.300～325mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0",
+        "B.250～300mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0",
+        "C.70～180mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0",
+        "D.200～250mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0",
+        "E.180～200mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0"
+      ],
+      "analysis": "正常人侧卧位脑脊液压力通常通过腰椎穿刺测量，其正常参考范围为70～180 mmH₂O。这一范围是基于成人在侧卧位、放松状态下测得的平均值，反映了脑脊液产生与吸收的动态平衡。压力高于180 mmH₂O可能提示颅内高压，常见于脑水肿、颅内占位或感染等疾病；而压力低于70 mmH₂O则可能见于低颅压综合征或脑脊液漏等。侧卧位是标准测量体位，可减少体位变动对压力的影响。其他选项如300～325 mmH₂O或200～250 mmH₂O等均属异常值，多与病理状态相关。因此，正确答案为C。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "62",
+  "title": "早期复极综合征",
+  "total": 2,
+  "chapter_total": 2,
+  "actual_total": 2,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下为需要与早期复极综合征相鉴别的疾病，但不包括",
+      "options": [
+        "A.急性心肌梗死",
+        "B.急性心包炎",
+        "C.变异型心绞痛",
+        "D.预激综合征",
+        "E.Brugada综合征"
+      ],
+      "analysis": "早期复极综合征因ST段抬高需与急性心肌梗死、急性心包炎、变异型心绞痛、Bru-gada综合征等相鉴别；预激综合征患者心电图上无ST段抬高，因而不包括在内。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "患者男性，26岁，无发热、胸痛及晕厥病史，体检查心电图如图3-19-1所示，结合患者的病史，最可能的诊断是\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YX08_220_4.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YX08_220_4.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.急性心包炎",
+        "B.变异型心绞痛",
+        "C.早期复极",
+        "D.Brugada综合征",
+        "E.心肌梗死超急性期"
+      ],
+      "analysis": "心电图表现为Ⅱ、Ⅲ、aVF、V～V导联J点和ST段抬高约0.1～0.2mV。ST段上抬可见于早期复极综合征、急性心肌梗死、急性心包炎、变异型心绞痛、Brugada综合征等。该患者为年轻男性，平素体健，无发热、胸痛及晕厥病史，因而可以排除导致ST段上抬的其他疾病，应考虑为早期复极，属于正常变异。",
+      "answer": "C"
+    }
+  ]
+}

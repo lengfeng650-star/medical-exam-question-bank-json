@@ -1,0 +1,74 @@
+{
+  "id": "38",
+  "title": "心内科考点习题三",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "预激综合征伴房颤，控制心室率可选用",
+      "options": [
+        "A.洋地黄",
+        "B.美托洛尔",
+        "C.地尔硫<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/艹卓.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/艹卓.jpg' style='max-width:98%; width:auto;'>",
+        "D.胺碘酮",
+        "E.维拉帕米"
+      ],
+      "analysis": "预激综合征伴房颤易发生室速室颤，应改用胺碘酮治疗。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "ACC/AHA/ESC推荐房颤患者复律有效的药物不包括",
+      "options": [
+        "A.氟卡尼",
+        "B.地高辛",
+        "C.普罗帕酮",
+        "D.胺碘酮",
+        "E.多非利特"
+      ],
+      "analysis": "洋地黄类药物不能将房颤复律。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "下列心电图应诊断为（图3）\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/YZ252_220_3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/YZ252_220_3.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.心房纤颤",
+        "B.室性心动过速",
+        "C.室上性心动过速",
+        "D.左前分支阻滞",
+        "E.房室传导阻滞"
+      ],
+      "analysis": "室性心动过速特征：3个或3个以上连续出现畸形、增宽的QRS波群，QRS间期>0.12秒，其前无固定P波，心室率120～200次／分，节律略不规则，心房率少于心室率，可见房室分离、心室夺获或心室融合波。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "下列心电图表现（图6），首先应采取的治疗措施为\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/YZ252_221_2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/YZ252_221_2.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.毛花苷C0.4mg静推",
+        "B.直流非同步电除颤",
+        "C.腺苷6mg静推",
+        "D.胺碘酮150mg静推",
+        "E.维拉帕米5mg静推"
+      ],
+      "analysis": "该患者为室速，应用胺碘酮治疗。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "下列心电图应诊断为（图9）\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/YZ252_224_1.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_心血管内科/images/YZ252_224_1.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.一度房室传导阻滞",
+        "B.二度Ⅰ型房室传导阻滞",
+        "C.三度房室传导阻滞",
+        "D.心房扑动",
+        "E.二度Ⅱ型房室传导阻滞"
+      ],
+      "analysis": "三度房室传导阻滞：①心房与心室各自激动，呈完全性房室脱节，P-P及R-R间期均等，P-R间期不固定；②心室率慢于心房率；③QRS波群可以正常宽大或畸形，如起搏点位于交界区或希氏束,QRS波群形态基本正常；如起搏点位于希氏束以下，则QRS波群宽大畸形。",
+      "answer": "C"
+    }
+  ]
+}

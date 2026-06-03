@@ -1,0 +1,74 @@
+{
+  "id": "181",
+  "title": "心血管内科五",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，女性，63岁，急性下壁心肌梗死，当晚意识突然丧失，抽搐，心电图提示窦性停搏和三度房室传导阻滞。此时应首先考虑的措施是",
+      "options": [
+        "A.阿托品",
+        "B.异丙肾上腺素",
+        "C.抗凝治疗",
+        "D.硝酸酯类药",
+        "E.植入临时心脏起搏器"
+      ],
+      "analysis": "严重的心动过缓，心脏骤停3秒以上或心率经常低于40次/min，尤其是出现黑矇、突然晕倒的患者，应该植入起搏器。这也是起搏器最主要和最初的治疗范畴。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "患者，男性，70岁，急性下壁心肌梗死3日，伴晕厥2次，心室率42次/min，心电图提示三度房室传导阻滞。首选治疗是",
+      "options": [
+        "A.麻黄碱",
+        "B.地塞米松",
+        "C.利多卡因",
+        "D.临时心脏起搏器",
+        "E.异丙肾上腺素"
+      ],
+      "analysis": "晕厥、心室率40次/min、三度房室传导阻滞是植入临时心脏起搏器的指征。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "患者，男性，62岁，1年来在生气或劳累时发生左胸前区闷痛，伴左后背部酸痛，有时在休息时也有发生。心电图未见异常。采集病史时应特别注意询问",
+      "options": [
+        "A.胸痛部位、性质、放射部位、诱因及缓解方式",
+        "B.吸烟、饮酒史",
+        "C.冠心病家族史",
+        "D.近期心电图",
+        "E.超声心动图检查情况"
+      ],
+      "analysis": "根据初步病史，患者很可能是心绞痛，典型的临床表现是确诊的重要依据。所以采集病史时应特别注意询问胸痛的所有特点，而其余情况的询问对诊断意义较小。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "患者，男性，70岁，因“劳累后突感剧烈胸痛，继之进行性呼吸困难1小时”入院。既往高血压、高脂血症。查体:血压130/80mmHg，急性病容，呼吸28次/min，心率110次/min，律齐，两肺底可闻及细湿啰音。心电图：窦性心动过速，V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_内科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_内科/images/XB1.jpg' style='max-width:98%; width:auto;'>~V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_内科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_内科/images/XB4.jpg' style='max-width:98%; width:auto;'>导联呈QS型，V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_内科/images/XB5.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_内科/images/XB5.jpg' style='max-width:98%; width:auto;'>~V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_内科/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_内科/images/XB6.jpg' style='max-width:98%; width:auto;'>导联呈Qr型伴ST段单向抬高，T波直立。确诊需要的检查是",
+      "options": [
+        "A.血气分析+电解质",
+        "B.心肌酶谱",
+        "C.血淀粉酶",
+        "D.肝肾功能",
+        "E.血糖+血酮体"
+      ],
+      "analysis": "考虑患者急性心肌梗死伴心力衰竭，应行心肌酶谱检查。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患者，男性，50岁，突然出现原因不明的上腹痛，恶心、呕吐、血压下降。首先考虑可能发生",
+      "options": [
+        "A.急性胃肠炎",
+        "B.食物中毒",
+        "C.胃癌",
+        "D.急性心肌梗死",
+        "E.急性胰腺炎"
+      ],
+      "analysis": "患者有血压下降，考虑急性心肌梗死，上腹痛、恶心呕吐为伴发的胃肠道反应。",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "43",
+  "title": "终极冲刺",
+  "total": 5,
+  "chapter_total": 91,
+  "actual_total": 91,
+  "questions": [
+    {
+      "index": 1,
+      "title": "单位质量或容积的物质或制剂内的放射性活度，简称为",
+      "options": [
+        "A.比活度",
+        "B.吸收剂量",
+        "C.放射性活度",
+        "D.半衰期",
+        "E.放射性浓度"
+      ],
+      "analysis": "基本概念。单位质量或容积的物质或制剂内的放射性活度，简称比活度，如Bq/g， Bq／ml等。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "放出一个α粒子的衰变是",
+      "options": [
+        "A.α衰变",
+        "B.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/~-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/~-.jpg' style='max-width:98%; width:auto;'>衰变",
+        "C.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/~+.jpg' style='max-width:98%; width:auto;'>衰变",
+        "D.γ衰变",
+        "E.电子俘获"
+      ],
+      "analysis": "核衰变时放出α粒子的衰变称为α衰变。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "带电粒子与原子的相互作用中，传递给轨道电子的能量不足以使原子电离，相互作用的结果是轨道电子运动到更高的壳层，这个过程被称为",
+      "options": [
+        "A.湮灭辐射",
+        "B.激发",
+        "C.电离",
+        "D.次电离",
+        "E.原电离"
+      ],
+      "analysis": "带电粒子与原子的相互作用中，传递给轨道电子的能量不足以使原子电离，相互作用的结果是轨道电子运动到更高的壳层，即原子激发。这个过程被称为激发。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "消化系统核医学中的非影像学方法不包括",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/SB13.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/SB13.jpg' style='max-width:98%; width:auto;'>C或<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/SB14.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/SB14.jpg' style='max-width:98%; width:auto;'>C标记尿素呼气试验诊断幽门螺杆菌感染",
+        "B.胃排空试验",
+        "C.标记乳糖试验测定肠道转运时间",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/SB14.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/SB14.jpg' style='max-width:98%; width:auto;'>C标记的脂肪实验判断肠道吸收障碍",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/SB14.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_核医学/images/SB14.jpg' style='max-width:98%; width:auto;'>C标记的碳水化合物实验判断肠道吸收障碍"
+      ],
+      "analysis": "胃排空试验是显像方法。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "显像前必须认真阅读申请单的目的是",
+      "options": [
+        "A.保证剂量准确",
+        "B.确保检查项目正确",
+        "C.确保检查安全",
+        "D.确保结果可靠",
+        "E.了解患者病情严重程度"
+      ],
+      "analysis": "临床医生对核医学检查可能不了解或不准确，核医学的医师必须认真阅读申请单，确保检查项目正确。",
+      "answer": "B"
+    }
+  ]
+}

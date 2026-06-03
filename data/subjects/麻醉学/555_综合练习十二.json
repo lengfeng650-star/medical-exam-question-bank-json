@@ -1,0 +1,74 @@
+{
+  "id": "555",
+  "title": "综合练习十二",
+  "total": 5,
+  "chapter_total": 101,
+  "actual_total": 101,
+  "questions": [
+    {
+      "index": 1,
+      "title": "嗜铬细胞瘤术前准备最常用的药物是(  )",
+      "options": [
+        "A.钙通道阻滞剂",
+        "B.硝普钠",
+        "C.抗高血压药",
+        "D.α受体阻滞剂",
+        "E.尼卡地平"
+      ],
+      "analysis": "由于手术中的精神紧张、创伤刺激、肿瘤部位的挤压均可诱发儿茶酚胺的释放，出现严重的高血压危象，因此，不论哪一型嗜铬细胞瘤，术前准备或治疗中均会用到肾上腺素受体阻滞药，目的是调节和维持围手术期循环系统的稳定。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "麻醉与手术期间影响肝功能的最主要因素是(  )",
+      "options": [
+        "A.肝门静脉压降低",
+        "B.肝动脉压降低",
+        "C.肝血管收缩",
+        "D.肝血流量减少",
+        "E.全身血压下降"
+      ],
+      "analysis": "手术对肝功能的影响往往较麻醉更为显著，主要原因是影响肝血流，使肝血流量减少，而单纯血压降低或血管收缩可通过血管扩张和血压升高代偿，不至明显影响肝功能。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "肘窝处静脉注射硫喷妥钠麻醉时立即出现上肢剧烈烧灼痛、皮肤苍白、脉搏消失，下列哪种措施不是有效方法",
+      "options": [
+        "A.原注射点注射普鲁卡因、罂粟碱或妥拉唑林",
+        "B.静注甘露醇",
+        "C.肝素治疗",
+        "D.臂丛或星状神经节阻滞",
+        "E.静脉注射肾上腺皮质激素"
+      ],
+      "analysis": "硫喷妥钠误注入动脉时应迅速应用普鲁卡因，罂粟碱等解除动脉痉挛，改善局部血液循环。肝素有利于预防和治疗血栓形成。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "关于颈丛阻滞，以下哪项错误(  )",
+      "options": [
+        "A.颈深丛与颈浅丛均属感觉神经丛",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-001.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-001.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-002.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-002.jpg' style='max-width:98%; width:auto;'>",
+        "D.甲状腺手术应同时阻滞双侧颈浅丛和颈深丛",
+        "E.颈丛阻滞最易发生喉上神经阻滞"
+      ],
+      "analysis": "甲状腺手术常在C4一点法行双侧颈浅丛、一侧颈深丛阻滞。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "TURP手术要求麻醉平面达到",
+      "options": [
+        "A.T8",
+        "B.L1",
+        "C.T10",
+        "D.S5",
+        "E.T6"
+      ],
+      "analysis": "麻醉平面达到T10足够。",
+      "answer": "C"
+    }
+  ]
+}

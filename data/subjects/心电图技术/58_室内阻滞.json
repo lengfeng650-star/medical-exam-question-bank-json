@@ -1,0 +1,74 @@
+{
+  "id": "58",
+  "title": "室内阻滞",
+  "total": 5,
+  "chapter_total": 29,
+  "actual_total": 29,
+  "questions": [
+    {
+      "index": 1,
+      "title": "左前分支阻滞可引起",
+      "options": [
+        "A.Ⅲ导联q波变深",
+        "B.Ⅰ导联S波加深",
+        "C.aVL导联R波增高",
+        "D.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>导联S波变浅",
+        "E.以上都不对"
+      ],
+      "analysis": "左前分支阻滞时，QRS综合向量指向左上方，引起aVL导联R波增高。需要注意的是，左前分支阻滞可引起胸导联R波递增不良，表现为：V5、V6导联S波加深(受QRS终末向上向量的影响)，易误认为合并有右心室肥大；偶尔V、V导联呈QS型(受QRS初始向下向量的影响)，易误认为合并有前间壁心肌梗死。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "Cabrera征是指",
+      "options": [
+        "A.Ⅰ、aVL、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>导联出现Q波",
+        "B.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/2.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>导联S波有宽而深的切迹(≥0.04s)",
+        "C.Ⅰ、aVL、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>导联R波有宽而深的切迹(≥0.04s)",
+        "D.Ⅲ和aVF导联出现Q波",
+        "E.aVF导联Q波时限>50ms"
+      ],
+      "analysis": "完全性左束支阻滞时，若V～V导联S波有宽而深的切迹(≥0.04s)称为Cabrera征，提示可能合并心肌梗死。若Ⅰ、aVL、V、V导联R波有宽而深的切迹(≥0.04s)，称为Chapman征，其意义与Cabrera征相同。选项A～E列出的心电图特征均提示左束支阻滞可能合并心肌梗死。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "3相束支阻滞是指",
+      "options": [
+        "A.束支不应期病理性延长，小于窦性PP间距，在一般心率下显示的束支阻滞",
+        "B.束支不应期病理性延长，大于窦性PP间距，在一般心率下显示的束支阻滞",
+        "C.激动出现太早，遇束支生理不应期而形成的束支阻滞",
+        "D.束支的不应期病理性延长，但小于PP间距，在心率减慢时出现的束支阻滞",
+        "E.束支的不应期病理性延长，但小于PP间距，仅在心率增快时出现的束支阻滞"
+      ],
+      "analysis": "3相束支阻滞，又称为快频率依赖性束支阻滞，是指束支的不应期已有病理性延长，但小于PP间距，平时不出现束支阻滞，仅在心率增快时(PP间距小于束支有效不应期)时出现束支阻滞。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "以下为完全性右束支阻滞的特征性心电图表现，但应除外",
+      "options": [
+        "A.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>或V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/2.jpg' style='max-width:98%; width:auto;'>导联QRS波群呈rsR′型",
+        "B.Ⅰ、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>导联S波增宽",
+        "C.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/2.jpg' style='max-width:98%; width:auto;'>导联T波倒置",
+        "D.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联R峰时间>0.05s",
+        "E.Ⅰ、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>导联T波方向与QRS波群主波方向相反"
+      ],
+      "analysis": "完全性右束支阻滞时Ⅰ、V、V导联T波的方向与终末S波的方向相反，仍为直立。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "对诊断右束支阻滞最有价值的心电图表现是",
+      "options": [
+        "A.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联可见rsR′波",
+        "B.电轴右偏",
+        "C.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联QRS波群呈rsR′型，Ⅰ、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>导联S波增宽",
+        "D.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联R峰时间>0.05s",
+        "E.QRS波群时限≥0.12s"
+      ],
+      "analysis": "右束支阻滞时，心室除极仍始于室间隔中部，自左向右除极，接着通过普肯耶纤维正常快速激动左室，最后通过缓慢的心室肌传导激动右室。因此QRS波群前半部接近正常，主要表现在QRS波群后半部时间延迟、形态发生改变。因而最具特征性的改变是V或V导联QRS波群呈rsR′型或M型，Ⅰ、V、V导联S波增宽而有切迹。",
+      "answer": "C"
+    }
+  ]
+}

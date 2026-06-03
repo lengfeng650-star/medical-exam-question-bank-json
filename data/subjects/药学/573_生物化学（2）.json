@@ -1,0 +1,74 @@
+{
+  "id": "573",
+  "title": "生物化学（2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "体内一碳单位的载体是",
+      "options": [
+        "A.叶酸",
+        "B.二氢叶酸",
+        "C.四氢叶酸",
+        "D.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/XB12.jpg' style='max-width:98%; width:auto;'>",
+        "E.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/XB6.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "一碳单位是指代谢过程中含有一个碳原子的基团，如甲基、亚甲基等，在嘌呤、嘧啶合成及氨基酸互变中起重要作用。四氢叶酸（THF）是叶酸的活性形式，作为一碳单位的直接载体，结合并转移这些基团。叶酸本身无活性，需还原为四氢叶酸；二氢叶酸是还原中间产物；维生素B12参与甲基四氢叶酸的甲基转移；维生素B6主要作为氨基酸代谢酶的辅酶。因此，体内一碳单位的载体是四氢叶酸。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "别嘌呤醇治疗痛风症是因为能抑制",
+      "options": [
+        "A.腺苷脱氢酶",
+        "B.尿酸脱氢酶",
+        "C.黄嘌呤氧化酶",
+        "D.鸟嘌呤脱氢酶",
+        "E.核苷磷酸化酶"
+      ],
+      "analysis": "别嘌呤醇是治疗痛风症的关键药物，其作用机制主要是抑制黄嘌呤氧化酶。在嘌呤代谢过程中，黄嘌呤氧化酶负责催化次黄嘌呤转化为黄嘌呤，并进一步催化黄嘌呤转化为尿酸。通过抑制该酶，别嘌呤醇能有效减少尿酸的生成，从而降低血液中尿酸水平，预防尿酸盐沉积和痛风发作。其他选项中，腺苷脱氢酶、尿酸脱氢酶、鸟嘌呤脱氢酶和核苷磷酸化酶均非别嘌呤醇的作用靶点，因此正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "比较RNA与DNA的组成，下列选项正确的是",
+      "options": [
+        "A.戊糖相同，部分碱基不同",
+        "B.戊糖不同，碱基相同",
+        "C.戊糖相同，部分碱基相同",
+        "D.戊糖不同，部分碱基不同",
+        "E.DNA中含有大量的U，RNA中含有大量的T"
+      ],
+      "analysis": "RNA与DNA在组成上主要有两点区别：一是戊糖不同，DNA中的戊糖为脱氧核糖，RNA中的戊糖为核糖；二是碱基部分不同，DNA的碱基包括腺嘌呤（A）、鸟嘌呤（G）、胞嘧啶（C）和胸腺嘧啶（T），而RNA的碱基为A、G、C和尿嘧啶（U）。因此，两者戊糖不同，且碱基中T和U不同，但A、G、C相同，即部分碱基不同。选项A、B、C的戊糖描述错误；选项E将DNA和RNA的碱基U和T混淆。故正确答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "糖异生的主要场所是",
+      "options": [
+        "A.线粒体和微粒体",
+        "B.微粒体和细胞核",
+        "C.溶酶体和细胞核",
+        "D.细胞液和线粒体",
+        "E.核蛋白体和细胞核"
+      ],
+      "analysis": "糖异生是将非糖物质（如乳酸、甘油、生糖氨基酸）转化为葡萄糖的过程，主要发生于肝脏和肾脏。该过程的关键步骤涉及细胞液和线粒体两个亚细胞结构：丙酮酸首先在线粒体中由丙酮酸羧化酶催化生成草酰乙酸；草酰乙酸随后以苹果酸或天冬氨酸形式转运至细胞液，在细胞液中经磷酸烯醇式丙酮酸羧激酶等酶作用逐步转化为葡萄糖。因此，糖异生需要线粒体和细胞液的协同完成，D选项正确。其他选项如微粒体、细胞核、溶酶体或核蛋白体均不参与糖异生的主要反应。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "HbO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' style='max-width:98%; width:auto;'>解离曲线是S形的原因是",
+      "options": [
+        "A.Hb含有Fe<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "B.Hb含有血红素",
+        "C.Hb属于变构蛋白",
+        "D.Hb能与CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' style='max-width:98%; width:auto;'>结合和解离",
+        "E.Hb能与O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' style='max-width:98%; width:auto;'>结合和解离"
+      ],
+      "analysis": "一个氧分子与Hb亚基结合后可引起亚基构象变化，称为变构效应，小分子O称为变构剂，Hb 则称为变构蛋白。Hb中第一个亚基与O结合后，促进第二、三亚基与O结合，当前三亚基与O结合后，又大大促进第四亚基与O结合。",
+      "answer": "C"
+    }
+  ]
+}

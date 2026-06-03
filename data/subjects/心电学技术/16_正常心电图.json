@@ -1,0 +1,74 @@
+{
+  "id": "16",
+  "title": "正常心电图",
+  "total": 5,
+  "chapter_total": 67,
+  "actual_total": 67,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在标准心电图纸速(25mm／s)的情况下，测相邻两个R-R之间的大格数为8大格，其心率为",
+      "options": [
+        "A.30次／分",
+        "B.33.3次／分",
+        "C.37.5次／分",
+        "D.42.8次／分",
+        "E.50次／分"
+      ],
+      "analysis": "在标准心电图纸速(25mm／s)的情况下，根据相邻R-R(或P-P)间距之间的大格数可以快速判断心率。应该牢记：R-R(或P-P)间距为1个大格的心率为300次／分，2个大格为150次／分，3个大格为100次／分，4个大格为75次／分，5个大格为60次／分，6个大格为50次／分，7个大格为42.8次／分(约43次／分)，8个大格为37.5次／分(约38次／分)，9个大格为33.3次／分(约33次／分)，10个大格为30次／分。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "属于R波递增不良的是",
+      "options": [
+        "A.胸导联R波振幅逐渐降低",
+        "B.过渡区位于V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/2.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/4.jpg' style='max-width:98%; width:auto;'>导联",
+        "C.过渡区位于V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/5.jpg' style='max-width:98%; width:auto;'>或V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/6.jpg' style='max-width:98%; width:auto;'>导联",
+        "D.胸导联R波振幅逐渐升高",
+        "E.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/5.jpg' style='max-width:98%; width:auto;'>导联R波振幅超过V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/6.jpg' style='max-width:98%; width:auto;'>导联R波"
+      ],
+      "analysis": "选项A为R波逆向递增，选项B、D、E为正常R波递增。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "关于正常人PR段的表述，不正确的是",
+      "options": [
+        "A.PR段常呈等电位",
+        "B.正常人PR段亦可向P波相反方向偏移",
+        "C.抬高通常&lt;0.05mV",
+        "D.压低通常&lt;0.08mV",
+        "E.心率加快不会引起PR段偏移"
+      ],
+      "analysis": "正常PR段通常呈等电位，亦可向P波相反的方向偏移。正常人PR段抬高通常&lt;0.05mV，压低通常&lt;0.08mV。心率加快可引起PR段偏移。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "幼稚型T波是指",
+      "options": [
+        "A.健康人V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/3.jpg' style='max-width:98%; width:auto;'>或V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/4.jpg' style='max-width:98%; width:auto;'>导联T波倒置",
+        "B.健康青年人V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/1.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(心电学技术)/images/3.jpg' style='max-width:98%; width:auto;'>导联T波倒置",
+        "C.左胸导联出现T波倒置",
+        "D.Ⅲ导联出现T波倒置",
+        "E.aVL导联出现T波倒置"
+      ],
+      "analysis": "幼稚型T波是指健康青年人V～V导联T波倒置。中胸导联V(或V)导联T波倒置称孤立性T波倒置，属于一种正常变异。健康人Ⅲ导联或aVL导联可出现T波倒置。左胸导联出现T波倒置一般为异常表现。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "正常人一般U波的振幅是同导联T波振幅的",
+      "options": [
+        "A.5%～10%",
+        "B.5%～20%",
+        "C.10%～20%",
+        "D.5%～25%",
+        "E.10%～25%"
+      ],
+      "analysis": "一般U波振幅为同导联T波振幅的5%～25%，最大的U波常出现在V导联和V导联，振幅有时可达0.2～0.3mV。",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "463",
+  "title": "外科病人的体液失调（四）",
+  "total": 5,
+  "chapter_total": 29,
+  "actual_total": 29,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下哪个不是低钾血症的心电图表现",
+      "options": [
+        "A.T波变宽",
+        "B.出现U波",
+        "C.高而尖的T波",
+        "D.T波双向",
+        "E.Q-T间期延长"
+      ],
+      "analysis": "低钾血症典型的心电图表现是：早期出现T波降低、变平或倒置，随后出现ST段降低、Q-T间期延长和U波。出现高而尖的T波是高钾血症的典型心电图表现。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "维持细胞外液渗透压的阳离子主要是",
+      "options": [
+        "A.Mg<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "B.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "C.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "D.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "E.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/~+.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "细胞外液渗透压主要由电解质维持，其中阳离子以钠离子（Na⁺）为主。钠离子是细胞外液中最丰富的阳离子，浓度约为140 mmol/L，占细胞外液阳离子总量的90%以上，对维持血浆晶体渗透压和细胞外液容量起决定性作用。钾离子（K⁺）主要分布于细胞内液，维持细胞内渗透压；镁离子（Mg²⁺）和钙离子（Ca²⁺）虽参与神经肌肉功能等生理过程，但对渗透压的影响较小；氢离子（H⁺）则主要与酸碱平衡相关。因此，维持细胞外液渗透压的阳离子主要是Na⁺。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "肾脏调节酸碱平衡的机制中，不包括以下哪一项",
+      "options": [
+        "A.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'>-Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'>交换",
+        "B.HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjianXB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjianXB3.jpg' style='max-width:98%; width:auto;'>重吸收",
+        "C.分泌NH3与H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'>结合成NH4<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'>排出",
+        "D.分泌HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjianXB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjianXB3.jpg' style='max-width:98%; width:auto;'>",
+        "E.尿的酸化排H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "肾脏重吸收HCO，不能分泌HCO。故答案应选D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "急性腹膜炎时发生麻痹性肠梗阻，因呕吐致病人缺水，属于(   )",
+      "options": [
+        "A.高渗性缺水",
+        "B.低渗性缺水",
+        "C.等渗性缺水",
+        "D.原发性缺水",
+        "E.继发性缺水"
+      ],
+      "analysis": "腹膜因为受到刺激，引起反射性呕吐，吐出物为胃内容物。麻痹性肠梗阻时可吐出胆汁、粪水样内容物。此时，水、钠成比例地丧失，血清钠仍在正常范围，细胞外液的渗透压保持正常。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "肾脏调节酸碱平衡的机制中，不包括以下哪一项",
+      "options": [
+        "A.A.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'> -Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'> 交换",
+        "B.B.HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjianXB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjianXB3.jpg' style='max-width:98%; width:auto;'>重吸收",
+        "C.C.分泌NH3与H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'>结合成NH4<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'>排出",
+        "D.D.分泌HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjianXB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjianXB3.jpg' style='max-width:98%; width:auto;'>",
+        "E.E.尿的酸化排H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_外科/images/SBjia.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "肾脏在维持酸碱平衡时主要通过以下机制：一、通过H⁺-Na⁺交换分泌H⁺，同时重吸收Na⁺；二、重吸收HCO₃⁻以保持血浆碱储备；三、分泌NH₃与H⁺结合为NH₄⁺排出，增强H⁺的排泄能力；四、通过尿的酸化主动排H⁺，降低尿液pH。这些过程协同作用，调节体内H⁺浓度和HCO₃⁻水平。选项D“分泌HCO₃⁻”并非肾脏调节酸碱平衡的机制，因为正常情况下肾脏以重吸收HCO₃⁻为主，分泌HCO₃⁻会导致碱丢失，反而可能破坏酸碱稳态。因此，D项不包括在内。",
+      "answer": "D"
+    }
+  ]
+}

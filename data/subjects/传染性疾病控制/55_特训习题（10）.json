@@ -1,0 +1,74 @@
+{
+  "id": "55",
+  "title": "特训习题（10）",
+  "total": 5,
+  "chapter_total": 79,
+  "actual_total": 79,
+  "questions": [
+    {
+      "index": 1,
+      "title": "已知甲地正常成年男子的红细胞数均数为480万/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_传染性疾病控制/images/~3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_传染性疾病控制/images/~3.jpg' style='max-width:98%; width:auto;'>，标准差为41.0万/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_传染性疾病控制/images/~3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_传染性疾病控制/images/~3.jpg' style='max-width:98%; width:auto;'>。现从该地随机抽取10名正常成年男子，测得其红细胞数均数为458.8万/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_传染性疾病控制/images/~3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_传染性疾病控制/images/~3.jpg' style='max-width:98%; width:auto;'>，标准差为47.17万/mm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_传染性疾病控制/images/~3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_传染性疾病控制/images/~3.jpg' style='max-width:98%; width:auto;'>。两均数不同的主要原因是",
+      "options": [
+        "A.个体差异",
+        "B.抽样误差",
+        "C.总体均数不同",
+        "D.测量误差和个体差异",
+        "E.抽样误差和总体均数不同"
+      ],
+      "analysis": "由于抽取的样本量相对于总体来说太小，因此两均数不同的主要原因是个体差异",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "某克山病区测得11例克山病患者和14名健康人的血磷值，想要通过假设检验了解两者的血磷值是否不同，首先应考虑",
+      "options": [
+        "A.用t检验",
+        "B.用μ检验",
+        "C.用非参数检验",
+        "D.用t检验或非参数检验均可",
+        "E.资料符合t检验、μ检验或非参数检验的条件"
+      ],
+      "analysis": "想要通过假设检验了解两者的血磷值是否不同，首先应考虑资料是否符合 t检验，一般血磷值是符合正态分布的",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "计算某年某地新婚妇女某项卫生知识的知晓率，分母为",
+      "options": [
+        "A.该地所有妇女数",
+        "B.该地平均人口数",
+        "C.该地所有新婚妇女数",
+        "D.该地所有育龄妇女数",
+        "E.该地18岁以上的所有妇女数"
+      ],
+      "analysis": "计算某年某地新婚妇女某项卫生知识的知晓率，分母为该地所有新婚妇女数",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "配对样本差值的WilCoxon符号秩和检验，确定P值的方法为",
+      "options": [
+        "A.T越大，P越大",
+        "B.T越大，P越小",
+        "C.T值在界值范围内，P小于相应的α",
+        "D.T值在界值范围内，P大于相应的α",
+        "E.T值就是U值，查U界值表"
+      ],
+      "analysis": "配对样本差值的Wilcoxon符号秩和检验，确定P值的方法为T值在界值范围内，P大于相应的α",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "乙型肝炎患者血清中，检出抗-HBs，说明",
+      "options": [
+        "A.肝炎病毒在体内复制",
+        "B.获得免疫，疾病已恢复",
+        "C.病毒变异，仅查出抗-HBs",
+        "D.免疫耐受，病情迁延不愈",
+        "E.血清中可同时检出HBsg"
+      ],
+      "analysis": "乙型肝炎患者血清中检出抗-HBs，说明获得免疫，疾病已恢复",
+      "answer": "B"
+    }
+  ]
+}

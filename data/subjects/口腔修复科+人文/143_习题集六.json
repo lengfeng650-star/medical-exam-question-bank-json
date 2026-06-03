@@ -1,0 +1,74 @@
+{
+  "id": "143",
+  "title": "习题集六",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，男，50岁，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/ML_20160316_34.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/ML_20160316_34.jpg' style='max-width:98%; width:auto;'>因根尖周炎行根管治疗，2周后铸造冠修复，4个月后出现咬合痛。检查时发现叩痛（＋），牙无松动，X线牙片显示根充物距根尖3mm，根尖区有阴影3mm×3mm，患牙与邻牙接触紧密。最可能导致疼痛的原因是",
+      "options": [
+        "A.牙髓炎",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/yahe.jpg' style='max-width:98%; width:auto;'>创伤",
+        "C.根尖周炎",
+        "D.成人牙周炎",
+        "E.食物嵌塞"
+      ],
+      "analysis": "修复体戴用一段时间后出现咬合痛及处理修复体戴用一段时间后出现咬合痛，应结合触诊、叩诊和X线片检查，确定是否有创伤性牙周炎、根尖周炎、根管侧穿、外伤性或病理性根折等。然后再做针对病因的治疗，如调、牙周治疗或拆除重做和拔牙等。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "舌杆的宽度约",
+      "options": [
+        "A.3mm",
+        "B.4mm",
+        "C.5mm",
+        "D.6mm",
+        "E.7mm"
+      ],
+      "analysis": "舌杆：位于下颌舌侧龈缘与舌系带或黏膜皱襞之间,宽度4～5mm。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "女，50岁，半个月前戴可摘局部义齿，近两天感腭部疼痛。查：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/ML_20160316_37.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/ML_20160316_37.jpg' style='max-width:98%; width:auto;'>缺失，支架式可摘局部义齿修复，取下义齿后可见腭杆处有压痕，未见其他异常。引起腭部疼痛最可能的原因是",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔修复科/images/yahe.jpg' style='max-width:98%; width:auto;'>力过大",
+        "B.腭杆与黏膜贴合过紧",
+        "C.腭杆不光滑",
+        "D.腭杆过宽",
+        "E.患者耐受力差"
+      ],
+      "analysis": "后腭杆与黏膜轻轻接触，在杆和黏膜之间可留有一定间隙，以免义齿下沉时，压迫黏膜而造成创伤和疼痛。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "某无牙颌患者，牙槽嵴丰满，双侧上颌结节突向颊侧、倒凹明显。正确的处理方法是",
+      "options": [
+        "A.患者自行按摩，使骨质吸收",
+        "B.使义齿旋转就位",
+        "C.手术去除倒凹较大一侧的骨突",
+        "D.基托组织面缓冲",
+        "E.缩小此处基托伸展范围"
+      ],
+      "analysis": "上颌结节，结节过度增生形成较大的骨性倒凹。对双侧上颌结节肥大的情况，常常只需修整一侧上颌结节，解决妨碍义齿就位的问题即可。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "衡量一个牙是否是良好基牙的最重要的指针是",
+      "options": [
+        "A.牙槽骨密度",
+        "B.牙槽骨高度",
+        "C.牙周膜面积",
+        "D.牙根长度",
+        "E.牙根数目"
+      ],
+      "analysis": "临床上，常用牙周膜面积大小来衡量是否为良好基牙。牙周膜面积与牙根的长短、数目和形态有关，牙根长而粗大或多根牙，则牙周膜面积大，其支持能力也大。",
+      "answer": "C"
+    }
+  ]
+}

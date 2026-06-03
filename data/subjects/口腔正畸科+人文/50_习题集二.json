@@ -1,0 +1,74 @@
+{
+  "id": "50",
+  "title": "习题集二",
+  "total": 5,
+  "chapter_total": 137,
+  "actual_total": 137,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，男，10岁，替牙<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>，磨牙远中关系，覆<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>覆盖Ⅲ度，上下牙弓Ⅰ度拥挤，上颌位置正常，下颌后缩，此病人最好采用的矫治器是",
+      "options": [
+        "A.方丝弓矫治器",
+        "B.Begg矫治器",
+        "C.功能性矫治器",
+        "D.活动矫治器",
+        "E.直丝弓矫治器"
+      ],
+      "analysis": "发育期下颌后缩儿童使用功能性矫治器刺激下颌的发育。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "对于导致扭转牙复发最有可能的是",
+      "options": [
+        "A.牙槽嵴组",
+        "B.水平组",
+        "C.斜行组",
+        "D.根尖组",
+        "E.根间组"
+      ],
+      "analysis": "对于导致扭转牙复发最有可能的是牙槽嵴组，其功能是将牙齿向牙槽窝内牵引，对抗侧方力量，保持牙齿直立。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "男，15岁，恒牙列，安氏Ⅱ类1分类，拔除4个双尖牙、固定矫治器内收前牙时使用Ⅱ类牵引的目的是",
+      "options": [
+        "A.保护下前牙的支抗",
+        "B.保护上前牙的支抗",
+        "C.保护下后牙的支抗",
+        "D.保护上后牙的支抗",
+        "E.舌倾下前牙"
+      ],
+      "analysis": "安氏Ⅱ类1分类，拔除4个双尖牙、上颌需要强支抗，下颌中度支抗，内收前牙时使用Ⅱ类牵引保护上后牙的支抗。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下面属于头影测量基准平面的是",
+      "options": [
+        "A.腭平面",
+        "B.下颌平面",
+        "C.全颅底平面",
+        "D.前颅底平面",
+        "E.下颌支平面"
+      ],
+      "analysis": "头影测量基准平面的是前颅底平面S-N，眶耳平面和BOLTON平面。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "以下不属于上颌标志点的是",
+      "options": [
+        "A.P点",
+        "B.A点",
+        "C.Or点",
+        "D.ANS点",
+        "E.UI点"
+      ],
+      "analysis": "P点为耳点，即外耳道最上点，属于颅部标志点。",
+      "answer": "A"
+    }
+  ]
+}

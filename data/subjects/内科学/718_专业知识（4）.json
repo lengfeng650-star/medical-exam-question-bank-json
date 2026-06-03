@@ -1,0 +1,74 @@
+{
+  "id": "718",
+  "title": "专业知识（4）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于流行性感冒下列哪项说法不正确",
+      "options": [
+        "A.流感病毒为DNA病毒",
+        "B.起病急，潜伏期1～3天",
+        "C.抗原变异是流感病毒独特的和最显著的特征",
+        "D.呼吸道症状轻微而全身中毒症状明显",
+        "E.临床分为单纯型，胃肠型，肺炎型和中毒型"
+      ],
+      "analysis": "流感病毒属正黏病毒科，为RNA病毒。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "以下哪一项体征高度提示多发性硬化",
+      "options": [
+        "A.不对称性痉挛性轻偏瘫",
+        "B.视力障碍",
+        "C.核间性眼肌麻痹",
+        "D.Charcot三主征",
+        "E.Lhermitte征"
+      ],
+      "analysis": "核间性眼肌麻痹高度提示多发性硬化；Charcot三主征仅见于部分晚期多发性硬化患者；Lhermitte征是因屈颈时脊髓局部的牵拉力和压力升高、脱髓鞘的脊髓颈段后索受激惹所致。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "肺结核经充分化疗后，如空洞存在，洞壁为很菲薄的囊泡样空洞，痰菌应连续阴性多长时间才为'开放菌阴综合征'",
+      "options": [
+        "A.6个月以上",
+        "B.9个月以上",
+        "C.12个月以上",
+        "D.18个月以上",
+        "E.24个月以上"
+      ],
+      "analysis": "痰菌应连续阴性2年才为'开放菌阴综合征'。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "治疗ARDS应用保护性通气策略的原则是",
+      "options": [
+        "A.应用合适的潮气量，维持PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>在正常水平",
+        "B.应用小潮气量，选择'最佳PEEP'",
+        "C.用较低的潮气量，防止过度通气",
+        "D.吸入纯氧",
+        "E.用反比通气模式"
+      ],
+      "analysis": "ARDS时大量的肺泡塌陷导致肺容积明显减少，故需使用小潮气量，同时为使闭陷的小气道和肺泡再开放需应用合适的PEEP。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列可以引起血间接胆红素升高的是",
+      "options": [
+        "A.缺铁性贫血",
+        "B.慢性病性贫血",
+        "C.铁粒幼细胞贫血",
+        "D.巨幼细胞贫血",
+        "E.再生障碍性贫血"
+      ],
+      "analysis": "无效红细胞生成。",
+      "answer": "D"
+    }
+  ]
+}

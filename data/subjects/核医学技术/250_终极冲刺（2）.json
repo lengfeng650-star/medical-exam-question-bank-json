@@ -1,0 +1,74 @@
+{
+  "id": "250",
+  "title": "终极冲刺（2）",
+  "total": 5,
+  "chapter_total": 69,
+  "actual_total": 69,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，男，78岁，既往高血压、前列腺增生、肾功能不全病史，再发颜面水肿6天，盆腔MRI和泌尿系彩超示：双肾轻巾度积水，双侧输尿管扩张，双侧输尿管下段梗阻，前列腺癌可疑。血肾功能：BUN19.16mmol/L，Cr779.1μmol／L，抗感染、护肾、血透析、双肾微造瘘治疗后，但左肾造瘘管引流不畅，肾功能好转：BUN14.01mmol／L，Cr259.2mmol／L。选用何种核医学检查来对患者进行辅助诊断",
+      "options": [
+        "A.肾静态显像",
+        "B.膀胱尿反流显像",
+        "C.阴囊显像",
+        "D.肾上腺髓质显像",
+        "E.肾动态显像"
+      ],
+      "analysis": "3.已经用多种其他的影像技术对患者进行了初步的诊断。了解了梗阻的部位及积水的程度，现选用Tc-DTPA进行肾动态显像就是为了了解两个肾脏各自的滤过功能，以确定治疗的最佳方案。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "患者，男，78岁，既往高血压、前列腺增生、肾功能不全病史，再发颜面水肿6天，盆腔MRI和泌尿系彩超示：双肾轻巾度积水，双侧输尿管扩张，双侧输尿管下段梗阻，前列腺癌可疑。血肾功能：BUN19.16mmol/L，Cr779.1μmol／L，抗感染、护肾、血透析、双肾微造瘘治疗后，但左肾造瘘管引流不畅，肾功能好转：BUN14.01mmol／L，Cr259.2mmol／L。常用的显像剂为",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-MAA",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-MDP",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-DMSA",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-DTPA",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_核医学技术/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-MIBI"
+      ],
+      "analysis": "3.已经用多种其他的影像技术对患者进行了初步的诊断。了解了梗阻的部位及积水的程度，现选用Tc-DTPA进行肾动态显像就是为了了解两个肾脏各自的滤过功能，以确定治疗的最佳方案。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "患者，男，78岁，既往高血压、前列腺增生、肾功能不全病史，再发颜面水肿6天，盆腔MRI和泌尿系彩超示：双肾轻巾度积水，双侧输尿管扩张，双侧输尿管下段梗阻，前列腺癌可疑。血肾功能：BUN19.16mmol/L，Cr779.1μmol／L，抗感染、护肾、血透析、双肾微造瘘治疗后，但左肾造瘘管引流不畅，肾功能好转：BUN14.01mmol／L，Cr259.2mmol／L。为该患者选择该显像的目的为",
+      "options": [
+        "A.了解肾积水程度",
+        "B.排除占位病变",
+        "C.确诊前列腺病变",
+        "D.确定梗阻部位",
+        "E.了解分肾功能"
+      ],
+      "analysis": "3.已经用多种其他的影像技术对患者进行了初步的诊断。了解了梗阻的部位及积水的程度，现选用Tc-DTPA进行肾动态显像就是为了了解两个肾脏各自的滤过功能，以确定治疗的最佳方案。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "心肌灌注显像时可出现下列情况：第1种情况，运动负荷局部放射性稀疏、缺损，静息时放射性分布正常。第2种情况，运动负荷局部放射性稀疏、缺损，静息时放射性无变化。第3种情况，运动负荷局部放射性稀疏、缺损，静息时放射性分布部分恢复。第4种情况，运动负荷局部放射性弥漫不均，静息时放射性分布弥漫不均。第5种情况，运动负荷局部放射性正常，静息时放射性分布稀疏、缺损。第1种情况多见于",
+      "options": [
+        "A.心肌梗死",
+        "B.瓣膜病",
+        "C.心肌梗死+心肌缺血",
+        "D.心肌病或心肌炎",
+        "E.心肌缺血"
+      ],
+      "analysis": "人体心脏具有很强的储备功能，即使冠状动脉狭窄达到70%时，由于冠状动脉自身调节作用，在静息心肌灌注显像图上看不到血流降低；但是在冠状动脉狭窄达40%左右时，心脏的储备功能实际上已受损害，如果给患者一定量的运动负荷，正常的冠状动脉为适应心肌氧耗可增加其血流量达3～5倍，而有病变的冠状动脉血流量不能相应增加，导致局部心肌血流灌注不足和心肌氧供需的不平衡，这时在心肌灌注显像图上表现为放射性稀疏、缺损区。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "心肌灌注显像时可出现下列情况：第1种情况，运动负荷局部放射性稀疏、缺损，静息时放射性分布正常。第2种情况，运动负荷局部放射性稀疏、缺损，静息时放射性无变化。第3种情况，运动负荷局部放射性稀疏、缺损，静息时放射性分布部分恢复。第4种情况，运动负荷局部放射性弥漫不均，静息时放射性分布弥漫不均。第5种情况，运动负荷局部放射性正常，静息时放射性分布稀疏、缺损。第2种情况多见于",
+      "options": [
+        "A.心肌梗死+心肌缺血",
+        "B.瓣膜病",
+        "C.心肌缺血",
+        "D.心肌病或心肌炎",
+        "E.心肌梗死"
+      ],
+      "analysis": "心肌梗死时负荷与静息心肌显像图上见到同一部位均呈放射性缺损区，形态大小一致。",
+      "answer": "E"
+    }
+  ]
+}

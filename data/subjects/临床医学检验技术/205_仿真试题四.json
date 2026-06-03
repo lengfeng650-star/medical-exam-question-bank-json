@@ -1,0 +1,74 @@
+{
+  "id": "205",
+  "title": "仿真试题四",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "机体血清中镁大约是无机磷浓度的",
+      "options": [
+        "A.1／1",
+        "B.1／2",
+        "C.1／3",
+        "D.1／4",
+        "E.1／5"
+      ],
+      "analysis": "主要考查考生对磷、镁等元素的熟悉的程度",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "体液是指",
+      "options": [
+        "A.细胞内液",
+        "B.细胞外液",
+        "C.细胞外液和内液",
+        "D.组织液",
+        "E.血浆"
+      ],
+      "analysis": "本题考查体液的概念，人体内存在的液体称为体液，体液以细胞膜为界，可分为两大部分，在细胞内的体液叫做细胞内液；在细胞外的体液叫做细胞外液。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "下列哪些补体成分属于补体固有成分",
+      "options": [
+        "A.H因子",
+        "B.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/3.jpg' style='max-width:98%; width:auto;'>b",
+        "C.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/1.jpg' style='max-width:98%; width:auto;'>",
+        "D.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/4.jpg' style='max-width:98%; width:auto;'>结合蛋白",
+        "E.I因子"
+      ],
+      "analysis": "补体固有成分是指在体液中参与补体激活过程的各种补体成分，包括经典激活途径的C～C、甘露聚糖结合凝集素激活途径的MBL和丝氨酸蛋白酶、旁路途径的B因子和D因子等。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "表位又称为",
+      "options": [
+        "A.化学基因",
+        "B.抗原限制位",
+        "C.半抗原",
+        "D.独特位",
+        "E.抗原决定簇"
+      ],
+      "analysis": "抗原分子中能被抗体及T、B细胞抗原受体特异性识别的部位称为表位，亦称为抗原决定基或抗原决定簇。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "细胞抗凝系统是指",
+      "options": [
+        "A.血管内皮细胞",
+        "B.嗜碱粒细胞",
+        "C.单核-巨噬细胞系统",
+        "D.杆状核、分叶核中性粒细胞",
+        "E.肾小球旁细胞"
+      ],
+      "analysis": "细胞抗凝系统主要通过单核-巨噬细胞系统吞噬活化的凝血因子、光滑的血管内皮阻止血小板活化和纤维蛋白沉积、肝细胞及血管内皮细胞合成分泌抗凝物质来完成。",
+      "answer": "C"
+    }
+  ]
+}

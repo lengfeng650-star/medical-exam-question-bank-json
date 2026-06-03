@@ -1,0 +1,73 @@
+{
+  "id": "117",
+  "title": "内科专业知识（2）",
+  "total": 5,
+  "chapter_total": 79,
+  "actual_total": 79,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下与吸烟关系最密切的间质性肺疾病是:",
+      "options": [
+        "A.特发性肺纤维化(IPF)",
+        "B.结节病",
+        "C.过敏性肺炎",
+        "D.结缔组织病相关ILD",
+        "E.机化性肺炎"
+      ],
+      "analysis": "在各选项中，特发性肺纤维化（IPF）的发病与吸烟关系最为密切。多项研究表明，吸烟是IPF的重要危险因素，可增加患病风险并可能加速疾病进展（烟草烟雾中的有害物质可损伤肺间质上皮细胞，诱发炎症及纤维化）。而结节病的发病与免疫紊乱、遗传因素相关；过敏性肺炎多由吸入过敏原（如粉尘、真菌孢子）诱发；结缔组织病相关ILD与结缔组织病的自身免疫损伤相关；机化性肺炎多与感染、炎症后修复异常相关，吸烟均非其主要关联因素，故答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "CML的典型遗传学标志是?",
+      "options": [
+        "A.t(8;21)",
+        "B.t(15;17)",
+        "C.t(9;22)(q34;q11)",
+        "D.inv(16)",
+        "E.del(5q)"
+      ],
+      "analysis": "CML（慢性粒细胞白血病）的特征性遗传学标志是Ph染色体，由染色体易位t(9;22)(q34;q11)形成：9号染色体上的ABL1基因与22号染色体上的BCR基因融合，产生BCR-ABL1融合基因，编码异常酪氨酸激酶，驱动粒细胞异常增殖，是CML诊断的关键标志，也是靶向治疗（伊马替尼）的靶点。选项At(8;21)、Dinv(16)多见于急性髓系白血病（AML）；选项Bt(15;17)多见于急性早幼粒细胞白血病（APL）；选项Edel(5q)多见于骨髓增生异常综合征（MDS），故答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "女性,45岁,既往有10年间质性肺疾病病史,近6个月出现进行性呼吸困难,平时仅轻度活动(如上两层楼梯)即可明显气促。查体:双肺底闻及广泛Velcro啰音,无下肢水肿。动脉血气(空气):pH7.42,PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内科/images/XB2.jpg' style='max-width:98%; width:auto;'>62mmHg,PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内科/images/XB2.jpg' style='max-width:98%; width:auto;'>35mmHg。其低氧血症的主要机制是:",
+      "options": [
+        "A.分流增加",
+        "B.死腔通气增加",
+        "C.弥散障碍",
+        "D.通气不足",
+        "E.V/Q比例升高"
+      ],
+      "analysis": "间质性肺疾病（ILD）的核心病理改变是肺间质纤维化，导致肺泡-毛细血管膜增厚、弥散面积减少，其低氧血症的主要机制是弥散障碍。弥散障碍的特点是：运动时（如轻度活动）低氧血症加重（因运动时氧耗增加，而肺泡-毛细血管膜弥散效率下降，无法满足氧需求），静息时可能轻度低氧或正常；血气分析多表现为低氧血症，PaCO正常或降低（过度通气代偿），与该患者表现完全吻合。选项A（分流增加）多见于肺实变、肺不张；选项B（死腔通气增加）多见于慢性阻塞性肺疾病、肺栓塞；选项D（通气不足）多见于呼吸肌功能障碍、气道阻塞，表现为PaCO升高；选项E（V/Q比例升高）即死腔通气增加，与ILD机制不符，故答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "成人在海平面平静呼吸时,PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_内科/images/XB2.jpg' style='max-width:98%; width:auto;'>的正常参考范围是",
+      "options": [
+        "A.35-45mmHg",
+        "B.45-55mmHg",
+        "C.60-80mmHg",
+        "D.80-100mmHg",
+        "E.100-120mmHg"
+      ],
+      "analysis": "PaO（动脉血氧分压）是反映肺换气功能的核心指标，健康成年人在海平面、平静呼吸（吸入氧浓度FiO=0.21）时，正常参考范围为80-100mmHg。该数值随年龄增长会轻度下降（如80岁以上老人可降至70mmHg左右），但核心范围不变。选项A、B为严重低氧血症（呼吸衰竭）的表现；选项C为轻度低氧血症；选项E为吸入高浓度氧后的表现，均不符合正常参考范围，故答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "下列抗癫痫药物中,致畸性最高的药物是:",
+      "options": [
+        "A.卡马西平",
+        "B.左乙拉西坦",
+        "C.丙戊酸",
+        "D.拉莫三嗪"
+      ],
+      "analysis": "在临床常用抗癫痫药物中，丙戊酸的致畸风险最高，发生率约10%-20%，主要导致神经管畸形（如脊柱裂）、先天性心脏病、面部畸形等。其致畸机制可能与丙戊酸干扰叶酸代谢、影响胚胎发育相关。其他选项致畸风险显著较低：A.卡马西平、D.拉莫三嗪致畸率约2%-5%；B.左乙拉西坦致畸率&lt;2%，是妊娠期癫痫治疗的优选药物之一，故答案为C。",
+      "answer": "C"
+    }
+  ]
+}

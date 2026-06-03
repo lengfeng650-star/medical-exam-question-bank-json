@@ -1,0 +1,74 @@
+{
+  "id": "726",
+  "title": "通关特训（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，男，36岁。因头晕、乏力2个月来诊。检测RBC 1.4×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/SB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/SB12.jpg' style='max-width:98%; width:auto;'>/L，Hb 60g/L，血清叶酸68μmol/L，维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' style='max-width:98%; width:auto;'>44pmol/L。确诊为巨幼细胞性贫血。给予叶酸、维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' style='max-width:98%; width:auto;'>治疗1个月，Hb上升到90g/L；继续治疗2周后Hb仍在90g/L左右。此时应采取的处理措施是（　　）。",
+      "options": [
+        "A.加大叶酸、维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' style='max-width:98%; width:auto;'>剂量",
+        "B.继续使用叶酸、维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' style='max-width:98%; width:auto;'>治疗",
+        "C.停止叶酸、维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' style='max-width:98%; width:auto;'>治疗，检查贫血原因",
+        "D.继续原剂量叶酸、维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' style='max-width:98%; width:auto;'>治疗，加用铁剂",
+        "E.继续原剂量叶酸、维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/XB12.jpg' style='max-width:98%; width:auto;'>治疗，加用丙酸睾酮"
+      ],
+      "analysis": "该患者确诊为巨幼细胞性贫血，给予叶酸加维生素B治疗，1月后血红蛋白上升到90g/L，继续治疗2周后血红蛋白仍在90g/L左右波动，考虑合并缺铁性贫血，正确处理是继续原剂量叶酸、维生素B治疗，加用铁剂。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "患者女，32岁。近半年反复发热伴双手关节肿痛，甲周红斑，双下肢紫癜，实验室检查示血小板减少，尿蛋白阳性，补体降低，最可能的诊断是（　　）。",
+      "options": [
+        "A.类风湿关节炎",
+        "B.系统性红斑狼疮",
+        "C.血小板减少性紫癜",
+        "D.肾小球肾炎",
+        "E.血管炎"
+      ],
+      "analysis": "A项，类风湿关节炎常伴有晨僵，关节痛最常出现的部位为腕、掌指、近端指间关节，晚期出现关节畸形，可有类风湿结节，活动期患者血小板可增高，实验室检查RF明显提高，且可在疾病早期出现，如抗CCP抗体。C项，血小板减少性紫癜以血小板减少为特征，多无关节肿痛等表现。D项，肾小球肾炎以肾脏表现为主：蛋白尿、血尿、水肿、高血压等。E项，血管炎是指因血管壁炎症和坏死而导致多系统损害的一组自身免疫性疾病，临床表现主要取决于受累血管的类型和大小，常复杂多样、多脏器受累且无特异性。患者青年女性，多系统受累，皮肤改变特异性，提示SLE。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "对于过敏性紫癜肾炎的治疗，下列哪种说法不正确？（　　）",
+      "options": [
+        "A.有过敏症状者，可予抗过敏治疗",
+        "B.停用一切可疑的过敏药物及食物，避免接触可疑过敏原",
+        "C.即使肾脏病变轻微，也需予糖皮质激素联合细胞毒药物治疗",
+        "D.达到新月体肾炎诊断标准者，给予强化免疫抑制疗法",
+        "E.终末期肾衰者可予透析及肾移植治疗"
+      ],
+      "analysis": "过敏性紫癜肾炎的治疗：①避免接触过敏原，抗过敏治疗；②肾脏病变轻微，一过性尿检异常者，无需特殊治疗；③表现为肾病综合征者，可应用类固醇激素联合细胞毒药物治疗；④达到新月体性肾炎诊断标准者，按照急进性肾炎给予强化免疫抑制疗法；⑤肾衰终末期考虑透析及肾移植。因此答案选C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "关于自身免疫性溶血性贫血描述不正确的是（　　）。",
+      "options": [
+        "A.系免疫功能紊乱自身抗体破坏红细胞所致",
+        "B.温抗体多为IgA",
+        "C.冷抗体多为IgM",
+        "D.Coombs试验可以阴性",
+        "E.糖皮质激素治疗有效"
+      ],
+      "analysis": "温抗体型主要为IgG（B错误，选B）；其他选项均符合自身免疫性溶血性贫血的特征，故排除。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列说法错误的是",
+      "options": [
+        "A.类风湿关节炎不会累及脊柱",
+        "B.颞颌关节受累常见于类风湿关节炎",
+        "C.骨关节炎也可有近端指间关节受累",
+        "D.下肢大关节肿痛多见于脊柱关节病",
+        "E.银屑病性关节炎可表现为小关节肿"
+      ],
+      "analysis": "类风湿关节炎可以累积颈椎小关节，出现疼痛，甚至半脱位、脊髓受压。",
+      "answer": "A"
+    }
+  ]
+}

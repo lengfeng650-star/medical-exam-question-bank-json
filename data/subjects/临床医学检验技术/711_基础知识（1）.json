@@ -1,0 +1,74 @@
+{
+  "id": "711",
+  "title": "基础知识（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "凝血酶原(PT)时间测定实验中必不可少的是",
+      "options": [
+        "A.受检血浆、组织凝血活酶、PF3",
+        "B.受检血浆、组织凝血活酶、Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "C.受检血清、组织凝血活酶、PF3",
+        "D.受检血清、组织凝血活酶、Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "E.受检血浆、凝血酶原、Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/~2+.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "血浆凝血酶原时间测定是在体外模拟外源性凝血途径的全部条件（如受检血浆、组织凝血活酶、Ca等），测定血浆凝固所需的时间，用以反映外源凝血途径有关因子是否异常，是筛检凝血功能最基本最常用的试验之一。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "CML慢性期嗜碱性粒细胞可高达",
+      "options": [
+        "A.2%",
+        "B.5%",
+        "C.10%",
+        "D.20%",
+        "E.30%"
+      ],
+      "analysis": "嗜碱性粒细胞增高是慢粒特征之一，可高达20%。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "空肠弯曲菌为",
+      "options": [
+        "A.微嗜氧菌",
+        "B.需氧菌",
+        "C.兼性厌氧菌",
+        "D.厌氧菌",
+        "E.自养菌"
+      ],
+      "analysis": "空肠弯曲菌为微需氧菌，在含2.5～5%氧和10%CO2的环境中生长最好。最适温度为37～42℃。在正常大气或无氧环境中均不能生长。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "参与血小板聚集的主要因素包括",
+      "options": [
+        "A.纤维蛋白原、GPⅠa/Ⅱa复合物、Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/SB2jia.jpg' style='max-width:98%; width:auto;'>",
+        "B.纤维蛋白原、GPⅠb/Ⅸ复合物、胶原",
+        "C.纤维蛋白原、GPⅡb/Ⅲa复合物、胶原",
+        "D.纤维蛋白原、GPⅡb/Ⅲa复合物、Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/SB2jia.jpg' style='max-width:98%; width:auto;'>",
+        "E.纤维蛋白原、GPⅠb/Ⅸ复合物、Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(士)/images/SB2jia.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "血小板的聚集作用是在Ca存在的条件下，活化的血小板通过GP Ⅱ b／Ⅲa复合物与凝血因子Ⅰ结合的结果，分为第一相聚集和第二相聚集。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "能在病灶组织中形成'硫磺颗粒'的细菌是",
+      "options": [
+        "A.衣氏放线菌",
+        "B.白色念珠菌",
+        "C.新生隐球菌",
+        "D.葡萄球菌",
+        "E.螺旋体"
+      ],
+      "analysis": "衣氏放线菌在病灶局部形成肉芽肿和多发性瘘管，从中排出的硫黄样小颗粒即为衣氏放线菌的菌块。",
+      "answer": "A"
+    }
+  ]
+}

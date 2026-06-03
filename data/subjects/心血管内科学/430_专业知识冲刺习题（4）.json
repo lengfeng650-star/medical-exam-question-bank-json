@@ -1,0 +1,74 @@
+{
+  "id": "430",
+  "title": "专业知识冲刺习题（4）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "女性，30岁，心悸，气促2年，发热1个月，伴关节痛，梨形心，心尖区有收缩期及舒张期杂音，心率90次／分，脾触及，有杵状指，尿蛋白(++)，红细胞每高倍视野1～10个，最可能的诊断是风心病合并",
+      "options": [
+        "A.肺部感染",
+        "B.肾盂肾炎",
+        "C.风湿活动",
+        "D.上呼吸道感染",
+        "E.亚急性感染性心内膜炎"
+      ],
+      "analysis": "患者有风湿性心脏病基础（梨形心、心尖区双期杂音），长期发热、关节痛、脾大、杵状指及肾脏损害（蛋白尿和镜下血尿），这些表现高度提示亚急性感染性心内膜炎。该病常发生于原有心瓣膜病变者，发热、栓塞现象（如脾大、杵状指、肾栓塞致尿异常）是其典型特征。其他选项如肺部感染、肾盂肾炎或上呼吸道感染缺乏相应系统症状；风湿活动虽有关节痛和心脏受累，但脾大和杵状指少见。因此，最可能为风心病合并亚急性感染性心内膜炎。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "下列最能断定为心功能失代偿期的是",
+      "options": [
+        "A.心率加快",
+        "B.心肌肥厚与心脏扩大",
+        "C.心排血量下降",
+        "D.有效血容量增加",
+        "E.心脏收缩力增强"
+      ],
+      "analysis": "心功能失代偿期是指心脏泵血功能严重减退，无法维持足够的心排血量以满足机体代谢需求的状态。心排血量下降（C）直接反映了心脏泵血功能的减低，是失代偿期的核心指标，常伴随组织灌注不足和临床症状（如呼吸困难、乏力）的恶化。其他选项多为代偿期表现或继发性改变：心率加快（A）是早期代偿机制，通过增加心率维持心排血量；心肌肥厚与心脏扩大（B）为长期代偿性结构重塑；有效血容量增加（D）多由神经内分泌激活引起，是失代偿的后果而非断定依据；心脏收缩力增强（E）在失代偿期罕见，通常收缩力减弱。因此，心排血量下降最能断定为心功能失代偿期。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "男性，70岁。高血压心脏病，出现下列情况提示左心功能不全的是",
+      "options": [
+        "A.交替脉",
+        "B.抬举性心尖搏动",
+        "C.下肢水肿",
+        "D.右肺散在于，湿啰音",
+        "E.肝颈静脉反流征"
+      ],
+      "analysis": "交替脉是左心功能不全的特征性体征，表现为脉搏强弱交替，常见于严重左心衰竭，因心肌收缩力交替性减弱所致。抬举性心尖搏动提示左心室肥厚，多见于高血压心脏病，并非功能不全的直接表现。下肢水肿和肝颈静脉反流征是右心功能不全的典型体征，反映体循环淤血。肺部湿啰音虽可见于左心功能不全导致的肺淤血，但选项D表述不明确，且散在啰音特异性较低。因此，本题中交替脉最直接提示左心功能不全。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "对血流动力学影响最大的是",
+      "options": [
+        "A.心房扑动",
+        "B.窦性心动过速",
+        "C.心房颤动",
+        "D.持续性室性心动过速",
+        "E.阵发性室上性心动过速"
+      ],
+      "analysis": "血流动力学稳定性主要取决于心输出量，而心输出量受心率、心室充盈时间和心脏收缩协调性影响。持续性室性心动过速时，心室率常显著增快（通常＞100次/分），导致心室舒张期充盈时间缩短，每搏输出量急剧下降；同时，心室收缩不同步且心房与心室活动不协调，进一步减少心输出量，易引发低血压、器官灌注不足甚至休克。相比而言，心房颤动、心房扑动等虽也可降低心输出量，但心室收缩相对协调；窦性心动过速多为代偿性，阵发性室上性心动过速通常房室协调较好，对血流动力学的影响相对较轻。因此，持续性室性心动过速对血流动力学影响最大，需紧急处理。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "重度主动脉瓣狭窄的主动脉瓣口面积小于",
+      "options": [
+        "A.4.0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.3.0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.2.0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.1.0cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.0.75cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_心血管内科/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "正常主动脉瓣口面积超过3.0cm。当瓣口面积减小为1.5cm时为轻度狭窄;1.0cm时为中度狭窄;小于1.0cm时为重度狭窄。",
+      "answer": "D"
+    }
+  ]
+}

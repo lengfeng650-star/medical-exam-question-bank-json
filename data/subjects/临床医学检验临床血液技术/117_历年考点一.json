@@ -1,0 +1,74 @@
+{
+  "id": "117",
+  "title": "历年考点一",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者女性，45岁。有慢性肾炎病史20年，近一个月来下肢水肿，血压20／13.5kPa，尿蛋白定量3g／d，血肌酐215μmol／L，其蛋白尿性质最可能为",
+      "options": [
+        "A.低分子蛋白尿",
+        "B.中分子蛋白尿",
+        "C.高分子蛋白尿",
+        "D.组织性蛋白尿",
+        "E.混合性蛋白尿"
+      ],
+      "analysis": "患者慢性肾炎病史长，血肌酐浓度明显增高，尿蛋白定量3g／d，提示肾小球滤过屏障严重受损，尿中应存在高分子及中分子蛋白质；若病变累及肾小管，也可出现低分子蛋白质，所以其蛋白尿性质最可能是混合性蛋白尿。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "患儿男，9岁。水肿、血尿10天，进行性少尿8天，10天前晨起发现双眼睑水肿，尿色发红。8天前尿色变浅，但尿量进行性减少，查体：T36.9℃，R24次／min，BP145／80mmHg，发育正常，营养中等，重病容，精神差，结膜稍苍白，巩膜无黄染。化验尿蛋白(++)、镜检白细胞(+)／HP、红细胞(++)／HP，补体C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB3.jpg' style='max-width:98%; width:auto;'>0.48g／L，ASO800IU／L。最可能的诊断是",
+      "options": [
+        "A.急性肾小球肾炎",
+        "B.肾病综合征",
+        "C.肾小管间质病变",
+        "D.肾出血",
+        "E.病毒性肾炎"
+      ],
+      "analysis": "患者临床表现有血尿、蛋白质、水肿，这些，表现均符合急性肾小球肾炎的诊断。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "患者，男性，35岁，因车祸大出血休克入院。为判断该患者是否有急性肾衰需每日测定",
+      "options": [
+        "A.尿β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' style='max-width:98%; width:auto;'>-微球蛋白和尿α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB1.jpg' style='max-width:98%; width:auto;'>-微球蛋白",
+        "B.血肌酐和血尿素",
+        "C.血尿素和血尿酸",
+        "D.血钙和血磷",
+        "E.尿液pH和尿溶菌酶"
+      ],
+      "analysis": "血肌酐和血尿素进行性升高是判断急性肾衰的可靠依据。急性肾衰少尿期血肌酐和血尿素每天可增加44.2～88.4μmol／L和3.57～7.14μmol／L或以上。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "骨髓穿刺呈'干抽'，外周血无幼稚细胞出现，肝脾不肿大，下列最佳选择是",
+      "options": [
+        "A.再障",
+        "B.慢性粒细胞白血病",
+        "C.骨髓纤维化",
+        "D.多发性骨髓瘤",
+        "E.血友病"
+      ],
+      "analysis": "\\'干抽\\'常见于原发性和继发性骨髓纤维化症、白血病、真性红细胞增多症、如再生障碍性贫血、恶性淋巴瘤，多发性骨髓瘤，骨髓转移癌等。符合外周血无幼稚细胞出现，肝脾不肿大，最佳选择是再障。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "下列细胞中不具有有丝分裂能力的是",
+      "options": [
+        "A.早幼粒细胞",
+        "B.中幼粒细胞",
+        "C.中幼红细胞",
+        "D.晚幼粒细胞",
+        "E.早幼红细胞"
+      ],
+      "analysis": "原粒、早幼粒、中幼粒都具有分裂能力。晚幼粒及以后各期丧失分裂能力。",
+      "answer": "D"
+    }
+  ]
+}

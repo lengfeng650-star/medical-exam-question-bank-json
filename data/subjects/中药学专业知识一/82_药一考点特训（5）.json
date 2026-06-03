@@ -1,0 +1,74 @@
+{
+  "id": "82",
+  "title": "药一考点特训（5）",
+  "total": 5,
+  "chapter_total": 103,
+  "actual_total": 103,
+  "questions": [
+    {
+      "index": 1,
+      "title": "甲型强心苷C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/XB17.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/XB17.jpg' style='max-width:98%; width:auto;'>是",
+      "options": [
+        "A.四元不饱和内酯环",
+        "B.五元不饱和内酯环",
+        "C.六元不饱和内酯环",
+        "D.七元不饱和内酯环",
+        "E.八元不饱和内酯环"
+      ],
+      "analysis": "本题考查甲型强心苷甾体母核的C位为五元不饱和内酯环。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "断面沾水即呈乳白色隆起的是",
+      "options": [
+        "A.龟甲",
+        "B.地龙",
+        "C.水蛭",
+        "D.僵蚕",
+        "E.蟾酥"
+      ],
+      "analysis": "本题考查蟾酥的性状鉴别。蟾酥性状鉴别项下。断面沾水，即呈乳白色隆起。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "皮部红棕色，有数处嵌入木部的饮片是",
+      "options": [
+        "A.木通",
+        "B.关木通",
+        "C.通草",
+        "D.大血藤",
+        "E.鸡血藤"
+      ],
+      "analysis": "本题考查中药的性状鉴别。大血藤质硬，断面皮部红棕色，有数处嵌入木部，木部黄白色，射线呈放射状排列。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "有“挂甲”理化性质的药材是",
+      "options": [
+        "A.海金沙",
+        "B.冰片",
+        "C.蜂蜜",
+        "D.麝香",
+        "E.天然牛黄"
+      ],
+      "analysis": "本题考查牛黄的理化鉴别。牛黄理化鉴别项下。挂甲试验：取本品少量，加1清水调和后涂于指甲上，能将指甲染成黄色，习称“挂甲”。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "黄芪甲苷的构型是",
+      "options": [
+        "A.甾体皂苷",
+        "B.三萜皂苷",
+        "C.强心苷",
+        "D.环烯迷萜",
+        "E.黄酮苷"
+      ],
+      "analysis": "本题考查黄芪甲苷的构型。黄芪甲苷的构型为三萜皂苷。",
+      "answer": "B"
+    }
+  ]
+}

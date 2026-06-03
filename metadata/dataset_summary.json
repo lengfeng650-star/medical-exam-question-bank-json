@@ -1,0 +1,17 @@
+{
+  "dataset_id": "medical-exam-question-bank-json",
+  "dataset_name_zh": "医学考试题库JSON数据集",
+  "file_count": 7902,
+  "source_folder_count": 462,
+  "subject_count": 346,
+  "question_count": 39307,
+  "valid_json_count": 7902,
+  "invalid_json_count": 0,
+  "data_root": "data/subjects/",
+  "manifest": "metadata/exam_files_manifest.jsonl",
+  "subject_summary": "metadata/subjects_summary.jsonl",
+  "normalization_example": {
+    "before": "卫生副高级_耳鼻喉（头颈外科）（副高）",
+    "after": "耳鼻喉（头颈外科）"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "161",
+  "title": "儿童常见疾病防治（单选题17）",
+  "total": 5,
+  "chapter_total": 95,
+  "actual_total": 95,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下面哪一型抗核抗体图形对SLE诊断价值最大",
+      "options": [
+        "A.均质型",
+        "B.斑点型",
+        "C.周边型",
+        "D.核仁型",
+        "E.中心型"
+      ],
+      "analysis": "抗核抗体（ANA）阳性对SLE有重要意义，间接免疫荧光法测定ANA，可见五种图形：均质型、斑点型、周边型、核仁型和中心型，其中周边型对SLE诊断价值最大。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "不能用于吸入治疗的支气管扩张剂为",
+      "options": [
+        "A.丁氯喘(妥洛特罗)",
+        "B.特布他林",
+        "C.福莫特罗",
+        "D.沙丁胺醇",
+        "E.酚间羟异丙肾上腺素"
+      ],
+      "analysis": "丁氯喘又名喘舒、妥布特罗，属于β受体激动剂，该药为片剂，不能用于吸入治疗。酚间羟异丙肾上腺素别名非诺特罗，为选择性β受体兴奋剂，属间羟异丙肾上腺素的衍生物，剂型有片剂和气雾剂两种。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "引起深部真菌病的细菌，属于条件致病菌的是",
+      "options": [
+        "A.组织胞浆菌",
+        "B.球孢子菌",
+        "C.新型隐球菌",
+        "D.芽牛菌",
+        "E.白色念珠菌"
+      ],
+      "analysis": "白色念珠菌是人体口腔、咽喉、肠道、阴道黏膜的正常菌群，也是重要的条件致病菌。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "女孩，7岁。因“皮肤苍黄6年，发现脾肿大2个月”入院。血常规示：Hb78 g／L，RBC2.8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/SB12.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/SB12.jpg' style='max-width:98%; width:auto;'>／L，Ret12％，WBC3.8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/SB9.jpg' style='max-width:98%; width:auto;'>／L，N55％，L45％，PLT100×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_儿童保健/images/SB9.jpg' style='max-width:98%; width:auto;'>／L。经查确诊为“遗传性球形红细胞增多症”。应采取下列哪项处理",
+      "options": [
+        "A.输血",
+        "B.保肝、利黄",
+        "C.给予维生素E以保护红细胞膜，减轻溶血",
+        "D.进行脾切除",
+        "E.目前无治疗手段"
+      ],
+      "analysis": "脾切除是治疗遗传性球形红细胞增多症的有效方法，可以达到临床治愈目的。手术以5～6岁后为宜，过早切脾可能影响免疫功能，易患严重感染。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "X线胸片上示肺纹理减少，右心室增大，肺动脉段明显突出，透视下左肺动脉搏动明显的是",
+      "options": [
+        "A.肺动脉瓣狭窄",
+        "B.室间隔缺损",
+        "C.动脉导管未闭",
+        "D.法洛四联症",
+        "E.房间隔缺损"
+      ],
+      "analysis": "肺动脉瓣狭窄时，由于狭窄后的主肺动脉扩张，造成X线胸片上肺动脉段凸出，透视下左肺动脉搏动明显，而右肺门搏动减弱或静止状态，为肺动脉瓣狭窄的重要表现。在判断肺血时易误认为肺充血，应该结合外周肺血管影的多少、粗细判断，如外周肺纹理减少，考虑是肺缺血。",
+      "answer": "A"
+    }
+  ]
+}

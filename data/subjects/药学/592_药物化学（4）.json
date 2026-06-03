@@ -1,0 +1,74 @@
+{
+  "id": "592",
+  "title": "药物化学（4）",
+  "total": 5,
+  "chapter_total": 105,
+  "actual_total": 105,
+  "questions": [
+    {
+      "index": 1,
+      "title": "泮库溴铵的临床用途是",
+      "options": [
+        "A.去极化型肌肉松弛药",
+        "B.非去极化型肌肉松弛药",
+        "C.抗溃疡药",
+        "D.抗病毒药",
+        "E.抗真菌药"
+      ],
+      "analysis": "泮库溴铵为非去极化型肌肉松弛药。现阶段已经替代筒箭毒碱作为大手术的首选肌松药。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "关于磷酸可待因的叙述正确的是",
+      "options": [
+        "A.易溶于水，水溶液显碱性",
+        "B.本品具有右旋性",
+        "C.本品比吗啡稳定，但遇光变质",
+        "D.可与三氯化铁发生颜色反应",
+        "E.属于合成镇痛药"
+      ],
+      "analysis": "磷酸可待因易溶于水，水溶液显酸性，具有左旋性。本品因无游离酚羟基，比吗啡稳定，但遇光逐渐变质，且不能与三氯化铁发生颜色反应。属于半合成镇痛药。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "指出下列何种药物的作用与诺氟沙星类似",
+      "options": [
+        "A.氟康唑",
+        "B.金刚烷胺",
+        "C.甲氧苄啶",
+        "D.左氧氟沙星",
+        "E.乙胺丁醇"
+      ],
+      "analysis": "诺氟沙星属于氟喹诺酮类抗菌药物，通过抑制细菌DNA旋转酶和拓扑异构酶IV，干扰细菌DNA复制，从而发挥广谱抗菌作用。左氧氟沙星同为氟喹诺酮类药物，具有相似的作用机制和抗菌谱，因此其作用与诺氟沙星类似。其他选项中，氟康唑为抗真菌药，作用于真菌细胞膜；金刚烷胺为抗病毒药，主要用于流感病毒；甲氧苄啶通过抑制细菌叶酸代谢起抗菌作用；乙胺丁醇为抗结核药，影响细菌细胞壁合成，这些药物的作用机制均与诺氟沙星不同。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "以下关于药物化学名的说法正确的是",
+      "options": [
+        "A.药物化学名是根据其化学结构式来进行命名的，以一个母体为基本结构，然后将其他取代基的位置和名称标出的命名方法",
+        "B.是以官能团进行命名的，再命名取代基",
+        "C.以化学结构主链进行命名，取代基标明侧链",
+        "D.先命名大基团，再命名小基团",
+        "E.先命名极性基团，再命名非极性基团"
+      ],
+      "analysis": "药物化学名是根据其化学结构式来进行命名的，以一个母体为基本结构，然后将其他取代基的位置和名称标出的命名方法。其命名规则可参考国际纯化学和应用化学会公布的有机化合物命名原则，中国化学会公布的'有机化学物质系统命名原则(1980)'，美国化学文献进行命名。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "吲哚美辛的结构式是",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_22.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_22.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_23.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_23.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_24.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_24.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_25.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_25.jpg' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_26.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/ZJ25_40_26.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "吲哚美辛是一种非甾体抗炎药，其化学结构为1-(4-氯苯甲酰基)-5-甲氧基-2-甲基-1H-吲哚-3-乙酸。结构特征包括：吲哚环、3位上的乙酸侧链、1位上的对氯苯甲酰基、5位上的甲氧基以及2位上的甲基。选项A的结构式准确反映了这些特征，因此为正确答案。其他选项可能对应其他非甾体抗炎药的结构，如舒林酸或双氯芬酸，需通过关键基团进行区分。",
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "364",
+  "title": "考点特训（10）",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "氟马西尼救治苯二氮<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_医院药学/images/caozhuo.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_医院药学/images/caozhuo.jpg' style='max-width:98%; width:auto;'>类药物中毒的机制是",
+      "options": [
+        "A.与受体结合",
+        "B.竞争性与受体结合",
+        "C.与苯二氮<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_医院药学/images/caozhuo.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_医院药学/images/caozhuo.jpg' style='max-width:98%; width:auto;'>类药结合",
+        "D.阻止苯二氮<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_医院药学/images/caozhuo.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_医院药学/images/caozhuo.jpg' style='max-width:98%; width:auto;'>类与受体结合",
+        "E.与苯二氨卓类药竞争同受体结合"
+      ],
+      "analysis": "氟马西尼竞争性与受体结合而拮抗苯二氮类作用。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "易发生白细胞减少和红斑狼疮综合征等变态反应的药物是",
+      "options": [
+        "A.维拉帕米",
+        "B.普罗帕酮",
+        "C.普鲁卡因胺",
+        "D.普萘洛尔",
+        "E.利多卡因"
+      ],
+      "analysis": "普鲁卡因胺的不良反应，特异体质病人可出现过敏反应如皮疹、药热、粒细胞减少等。持续用药1个月以上，可发生红斑狼疮样反应，停药后可使症状消失。偶有幻视、幻听、精神抑郁等症状出现；静滴可使血压下降，发生虚脱，应严密观察血压、心率和心律变化。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "肌肉松弛作用较完全的全身麻醉药是",
+      "options": [
+        "A.硫喷妥钠",
+        "B.乙醚",
+        "C.氟烷",
+        "D.氯胺酮",
+        "E.氧化亚氮"
+      ],
+      "analysis": "乙醚肌肉松弛作用较完全，氟烷、氧化亚氮、硫喷妥钠肌肉松弛作用均较差，氯胺酮常可出现肌张力增加。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "对耐青霉素的金黄色葡萄球菌感染可以选用的抗生素是哪一组",
+      "options": [
+        "A.苯唑西林、头孢氨苄、庆大霉素",
+        "B.氨苄西林、红霉素、林可霉素",
+        "C.羧苄西林、庆大霉素、头孢氨苄",
+        "D.多黏菌素、红霉素、头孢氨苄",
+        "E.头孢氨苄、红霉素、四环素"
+      ],
+      "analysis": "耐青霉素酶青霉素包括甲氧西林（现仅用于药敏试验）、苯唑西林、氯唑西林等。本题中庆大霉素：在革兰阳性菌中对金黄色葡萄球菌的作用较强，炭疽杆菌、白喉杆菌、放线菌属对其大多敏感，对肺炎支原体有抗菌活性，但溶血性链球菌、肺炎链球菌对其不敏感。头孢氨苄：属于第一代头孢菌素，主要用于革兰阳性细菌感染，包括耐药金黄色葡萄球菌感染。苯唑西林：主要用于耐青霉素葡萄球菌所致的各种感染，如败血症、呼吸道感染、脑膜炎、软组织感染等，也可用于化脓性链球菌或肺炎球菌与耐青霉素葡萄球菌所致的混合感染。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "对多种细菌产生的钝化酶稳定的抗生素是",
+      "options": [
+        "A.庆大霉素",
+        "B.阿米卡星",
+        "C.链霉素",
+        "D.西索米星",
+        "E.新霉索"
+      ],
+      "analysis": "细菌产生的钝化酶（磷酸转移酶、核苷转移酶、乙酰转移酶）是氨基糖苷类抗生素产生耐药性的主要原因。而阿米卡星对多种细菌产生的钝化酶稳定，这也是它的优点之一。故适用于治疗革兰阴性杆菌中卡那霉素、庆大霉素或妥布霉素耐药菌株，尤其如普鲁威登菌属、黏质沙雷菌和绿脓杆菌所致感染。",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "63",
+  "title": "历年真题（9）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "用作消毒剂的乙醇的最佳浓度是",
+      "options": [
+        "A.65%～70%",
+        "B.70%～75%",
+        "C.75%～80%",
+        "D.80%～85%",
+        "E.85%～90%"
+      ],
+      "analysis": "70%～75%的乙醇主要用于消毒。这是因为，过高浓度的乙醇会在细菌表面形成一层保护膜，阻止其进入细菌体内，难以将细菌彻底杀死。若乙醇浓度过低，则虽可进入细菌，但不能将其体内的蛋白质凝固，同样也不能将细菌彻底杀死。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "属于细胞特征性分子的是",
+      "options": [
+        "A.CD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.CD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB19.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB19.jpg' style='max-width:98%; width:auto;'>",
+        "C.CD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB4.jpg' style='max-width:98%; width:auto;'>",
+        "D.CD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB8.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB8.jpg' style='max-width:98%; width:auto;'>",
+        "E.CD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB20.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/XB20.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "CD在B细胞整个生命周期中均有表达，因此是B细胞特异性标志。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "又名庞蒂亚克热的疾病是",
+      "options": [
+        "A.伤寒败血症",
+        "B.蓝氏贾第鞭毛虫腹泻",
+        "C.阿米巴痢疾",
+        "D.肺炎球菌型肺炎",
+        "E.军团菌病发热型"
+      ],
+      "analysis": "军团病临床表现类型中的热型又可称为庞蒂亚克热，又称流感样型。病情温和，有自限性，以肌痛、发热、头痛为特点，无肺部炎症表现。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "作为志贺菌属分类依据的抗原为",
+      "options": [
+        "A.H抗原",
+        "B.鞭毛抗原",
+        "C.O抗原",
+        "D.菌毛抗原",
+        "E.胞壁抗原"
+      ],
+      "analysis": "志贺菌属只有O、K抗原，无H抗原。O抗原具有群和型的特异性，可作为志贺菌属的分类依据。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "用异丙醇沉淀DNA时，通常采用",
+      "options": [
+        "A.10%体积的异丙醇",
+        "B.50%体积的异丙醇",
+        "C.等体积的异丙醇",
+        "D.二倍体积的异丙醇",
+        "E.三倍体积的异丙醇"
+      ],
+      "analysis": "使用与DNA溶液等体积的异丙醇可沉淀较大的初始体积的DNA溶液。",
+      "answer": "C"
+    }
+  ]
+}

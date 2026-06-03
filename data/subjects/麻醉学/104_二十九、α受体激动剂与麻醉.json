@@ -1,0 +1,61 @@
+{
+  "id": "104",
+  "title": "二十九、α受体激动剂与麻醉",
+  "total": 4,
+  "chapter_total": 4,
+  "actual_total": 4,
+  "questions": [
+    {
+      "index": 1,
+      "title": "可乐定硬膜外间隙注射75～150μg的镇痛作用可持续  (    )",
+      "options": [
+        "A.1.5～2.5小时",
+        "B.3.5～4.5小时",
+        "C.5～6小时",
+        "D.7.5～8.5小时",
+        "E.9～12小时"
+      ],
+      "analysis": "可乐定是一种α2-肾上腺素受体激动剂，硬膜外注射后通过作用于脊髓背角的α2受体，抑制疼痛信号传递，产生镇痛作用。临床研究表明，硬膜外间隙注射75～150μg可乐定，其镇痛持续时间通常为3.5～4.5小时，这与麻醉学实践中的常见效果一致。选项A时间过短，选项C、D、E时间偏长，均不符合该剂量的典型药效时长。因此，本题正确答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "可乐定属下列哪类药  (    )",
+      "options": [
+        "A.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' style='max-width:98%; width:auto;'>受体激动剂",
+        "B.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' style='max-width:98%; width:auto;'>受体拮抗剂",
+        "C.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' style='max-width:98%; width:auto;'>受体激动剂",
+        "D.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' style='max-width:98%; width:auto;'>受体激动剂",
+        "E.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~-.gif' style='max-width:98%; width:auto;'>受体拮抗剂"
+      ],
+      "analysis": "可乐定（Clonidine）是一种中枢性抗高血压药，属于选择性α₂肾上腺素受体激动剂。其作用机制主要是通过激动中枢（尤其是延髓）的α₂受体，抑制交感神经中枢的传出活动，减少外周交感神经末梢释放去甲肾上腺素，从而导致外周血管阻力降低、心率减慢和血压下降。此外，可乐定还具有一定的镇静、镇痛和抗焦虑作用，临床上除用于治疗高血压外，也常用于注意缺陷多动障碍（ADHD）、阿片类药物戒断症状以及慢性疼痛的辅助治疗。选项中的其他药物类别：α₁受体拮抗剂（如哌唑嗪）主要用于降压和前列腺增生；α₁受体激动剂（如去氧肾上腺素）可收缩血管升高血压；β₁受体激动剂（如多巴酚丁胺）增强心肌收缩力；β₁受体拮抗剂（如美托洛尔）则通过抑制β受体降低心率和心输出量。因此，本题正确答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "可乐定口服给药会产生  (    )",
+      "options": [
+        "A.先短暂升压，继之降压",
+        "B.仅有升压作用，无降压效应",
+        "C.先短暂降压继而升压",
+        "D.血压不变，仅产生镇静作用",
+        "E.仅有降压作用，无升压效应"
+      ],
+      "analysis": "可乐定口服给药会产生先短暂升压,继之降压。选A",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "临床研究发现，延长脊麻中利多卡因时效最长的辅助药是  (    )",
+      "options": [
+        "A.多巴胺",
+        "B.可乐定",
+        "C.去氧肾上腺素",
+        "D.去甲肾上腺素",
+        "E.肾上腺素"
+      ],
+      "analysis": "可乐定是一种α2-肾上腺素能受体激动剂，通过作用于脊髓背角的α2受体，抑制神经递质释放和神经元超极化，从而增强并延长局部麻醉药的效果。临床研究证实，在脊麻中添加可乐定能显著延长利多卡因的感觉和运动阻滞时间，其延长时间优于其他辅助药物。多巴胺主要用于循环支持，不直接延长麻醉时效；去氧肾上腺素和肾上腺素作为血管收缩剂，虽能通过减少局部血流延长麻醉作用，但效果不如可乐定，且肾上腺素在脊麻中应用需谨慎；去甲肾上腺素主要用于血管收缩，不常规用于脊麻辅助。因此，可乐定是延长脊麻中利多卡因时效最长的辅助药。",
+      "answer": "B"
+    }
+  ]
+}

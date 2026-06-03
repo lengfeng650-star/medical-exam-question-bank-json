@@ -1,0 +1,74 @@
+{
+  "id": "273",
+  "title": "牙周科（1）",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男性，23岁，主诉：近1年来刷牙牙龈出血。检查：全口PD2～3mm，未及CEJ。此患者最可能的诊断是",
+      "options": [
+        "A.牙间乳头炎",
+        "B.边缘性龈炎",
+        "C.急性坏死性龈炎",
+        "D.青春期龈炎",
+        "E.快速进展性牙周炎"
+      ],
+      "analysis": "用排除法。主诉未提及疼痛可排除A和C选项；未及CEJ（釉牙骨质界）即无附着丧失，排除选项E;患者年龄并非处于青春期，排除选项D。可知答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "女，24岁，主诉：前牙牙龈肿大1年余。检查：前牙PD3～4mm。如果此患者诊断为增生性龈炎，通过下列哪项检查与早期牙周炎鉴别",
+      "options": [
+        "A.牙龈炎症程度",
+        "B.现病史",
+        "C.牙周袋的存在",
+        "D.细菌学检查",
+        "E.有无附着丧失"
+      ],
+      "analysis": "有无进行性的附着丧失和牙槽骨吸收，是区分牙周炎和牙龈炎的关键。故选E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "男，21岁，上唇短，临床检查：上前牙唇侧牙龈边缘及龈乳头增生肥大，覆盖牙冠的1/3，质地较韧。最可能的诊断是",
+      "options": [
+        "A.增生性龈炎",
+        "B.边缘性龈炎",
+        "C.急性坏死性龈炎",
+        "D.药物性牙龈增生",
+        "E.牙龈纤维瘤病"
+      ],
+      "analysis": "题干信息：男，21岁，上唇短，临床检查：上前牙唇侧牙龈边缘及龈乳头增生肥大，覆盖牙冠的1/3，质地较韧。符合增生性龈炎的病因及临床特点，故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "牙周病的局部促进因素如下。除外",
+      "options": [
+        "A.牙石",
+        "B.咬合创伤",
+        "C.银汞悬突",
+        "D.甜饮料",
+        "E.食物嵌塞"
+      ],
+      "analysis": "牙周病局部促进因素包括牙石、解剖因素、牙齿位置异常、咬合创伤、不良修复、食物嵌塞、不良习惯等，故本题选D。考点：牙周病的局部促进因素",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "女。19岁。感觉牙齿咀嚼无力2年，检查：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS126-56-50.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS126-56-50.jpg' style='max-width:98%; width:auto;'>等松动Ⅱ度，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS126-56-50-2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS126-56-50-2.jpg' style='max-width:98%; width:auto;'>松动Ⅰ度，牙龈轻度肿胀，菌斑少。袋深4～6mm。X线示片：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS126-56-50-3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔内科/images/YS126-56-50-3.jpg' style='max-width:98%; width:auto;'>牙槽骨明显吸收，而牙槽骨吸收为角状。该病最可能的诊断为",
+      "options": [
+        "A.成人牙周炎",
+        "B.牙周脓肿",
+        "C.青少年牙周炎",
+        "D.牙髓牙周联合病变",
+        "E.慢性根尖周炎"
+      ],
+      "analysis": "此患者年龄小于35岁，无明显全身病变，快速的骨吸收和附着丧失，牙周组织破坏程度与口腔菌斑及局部刺激不一致，可以诊断为霄少年牙周炎，故本题选C。考点：青少年牙周炎的诊断",
+      "answer": "C"
+    }
+  ]
+}

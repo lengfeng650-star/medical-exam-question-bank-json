@@ -1,0 +1,74 @@
+{
+  "id": "94",
+  "title": "考点特训（7）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "血钙降低常见于",
+      "options": [
+        "A.原发性甲状腺功能亢进",
+        "B.佝偻病",
+        "C.维生素D摄入过多",
+        "D.急性肾衰竭",
+        "E.恶性肿瘤骨转移"
+      ],
+      "analysis": "佝偻病是婴幼儿时期常见的慢性营养缺乏性疾病。因缺乏维生素D，钙吸收不良，导致血清钙离子浓度降低所致。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "关于急性胰腺炎时血清胰蛋白酶的叙述，错误的是",
+      "options": [
+        "A.急性胰腺炎时，血清胰蛋白酶和淀粉酶平行升高，其峰值可达参考值上限的2～400倍",
+        "B.两种胰蛋白酶的分布和急性胰腺炎的类型及严重程度有关",
+        "C.轻型者80%～99%为游离胰蛋白酶原-1及极少的结合型的胰蛋白酶-1",
+        "D.重型者游离胰蛋白酶原-1可低到胰蛋白酶总量的30%，大部分以结合形式存在",
+        "E.胰蛋白酶原-1不可以和α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB1.jpg' style='max-width:98%; width:auto;'>-抗胰蛋白酶或α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/XB2.jpg' style='max-width:98%; width:auto;'>-巨球蛋白结合"
+      ],
+      "analysis": "胰蛋白酶原-1它可以和α-抗胰蛋白酶或α-巨球蛋白结合。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "不属于自身免疫性溶血性贫血特点的是",
+      "options": [
+        "A.患者体内出现抗红细胞自身抗体",
+        "B.Coombs试验阳性",
+        "C.此病多见于中年女性",
+        "D.红细胞寿命延长",
+        "E.继发性者多发于淋巴系统恶性病变"
+      ],
+      "analysis": "自身免疫性溶血性贫血特点：体内出现抗红细胞自身抗体；抗人球蛋白试验(Coombs test)阳性；红细胞寿命缩短；AIHA多见于中年女性；继发性者多继发于淋巴系统恶性病、结缔组织病、感染和药物应用后。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "巨球蛋白血症轻链最常见的类型是",
+      "options": [
+        "A.λ链",
+        "B.κ链",
+        "C.γ链",
+        "D.δ链",
+        "E.μ链"
+      ],
+      "analysis": "免疫学特征：①血清中有单克隆IgM含量↑，一般＞10g／L，为其特点；②红细胞正色素性贫血、白细胞和血小板减少；③骨髓中有淋巴细胞样浆细胞浸润；④血清相对黏度↑；⑤本-周蛋白尿(10%～30%患者，常为K)。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "如果移植物与受者的ABO血型不符，移植后会发生以下哪种反应",
+      "options": [
+        "A.超急性排斥反应",
+        "B.急性排斥反应",
+        "C.慢性排斥反应",
+        "D.移植物抗宿主反应",
+        "E.超慢性排斥反应"
+      ],
+      "analysis": "超急排斥反应常见于：①ABO 血型不符；②受者体内存在抗HLA抗体；③移植物保存或处理不当等其他原因。",
+      "answer": "A"
+    }
+  ]
+}

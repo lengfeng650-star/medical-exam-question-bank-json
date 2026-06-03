@@ -1,0 +1,74 @@
+{
+  "id": "86",
+  "title": "必练习题（2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "女，14岁，渐进性鼻塞2年余，右眼肿痛数月，CT如图所示，应诊断为  (    )\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_耳鼻咽喉科/images/EBH-00061.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_耳鼻咽喉科/images/EBH-00061.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_耳鼻咽喉科/images/EBH-00062.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_耳鼻咽喉科/images/EBH-00062.jpg' style='max-width:98%; width:auto;'>\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_耳鼻咽喉科/images/EBH-00063.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_耳鼻咽喉科/images/EBH-00063.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.筛骨骨肉瘤",
+        "B.筛骨骨纤维瘤",
+        "C.筛骨软骨瘤",
+        "D.筛骨结核",
+        "E.筛骨骨化性纤维瘤"
+      ],
+      "analysis": "患者右眼肿痛，鼻塞。结合CT影像，判断其为筛骨骨化性纤维瘤。故选E。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "外伤性鼓膜穿孔的处理不正确的是  (    )",
+      "options": [
+        "A.清除外耳道内异物或血肿",
+        "B.用酒精消毒外耳道及耳廓",
+        "C.切勿用力擤鼻",
+        "D.用外耳道冲洗或滴药",
+        "E.如穿孔长期未愈合行鼓膜修补"
+      ],
+      "analysis": "发生外伤性鼓膜穿孔时应清除外耳道内异物或血肿，用酒精消毒外耳道及耳廓，切勿用力擤鼻，如穿孔长期未愈合行鼓膜修补。故选D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "粘膜型中耳炎又称为  (    )",
+      "options": [
+        "A.咽鼓管鼓室型",
+        "B.胆脂瘤型",
+        "C.肉芽型",
+        "D.骨疡型",
+        "E.单纯型"
+      ],
+      "analysis": "粘膜型中耳炎又称为单纯型中耳炎。故选E。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "诊断良性阵发性位置性眩晕时，下列哪种症状是必须的",
+      "options": [
+        "A.发作性眩晕",
+        "B.出现有耳鸣、听力下降、耳胀满感等",
+        "C.头位运动在某一特定位置时诱发短暂的眩晕伴眼震",
+        "D.头位运动在某一特定位置时诱发短暂的眩晕伴黑矇",
+        "E.以上均可"
+      ],
+      "analysis": "头位运动在某一特定位置时诱发短暂的眩晕伴眼震可诊断为良性阵发性位置性眩晕。故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "患儿，8岁，咽痛1天伴畏寒，高热，头痛，全身无力，左耳疼痛。检查：咽黏膜弥漫性充血，扁桃体Ⅱ度肿大，充血明显，隐窝处有黄白色分泌物，T39.4℃，血象白细胞1.2万/ml，应诊断为",
+      "options": [
+        "A.急性咽炎",
+        "B.急性中耳炎",
+        "C.樊尚咽峡炎",
+        "D.猩红热",
+        "E.急性扁桃体炎"
+      ],
+      "analysis": "题干信息：8岁，咽痛1天伴高热，扁桃体Ⅱ度肿大，隐窝口处有脓性分泌物，血象高，应诊断为E。",
+      "answer": "E"
+    }
+  ]
+}

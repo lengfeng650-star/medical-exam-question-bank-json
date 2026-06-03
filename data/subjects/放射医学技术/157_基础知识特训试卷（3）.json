@@ -1,0 +1,74 @@
+{
+  "id": "157",
+  "title": "基础知识特训试卷（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "有关血液机能的叙述，正确的是",
+      "options": [
+        "A.维持血钙平衡",
+        "B.调整人体血压",
+        "C.运输营养素和组织分解产物",
+        "D.产生各种激素",
+        "E.促进分泌生长素激素"
+      ],
+      "analysis": "血液具有运输防御和保护维持机体的酸碱平衡、水平维持渗透压平衡和体温恒定功能。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "与胫、腓骨下端相连的骨是",
+      "options": [
+        "A.跟骨",
+        "B.距骨",
+        "C.舟骨",
+        "D.骰骨",
+        "E.第一楔骨"
+      ],
+      "analysis": "距骨上面有一关节面称距骨滑车，与内、外踝和胫骨下关节面相关节，距骨下方与跟骨相关节。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "近端肾小管HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/3.jpg' style='max-width:98%; width:auto;'>-被重吸收的主要形式是",
+      "options": [
+        "A.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/2.jpg' style='max-width:98%; width:auto;'>CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "B.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "C.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "D.OH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/~-.jpg' style='max-width:98%; width:auto;'>",
+        "E.NaHCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(师)/images/3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "近端肾小管是重吸收HCO₃⁻的主要部位，约80%的HCO₃⁻在此被重吸收。其过程涉及H⁺的分泌和碳酸酐酶的作用：肾小管上皮细胞分泌H⁺到管腔中，与滤过的HCO₃⁻结合形成H₂CO₃；管腔膜上的碳酸酐酶催化H₂CO₃分解为CO₂和H₂O；CO₂自由扩散进入细胞内，在细胞内碳酸酐酶作用下与H₂O结合生成H₂CO₃，随即解离为H⁺和HCO₃⁻；H⁺再次被分泌到管腔，而HCO₃⁻通过基侧膜上的Na⁺-HCO₃⁻同向转运体进入组织间液，最终回流入血。因此，HCO₃⁻的重吸收是以CO₂的形式进行的，故正确答案为C（CO₂）。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "不影响X线质的参数有",
+      "options": [
+        "A.靶材料",
+        "B.电压波形",
+        "C.管电压",
+        "D.滤过",
+        "E.毫安秒"
+      ],
+      "analysis": "X线质指X射线的硬度或穿透能力，由X光子的能量分布决定。靶材料（A）影响特征X射线谱；电压波形（B）影响管电压稳定性，从而改变X线能谱；管电压（C）直接决定X线最大能量和平均能量；滤过（D）吸收低能光子，使射线硬化。而毫安秒（E）是管电流与时间的乘积，仅决定X线的量（光子数目），不改变能量分布，因此不影响X线质。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "关于空气间隙法去除散射线的叙述，错误的是",
+      "options": [
+        "A.是利用X线强度与距离平方反比的定律",
+        "B.加大被照体与胶片的间隙",
+        "C.必须使用滤线栅",
+        "D.可不使用滤线栅",
+        "E.使用时要考虑几何学模糊"
+      ],
+      "analysis": "空气间隙法去除散射线可不使用滤线栅。",
+      "answer": "C"
+    }
+  ]
+}

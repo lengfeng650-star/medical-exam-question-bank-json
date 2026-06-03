@@ -1,0 +1,74 @@
+{
+  "id": "187",
+  "title": "考点习题（2）",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "调凹式就位道是指",
+      "options": [
+        "A.通过模型的倾斜把倒凹集中在一方，与<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' style='max-width:98%; width:auto;'>力方向一致的就位道",
+        "B.两侧基牙长轴延长线的角平分线为就位道",
+        "C.通过模型的倾斜把倒凹集中在一方，与<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' style='max-width:98%; width:auto;'>力方向不一致的就位道",
+        "D.就位道与<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' style='max-width:98%; width:auto;'>力方向一致",
+        "E.就位道与基牙长轴相一致"
+      ],
+      "analysis": "在口腔修复学中，确定可摘局部义齿就位道的方法主要有均凹法和调凹法。均凹法是将模型倾斜，使各基牙的倒凹平均分布，义齿的就位道与牙合力方向一致；调凹法则是将模型倾斜，使倒凹集中在基牙的一方，义齿斜向就位，此时就位道与牙合力方向不一致，以利用制锁作用增强固位。因此，选项C准确描述了调凹式就位道的定义。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "上颌斜面导板与<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/YZ70_001_6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/YZ70_001_6.jpg' style='max-width:98%; width:auto;'>平面呈",
+      "options": [
+        "A.35°",
+        "B.45°",
+        "C.30°",
+        "D.50°",
+        "E.40°"
+      ],
+      "analysis": "上颌斜面导板是一种功能性矫治器，常用于矫治下颌后缩。其斜面与平面（通常指",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "下颌圆形卡环的卡环臂游离端应放在",
+      "options": [
+        "A.颊侧远中",
+        "B.舌侧远中",
+        "C.颊侧的近中",
+        "D.舌侧远中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/YZ70_001_6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/YZ70_001_6.jpg' style='max-width:98%; width:auto;'>面",
+        "E.舌侧近中"
+      ],
+      "analysis": "圈形卡环常用于远中孤立的磨牙，如下颌8或7。其特点是卡环围绕基牙近远中，固位臂置于颊侧远中倒凹区，起始于舌侧，绕过轴面角到达颊侧远中作为游离端进入倒凹；对抗臂位于舌侧近中或中部。因此，卡环臂的游离端（即固位臂末端）位于**颊侧远中**，对应选项 A。选项 E（舌侧近中）通常是对抗臂的位置，不是游离端。此外，D 选项中的“面”应为“",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "下面不适宜用整装法装盒的修复体是",
+      "options": [
+        "A.全口义齿",
+        "B.少数前牙缺失而无唇基托的义齿",
+        "C.颊板",
+        "D.活动矫治器",
+        "E.以上都不是"
+      ],
+      "analysis": "整装法（又称正装法）是指将模型、修复体以及义齿等一起包埋固定于下半型盒内，仅暴露基托磨光面及人工牙。该方法适用于无复杂倒凹、不需进行复杂填倒凹处理的修复体。 - A选项：全口义齿具有大范围的基托（尤其上颌腭板），若采用整装法，基托组织面不易涂布分离剂，且充填塑料困难，易产生气泡或变形，因此不适宜。 - B选项：少数前牙缺失且无唇侧基托的义齿，结构简单，无显著倒凹，适合整装法。 - C选项：颊板（如颊侧连接杆）通常体积小，形态较简单，可采用整装法。 - D选项：活动矫治器通常无大基托，结构简单，适宜整装法。 - E选项：因A为正确选项，故E不正确。 因此，不适宜用整装法装盒的修复体是全口义齿。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "选择后牙颊面长度时，应根据",
+      "options": [
+        "A.后牙缺隙的<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' style='max-width:98%; width:auto;'>龈距",
+        "B.后牙缺隙的长度和前牙的唇面长度",
+        "C.后牙缺隙的长度",
+        "D.前牙的唇面长度",
+        "E.后牙缺隙的<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_口腔医学技术/images/牙合.jpg' style='max-width:98%; width:auto;'>龈距和前牙的唇面长度"
+      ],
+      "analysis": "选择后牙颊面长度时，应综合考虑后牙缺隙的",
+      "answer": "E"
+    }
+  ]
+}

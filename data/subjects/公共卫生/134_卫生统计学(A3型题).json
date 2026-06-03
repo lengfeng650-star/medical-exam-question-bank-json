@@ -1,0 +1,74 @@
+{
+  "id": "134",
+  "title": "卫生统计学(A3型题)",
+  "total": 5,
+  "chapter_total": 34,
+  "actual_total": 34,
+  "questions": [
+    {
+      "index": 1,
+      "title": "已知2002～2006年某化工区男性和女性居民恶性肿瘤死亡率，如下表所示。其中男性居民死亡的前五位恶性肿瘤依次为：胃癌、肺癌、肝癌、食道癌和肠癌。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_155_33.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_155_33.jpg' style='max-width:98%; width:auto;'>比较2006年该化工区男性和女性居民恶性肿瘤死亡率，宜绘制",
+      "options": [
+        "A.线图",
+        "B.圆图",
+        "C.直方图",
+        "D.条图",
+        "E.散点图"
+      ],
+      "analysis": "1.条图用于分析、比较独立变量的多个组或多个类别。本题中，2006年该化工区男性和女性居民恶性肿瘤死亡率为两组独立的数据，对其比较宜绘制条图。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "已知2002～2006年某化工区男性和女性居民恶性肿瘤死亡率，如下表所示。其中男性居民死亡的前五位恶性肿瘤依次为：胃癌、肺癌、肝癌、食道癌和肠癌。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_155_33.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_155_33.jpg' style='max-width:98%; width:auto;'>描述2002～2006年该化工区男性和女性居民恶性肿瘤死亡率随时间变化的趋势，宜绘制",
+      "options": [
+        "A.直方图",
+        "B.散点图",
+        "C.圆图",
+        "D.条图",
+        "E.普通线图"
+      ],
+      "analysis": "普通线图用于分析某指标随时间或其他连续型变量变化而变化的趋势，故选项E正确。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "已知2002～2006年某化工区男性和女性居民恶性肿瘤死亡率，如下表所示。其中男性居民死亡的前五位恶性肿瘤依次为：胃癌、肺癌、肝癌、食道癌和肠癌。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_155_33.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_155_33.jpg' style='max-width:98%; width:auto;'>描述该化工区男性恶性肿瘤的死因构成比，宜绘制",
+      "options": [
+        "A.线图",
+        "B.直方图",
+        "C.散点图",
+        "D.条图",
+        "E.圆图"
+      ],
+      "analysis": "3.圆图用于描述或比较分类变量各类别所占的构成比。本题中，该化工区男性各种恶性肿瘤，可看成是“男性恶性肿瘤死亡原因”这个分类变量的各种类别，对其构成进行描述，宜绘制圆图。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "对4种食品抽样进行真菌检验，结果如下表所示：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24.jpg' style='max-width:98%; width:auto;'>用χ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' style='max-width:98%; width:auto;'>检验比较4种食品的真菌检出率，宜选用的公式是",
+      "options": [
+        "A.χ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' style='max-width:98%; width:auto;'>=∑<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_C.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_C.jpg' style='max-width:98%; width:auto;'>",
+        "B.χ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' style='max-width:98%; width:auto;'>=<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_E.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_E.jpg' style='max-width:98%; width:auto;'>",
+        "C.χ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' style='max-width:98%; width:auto;'>=<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_D.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_D.jpg' style='max-width:98%; width:auto;'>",
+        "D.χ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' style='max-width:98%; width:auto;'>=<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_B.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_B.jpg' style='max-width:98%; width:auto;'>",
+        "E.χ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' style='max-width:98%; width:auto;'>=<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_A.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24_A.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "1.该资料为4×2的行×列表资料，目的在于检验4种食品真菌检出率的差别有无统计学意义。可采用χ检验的基本公式χ=∑或行×列表χ检验的通用公式χ=，ν=（R-1）(C-1)，故选项B正确。2.多个样本率（或构成比）比较的X2检验时，若结论为拒绝H，只能认为各总体率（或总体构成比）之间总的说来有差别，但不能说明两两间都有差别，选项A错误。若要明确哪两组有差别，还需进一步做多组间的两两比较，选项D、E错误。而根据P值大小得出的统计结论只能说明差别有无统计学意义，并不能说明专业上的差别大小，可排除选项B，故选项C正确。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "对4种食品抽样进行真菌检验，结果如下表所示：<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/YS165_152_24.jpg' style='max-width:98%; width:auto;'>若χ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_公共卫生/images/~2.jpg' style='max-width:98%; width:auto;'>检验的结果为P&lt;0.01且α=0.05，差异有统计学意义，可以认为",
+      "options": [
+        "A.4种食品的真菌检出率差别很大",
+        "B.大米的真菌检出率与其他3种食品的差别较大",
+        "C.地瓜粉的真菌检出率比其他3种食品的都高",
+        "D.4种食品的真菌检出率都不相同",
+        "E.4种食品的真菌检出率不全相同"
+      ],
+      "analysis": "根据卡方检验（χ²检验）的结果，P &lt; 0.01且α = 0.05，差异有统计学意义，这意味着我们拒绝零假设（即4种食品的真菌检出率相同）。因此，可以认为4种食品的真菌检出率不全相同，但无法确定具体哪些食品的检出率不同，也无法判断哪个食品的检出率最高或最低。",
+      "answer": "E"
+    }
+  ]
+}

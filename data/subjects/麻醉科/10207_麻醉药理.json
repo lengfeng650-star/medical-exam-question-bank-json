@@ -1,0 +1,74 @@
+{
+  "id": "10207",
+  "title": "麻醉药理",
+  "total": 5,
+  "chapter_total": 195,
+  "actual_total": 195,
+  "questions": [
+    {
+      "index": 1,
+      "title": "药物对机体的作用不包括（　　）。",
+      "options": [
+        "A.产生新的机能活动",
+        "B.改变机体的生化过程",
+        "C.改变机体的生理功能",
+        "D.产生防治作用",
+        "E.产生不良反应"
+      ],
+      "analysis": "药物作用是指药物对机体产生的初始作用，包括改变机体生理反应和生化过程、产生预防作用、治疗作用和不良反应，但药物不会引起机体产生新的机能活动。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "药物的治疗指数是指（　　）。",
+      "options": [
+        "A.ED<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' style='max-width:98%; width:auto;'>/LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' style='max-width:98%; width:auto;'>",
+        "B.ED<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB95.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB95.jpg' style='max-width:98%; width:auto;'>/LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' style='max-width:98%; width:auto;'>",
+        "C.ED<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB90.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB90.jpg' style='max-width:98%; width:auto;'>/LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB10.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB10.jpg' style='max-width:98%; width:auto;'>",
+        "D.LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB5.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB5.jpg' style='max-width:98%; width:auto;'>/ED<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB95.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB95.jpg' style='max-width:98%; width:auto;'>",
+        "E.LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' style='max-width:98%; width:auto;'>/ED<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB50.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "ED表示药物引起半数实验动物发生阳性反应的剂量；LD表示以死亡作为阳性反应的指标时，引起半数实验动物死亡的剂量。药物的治疗指数等于两者比值，即LD/ED。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "受体激动剂的特点包括（　　）。",
+      "options": [
+        "A.有亲和力，有内在活性",
+        "B.无亲和力，有内在活性",
+        "C.有亲和力，无内在活性",
+        "D.无亲和力，无内在活性",
+        "E.以上都不对"
+      ],
+      "analysis": "根据药物与受体结合后产生的效应不同，将作用于受体的药物分为激动剂、部分激动剂、拮抗剂和反向激动剂，其中受体激动剂的特点是既有亲和力，又有内在活性，能与受体结合并激动受体而产生效应。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "关于首关效应叙述，正确的是（　　）。",
+      "options": [
+        "A.首关效应仅发生在肝脏",
+        "B.具有首关效应的药物用量应加大",
+        "C.所有给药途径皆有首关效应",
+        "D.舌下或直肠给药可完全避免首关效应",
+        "E.舌下或直肠给药可在一定程度上避免首关效应"
+      ],
+      "analysis": "A项，肺可排泄或代谢一部分的药物，也是一种首过消除。B项，若药物用量加大，可能出现代谢产物毒性反应。C项，并不是所有的给药途径都有首关效应，比如外用药则无首关效应。D项，舌下或直肠给药不能完全避免首关效应，只能降低。E项，舌下含服避免了药物进入血液循环时先经过肝脏，在一定的程度上避免了首关效应。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "竞争性拮抗剂效价强度参数pA<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB2.jpg' style='max-width:98%; width:auto;'>的定义是（　　）。",
+      "options": [
+        "A.使用加倍浓度的拮抗药仍保持原有效应强度的激动药浓度的负对数",
+        "B.使用加倍浓度的激动药仍保持原有效应强度的拮抗药浓度的负对数",
+        "C.使激动剂效应减弱一半时的拮抗药浓度的负对数",
+        "D.使激动药效应加强一倍的拮抗药浓度的负对数",
+        "E.使激动药效应减弱至零时的拮抗药浓度的负对数"
+      ],
+      "analysis": "拮抗剂根据药物与受体结合是否具有可逆性而将其分为竞争性拮抗剂和非竞争性拮抗剂。竞争性拮抗剂的效价强度参数pA是指使激动药的剂量提高到2倍仍产生原水平效应所需拮抗药的摩尔浓度的负对数，pA越大说明拮抗作用越强。",
+      "answer": "B"
+    }
+  ]
+}

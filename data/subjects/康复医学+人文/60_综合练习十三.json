@@ -1,0 +1,74 @@
+{
+  "id": "60",
+  "title": "综合练习十三",
+  "total": 5,
+  "chapter_total": 76,
+  "actual_total": 76,
+  "questions": [
+    {
+      "index": 1,
+      "title": "最高达哪个水平以下的脊髓完全性运动感觉损伤的患者能基本独立生活",
+      "options": [
+        "A.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB4.jpg' style='max-width:98%; width:auto;'>",
+        "B.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB5.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB5.jpg' style='max-width:98%; width:auto;'>",
+        "C.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB6.jpg' style='max-width:98%; width:auto;'>",
+        "D.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB7.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB7.jpg' style='max-width:98%; width:auto;'>",
+        "E.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB8.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_康复科/images/XB8.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "对于脊髓损伤的患者而言，生活自理应包括床上活动、穿脱衣服、洗漱梳头、进食、淋浴、大小便、阅读、书写、使用电话、使用普通轮椅、穿脱矫形器具等。脊髓损伤的水平对患者日后生活自理起着重要的作用。C7是关键水平。损伤在C7患者基本上能自理；C7以下完全能自理；C5和C6能部分自理；C4为完全不能自理。所以C7患者可以基本独立生活。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "脊髓型脊髓灰质炎最主要的康复治疗原则是",
+      "options": [
+        "A.改善协调、平衡功能",
+        "B.提高肌力",
+        "C.改善脑部循环",
+        "D.增加机体摄氧量",
+        "E.降低肌张力，诱发正常运动"
+      ],
+      "analysis": "脊髓灰质炎由于前角运动神经元损害，产生肢体迟缓性瘫痪，通过训练使残存的肌纤维收缩能力提高，改善运动功能。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "Ashworth评定的影响因素不包括",
+      "options": [
+        "A.体位和肢体位置与牵张反射的相互作用",
+        "B.中枢神经系统的状态",
+        "C.紧张和焦虑等心理因素",
+        "D.患者对运动的主观作用",
+        "E.患者合并肺气肿"
+      ],
+      "analysis": "Ashworth评定的影响因素不包括合并肺气肿。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "行走周期中，摆动末期指",
+      "options": [
+        "A.从膝关节最大屈曲到小腿与地面垂直",
+        "B.从髋关节最大屈曲到小腿与地面垂直",
+        "C.从支撑腿离地到该腿膝关节达到最大屈曲",
+        "D.从小腿与地面垂直到该侧足跟再次着地之前",
+        "E.从支撑腿离地到小腿与地面垂直"
+      ],
+      "analysis": "行走周期中，摆动末期指从小腿与地面垂直到该侧足跟再次着地之前。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "人工全髋关节置换术后早期不宜进行以下哪一项训练",
+      "options": [
+        "A.踝关节背屈练习",
+        "B.屈髋练习",
+        "C.髋关节外展练习",
+        "D.直腿抬高练习",
+        "E.翻身练习"
+      ],
+      "analysis": "全髋关节术后早期不建议仰卧位直腿抬高（SLR）练习（可取站立位下向前抬腿来替代），因为该动作可产生相当于体重3倍外力作用于髋关节，对处于愈合阶段的关节囊刺激较大。",
+      "answer": "D"
+    }
+  ]
+}

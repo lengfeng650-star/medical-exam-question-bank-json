@@ -1,0 +1,74 @@
+{
+  "id": "60",
+  "title": "核物理基础",
+  "total": 5,
+  "chapter_total": 58,
+  "actual_total": 58,
+  "questions": [
+    {
+      "index": 1,
+      "title": "1Gy等于（　　）焦耳/千克（J/kg）。",
+      "options": [
+        "A.10",
+        "B.0.01",
+        "C.1",
+        "D.0.1",
+        "E.100"
+      ],
+      "analysis": "1Gy等于1焦耳/千克（J/kg）。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "放出一个正电子的衰变属于（　　）。",
+      "options": [
+        "A.γ衰变",
+        "B.α衰变",
+        "C.β＋衰变",
+        "D.β－衰变",
+        "E.电子俘获"
+      ],
+      "analysis": "β粒子实质是一个正电子。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "外层轨道电子向内层移动时放出的能量传给一个轨道电子，使该电子带着动能离开原子。该电子被叫做（　　）。",
+      "options": [
+        "A.俄歇电子",
+        "B.内转换电子",
+        "C.康普顿电子",
+        "D.光电子",
+        "E.自由电子"
+      ],
+      "analysis": "外层轨道电子向内层移动时放出的能量传给一个轨道电子，使该电子带着动能离开原子。该现象称为俄歇效应，该电子被称为俄歇电子。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB＋.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB＋.jpg' style='max-width:98%; width:auto;'>粒子实质是（　　）。",
+      "options": [
+        "A.中子",
+        "B.质子",
+        "C.一个负电子",
+        "D.一个正电子",
+        "E.氢核"
+      ],
+      "analysis": "β粒子实质是一个正电子。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "当母核的半衰期是子核半衰期的400倍时，可出现（　　）。",
+      "options": [
+        "A.不衰变",
+        "B.暂态平衡",
+        "C.不平衡",
+        "D.长期平衡",
+        "E.高压可加速衰变"
+      ],
+      "analysis": "长期平衡出现在母核的半衰期比子核的半衰期长得多（如100～1000倍）的情况下，子核的活度从0不断上升，最后约等于母核的活度。",
+      "answer": "D"
+    }
+  ]
+}

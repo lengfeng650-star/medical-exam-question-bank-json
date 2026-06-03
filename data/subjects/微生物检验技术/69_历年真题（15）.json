@@ -1,0 +1,74 @@
+{
+  "id": "69",
+  "title": "历年真题（15）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "有关荚膜描述错误的是",
+      "options": [
+        "A.具有免疫原性，可用于鉴别细菌",
+        "B.可增强细菌对热的抵抗力",
+        "C.具有抗吞噬作用",
+        "D.一般在机体内形成",
+        "E.化学成分可是多糖，也可是多肽等"
+      ],
+      "analysis": "荚膜是某些细菌表面的特殊结构，膜的成分因不同菌种而异，主要是由葡萄糖与葡萄糖醛酸组成的聚合物，也有含多肽与脂质的。一般在机体内或营养丰富的培养基中都能形成。荚膜对细菌的生存具有重要意义，细菌不仅可利用荚膜抵御不良环境；保护自身不受白细胞吞噬；而且能有选择地黏附到特定细胞的表面上，表现出对靶细胞的专一攻击能力。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "有关热原质的描述错误的是",
+      "options": [
+        "A.G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/SBjian.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/SBjian.jpg' style='max-width:98%; width:auto;'>菌的热原质就是细胞壁中的脂多糖",
+        "B.可被压力蒸汽灭菌所破坏",
+        "C.液体中的热原质可用吸附剂或过滤等方法除去",
+        "D.是许多G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/SBjian.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/SBjian.jpg' style='max-width:98%; width:auto;'>菌、少数G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_预防疾控微生物检验技术/images/SBjia.jpg' style='max-width:98%; width:auto;'>菌的一种合成性代谢产物",
+        "E.注入机体可致发热反应"
+      ],
+      "analysis": "热原质耐高温，不可被压力蒸汽灭菌所破坏。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "突变的分子基础是碱基的点突变和缺失，有关点突变不正确的叙述是",
+      "options": [
+        "A.突变是由于DNA中嘌呤、嘧啶碱基变化的结果",
+        "B.点突变起源于单一碱基的变化或缺失",
+        "C.点突变可造成出现严重后果的氨基酸替换",
+        "D.也可产生一点也不发生变化的蛋白质",
+        "E.点突变的DNA变化都可以被观察到"
+      ],
+      "analysis": "点突变的后果在很大程度上取决于该突变发生在基因的什么地方，它能够产生一点也不发生变化的蛋白质，也能引起某种无关紧要的氨基酸替换，或造成严重后果的氨基酸替换，或完全不形成蛋白质，因此不是所有点突变都可以被观察到。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "用于测量病毒大小的单位是",
+      "options": [
+        "A.纳米(nm)",
+        "B.微米（μm）",
+        "C.毫米(mm)",
+        "D.厘米(cm)",
+        "E.米(m)"
+      ],
+      "analysis": "病毒大小的测量单位为纳米(nm)，不同病毒的大小为20～300nm。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "下列不是噬菌体特性的是",
+      "options": [
+        "A.个体微小",
+        "B.具备细胞结构",
+        "C.由衣壳和核酸组成",
+        "D.专性细胞内寄生",
+        "E.以复制方式增殖"
+      ],
+      "analysis": "噬菌体具有病毒的一些特性：个体微小；不具有完整细胞结构；只含有单一核酸。可视为一种“捕食”细菌的生物。",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "438",
+  "title": "通关特训（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男性，67岁，有慢性胃病病史，近半年来食欲差，伴头晕，乏力。查：Hb70 g／L，RBC 1．8 ×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_传染病学/images/SB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_传染病学/images/SB12.jpg' style='max-width:98%; width:auto;'>／L，WBC 8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_传染病学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_传染病学/images/SB9.jpg' style='max-width:98%; width:auto;'>／L，血清铁1 000μg/ml。查体：贫血貌，牛肉舌，淋巴结及肝、脾均不大。该患者最可能的诊断是",
+      "options": [
+        "A.缺铁性贫血",
+        "B.自身免疫性溶血性贫血",
+        "C.再生障碍性贫血",
+        "D.巨幼细胞性贫血",
+        "E.骨髓异常增生综合征"
+      ],
+      "analysis": "患者既往慢性胃病病史，目前出现贫血症状及牛肉样舌表现，且肝、脾不大，考虑巨幼细胞性贫血（选D），其他选项均不符合题干要求，故排除。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "患者男，20岁，不洁饮食后发热腹泻1天，排伴有黏液及脓血的糊状便，首先考虑",
+      "options": [
+        "A.细菌性痢疾",
+        "B.血吸虫病",
+        "C.肠易激综合征",
+        "D.阿米巴痢疾",
+        "E.溃疡性结肠炎"
+      ],
+      "analysis": "患者有不洁饮食史，有腹泻伴发热症状，便中有黏液及脓血，故首先考虑肠道感染，最常见的为细菌性痢疾。B项，血吸虫病急性期虽然可有发热和脓血便症状，但更多见的是咳嗽、胸痛等肺部症状。C项，肠易激综合征属于功能性胃肠病，不会有发热和脓血便。D项，阿米巴痢疾可有发热腹泻等肠道感染症状，但少见，不作为首要考虑。E项，溃疡性结肠炎为慢性病程。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "浅感觉纤维在脊髓丘脑束中的排列是",
+      "options": [
+        "A.按骶、腰、胸、颈次序，由前向后",
+        "B.按骶、腰、胸、颈次序，由后向前",
+        "C.按颈、胸、腰、骶次序，由内向外",
+        "D.按骶、腰、胸、颈次序，由内向外",
+        "E.以上均不对"
+      ],
+      "analysis": "浅感觉第二级神经元的纤维在脊髓侧索组成脊髓丘脑束的排列是以骶、腰、胸、颈的次序由外向内。也就是按颈、胸、腰、骶次序，由内向外。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "关于SARS流行病学特点正确的是",
+      "options": [
+        "A.潜伏期患者传染性较强",
+        "B.主要通过飞沫传播，接触患者不会导致感染",
+        "C.儿童老人较多发病，青壮年少见",
+        "D.病后可获得一定程度的免疫",
+        "E.发生于夏秋季"
+      ],
+      "analysis": "SARS潜伏期患者传染性低，或无传染性。主要通过飞沫传播和接触传播。发病者以青壮年居多。发生于冬末春初。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "患者男，19岁。不规则发热12天，鼻出血及牙龈出血1周来诊。体检：体温39.6℃，胸骨中下段压痛明显，脾肋下2cm。化验：Hb 80g/L，WBC 22×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_传染病学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_传染病学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，PLT50×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_传染病学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_传染病学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，外周血有异常细胞，骨髓涂片原始细胞占0.80（80%），细胞化学染色POX部分阳性，PAS（－），NSE阳性，部分能被氟化钠抑制。下列体检时最有意义的体征是",
+      "options": [
+        "A.淋巴结肿大",
+        "B.肝脾明显肿大",
+        "C.牙龈肿胀增生，皮肤有浸润性肿块",
+        "D.眼眶上有无痛性肿块",
+        "E.睾丸肿大"
+      ],
+      "analysis": "急性白血病的临床表现和诊断依据：①青年男性，不规则发热12天，鼻出血及牙龈出血1周；②高热，胸骨中下段有明显压痛，脾肋下2cm；③血常规示三系减少，外周血有异常细胞，骨髓涂片原始细胞占0.80（80%），细胞化学染色POX部分阳性，PAS（－），NSE阳性，部分能被氟化钠抑制，故诊断为急性粒-单核细胞白血痫（M型）。急性白血病尤其M、M，由于白血病细胞浸润可使牙龈增生、肿胀；皮肤可出现蓝灰色斑丘疹，局部皮肤隆起、变硬，呈蓝紫色结节。淋巴结肿大以ALL多见，肝脾大多为轻至中度，除CML急性变外，巨脾罕见。部分AML可伴粒细胞肉瘤，或称绿色瘤，常累及骨膜，以眼眶部位最常见；睾丸多为一侧性无痛肿大，睾丸白血病多见于ALL化疗缓解后的幼儿和青年。",
+      "answer": "C"
+    }
+  ]
+}

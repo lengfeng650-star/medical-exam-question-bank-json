@@ -1,0 +1,74 @@
+{
+  "id": "447",
+  "title": "第一单元（3）",
+  "total": 5,
+  "chapter_total": 142,
+  "actual_total": 142,
+  "questions": [
+    {
+      "index": 1,
+      "title": "65岁男性，无牙颌患者，若制取个别托盘时，其边缘伸展的原则是",
+      "options": [
+        "A.应伸展到一切非硬性倒凹区",
+        "B.应伸展到唇、颊、舌沟的底部",
+        "C.边缘应短于黏膜反折处3mm左右",
+        "D.推开周围阻挡软组织尽可能地伸展",
+        "E.包括整个边缘区"
+      ],
+      "analysis": "个别托盘的制作：先制取初印模并灌注模型，在此模型上画出托盘边缘线，在义齿基托等部分需充分伸展的部位，个别托盘边缘应短于黏膜反折处3mm左右。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "下列哪些措施达到促进社区口腔健康的目的",
+      "options": [
+        "A.在确定重点的基础上，配置所需资源",
+        "B.评价社区口腔保健服务效果",
+        "C.将口腔保健服务纳入整体卫生保健服务中",
+        "D.实施有效的防治措施",
+        "E.以上都是"
+      ],
+      "analysis": "通过下述措施达到促进社区口腔健康的目的：①实施有效的防治措施；②在确定重点的基础上，配置所需资源；③评价社区口腔保健服务效果；④将口腔保健服务纳入整体卫生保健服务中。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "男，7岁。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/zD.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/zD.jpg' style='max-width:98%; width:auto;'>早失，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/H6.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/H6.jpg' style='max-width:98%; width:auto;'>萌出2／3，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/1-1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_口腔执业医师/images/1-1.jpg' style='max-width:98%; width:auto;'>萌出2／3，侧切牙未萌。管理间隙的方法是",
+      "options": [
+        "A.观察间隙，等待第一前磨牙萌出",
+        "B.制作丝圈保持器",
+        "C.使用功能保持器",
+        "D.使用上颌NANCE弓",
+        "E.矫正关闭间隙"
+      ],
+      "analysis": "需制作第二乳磨牙的丝圈保持器，以保持早失第一乳磨牙间隙。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "某患者，某牙缺失，行双端固定桥修复。由于基牙较敏感，先试戴一周。采用的粘固剂最好是",
+      "options": [
+        "A.磷酸锌粘固剂",
+        "B.树脂粘固剂",
+        "C.玻璃离子粘固剂",
+        "D.丁香油氧化锌粘固剂",
+        "E.牙胶尖"
+      ],
+      "analysis": "丁香油氧化锌粘固剂具有安抚作用，适合做临时冠粘结。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "可引起根尖周疾病的化学因素如下，除外",
+      "options": [
+        "A.牙髓封失活剂过长",
+        "B.根管封闭性药物",
+        "C.根管内强力冲洗",
+        "D.根充糊剂超填",
+        "E.窝洞消毒"
+      ],
+      "analysis": "引起根尖周疾病的化学因素多数由于药物使用不当造成；牙髓封失活剂过长，药物作用超出根尖孔，损失根尖周组织，造成炎症；根管封闭性药物，根管内强力冲洗，药物自根尖孔溢出，造成根尖周组织炎症；根充糊剂超填，超填的糊剂超出根尖孔，损失根尖周组织，造成炎症，但是窝洞消毒只局限在窝洞，不涉及根管内，所以不会影响根尖周组织，所以E选项正确，A、B、C、D选项错误。故本题选E。",
+      "answer": "E"
+    }
+  ]
+}

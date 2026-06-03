@@ -1,0 +1,74 @@
+{
+  "id": "8",
+  "title": "生物氧化",
+  "total": 5,
+  "chapter_total": 20,
+  "actual_total": 20,
+  "questions": [
+    {
+      "index": 1,
+      "title": "氰化物中毒抑制的是",
+      "options": [
+        "A.细胞色素c",
+        "B.细胞色素b",
+        "C.辅酶Q",
+        "D.细胞色素aa<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "E.细胞色素c<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB1.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "氰化物毒性强烈、作用迅速。被食用后在肠道内水解释放出CN-，中毒原理是CN-与细胞色素（细胞色素aa）氧化酶中的Fe起反应，形成氰化细胞色素氧化酶，失去了递氧作用。故选D。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "下列关于物质在体内氧化和体外燃烧的特点，哪\n一项是正确的",
+      "options": [
+        "A.都需催化剂",
+        "B.都需在温和条件下进行",
+        "C.都是逐步释放能量",
+        "D.生成的终产物不同",
+        "E.生成的终产物基本相同"
+      ],
+      "analysis": "反应产物都是CO、HO和能量。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "关于FAD的叙述下列哪项是错误的",
+      "options": [
+        "A.是一种辅基",
+        "B.递氢机制与FMN相同",
+        "C.是递氢递电子体",
+        "D.含1分子核黄素、1分子腺嘌呤，2分子核糖，2分子磷酸",
+        "E.只传递电子，不传递质子"
+      ],
+      "analysis": "FAD是递氢递电子体，能传递2H、2e。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "关于呼吸链的描述，以下列哪项是错误的",
+      "options": [
+        "A.NADH呼吸链是提供氧化磷酸化所需能量的主要途径",
+        "B.呼吸链的各组分是按标准氧化还原电位，由低到高排列的",
+        "C.电子传递方向从高还原电位流向高氧化电位",
+        "D.每对氢原子氧化时都产生2.5个ATP",
+        "E.不同物质脱下的氢进入呼吸链，产生的ATP数也不相同"
+      ],
+      "analysis": "不同物质脱下的氢进入呼吸链的部位不同，产生的ATP数也不相同，并不都是产生2.5个ATP。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "生物氧化时，呼吸链与磷酸化相偶联的部位是",
+      "options": [
+        "A.FAD→FMN",
+        "B.Cytc→Cyt",
+        "C.CoQ→Cytb",
+        "D.Cytc→Cyta",
+        "E.FMN→CoQ"
+      ],
+      "analysis": "呼吸链与磷酸化相偶联的3个部位分别是FMN(Fe-S)、Cytb→Cytcl→Cytc、Cytc→Cytaa。",
+      "answer": "E"
+    }
+  ]
+}

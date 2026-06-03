@@ -1,0 +1,69 @@
+{
+  "id": "119",
+  "title": "2021年真题",
+  "total": 5,
+  "chapter_total": 164,
+  "actual_total": 164,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列关于内环境概念的描述,说法错误的是",
+      "options": [
+        "A.机体内全部的液体",
+        "B.细胞赖以生存环境",
+        "C.其理化性质变动很小",
+        "D.生物进化的结果"
+      ],
+      "analysis": "人体内环境指细胞外液，机体内全部液体包括细胞内液及细胞外液，故A错。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "实际测量神经细胞静息电位略小于钾离子平衡电位的主要原因是",
+      "options": [
+        "A.在钾离子外流的背景下存在少量的钠离子内流",
+        "B.在钾离子外流的背景下存在少量的钙离子内流",
+        "C.在钾离子外流的背景下存在一定的氯离子内流",
+        "D.在钾离子外流的背景下存在钠泵的生电作用"
+      ],
+      "analysis": "安静状态下细胞膜对Na也有一定的通透性，可以抵消一部分K外流，所以静息电位实际要比钾离子平衡电位略低，故A对。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "骨骼肌终板膜上乙酰胆碱受体阳离子通道与乙酰胆碱结合后，Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>内流远大于K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>外流而使终板膜发生去极化效应，这是因为( )",
+      "options": [
+        "A.细胞膜两侧Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>浓度远大于K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/SBjia.jpg' style='max-width:98%; width:auto;'>浓度差",
+        "B.阳离子中钠离子的直径最小",
+        "C.ACh 受体通道对钠离子通透性最大",
+        "D.静息时钠离子的内向驱动力大于钾离子的外向驱动力"
+      ],
+      "analysis": "骨骼肌神经-肌接头传递兴奋时，激活终板膜上乙酰胆碱受体阳离子通道，该通道可允许Na、K、Ca跨膜移动;当细胞处于静息状态时，Na受到的内向驱动力明显大于K受到的外向驱动力，所以Na内流远大于K外流而使终板膜发生去极化效应，故D对。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "血管性血友病的发病机制",
+      "options": [
+        "A.FⅧ因子缺陷",
+        "B.PF<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/L/G/L_G_西医综合/images/XB4.jpg' style='max-width:98%; width:auto;'> 缺乏",
+        "C.vWF 缺陷",
+        "D.Vit K 缺乏"
+      ],
+      "analysis": "FⅧ或FⅨ的缺陷可引起血友病，表现出严重的凝血障碍。在正常情况下，血浆中FⅧ与vWF以非共价形式结合成复合物，该复合物可避免FⅧ被活化的蛋白C降解，提高其稳定性。vWF缺陷时血浆FⅧ水平降低。vWF的缺陷可引起血管性血友病。FⅧ活化为FⅧa后就从vWF上释放出来，故C对。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "心室压力-容积曲线向左侧扩大，收缩末期压力-容积曲线斜率增大所反应的心室功能变化是",
+      "options": [
+        "A.前负荷增加",
+        "B.后负荷增大",
+        "C.心室顺应性下降",
+        "D.心肌收缩能力增强"
+      ],
+      "analysis": "心室压力-容积环表示的是整个心动周期中的心室压力-容积关系。其收缩末期压力-容积关系曲线可反映心室收缩能力，所以收缩末期压力-容积曲线斜率上升，表示心肌收缩力上升，故D对。",
+      "answer": "D"
+    }
+  ]
+}

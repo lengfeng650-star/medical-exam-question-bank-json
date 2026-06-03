@@ -1,0 +1,74 @@
+{
+  "id": "512",
+  "title": "通关特训（9）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者男，31岁，开窗熟睡，醒后出现口角向左歪斜，右侧额纹消失，眼闭合不全，鼻唇沟浅。最可能是发生了",
+      "options": [
+        "A.左侧中枢性面神经麻痹",
+        "B.右侧中枢性面神经麻痹",
+        "C.右侧周围性面神经麻痹",
+        "D.左侧周围性面神经麻痹",
+        "E.双侧周围性面神经麻痹"
+      ],
+      "analysis": "患者男性开窗熟睡（诱因），醒后出现口角向左歪斜（左侧肌力正常），右侧额纹消失，眼闭合不全，鼻唇沟浅，考虑为右侧周围性面神经麻痹。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "患者女，21岁，健康体检时发现右上肺空洞形成，周围可见散在斑片影，该病人最可能出现下列哪种情况",
+      "options": [
+        "A.肺脓肿",
+        "B.肺癌",
+        "C.肺结核空洞形成",
+        "D.原发型肺结核",
+        "E.支气管扩张"
+      ],
+      "analysis": "A项，肺脓肿在早期化脓性炎症阶段，其典型的X线征象为大片浓密模糊炎性浸润阴影，边缘不清，分布在一个或数个肺段，与细菌性肺炎相似。B项，中央型肺癌：向管腔内生长可引起支气管阻塞征象。多为一侧肺门类圆形阴影，边缘毛糙，可有分叶或切迹，与肺不张或阻塞性肺炎并存时，下缘可表现为倒S状影像，是右上叶中央型肺癌的典型征象。周围型肺癌：早期多呈局限性小斑片状阴影，边缘不清，密度较淡，也可呈结节、球状、网状阴影或磨玻璃影，易误诊为炎症或结核。随着肿瘤增大，阴影逐渐增大，密度增高，呈圆形或类圆形，边缘常呈分叶状，伴有脐凹征或细毛刺，常有胸膜牵拉。C项，患者为青年女性，病变部位在于肺上叶，并形成空洞伴周围炎症，患者无高热、咳嗽，咯血等，考虑为肺结核空洞形成。D项，原发型肺结核主要表现为含原发综合征及胸内淋巴结结核，X线胸片表现为哑铃型阴影，即原发病灶、引流淋巴管炎和肿大的肺门淋巴结。E项，囊状支气管扩张的气道表现为显著的囊腔，腔内可存在气液平面。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "患者，女，45岁。反复上腹部疼痛10年，伴反酸嗳气，最具诊断意义的检查项目是",
+      "options": [
+        "A.胃液分析",
+        "B.胃镜检查",
+        "C.大便隐血试验",
+        "D.消化道钡剂",
+        "E.腹部B超"
+      ],
+      "analysis": "对于反复上腹部疼痛伴反酸嗳气的患者，胃镜检查是最具诊断意义的检查。它能直接观察食管、胃和十二指肠黏膜的形态，发现炎症、溃疡、肿瘤等病变，并可进行活检以明确病理诊断，是上消化道疾病诊断的金标准。其他检查如胃液分析、大便隐血试验、消化道钡剂和腹部B超各有局限性：胃液分析对诊断帮助有限；大便隐血试验仅提示出血；消化道钡剂不如胃镜直观；腹部B超对上消化道黏膜病变不敏感。因此，胃镜检查为最佳选择。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "男性，28岁。哮喘急性发作已经2天，患者和家属情绪十分紧张。根据动脉血气分析结果，医生认为病情尚不严重，劝告患者及其家属不必过于紧张。血气分析除轻度低氧血症外，医生作出病情估计是根据下列指标中的哪一项",
+      "options": [
+        "A.PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>降低，pH轻度偏碱",
+        "B.PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>正常，pH亦在正常范围",
+        "C.PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>升高，pH明显降低",
+        "D.PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>升高，pH正常",
+        "E.PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_肾内科/images/2.jpg' style='max-width:98%; width:auto;'>升高，pH偏酸"
+      ],
+      "analysis": "哮喘患者过度通气，PaCO降低，是呼吸肌具备代偿能力的反应。相反，如果PaCO正常，已提示呼吸肌代偿不足，表示病情加重。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "类风湿关节炎（RA）病人中可以查到类风湿因子（RF）。因此RF",
+      "options": [
+        "A.是诊断RA的必备条件",
+        "B.一旦出现，将不会发生改变",
+        "C.可随疾病的变化而变化",
+        "D.正常人不会出现",
+        "E.在其他自身免疫病中不会出现"
+      ],
+      "analysis": "类风湿因子（RF）是RA病人血清中针对IgFc片段上抗原表位的一类自身抗体，可分为IgM、IgG和IgA型。A项，类风湿关节炎（RA）病人可以查到类风湿因子（RF），RF可见于70%的RA病人，不是诊断RA的必备条件。BC两项，RF的数量与RA的活动性和严重性呈正比，因此可随疾病的变化而变化。DE两项，RF也可出现在系统性红斑狼疮、原发性干燥综合征，甚至5%的正常人也可以出现低度的RF。",
+      "answer": "C"
+    }
+  ]
+}

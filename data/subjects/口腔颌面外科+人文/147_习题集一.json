@@ -1,0 +1,74 @@
+{
+  "id": "147",
+  "title": "习题集一",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "上颌恒牙萌出常见的顺序是",
+      "options": [
+        "A.6→1→2→3→5→4→7",
+        "B.6→1→2→3→4→5→7",
+        "C.1→2→6→4→3→5→7",
+        "D.1→6→2→3→4→5→7",
+        "E.6→1→2→4→3→5→7"
+      ],
+      "analysis": "上颌恒牙萌出常见顺序为6124357或6124537，下颌恒牙萌出常见顺序为6123457或6124357。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "双侧唇裂的形成是由于",
+      "options": [
+        "A.上颌突与侧鼻突融合障碍",
+        "B.上颌突和球状突融合障碍",
+        "C.双侧上颌突与侧鼻突融合障碍",
+        "D.双侧球状突融合障碍",
+        "E.上下颌突融合障碍"
+      ],
+      "analysis": "唇裂是口腔颌面部最常见的先天性畸形， 又称“兔唇”。是在胚胎期第七周时，上颌突与球状突未融合或融合不全所形成。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "以下哪种属于癌前病变  (    )",
+      "options": [
+        "A.白斑",
+        "B.鲜红斑痣",
+        "C.口腔粘膜下纤维性变",
+        "D.盘状红斑狼疮",
+        "E.着色性干皮病"
+      ],
+      "analysis": "口腔白斑病是指口腔粘膜上的白色斑块或斑片，白斑病的发病与局部因素的长期刺激以及某些全身因素有关，白斑可分为均质型和非均质型两大类。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "颞下颌关节急性前脱位不可能出现的症状  (    )",
+      "options": [
+        "A.患者不能闭口",
+        "B.唾液外流，面下1/3变长",
+        "C.前牙反<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔颌面外科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔颌面外科/images/牙合.jpg' style='max-width:98%; width:auto;'>，下中线偏向健侧",
+        "D.言语不清",
+        "E.后牙早接触"
+      ],
+      "analysis": "颞下颌关节急性前脱位双侧脱位症状包括：下颌运动异常，患者不能闭口，唾液外流，言语不清，前牙可有开牙合、反牙合，仅在磨牙区有部分牙接触；下颌前伸，脸型变长等。单侧急性前脱位的症状类同，只是症状显示在患侧，患者开闭口困难，中线偏向健侧，健侧后牙呈反牙合。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "关于颞下颌关节强直(如图)的描述哪项是正确的  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔颌面外科/images/KW-26671.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔颌面外科/images/KW-26671.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔颌面外科/images/KW-26672.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_口腔颌面外科/images/KW-26672.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.颞下颌关节外强直是关节外纤维黏连",
+        "B.颞下颌关节内强直是关节内骨性黏连",
+        "C.混合性下关节强直是指关节内，外强直同时发生，又称颌间挛缩",
+        "D.关节及关节周围组织器质性病变造成开口困难或完全不能开口",
+        "E.颞下颌关节强直常常突然发生"
+      ],
+      "analysis": "关节强直是指由于疾病、损伤或外科手术而导致的关节固定，运动丧失。颞下颌关节强直临床上可分为关节内强直和关节外强直。关节内强直是关节内的纤维性或骨性粘连；关节外强直又称颌间挛缩，发生在关节外上下颌间皮肤、黏膜或深层组织；两者同时存在者，称为混合性强直。综上，ABCD均错误，故答案为E。",
+      "answer": "D"
+    }
+  ]
+}

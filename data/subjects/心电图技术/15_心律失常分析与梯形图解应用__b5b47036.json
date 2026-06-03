@@ -1,0 +1,74 @@
+{
+  "id": "15",
+  "title": "心律失常分析与梯形图解应用",
+  "total": 5,
+  "chapter_total": 7,
+  "actual_total": 7,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者男性，80岁，高血压病史20年。查心电图并绘制梯形图，梯形图如下图所示，窦性心率为60次／分。\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_240_1.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_240_1.jpg' style='max-width:98%; width:auto;'>梯形图显示的心律失常为",
+      "options": [
+        "A.室内阻滞",
+        "B.完全性右束支阻滞",
+        "C.预激综合征",
+        "D.房室结双径路现象",
+        "E.完全性左束支阻滞"
+      ],
+      "analysis": "1.梯形图显示，所有的心房激动达到V行(心室内)时，不能从右束支(R)传导，只能从左束支(L)传导，为完全性右束支阻滞。 2.梯形图显示第3至第6心搏起源点位于A行内(心房内)，P′P′间距不齐，频率较快，为自律性增高的房性心动过速。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "患者男性，80岁，高血压病史20年。查心电图并绘制梯形图，梯形图如下图所示，窦性心率为60次／分。\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_240_1.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_240_1.jpg' style='max-width:98%; width:auto;'>梯形图中第3至第6个心搏用A行中的黑圆点表示，心率为105次／分，说明存在",
+      "options": [
+        "A.房内折返性心动过速",
+        "B.房性心动过速",
+        "C.窦性心律不齐",
+        "D.交界性心动过速",
+        "E.窦性心动过速"
+      ],
+      "analysis": "1.梯形图显示，所有的心房激动达到V行(心室内)时，不能从右束支(R)传导，只能从左束支(L)传导，为完全性右束支阻滞。 2.梯形图显示第3至第6心搏起源点位于A行内(心房内)，P′P′间距不齐，频率较快，为自律性增高的房性心动过速。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "患者女性，58岁，发作性心悸10天。查心电图并绘制梯形图如下图所示。\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_241_5.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_241_5.jpg' style='max-width:98%; width:auto;'>该梯形图显示的心律失常为",
+      "options": [
+        "A.二度Ⅱ型窦房阻滞",
+        "B.窦性期前收缩二联律",
+        "C.交界性期前收缩二联律",
+        "D.房性期前收缩二联律",
+        "E.窦性心律不齐"
+      ],
+      "analysis": "1.梯形图显示黑圆点位于A行中，提前出现，上传窦房结，下传心室，联律间距相等，PR间期与P′R间期相等，为房性期前收缩二联律。 2.梯形图V行中的部分竖线绘制成螺旋状表示该房性期前收缩伴室内差异性传导。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "患者女性，58岁，发作性心悸10天。查心电图并绘制梯形图如下图所示。\r\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_241_5.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_241_5.jpg' style='max-width:98%; width:auto;'>梯形图V行中的螺旋样竖线代表",
+      "options": [
+        "A.室内阻滞",
+        "B.室内差异性传导",
+        "C.室内传导延缓",
+        "D.存在交流电干扰",
+        "E.完全性右束支阻滞"
+      ],
+      "analysis": "1.梯形图显示黑圆点位于A行中，提前出现，上传窦房结，下传心室，联律间距相等，PR间期与P′R间期相等，为房性期前收缩二联律。 2.梯形图V行中的部分竖线绘制成螺旋状表示该房性期前收缩伴室内差异性传导。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患者女性，65岁，冠心病，下壁心肌梗死。10年前因三度房室传导阻滞置人VVI起搏器，起搏频率设置在72次／分。近日因胸闷、头晕查心电图并绘制梯形图，梯形图如下图所示，心房率为92次／分，心室率为40次／分。梯形图显示的诊断应为\n <img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_242_7.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/YZ127_242_7.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.房性心动过速、三度房室传导阻滞、交界性逸搏心律",
+        "B.窦性心律、三度房室传导阻滞、室性逸搏心律",
+        "C.心房扑动、三度房室传导阻滞、交界性逸搏心律",
+        "D.窦性心律、三度房室传导阻滞、心室起搏心律",
+        "E.心房颤动、三度房室传导阻滞、交界性逸搏心律"
+      ],
+      "analysis": "1.梯形图显示PP间距规则，RR间距规则，心房率快于心室率，房室之间无传导关系，为三度房室传导阻滞。梯形图中St表示起搏器起搏点位置，并刺激心室激动，为心室起搏心律。 2.起搏器使用年限一般为6～8年，患者使用10年，起搏频率降低近50％，提示起搏器电池耗竭。",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "478",
+  "title": "泌尿系统",
+  "total": 5,
+  "chapter_total": 53,
+  "actual_total": 53,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于急进性肾小球肾炎描述不正确的是",
+      "options": [
+        "A.B超及腹部X线平片均提示双肾增大",
+        "B.I型血清抗肾小球基底膜抗体阳性",
+        "C.Ⅱ型血清免疫复合物阳性伴血清补体下降",
+        "D.Ⅲ型血清抗中性粒细胞胞浆抗体阳性",
+        "E.50％以上肾小球囊内有新月体形成"
+      ],
+      "analysis": "急进性肾小球肾炎根据免疫病理表现分为3型。I型：抗肾小球基底膜型肾小球肾炎，抗肾小球基底膜抗体阳性；Ⅱ型是指免疫复合物型肾小球肾炎，因免疫复合物形成激活补体而致病；Ⅲ型是指少免疫复合物型肾小球肾炎，ANCA阳性；其病理类型为新月体型肾炎，表现为肾小球囊内50％以上有新月体形成，因此排除其他选项，故选A。考点：急进性肾小球肾炎的病理及临床分型",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "急性链球菌感染后肾小球肾炎血生化改变意义最大的是",
+      "options": [
+        "A.抗链'O'明显升高",
+        "B.血沉升高",
+        "C.血IgG升高",
+        "D.血白蛋白下降",
+        "E.血C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/3.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/3.jpg' style='max-width:98%; width:auto;'>明显下降"
+      ],
+      "analysis": "急性肾小球肾炎多由B溶血性链球菌感染所致，链球菌感染后导致血清C，及总补体下降，8周内恢复，这是急性链球菌感染后肾小球肾炎的特征，也是其与其他类型的急性肾小球肾炎鉴别的重要特征。故选E。考点：急性肾小球肾炎的特征性诊断",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "关于急进性肾炎描述正确的是",
+      "options": [
+        "A.肾活检提示25％以上肾小球囊内有大新月体形成",
+        "B.Ⅲ型患者抗中性粒细胞胞浆抗体常呈阳性，好发于中老年",
+        "C.1型患者循环免疫复合物常呈阳性，好发于中青年",
+        "D.Ⅱ型患者抗基底膜抗体常呈阳性，补体C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/3.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/3.jpg' style='max-width:98%; width:auto;'>常升高",
+        "E.Ⅰ型、Ⅲ型患者适用甲泼尼龙冲击治疗，Ⅱ型适合强化血浆置换治疗"
+      ],
+      "analysis": "急进性肾小球肾炎病理类型均为新月体型，光镜下可见50％以上，所以A不选。临床包括3型：1型为抗肾小球基底膜型，Ⅱ型为免疫复合物型，所以排除C、D。甲泼尼龙治疗Ⅰ型效果较差，血浆置换主要用于Ⅲ型，捧除E。综上，选B。考点：急进性肾炎的临床分型、病理类型及相应治疗",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "急性链球菌感染后肾小球肾炎。补体C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/3.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/3.jpg' style='max-width:98%; width:auto;'>恢复时间在病后",
+      "options": [
+        "A.4周左右",
+        "B.8周左右",
+        "C.12周左右",
+        "D.16周左右",
+        "E.20周左右"
+      ],
+      "analysis": "见本考点第2题。考点：急性肾小球肾炎的特征性诊断",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "治疗成人原发性肾病综合征的药物不包括",
+      "options": [
+        "A.环磷酰胺",
+        "B.血管紧张素转化酶抑制剂",
+        "C.氯喹",
+        "D.肾上腺糖皮质激素",
+        "E.低分子肝素"
+      ],
+      "analysis": "目前各种NS的治疗仍以糖皮质激素及细胞毒药物为主，故排除A、D。血管紧张素转化酶抑制剂在各种研究中被证明除了有降血压的作用，也可通过调整血流动力学起到保护肾脏的作用，排除B。肾病综合征的患者出现低蛋白血症，目前学界认为抗凝是治疗的重要手段之一，排除E。故选C。考点：肾病综合征的治疗",
+      "answer": "C"
+    }
+  ]
+}

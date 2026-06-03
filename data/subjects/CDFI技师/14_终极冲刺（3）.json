@@ -1,0 +1,74 @@
+{
+  "id": "14",
+  "title": "终极冲刺（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "如果脉冲重复频率(PRF)是20KHz，下面哪种多普勒频移可导致混叠",
+      "options": [
+        "A.5KHz",
+        "B.2KHz",
+        "C.3KHz",
+        "D.15KHz",
+        "E.4KHz"
+      ],
+      "analysis": "PRF与多普勒频移的关系是f＜1/2PRF，否则会出现混叠。因此，当PRF是20kHz、15kHz会出现混叠。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "下列哪项功能与超声医学图像存档及通信系统功能无关",
+      "options": [
+        "A.病历管理系统",
+        "B.规范诊断系统",
+        "C.医院办公系统",
+        "D.超声图像存储",
+        "E.检索病历资料"
+      ],
+      "analysis": "超声医学图像存档及通信系统主要是指超声图像、资料的存储、规范化管理及资料的检索，但不包括医院办公系统。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "二次谐波超声成像的基本原理是指",
+      "options": [
+        "A.超声波接收过程中得到的与基波分离的2倍或更高倍频率的超声波",
+        "B.超声波在弹性介质中传播，声波中同时含有f<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/62f_NIj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/62f_NIj.jpg' style='max-width:98%; width:auto;'>和2f<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/62f_NIj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/62f_NIj.jpg' style='max-width:98%; width:auto;'>的谐波",
+        "C.超声波在传导和接收过程中声波波束形态发生的非线性变化",
+        "D.超声波在传导和接收过程中声波能量发生的线性变化",
+        "E.超声波在传导过程中声波速度发生的线性变化"
+      ],
+      "analysis": "声波在弹性介质中传播时，声速的非线性改变会导致谐波的产生。利用回波中谐波（主要是利用二次谐波）的非线性现象所形成的声像图称为二次谐波成像。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "决定声波在两种不同材料的界面上反射的量的因素是",
+      "options": [
+        "A.超声波频率",
+        "B.声学特性阻抗",
+        "C.总增益大小",
+        "D.折射系数",
+        "E.多普勒效应"
+      ],
+      "analysis": "两种不同材料的界面上决定反射量的因素是两种材料的声学特性阻抗。声阻抗差越小，反射越少；声阻抗越大，反射越多。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "下列属于图像后处理的是",
+      "options": [
+        "A.灰阶变换",
+        "B.彩色编码互换",
+        "C.图像存储与电影回放",
+        "D.图像平滑度",
+        "E.以上都是"
+      ],
+      "analysis": "图像后处理包括灰阶转变、Y转变、图像平滑化、彩色编码变换、图像存储及电影回放。",
+      "answer": "E"
+    }
+  ]
+}

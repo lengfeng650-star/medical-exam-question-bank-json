@@ -1,0 +1,74 @@
+{
+  "id": "781",
+  "title": "传染病患者的护理",
+  "total": 5,
+  "chapter_total": 71,
+  "actual_total": 71,
+  "questions": [
+    {
+      "index": 1,
+      "title": "临床上最常见的流行性脑脊髓膜炎是",
+      "options": [
+        "A.暴发型",
+        "B.休克型",
+        "C.脑膜脑炎型",
+        "D.混合型",
+        "E.普通型"
+      ],
+      "analysis": "(一 ） 普通型 最常见，占全部病例的9 0 %以上。 (二 ）暴发型，(三 ）轻型 (四 ） 慢性型",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "流行性乙型脑炎最主要的传染源是",
+      "options": [
+        "A.蚊虫",
+        "B.猪",
+        "C.隐性感染者",
+        "D.患者",
+        "E.跳蚤"
+      ],
+      "analysis": "流行性乙型脑炎的主要传染源是猪（仔猪）。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "对妇科门诊妇女行阴道分泌物悬滴检查用于",
+      "options": [
+        "A.了解卵巢功能",
+        "B.防癌普查",
+        "C.检查阴道pH",
+        "D.了解子宫内膜情况",
+        "E.检查滴虫、假丝酵母菌"
+      ],
+      "analysis": "检查滴虫最简单的方法是生理盐水悬滴法，在阴道分泌物中找到滴虫即可确诊。外阴阴道假丝酵母菌病可用生理盐水悬滴法，10%KOH悬滴法检查分泌物中的芽胞和假菌丝。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "人类免疫缺陷病毒（HIV）主要感染的细胞是",
+      "options": [
+        "A.单核细胞",
+        "B.神经胶质细胞",
+        "C.B淋巴细胞",
+        "D.CD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB4jia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB4jia.jpg' style='max-width:98%; width:auto;'>T淋巴细胞",
+        "E.NK细胞"
+      ],
+      "analysis": "此病毒既有嗜淋巴性又有嗜神经性，主要感染CD4+T淋巴细胞，也感染单核-巨噬细胞等。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "伤寒病变导致的肠穿孔最常发生于",
+      "options": [
+        "A.空肠上段",
+        "B.回肠末段",
+        "C.升结肠",
+        "D.乙状结肠",
+        "E.十二指肠"
+      ],
+      "analysis": "肠穿孔是伤寒病最严重的并发症，多见于病程第2～3周，发生率1％~4％，好发回肠末段。",
+      "answer": "B"
+    }
+  ]
+}

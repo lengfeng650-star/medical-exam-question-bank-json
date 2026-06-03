@@ -1,0 +1,74 @@
+{
+  "id": "250",
+  "title": "理化检验技术（考点习题2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "非分散红外法测CO，表头指示浓度为1.8ppm，换算成标准状态下的浓度(mg/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/SB3.jpg' style='max-width:98%; width:auto;'>)是",
+      "options": [
+        "A.2.2",
+        "B.2.4",
+        "C.2.6",
+        "D.3.2",
+        "E.3.4"
+      ],
+      "analysis": "根据质量浓度=体积浓度×摩尔质量÷22.4，1.8×28÷22.4=2.2。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "在生物材料检测中采用全血测定时，标本中应加入一定量的抗凝剂。若采血1ml，应加入的草酸钠是",
+      "options": [
+        "A.0.1mg",
+        "B.0.5mg",
+        "C.1.5mg",
+        "D.1.0mg",
+        "E.2.0mg"
+      ],
+      "analysis": "需要全血、血浆和红细胞时，应加抗凝剂。一般每毫升血加入0.1～0.2mg肝素，或1mg草酸钠或氟化钠。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "烟酸缺乏，使葡萄糖代谢过程受阻，典型病例为“三D症状”，三D症状是指",
+      "options": [
+        "A.皮炎、腹泻、痴呆",
+        "B.皮炎、腹痛、失眠",
+        "C.口腔溃疡、抑郁、便秘",
+        "D.皮炎、便秘、失眠",
+        "E.腹泻、痴呆、口腔溃疡"
+      ],
+      "analysis": "三D症状是指皮炎、腹泻、痴呆。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "测定食品中的阴离子目前最好的方法是",
+      "options": [
+        "A.原子吸收分光光度法",
+        "B.原子荧光光谱法",
+        "C.离子色谱法",
+        "D.气相色谱法",
+        "E.比色法"
+      ],
+      "analysis": "目前测定阴离子最好的方法是离子色谱法。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "苯是一种非极性化合物,应选择下列哪一种色谱柱进行测定",
+      "options": [
+        "A.强极性色谱柱",
+        "B.极性色谱柱",
+        "C.中等极性色谱柱",
+        "D.弱极性色谱柱",
+        "E.氢键型色谱柱"
+      ],
+      "analysis": "根据相似相溶原理。",
+      "answer": "D"
+    }
+  ]
+}

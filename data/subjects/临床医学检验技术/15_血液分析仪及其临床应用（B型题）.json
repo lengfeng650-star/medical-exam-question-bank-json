@@ -1,0 +1,74 @@
+{
+  "id": "15",
+  "title": "血液分析仪及其临床应用（B型题）",
+  "total": 5,
+  "chapter_total": 8,
+  "actual_total": 8,
+  "questions": [
+    {
+      "index": 1,
+      "title": "血小板平均体积",
+      "options": [
+        "A.PCT",
+        "B.MPV",
+        "C.RET",
+        "D.MCHC",
+        "E.MONO%"
+      ],
+      "analysis": "血小板平均体积：MPV；单核细胞百分率： MONO%；网织红细胞总数：RET；血小板比容：PCT；红细胞平均血红蛋白浓度：MCHC。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "单核细胞百分率",
+      "options": [
+        "A.PCT",
+        "B.MPV",
+        "C.RET",
+        "D.MCHC",
+        "E.MONO%"
+      ],
+      "analysis": "血小板平均体积：MPV；单核细胞百分率： MONO%；网织红细胞总数：RET；血小板比容：PCT；红细胞平均血红蛋白浓度：MCHC。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "网织红细胞总数",
+      "options": [
+        "A.PCT",
+        "B.MPV",
+        "C.RET",
+        "D.MCHC",
+        "E.MONO%"
+      ],
+      "analysis": "血小板平均体积：MPV；单核细胞百分率： MONO%；网织红细胞总数：RET；血小板比容：PCT；红细胞平均血红蛋白浓度：MCHC。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "血小板比容",
+      "options": [
+        "A.PCT",
+        "B.MPV",
+        "C.RET",
+        "D.MCHC",
+        "E.MONO%"
+      ],
+      "analysis": "血小板平均体积：MPV；单核细胞百分率： MONO%；网织红细胞总数：RET；血小板比容：PCT；红细胞平均血红蛋白浓度：MCHC。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "红细胞平均血红蛋白浓度",
+      "options": [
+        "A.PCT",
+        "B.MPV",
+        "C.RET",
+        "D.MCHC",
+        "E.MONO%"
+      ],
+      "analysis": "血小板平均体积：MPV；单核细胞百分率： MONO%；网织红细胞总数：RET；血小板比容：PCT；红细胞平均血红蛋白浓度：MCHC。",
+      "answer": "D"
+    }
+  ]
+}

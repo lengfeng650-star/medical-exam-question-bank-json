@@ -1,0 +1,74 @@
+{
+  "id": "482",
+  "title": "考点特训（6）",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者，女，29岁，足月产后1年，阴道不规则流血伴腹痛2个月，血HCG滴度为21×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_超声医学技术/images/SB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_超声医学技术/images/SB4.jpg' style='max-width:98%; width:auto;'>U/L。超声检查如图所示。最可能的诊断是\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_超声医学技术/images/YZ434_ct_3_3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_超声医学技术/images/YZ434_ct_3_3.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.妊娠组织残留物",
+        "B.胎盘部位滋养细胞疾病",
+        "C.绒毛膜癌",
+        "D.局灶性子宫腺肌症",
+        "E.局部肌层血管畸形"
+      ],
+      "analysis": "绒毛膜癌是一种高度恶性的肿瘤，继发于葡萄胎、流产或足月分娩以后。少数可发生于异位妊娠后，多为生育年龄妇女。偶尔发生于未婚妇女的卵巢称为原发性绒毛膜癌。血或尿内HCG测定滴定度升高。病理诊断子宫肌层内或其他切除的脏器中，可见大片坏死组织和凝血块，在其周围可见大量生长活跃的滋养细胞，不存在绒毛结构。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "复层扁平上皮分布于",
+      "options": [
+        "A.皮肤",
+        "B.肾小管",
+        "C.胃肠",
+        "D.肺泡",
+        "E.膀胱"
+      ],
+      "analysis": "皮肤表面的上皮细胞为角化的复层扁平上皮。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "前列腺癌最确切的诊断方法是",
+      "options": [
+        "A.MRI检查",
+        "B.经直肠前列腺超声检查",
+        "C.前列腺增强超声造影",
+        "D.前列腺组织学活检病理学检查",
+        "E.CT检查"
+      ],
+      "analysis": "前列腺组织学活检病理学检查是确诊前列腺癌的首选方法",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "室间隔缺损的血流动力学改变不包括",
+      "options": [
+        "A.左心房，左心室扩大",
+        "B.二尖瓣开放幅度增大",
+        "C.肺动脉增宽",
+        "D.左心室后壁运动幅度增大",
+        "E.左心室壁明显增厚"
+      ],
+      "analysis": "室间隔缺损的直接征象是室间隔局部回声失落，间接征象有左心室容量负荷过重，表现为左心房、左心室扩大，肺动脉扩张，二尖瓣开放幅度增大及左心室后壁运动幅度增大等。而左心室压力负荷无明显加重，所以正确答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "膀胱的正确描述是",
+      "options": [
+        "A.膀胱尖向下",
+        "B.空虚时全部位于盆腔内",
+        "C.底朝向后上方",
+        "D.在男性，体与前列腺相邻",
+        "E.在女性，后方与直肠相邻"
+      ],
+      "analysis": "A:空虚时，略呈锥体形。锥体的尖朝向前上方，称为膀胱尖;C:锥体底呈三角形，朝向后下方，称为膀胱底;D:膀胱下方男性邻接前列腺;E:后方：男性有精囊腺、输精管末端和直肠。",
+      "answer": "B"
+    }
+  ]
+}

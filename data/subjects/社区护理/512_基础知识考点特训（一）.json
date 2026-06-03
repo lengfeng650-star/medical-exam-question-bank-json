@@ -1,0 +1,74 @@
+{
+  "id": "512",
+  "title": "基础知识考点特训（一）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "胃壁细胞的功能是分泌",
+      "options": [
+        "A.雌激素",
+        "B.胃蛋白酶",
+        "C.盐酸",
+        "D.胃泌素",
+        "E.血清促胃液素"
+      ],
+      "analysis": "黏膜层有丰富的腺体，由功能不同的细胞组成：(1)主细胞，分泌胃蛋白酶和凝乳酶原。(2)壁细胞，分泌盐酸和抗贫血因子。(3)黏液细胞，分泌碱性黏液，有保护黏膜，对抗胃酸腐蚀的作用。胃底和胃体腺由主细胞、壁细胞和黏液细胞组成，而胃窦只含黏液细胞。(4)胃窦部腺体有C细胞，分泌促胃液素。(5)胃底部尚有功能不明的嗜银细胞。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "正常肝门静脉压力范围是",
+      "options": [
+        "A.1～2.35kPa(10.2～24cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' style='max-width:98%; width:auto;'>O)",
+        "B.2.5～3kPa(25.5～30.64cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' style='max-width:98%; width:auto;'>O)",
+        "C.0.6～1kPa(6.13～10.2cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' style='max-width:98%; width:auto;'>O)",
+        "D.3.6～4.5kPa(36.73～45.92cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' style='max-width:98%; width:auto;'>O)",
+        "E.1.27～2.35kPa(13～24cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(社区护理)/images/2.jpg' style='max-width:98%; width:auto;'>O)"
+      ],
+      "analysis": "正常肝门静脉压力范围是1.27～2.35KPa平均值为1.76KPa。如果压力高于此界，就称作门脉高压症。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "系统性红斑狼疮发病机制为",
+      "options": [
+        "A.药物过敏",
+        "B.劳累过度",
+        "C.自身免疫",
+        "D.烈日曝晒",
+        "E.烟酒过多"
+      ],
+      "analysis": "系统性红斑狼疮是一种具有多系统、多脏器损害表现，有明显免疫紊乱的慢性自身免疫性结缔组织疾病，血清中存在以抗核抗体为代表的多种致病性自身抗体。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "男，70岁。吸烟史30年，近右胸痛，咳血丝痰，X线胸片显示右肺门增大，为明确诊断最适当的检查应是",
+      "options": [
+        "A.肺部MRI",
+        "B.肺部CT",
+        "C.纤维支气管镜检查",
+        "D.痰培养",
+        "E.支气管造影"
+      ],
+      "analysis": "纤维支气管镜检查可直接观察并配合活检等手段诊断肺癌。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "小儿能量需求中为小儿所特有的是",
+      "options": [
+        "A.基础代谢",
+        "B.食物的特殊动力作用",
+        "C.生长发育",
+        "D.活动所需",
+        "E.排泄所需"
+      ],
+      "analysis": "小儿能量需求有5方面，其中生长发育是小儿所特有。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "250",
+  "title": "终极冲刺（2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "骨肿瘤的定性诊断，应首选",
+      "options": [
+        "A.MRI",
+        "B.US",
+        "C.X线摄影",
+        "D.核医学成像",
+        "E.CT"
+      ],
+      "analysis": "骨肿瘤是发生于骨骼或其附属组织（血管、神经、骨髓等）的肿瘤，骨肿瘤的定性诊断首选X线摄影。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "再生障碍性贫血",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>WI时呈略低信号",
+        "B.有明显增强",
+        "C.应选择含红髓多的部位检查",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>WI时呈低信号",
+        "E.应选择含黄髓多的部位检查"
+      ],
+      "analysis": "再生障碍性贫血（AA，简称再障）是一组由多种病因所致的骨髓功能障碍，以全血细胞减少为主要表现的综合征。再生障碍性贫血应选择含红髓多的部位检查。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "MRI诊断关节疾病的优势主要是",
+      "options": [
+        "A.多参数成像",
+        "B.多方向扫描",
+        "C.时间分辨率高",
+        "D.密度分辨率高",
+        "E.软组织对比分辨率高"
+      ],
+      "analysis": "从磁共振图像中我们可以得到物质的多种物理特性参数，如质子密度，自旋一晶格弛豫时间T，自旋-自旋弛豫时间T，扩散系数，磁化系数等。对比其他成像技术，磁共振成像方式更加多样，成像原理更加复杂，所得到信息也更加丰富。MRI诊断关节疾病的优势主要是软组织对比分辨率高。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "SE序列T₁WI，血流表现为低信号，是由于",
+      "options": [
+        "A.层流引起的去相位",
+        "B.TR短",
+        "C.TE短",
+        "D.血流的质子数少",
+        "E.血流的Tl长"
+      ],
+      "analysis": "SE技术以一定速度流动的液体产生流空效应，呈无或低信号。产生此效应的原因在于：射频脉冲所激发的质子在接收线圈获取MR信号时，因流动已移出成像层面，而此时成像层面内原部位的质子为流入的非激发质子，故不能产生MRI信号。表现为低信号。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "脂肪瘤典型的MRI信号为",
+      "options": [
+        "A.T₁WI为高信号，T₂WI为低信号",
+        "B.T₂WI为高信号，T₂WI为高信号",
+        "C.T₁WI为低信号，T₂WI为高信号",
+        "D.T₂WI为低信号，T₂WI为低信号",
+        "E.T₁WI为高信号，T₂WI为中等信号"
+      ],
+      "analysis": "脂肪瘤典型的MRI信号为短T₁、中等T₂。",
+      "answer": "E"
+    }
+  ]
+}

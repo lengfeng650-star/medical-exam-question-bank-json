@@ -1,0 +1,74 @@
+{
+  "id": "302",
+  "title": "模拟试题（1）",
+  "total": 5,
+  "chapter_total": 215,
+  "actual_total": 215,
+  "questions": [
+    {
+      "index": 1,
+      "title": "医学伦理学的尊重原则不包括（　　）。",
+      "options": [
+        "A.保护患者的隐私",
+        "B.尊重患者的人格",
+        "C.尊重患者的自主权",
+        "D.尊重患者的生命",
+        "E.公平分配卫生资源"
+      ],
+      "analysis": "医学伦理学的基本原则包括尊重、不伤害、有利和公正原则。ABCD四项，属于尊重原则，尊重原则的内容包括尊重患者的生命、人格、隐私权、自主权及处理好相关的特殊问题。E项，公平分配卫生资源为公正原则。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "急性坏疽性阑尾炎术后，出现尿频、尿急、大便次数增多、里急后重、发热，提示合并（　　）。",
+      "options": [
+        "A.急性肾盂肾炎",
+        "B.急性膀胱炎",
+        "C.细菌性痢疾",
+        "D.盆腔脓肿",
+        "E.阿米巴性痢疾"
+      ],
+      "analysis": "阑尾手术后出现发热、腹痛、尿频、大便次数增多时，应考虑盆腔脓肿可能。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "过敏性紫癜与特发性血小板减少性紫癜鉴别的关键点在于（　　）。",
+      "options": [
+        "A.并发症不同",
+        "B.出、凝血的功能状态不同",
+        "C.紫癜的部位、性质与特点不同",
+        "D.血小板计数结果不同",
+        "E.发病年龄与性别不同"
+      ],
+      "analysis": "特发性血小板减少性紫癜血小板计数明显减少，而过敏性紫癜血小板计数正常。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "每天咯血量为多少时属于中等量咯血？（　　）",
+      "options": [
+        "A.＞100ml",
+        "B.＞500ml",
+        "C.100～500ml",
+        "D.500～1000ml",
+        "E.＞1000ml"
+      ],
+      "analysis": "24小时咯血量在100～500ml为中等量咯血。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "维生素D缺乏性佝偻病最可靠的早期诊断指标是（　　）。",
+      "options": [
+        "A.日光照射不足及维生素D摄入不足的病史",
+        "B.烦躁不安、夜惊、多汗等神经精神症状",
+        "C.血钙、磷、碱性磷酸酶水平异常",
+        "D.长骨X线检查异常及骨骼畸形",
+        "E.血25-（OH）-D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_助理全科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_助理全科/images/XB3.jpg' style='max-width:98%; width:auto;'>与1,25-（OH）<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_助理全科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_助理全科/images/XB2.jpg' style='max-width:98%; width:auto;'>-D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_助理全科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_助理全科/images/XB3.jpg' style='max-width:98%; width:auto;'>水平下降"
+      ],
+      "analysis": "血清25-（OH）-D水平降低和血清1,25-（OH）-D水平在佝偻病初期就已经明显降低，是营养性维生素D缺乏性佝偻病早期诊断的可靠指标。多汗、烦躁、夜惊和钙磷乘积＜30是营养性维生素D缺乏性佝偻病初期临床表现。方头、肋骨串珠等骨骼畸形和干骺端临时钙化带消失则是激期的临床表现。",
+      "answer": "E"
+    }
+  ]
+}

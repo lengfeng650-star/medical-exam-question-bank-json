@@ -1,0 +1,74 @@
+{
+  "id": "62",
+  "title": "放射性药物",
+  "total": 5,
+  "chapter_total": 29,
+  "actual_total": 29,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在单光子脏器显像中，较理想、常用的放射性核素为（　　）。",
+      "options": [
+        "A.99mTc",
+        "B.131I",
+        "C.125I",
+        "D.89Sr",
+        "E.18F"
+      ],
+      "analysis": "Tc发射纯γ射线，物理半衰期较短，适合临床显像用。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "在临床工作中，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99.jpg' style='max-width:98%; width:auto;'>Mo－<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' style='max-width:98%; width:auto;'>Tc发生器淋洗时间间隔最佳为（　　）。",
+      "options": [
+        "A.48小时",
+        "B.越短越好",
+        "C.间隔24小时",
+        "D.越长越好",
+        "E.6小时"
+      ],
+      "analysis": "根据T计算公A=0.9625×A×（1-e），在临床工作中一般间隔时间为24小时，随着间隔时间延长，洗脱液中载体含量增加，影响洗脱质量。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "下列关于随机性效应的说法正确的是（　　）。",
+      "options": [
+        "A.主要表现形式是致畸和致癌",
+        "B.通常不存在剂量阈值水平",
+        "C.严重程度与剂量无关",
+        "D.发生几率与剂量大小成正比",
+        "E.以上均正确"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "目前用于临床治疗的核素包括（　　）。",
+      "options": [
+        "A.89Sr",
+        "B.131I",
+        "C.153Sm",
+        "D.32P",
+        "E.以上都对"
+      ],
+      "analysis": "I常用于甲亢、甲状腺癌的治疗，P用于敷贴及肿瘤介入治疗Sm和Sr用于骨转移癌治疗。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "适合单光子显像的光子能量一般选在（　　）。",
+      "options": [
+        "A.300～400keV",
+        "B.50～100keV",
+        "C.200～300keV",
+        "D.100～200keV",
+        "E.400～600keV"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "169",
+  "title": "影像技术历年考点习题三",
+  "total": 5,
+  "chapter_total": 97,
+  "actual_total": 97,
+  "questions": [
+    {
+      "index": 1,
+      "title": "频谱多普勒超声检测血流的用途是（　）",
+      "options": [
+        "A.精确测定血流宽度",
+        "B.测定血管壁厚度",
+        "C.确定血流方向",
+        "D.确定是什么脏器的动脉血管",
+        "E.可直接测得血流量"
+      ],
+      "analysis": "频谱多普勒主要用于观察血流的性质、方向、速度，血流量需要计算。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "下列属于囊肿的声像图特征是（　）",
+      "options": [
+        "A.边界回声不清",
+        "B.形态不定",
+        "C.内部无回声",
+        "D.后方回声衰减",
+        "E.不会形成侧缘声影"
+      ],
+      "analysis": "囊肿最基本的特征为无回声暗区，边清壁薄。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "下列最能引起声影（　）？",
+      "options": [
+        "A.胆囊",
+        "B.含液性肿物",
+        "C.钙化性肿物",
+        "D.膀胱",
+        "E.实质性肿物"
+      ],
+      "analysis": "钙化性肿物最能引起声影。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "右心超声造影检查造影剂送入体内的途径是（　）",
+      "options": [
+        "A.肌内注射",
+        "B.皮下注射",
+        "C.口服",
+        "D.静脉注射",
+        "E.胃肠灌注"
+      ],
+      "analysis": "右心超声造影检查造影剂送入体内的途径是静脉注射。口服和胃肠灌注超声造影剂可用于胃肠道的超声检查。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "目前认为：诊断用超声在多少声功率时对人体无损害（　）",
+      "options": [
+        "A.0.1W/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' style='max-width:98%; width:auto;'>以下",
+        "B.0.1W/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' style='max-width:98%; width:auto;'>以上",
+        "C.1.0W/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' style='max-width:98%; width:auto;'>以下",
+        "D.1.0W/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' style='max-width:98%; width:auto;'>以上",
+        "E.0.3W/cm<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/W/J/W_J_医学影像技术/images/SB2.jpg' style='max-width:98%; width:auto;'>以下"
+      ],
+      "analysis": "诊断用超声在0.1W/cm以下声功率时对人体无损害。",
+      "answer": "A"
+    }
+  ]
+}

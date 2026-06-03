@@ -1,0 +1,74 @@
+{
+  "id": "314",
+  "title": "模拟试题一",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "TRH兴奋试验TSH有升高反应其意义为",
+      "options": [
+        "A.见于TSH瘤",
+        "B.见于自主性高功能腺瘤",
+        "C.见于Graves眼病",
+        "D.可排除甲亢",
+        "E.支持甲亢的诊断"
+      ],
+      "analysis": "Graves病时T、T增高，反馈抑制TSH，故TSH细胞不被TRH兴奋，如静脉注射TRH后TSH有升高反应，可排除本病；如TSH不增高则支持甲亢的诊断。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "常用于放射免疫分析的放射性核素是",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB123.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB123.jpg' style='max-width:98%; width:auto;'>I",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB124.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB124.jpg' style='max-width:98%; width:auto;'>I",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB125.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB125.jpg' style='max-width:98%; width:auto;'>I",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB126.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB126.jpg' style='max-width:98%; width:auto;'>1",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB127.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床免疫检验/images/SB127.jpg' style='max-width:98%; width:auto;'>I"
+      ],
+      "analysis": "放射免疫分析常用的放射性核素有I、I、H、C等。使用最广泛的是I。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "与RIA比较，IRMA的特点不包括",
+      "options": [
+        "A.IRMA的反应速度更快",
+        "B.非竞争结合，使IRMA更易检测微少含量的抗原",
+        "C.抗体用量大但K值要求不高",
+        "D.反应参数与待测抗原含量成反比",
+        "E.具有更高的灵敏度"
+      ],
+      "analysis": "IRMA属固相免疫标记测定，抗原与过量的标记抗体在液相反应后加入免疫吸附剂，游离的标记抗体与免疫吸附剂结合被离心除去，然后测定上清液的放射性量。所以反应参效与待测抗原含量成正比。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "标记免疫技术的根本特点是",
+      "options": [
+        "A.用放射性核素对免疫反应进行标记",
+        "B.标记技术与免疫技术的结合",
+        "C.高灵敏性与高特异性的有机结合",
+        "D.免疫反应的生物放大作用",
+        "E.核素只能标记抗体"
+      ],
+      "analysis": "标记免疫技术的主要特点就是高灵敏性与高特异性。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "目前，RIA在下列哪项检测上使用较少",
+      "options": [
+        "A.内分泌激素",
+        "B.药物监测",
+        "C.肿瘤标记物",
+        "D.细菌抗原",
+        "E.微量蛋白质"
+      ],
+      "analysis": "放射免疫分析由于敏感度高、特异性强、精密度高，并可测定小分子量和大分子量物质，所以在医学检验中应用广泛，常用于测定各种激素(如甲状腺素、性激素、胰岛素等)、微量蛋白质、肿瘤标志物(如AFP、CEA、CA125、CA199等)和药物(如巴比妥、氨丙嗪)等。",
+      "answer": "D"
+    }
+  ]
+}

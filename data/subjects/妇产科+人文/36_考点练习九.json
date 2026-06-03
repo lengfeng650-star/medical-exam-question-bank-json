@@ -1,0 +1,74 @@
+{
+  "id": "36",
+  "title": "考点练习九",
+  "total": 5,
+  "chapter_total": 101,
+  "actual_total": 101,
+  "questions": [
+    {
+      "index": 1,
+      "title": "初产妇，29岁，妊娠43周，临产10小时。肛查：宫口开大4cm，ROA，胎心170次/分，羊水呈绿色。最恰当的处理是",
+      "options": [
+        "A.吸氧",
+        "B.静脉注射哌替啶",
+        "C.静脉滴注缩宫素",
+        "D.立即剖宫产",
+        "E.待自然分娩"
+      ],
+      "analysis": "妊娠43周提示过期妊娠，但胎心过快，且羊水颜色不正常，提示胎儿宫内情况不好，应该立即剖宫产。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "新生儿出生1分钟，其心率96次/分，律齐，呼吸浅，不规律，四肢活动好，吸痰时喉部仅有轻度反射，躯干皮肤红润，四肢紫，Apgar评分为",
+      "options": [
+        "A.9分",
+        "B.8分",
+        "C.7分",
+        "D.6分",
+        "E.5分"
+      ],
+      "analysis": "该新生儿心率小于100次/分，评1分；呼吸浅且不规律，评1分；吸痰时喉部有轻度反射，评1分；四肢活动好，评2分；躯干皮肤红润，四肢紫，评1分；总分为6分。正确答案为D",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "经产妇，G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/XB3.jpg' style='max-width:98%; width:auto;'>P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/XB2.jpg' style='max-width:98%; width:auto;'>，无难产史，孕39<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/SBjia2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/SBjia2.jpg' style='max-width:98%; width:auto;'>周。3小时前开始规律宫缩。急诊检查：宫缩持续45秒，间隔3分钟，胎心率145次/分，头位，宫口开4cm，羊膜囊明显突出，骨盆检查正常。此时最恰当的处理是",
+      "options": [
+        "A.灌肠以促进产程，减少污染",
+        "B.破膜后住院",
+        "C.急诊室留观",
+        "D.急送产房消毒接生",
+        "E.立即住院待产"
+      ],
+      "analysis": "该产妇宫缩正常，胎心正常，且骨盆无狭窄，应立即送往产房消毒接生。正确答案为D",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "宫颈扩张活跃期是指",
+      "options": [
+        "A.宫口扩张2cm到宫口开全",
+        "B.宫口扩张4cm到宫口开全",
+        "C.宫口扩张4cm到宫口近开全",
+        "D.宫口扩张3cm到宫口开全",
+        "E.宫口扩张3cm到宫口近开全"
+      ],
+      "analysis": "第一产程宫口扩张就分为两期，即潜伏期和活跃期。第一产程活跃期是指宫口扩张3~10cm，此为概念，请牢记。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "产后会阴水肿的处理正确的是",
+      "options": [
+        "A.75%乙醇湿敷",
+        "B.碘酒湿敷",
+        "C.聚维酮碘湿敷",
+        "D.苯扎溴铵湿敷",
+        "E.50%硫酸镁液湿敷"
+      ],
+      "analysis": "产后会阴水肿处理方法是50%硫酸镁液湿敷",
+      "answer": "E"
+    }
+  ]
+}

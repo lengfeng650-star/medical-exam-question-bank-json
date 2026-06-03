@@ -1,0 +1,74 @@
+{
+  "id": "745",
+  "title": "药物分析（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "丙磺舒分子结构中具有磺酰胺结构，因而鉴别时可以采用",
+      "options": [
+        "A.氯离子反应",
+        "B.芳香第一胺的反应",
+        "C.硫酸根的反应",
+        "D.丙二酰脲类反应",
+        "E.制备衍生物测熔点"
+      ],
+      "analysis": "丙磺舒在碱性条件中加热形成硫酸盐和游离烷基胺，显硫酸盐反应。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "Ag(DDC)法检查砷盐时，目视比色或于510nm波长处测定吸收度的有色胶态溶液中的红色物质应为",
+      "options": [
+        "A.氧化汞",
+        "B.氧化亚铜",
+        "C.硫化铅",
+        "D.胶态金属银",
+        "E.胶态碘化银"
+      ],
+      "analysis": "Ag(DDC)法检查砷盐时锌与酸作用产生氢，与药物中的砷盐反应生成挥发性的砷化氢，砷化氢遇二乙基二硫代氨基甲酸银使其还原产生红色的胶态银，在510nm处测定其吸收度。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "采用硫代乙酰胺法检查重金属时，若溶液的酸度增高，其影响为",
+      "options": [
+        "A.加快Pb<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/~2+.jpg' style='max-width:98%; width:auto;'>与S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/~2-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/~2-.jpg' style='max-width:98%; width:auto;'>的反应速度",
+        "B.使生成PbS沉淀反应更完全",
+        "C.使溶液呈色变深",
+        "D.使溶液呈色变浅，甚至不显色",
+        "E.使PbS沉淀溶解"
+      ],
+      "analysis": "硫代乙酰胺法检查重金属时，若溶液的酸度增高将使硫代乙酰胺水解受影响，生成硫化物减少，使溶液呈色变浅，甚至不显色。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "硫酸阿托品中莨菪碱的检查是利用了两者",
+      "options": [
+        "A.旋光性质的差异",
+        "B.溶解度差异",
+        "C.酸碱性的差异",
+        "D.紫外吸收光谱差异",
+        "E.吸附性差异"
+      ],
+      "analysis": "阿托品为莨菪碱的外消旋体，无旋光性。利用莨菪碱具有旋光性的特点，采用旋光度法检查。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "双缩脲反应鉴别盐酸麻黄碱的原理为",
+      "options": [
+        "A.盐酸麻黄碱分子结构中含有的仲胺基和铜离子形成紫堇色配位化合物",
+        "B.盐酸麻黄碱分子结构中所含羟基和铜离子形成有色化合物",
+        "C.麻黄碱的碱性使铜离子形成碱式铜盐有色物",
+        "D.麻黄碱分子与铜离子形成有色化合物",
+        "E.铜离子氧化麻黄碱呈色"
+      ],
+      "analysis": "双缩脲反应系芳环侧链具有氨基醇结构的特征反应。盐酸麻黄碱和伪麻黄碱在碱性溶液中与硫酸铜反应，Cu2+与仲胺基形成紫堇色配位化合物，加入乙醚后，无水铜配位化合物及其有2个结晶水的铜配位化合物进入醚层，呈紫红色，具有4个结晶水的铜配位化合物则溶于水层呈蓝色。",
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "54",
+  "title": "肿　瘤",
+  "total": 5,
+  "chapter_total": 81,
+  "actual_total": 81,
+  "questions": [
+    {
+      "index": 1,
+      "title": "既不属于肿瘤显像剂，也不属于炎症显像剂的是（　　）。",
+      "options": [
+        "A.201T1",
+        "B.67Ga",
+        "C.99mTc－DMSA",
+        "D.131I－MIBG",
+        "E.18F－FDG"
+      ],
+      "analysis": "Tc－DMSA为肾静态显像剂，它既不是肿瘤显像剂，亦非炎症显像剂，故选项C正确。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' style='max-width:98%; width:auto;'>Tc－（V）－DMSA肿瘤显像用于检测甲状腺髓样癌治疗后病灶时探测的阳性率会下降，此时宜补充的检查项目是（　　）。",
+      "options": [
+        "A.67Ga显像",
+        "B.放射免疫显像",
+        "C.18F－FDG正电子显像",
+        "D.99mTc－DMSA显像",
+        "E.99mTc－MDP显像"
+      ],
+      "analysis": "甲状腺髓样癌治疗后，Tc（V）－DMSA肿瘤显像探测的阳性率下降，此时，宜用F－FDG或Tc－MIBI显像补充检查，因此正确的答案是C。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "有关RⅡ中，显像技术的进展包括（　　）。",
+      "options": [
+        "A.放射免疫PET",
+        "B.生物素－亲合素预定位技术",
+        "C.PET/CT图像融合技术",
+        "D.SPECT/CT图像融合技术",
+        "E.以上均是"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB18.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB18.jpg' style='max-width:98%; width:auto;'>F－FDG肿瘤显像时肿瘤诊断的临床价值不正确的是（　　）。",
+      "options": [
+        "A.肿瘤的精细解剖结构",
+        "B.肿瘤良恶性鉴别诊断",
+        "C.肿瘤的复发与坏死",
+        "D.原发病灶肿瘤的临床分期",
+        "E.肿瘤的疗效评价"
+      ],
+      "analysis": "由于受仪器空间分辨率的影响，F－FDGPET显像不能提供肿瘤的精细解剖结构。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' style='max-width:98%; width:auto;'>Tc－MIBI亲肿瘤显像尚未应用于下列哪种肿瘤？（　　）",
+      "options": [
+        "A.脑瘤",
+        "B.肺癌",
+        "C.结肠癌",
+        "D.乳腺癌",
+        "E.甲状腺癌"
+      ],
+      "analysis": "Tc－MIBI亲肿瘤显像目前临床已应用于肺癌、乳腺癌、甲状腺癌及脑瘤诊断、疗效评估等，但未应用于结肠癌。",
+      "answer": "C"
+    }
+  ]
+}

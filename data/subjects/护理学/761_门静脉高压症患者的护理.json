@@ -1,0 +1,74 @@
+{
+  "id": "761",
+  "title": "门静脉高压症患者的护理",
+  "total": 5,
+  "chapter_total": 13,
+  "actual_total": 13,
+  "questions": [
+    {
+      "index": 1,
+      "title": "门静脉高压症病人外科手术治疗的主要目的是",
+      "options": [
+        "A.减轻腹水",
+        "B.提高抵抗力",
+        "C.防止肝功能衰竭",
+        "D.降低门静脉的压力",
+        "E.紧急制止上消化道出血"
+      ],
+      "analysis": "门静脉高压症以非手术治疗为主，但食管胃底曲张静脉破裂发生大出血、严重的脾大或伴明显的脾功能亢进、肝硬化引起顽固性腹水时，常须采取外科手术处理。其中，紧急制止上消化道出血是最主要的目的。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "门静脉的正常压力是",
+      "options": [
+        "A.8～10cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "B.13～24cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "C.25～30cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "D.33～44cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "E.43～54cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O"
+      ],
+      "analysis": "门静脉正常压力为13～24cmHO，门静脉高压症时，压力大都增至30～50cmHO。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "门静脉压力的正常值范围为",
+      "options": [
+        "A.12～23cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "B.11～22cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "C.14～25cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "D.15～26cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "E.13～24cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O"
+      ],
+      "analysis": "正常人门静脉压力为13～24cmHO，平均18cmHO。门静脉高压症时，压力大都增至30～50cmHO。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "门脉高压症引起上消化道出血，紧急有效的止血方法有",
+      "options": [
+        "A.输血",
+        "B.静脉点滴生长激素",
+        "C.三腔双囊管压迫止血",
+        "D.静脉点滴垂体后叶素",
+        "E.以上都是"
+      ],
+      "analysis": "门脉高压症引起上消化道出血，紧急有效的止血方法有输血、静脉点滴生长激素、三腔双囊管压迫止血、静脉点滴垂体后叶素。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "门脉高压症最早出现的病理变化是",
+      "options": [
+        "A.腹水",
+        "B.脾大",
+        "C.黄疸",
+        "D.交通支开放",
+        "E.脾亢"
+      ],
+      "analysis": "肝门静脉高压症患者门静脉系压力增高，加之本身无静脉瓣，门静脉血流受阻，血流淤滞，最早出现的病理改变为充血性脾大。长期的充血可引起脾内纤维组织增生和脾组织再生，继而发生不同程度的脾功能亢进。",
+      "answer": "B"
+    }
+  ]
+}

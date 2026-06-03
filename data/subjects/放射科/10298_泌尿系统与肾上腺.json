@@ -1,0 +1,74 @@
+{
+  "id": "10298",
+  "title": "泌尿系统与肾上腺",
+  "total": 5,
+  "chapter_total": 112,
+  "actual_total": 112,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在泌尿系统检查中，错误的说法是",
+      "options": [
+        "A.MR对钙化的确定不敏感",
+        "B.MR可发现由于结石所致的上方肾盂、肾盏扩张积水",
+        "C.结石为无信号",
+        "D.MRI很少用于泌尿系结石检查",
+        "E.MR对钙化敏感"
+      ],
+      "analysis": "MRI对于钙化的确定不敏感，很少用于检查输尿管及肾结石，在MRU可以发现无信号的结石所致的肾盂肾盏积水扩张、输尿管扩张。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "中年女性，无何不适，B超查体偶然发现肾脏占位，行CT检查，如下图，应考虑符合何种疾病\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/YZ114_257_46.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/YZ114_257_46.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.肾梗死",
+        "B.肾囊肿",
+        "C.错构瘤",
+        "D.肾癌",
+        "E.以上都不是"
+      ],
+      "analysis": "上图右肾实质区可见小的类圆形混合低密度灶，边界清，其内可见更低密度的脂肪结构影，符合错构瘤的CT诊断。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "关于膀胱结石，错误的是",
+      "options": [
+        "A.超声检查表现为膀胱腔内伴有声影的强回声光团",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/1.jpg' style='max-width:98%; width:auto;'>WI上呈高信号",
+        "C.腹部平片可以显示大部分膀胱结石",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/1.jpg' style='max-width:98%; width:auto;'>WI和T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/2.jpg' style='max-width:98%; width:auto;'>WI上无信号",
+        "E.CT检查在膀胱腔内可见致密密度影"
+      ],
+      "analysis": "无论结石含钙化与否，在MRI上均呈TWI、TWI上无信号或极低信号。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "突然腹痛伴有血尿3天，来院行CT检查，如图所示，符合下列哪种疾病\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/YZ114_257_47.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/YZ114_257_47.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.输尿管异物",
+        "B.输尿管结石",
+        "C.输尿管钙化",
+        "D.输尿管肿瘤",
+        "E.以上都是"
+      ],
+      "analysis": "上图CT平扫及重建图像可见右侧输尿管上段管腔内可见椭圆形高密度灶，边界清、锐利，可见增厚的管壁，近端输尿管及肾盂扩张积水，加之临床突发急性症状，输尿管结石合并输尿管及肾盂扩张积水的诊断成立。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "关于膀胱炎，MRI表现正确的是",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/2.jpg' style='max-width:98%; width:auto;'>WI上慢性期壁呈高信号",
+        "B.膀胱壁不规则增厚",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/2.jpg' style='max-width:98%; width:auto;'>WI上急性期黏膜呈高信号、慢性期膀胱壁为均一较低信号",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/2.jpg' style='max-width:98%; width:auto;'>WI上急性期壁呈中等信号",
+        "E.增厚的膀胱壁在T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射科/images/1.jpg' style='max-width:98%; width:auto;'>WI上与正常膀胱壁相比，信号增高"
+      ],
+      "analysis": "膀胱炎主要表现在膀胱壁增厚，急性期系由水肿所致，故急性期水肿的黏膜呈TWI高信号，慢性期则为梗阻和纤维化所致壁增厚，故TWI上呈均一较低信号。",
+      "answer": "C"
+    }
+  ]
+}

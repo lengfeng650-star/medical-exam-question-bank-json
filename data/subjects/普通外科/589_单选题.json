@@ -1,0 +1,74 @@
+{
+  "id": "589",
+  "title": "单选题",
+  "total": 5,
+  "chapter_total": 103,
+  "actual_total": 103,
+  "questions": [
+    {
+      "index": 1,
+      "title": "肾功能不全患者发生高钾血症时，下列哪项治疗不正确",
+      "options": [
+        "A.8小时内缓慢静脉滴注",
+        "B.11.2%乳酸钠溶液50ml",
+        "C.加入胰岛素20U",
+        "D.10%葡萄糖酸钙100ml",
+        "E.25%葡萄糖溶液400ml"
+      ],
+      "analysis": "高血钾的治疗：对于肾功能不全,不能输液过多者,可用10%葡萄糖酸钙100ml+11.2%乳酸钠溶液50ml+25%葡萄糖溶液400ml ,加入胰岛素20U,24小时缓慢静脉滴入，故不选BCDE。A应该是24小时，故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "代谢性酸中毒最突出的表现是",
+      "options": [
+        "A.神志不清或昏迷",
+        "B.心率加快，血压偏低",
+        "C.疲乏，眩晕，嗜睡",
+        "D.呼吸深而快，呼气中带有酮味",
+        "E.感觉迟钝或烦躁"
+      ],
+      "analysis": "代谢性酸中毒最突出的表现是呼吸深而快，呼吸辅助肌力收缩，呼吸频率有时能达每分钟50次，呼出气体带有酮味。 轻度代谢性酸中毒可无明显症状。重症病人可有疲乏、眩晕、嗜睡，感觉迟钝或烦躁。最明显的表现是呼吸加快加深，典型者称为Kussmaul呼吸。酮症酸中毒者呼出气带有酮味，病人面颊潮红，心率加快，血压常偏低。可出现腱反射减弱或消失、神志不清或昏迷。A、B、C、E选项虽然也可能是代谢性酸中毒的表现，但不如D选项典型和直接关联。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "人体对水和电解质的调节机制中，下列哪项最主要",
+      "options": [
+        "A.肾上腺的调节",
+        "B.肾脏的调节",
+        "C.醛固酮",
+        "D.抗利尿激素",
+        "E.下丘脑口渴中枢"
+      ],
+      "analysis": "体液及渗透压的稳定由神经-内分泌系统调节。体液的正常渗透压通过下丘脑-神经垂体-抗利尿激素系统来恢复和维持,血容量的恢复和维持则是通过肾素醛固酮系统。此两系统共同作用于肾脏，调节水及钠等电解质的吸收及排泄,从而达到维持体液平衡、保持内环境稳定之目的。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "代谢性酸中毒的治疗，不包括",
+      "options": [
+        "A.一旦诊断均应补充NaHCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "B.病因治疗",
+        "C.应及时复查血气，调整补充NaHCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' style='max-width:98%; width:auto;'>用量",
+        "D.应根据血浆［HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/zz-3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/zz-3.jpg' style='max-width:98%; width:auto;'>］补充NaHCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "E.轻度代谢性酸中毒不需补充NaHCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "代谢性酸中毒治疗最重要是针对原发病的治疗，如乳酸性酸中毒应首先纠正循环障碍、改善组织灌注、控制感染；糖尿病酮症酸中毒应及时输液、应用胰岛素、纠正电解质紊乱，故不选B。较轻的代谢性酸中毒(血浆HCO3-为16 - 18mmol/L)常可自行纠正，不必应用碱性药物。低血容量性休克所致的轻度代谢性酸中毒，经补液、输血以纠正休克之后也随之可被纠正，不宜过早使用碱剂，否则反而可能造成代谢性碱中毒，故选A。对血浆HCO3-低于10nunol/L的重症酸中毒病人，应立即输液和用碱剂进行治疗。常用的碱性药物是碳酸氢钠溶液，故不选E。临床上根据酸中毒严重程度，首次可静脉输注5% NaHCO3溶液100~250ml，用后2~4小时复查动脉血血气分析及血浆电解质浓度，根据测定结果再决定是否需继续给药及用量，故不选CD。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "高钾血症出现心律失常首选的治疗措施为",
+      "options": [
+        "A.停止一切钾盐的摄入",
+        "B.25%葡萄糖溶液+胰岛素静脉推注",
+        "C.利多卡因治疗",
+        "D.5%NaHCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_普通外科/images/3.jpg' style='max-width:98%; width:auto;'>溶液静脉推注",
+        "E.10%葡萄糖酸钙溶液20ml加入静脉补液内滴注"
+      ],
+      "analysis": "钙与钾有对抗作用，静脉注射10%葡萄糖酸钙溶液20ml能缓解K对心肌的毒性作用，以对抗心律失常。此法可重复使用。",
+      "answer": "E"
+    }
+  ]
+}

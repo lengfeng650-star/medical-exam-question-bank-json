@@ -1,0 +1,74 @@
+{
+  "id": "1076",
+  "title": "相关专业知识特训（三）",
+  "total": 5,
+  "chapter_total": 89,
+  "actual_total": 89,
+  "questions": [
+    {
+      "index": 1,
+      "title": "洗手时，护士在刷完手，穿戴好无菌手术衣及手套后，应将双手置于",
+      "options": [
+        "A.头上部",
+        "B.胸前",
+        "C.后背",
+        "D.两侧腋下",
+        "E.下腹部"
+      ],
+      "analysis": "护士在洗手，刷完手，穿戴好手术衣及手套后，双手要保持在要不以上部位（即胸前）以保持无菌清洁。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "正式沟通的优点是",
+      "options": [
+        "A.方法灵活",
+        "B.约束力小",
+        "C.不需借助非正式沟通以弥补不足",
+        "D.效果较好",
+        "E.速度较慢"
+      ],
+      "analysis": "正式沟通的优点：效果较好，比较严肃，有较强的约束力，易于保密，可以使信息沟通保持权威性。重要和权威的信息都应当采用这种沟通方式。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "以下指标中用于衡量暴露因素与医院感染之间统计学联系强度大小的是",
+      "options": [
+        "A.相对危险度",
+        "B.医院感染患病率",
+        "C.罹患率",
+        "D.医院感染发病率",
+        "E.比值比"
+      ],
+      "analysis": "相对危险度是暴露组与非暴露组医院感染概率之比，是衡量所研究的暴露因素与发生医院感染之间统计学联系强度大小的指标。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "某手术室长6m、宽5m、高3m，安装有循环风紫外线空气消毒器，所用循环风量必须",
+      "options": [
+        "A.&lt;180m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h",
+        "B.&lt;360m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h",
+        "C.>180m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h",
+        "D.>360m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h",
+        "E.>720m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(儿科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>／h"
+      ],
+      "analysis": "使用循环风紫外线空气消毒器时，所用消毒器的循环风量(m／h)必须是房间体积的8倍以上。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "使用下排气压力蒸汽灭菌器灭菌时灭菌用物体积不宜超过",
+      "options": [
+        "A.20cm×30cm×25cm",
+        "B.20cm×20cm×25crn",
+        "C.30cm×30cm×25cm",
+        "D.30cm×30cm×30cm",
+        "E.40cm×30cm×25cm"
+      ],
+      "analysis": "下排气压力蒸汽灭菌器不宜超过30cm×30cm×25cm。",
+      "answer": "C"
+    }
+  ]
+}

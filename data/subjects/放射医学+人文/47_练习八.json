@@ -1,0 +1,74 @@
+{
+  "id": "47",
+  "title": "练习八",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB1.jpg' style='max-width:98%; width:auto;'>WI呈低信号、T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_放射科/images/XB2.jpg' style='max-width:98%; width:auto;'>WI呈高信号的是",
+      "options": [
+        "A.急性血肿",
+        "B.亚急性血肿",
+        "C.水肿",
+        "D.脂肪瘤",
+        "E.慢性血肿"
+      ],
+      "analysis": "脑水肿MRI呈长T低信号、长T高信号。血肿不同时期信号各异：急性血肿，TWI和TWI量等或稍低信号；亚急性血肿，TWI和TWI血肿周围信号增高并向中心部位推进；慢性血肿.TWI和TWI均呈高信号，周围可出现含铁血黄素沉积形成的低信号环；囊变期，TWI呈低信号，TWI呈高信号。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "以下病变，不易出现弥漫性脑萎缩的是",
+      "options": [
+        "A.Alzheimer病",
+        "B.Huntington病",
+        "C.Parkinson病",
+        "D.Pick病",
+        "E.Wilson病"
+      ],
+      "analysis": "Alzheimer病、Huntington病、Parkin-son病及Wilson病均可见弥漫性脑萎缩。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "以下征象，符合化脓性脑膜炎CT表现的是",
+      "options": [
+        "A.基底池密度增高",
+        "B.增强后脑膜强化",
+        "C.脑室壁强化",
+        "D.脑实质内片状低密度区",
+        "E.以上均正确"
+      ],
+      "analysis": "化脓性脑膜炎早期可无异常表现，病变发展可显示脑沟、脑池、大脑纵裂及脑基底部密度增高，并发脑炎时，脑内有局限或弥漫性的低密度区。增强扫描，脑表面出现细条状或脑回状强化，影响脑室则脑室壁条状强化或脑室呈分隔状，另外可合并脑积水，表现为脑室扩大。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "下列关于脑干的描述，正确的是",
+      "options": [
+        "A.由延髓、脑桥和中脑三部分组成",
+        "B.背面与小脑相连",
+        "C.延髓、脑桥和小脑之间有第四脑室",
+        "D.脑桥基底沟内有基底动脉",
+        "E.以上均正确"
+      ],
+      "analysis": "脑干由延髓、脑桥和中脑三部分组成，背面与小脑相连，延髓、脑桥和小脑之间有第四脑室，脑桥基底沟内有基底动脉，延髓向下连于脊髓。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "以下颅内病变，CT表现多与脑组织密度相仿，除外",
+      "options": [
+        "A.动脉瘤",
+        "B.亚急性期硬膜下血肿",
+        "C.多发性硬化",
+        "D.脑血肿吸收期",
+        "E.脑膜瘤"
+      ],
+      "analysis": "颅内病灶密度参照于脑组织密度(CT值)，分为高、等、低密度及钙化，正常脑灰质密度的CT值为30～40HU，白质为25～32HU，高于此值为高密度，低于此值为低密度。以下病变均可出现与脑组织密度相同，不易辨认，应注意观察：颅内动脉瘤无钙化与破裂；硬膜下血肿在亚急性期；脑血肿吸收期；多发性硬化平扫时、慢性期及急性期经激素治疗后等。脑膜瘤平扫时多数均呈高密度，少数为等密度，偶见低密度，瘤内可出现低密度坏死区、高密度钙化区。",
+      "answer": "E"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "179",
+  "title": "麻醉生理学",
+  "total": 5,
+  "chapter_total": 165,
+  "actual_total": 165,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以下哪一项可使氧离曲线左移",
+      "options": [
+        "A.pH升高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>下降，体温下降，2，3-DPG减少",
+        "B.pH升高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>下降，体温升高，2，3-DPG减少",
+        "C.pH下降，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>下降，体温下降，2，3-DPG减少",
+        "D.pH升高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>升高，体温下降，2，3-DPG减少",
+        "E.pH下降，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>升高，体温升高，2，3-DPG升高"
+      ],
+      "analysis": "A使氧离曲线左移，不利于氧释放。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "有关缺氧性肺血管收缩的论述错误的是",
+      "options": [
+        "A.是肺通气和肺血流之间的自身调节",
+        "B.受二氧化碳分压下降的抑制",
+        "C.可以调节局部的通气、血流比值，减少肺内分流",
+        "D.受血管扩张药物的影响",
+        "E.这种调节因素一般不受其他因素影响"
+      ],
+      "analysis": "肺通气和肺血流之间存在着自身调节，当肺泡氧分压&lt;70mmHg时造成肺血管收缩，此种现象称为缺氧性肺血管收缩。但这种调节机制受很多因素的影响。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "以下哪种情况V/Q偏高",
+      "options": [
+        "A.直立位时下肺（与上肺相比）",
+        "B.肺栓塞",
+        "C.肺不张",
+        "D.肺水肿",
+        "E.哮喘"
+      ],
+      "analysis": "肺栓塞时栓塞血管相应肺区通气正常，因而V/Q偏高。A、C、D和E时V/Q偏低。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "下列物质升压作用最强的是",
+      "options": [
+        "A.去甲肾上腺素",
+        "B.缓激肽",
+        "C.血管紧张素Ⅱ",
+        "D.血栓素",
+        "E.去氧肾上腺素"
+      ],
+      "analysis": "去甲肾上腺素主要作用于α受体引起广泛的血管收缩而影响动脉血压，以舒张压升高为主，脉压减小；血管紧张素Ⅱ是血管紧张素中最重要的组成部分。人体的血管平滑肌、肾上腺皮质球状带细胞以及脑的一些部位、心脏和肾器官的细胞上存在有血管紧张素受体。血管紧张素Ⅱ与血管紧张素受体结合，引起相应的生理效应。血管紧张素作用于血管平滑肌，可使全身微动脉收缩，动脉血压升高。血管紧张素Ⅱ是已知最强的缩血管活性物质之一。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "59岁、70kg冠心病患者行冠脉旁路移植术，术中ABP70/45mmHg，HR110bpm，CVP12cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>O，CO1.5L/(min·m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/~2.gif' style='max-width:98%; width:auto;'>)，提高CO的最佳处理为",
+      "options": [
+        "A.胶体扩容",
+        "B.β受体阻滞剂",
+        "C.硝酸甘油",
+        "D.利尿剂",
+        "E.多巴胺"
+      ],
+      "analysis": "CO等于每搏量乘以心率，每搏量取决于前负荷、后负荷和心肌收缩力。患者心率已快，前负荷正常高限，后负荷不高，因此提高CO的最佳处理即予以多巴胺提高心肌收缩力。",
+      "answer": "E"
+    }
+  ]
+}

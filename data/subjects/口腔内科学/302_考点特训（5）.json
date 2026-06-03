@@ -1,0 +1,74 @@
+{
+  "id": "302",
+  "title": "考点特训（5）",
+  "total": 5,
+  "chapter_total": 63,
+  "actual_total": 63,
+  "questions": [
+    {
+      "index": 1,
+      "title": "釉质的无机盐主要存在形式是",
+      "options": [
+        "A.Ca(0H)<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "B.NaCl",
+        "C.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/10.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/10.jpg' style='max-width:98%; width:auto;'>(P0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/4.jpg' style='max-width:98%; width:auto;'>)<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/6.jpg' style='max-width:98%; width:auto;'>(0H)<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "D.Mg<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/3.jpg' style='max-width:98%; width:auto;'>(P0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/4.jpg' style='max-width:98%; width:auto;'>)<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "E.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/2.jpg' style='max-width:98%; width:auto;'>C0<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "釉质的无机成分主要是钙和磷，其次是碳酸盐、钠、镁、氯及氟等。考生要记住其无机盐主要存在形式是钙、磷以羟基磷灰石结晶 Ca(P0)(OH)的形式存在。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "化脓性根尖周炎（急性牙槽脓肿）发展各阶段中，疼痛最剧烈的是",
+      "options": [
+        "A.急性根尖周脓肿",
+        "B.黏膜下脓肿",
+        "C.皮下脓肿",
+        "D.骨膜下脓肿",
+        "E.形成瘘管时"
+      ],
+      "analysis": "急性根尖周炎进一步发展，大量中性粒细胞游出，根尖周牙周膜坏死液化，形成急性根尖周脓肿。继续发展，炎症向周围牙槽骨蔓延，形成急性牙槽脓肿。脓液通过骨髓腔达骨外板，并通过密质骨达骨膜下，形成骨膜下脓肿。骨膜为致密结缔组织，脓肿压力高，可出现剧烈疼痛。若此时得不到引流，则炎症向更广泛区域扩散，并从唇颊侧牙龈、皮肤等组织结构薄弱处突破，脓肿压力释放，疼痛可缓解。因此，正确答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "WHO龋病流行程度评价的标准是",
+      "options": [
+        "A.龋齿发病率",
+        "B.患龋率",
+        "C.龋均",
+        "D.龋面均",
+        "E.无龋率"
+      ],
+      "analysis": "即每个患者所患龋齿的均数。目前常用反映龋均的指数是龋失补指数(DMF)，即龋齿数、因龋失牙数、因龋补牙数的总和。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "颌骨因炎症而引起的囊肿最常见的是",
+      "options": [
+        "A.牙龈囊肿",
+        "B.黏液囊肿",
+        "C.始基囊肿",
+        "D.舌下囊肿",
+        "E.根尖周囊肿"
+      ],
+      "analysis": "根尖周囊肿是最常见的颌骨炎症性囊肿，通常由牙髓感染引起。当龋齿或牙外伤导致牙髓坏死，感染扩散至根尖周组织，形成慢性炎症，进而刺激上皮剩余增殖，形成囊肿。因其与常见的牙源性感染相关，故发生率最高。其他选项中，牙龈囊肿、黏液囊肿和舌下囊肿多为软组织囊肿，不直接源于颌骨炎症；始基囊肿属于发育性牙源性囊肿，非炎症性。因此，本题答案正确。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "从生物学行为分析，具有较大侵袭性的鳞状细胞癌类型为",
+      "options": [
+        "A.乳头状鳞状细胞癌",
+        "B.微浸润性鳞状细胞癌",
+        "C.疣状癌",
+        "D.原位癌",
+        "E.浸润性鳞状细胞癌"
+      ],
+      "analysis": "浸润性鳞状细胞癌以实性、条索状甚至单个癌细胞的形式侵犯周围黏膜、软组织及骨组织；乳头状鳞状细胞癌以单个或多个癌巢侵袭间质，但一般预后比浸润性鳞状细胞癌好；疣状癌呈推进式侵犯间质，无浸润边缘；微浸润性鳞状细胞癌其浸润范围较表浅，仅限于基底膜下方；原位癌是指整个上皮层内细胞发生恶变，但基底膜尚完整，未侵犯结缔组织。因此，正确答案为E。",
+      "answer": "E"
+    }
+  ]
+}

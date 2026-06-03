@@ -1,0 +1,74 @@
+{
+  "id": "1013",
+  "title": "肿瘤患者的护理",
+  "total": 5,
+  "chapter_total": 29,
+  "actual_total": 29,
+  "questions": [
+    {
+      "index": 1,
+      "title": "对肿瘤病人疼痛的护理错误的是",
+      "options": [
+        "A.鼓励病人参与娱乐活动，以转移其注意力",
+        "B.遵医嘱按时给药",
+        "C.按摩、音乐、放松等方式缓解疼痛",
+        "D.帮助病人经常变换体位，保证其舒适",
+        "E.早期疼痛病人应尽早应用强麻醉剂"
+      ],
+      "analysis": "早期疼痛病人应尽早应用强麻醉剂容易引起耐药性，应从小剂量开始给予。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "下列关于肿瘤化疗的护理叙述不正确的是",
+      "options": [
+        "A.药液必须新鲜配制",
+        "B.药液不可溢出静脉外",
+        "C.若出现药液外渗，应立即热敷",
+        "D.每周检查白细胞和血小板计数",
+        "E.用后的注射器和空药瓶应单独处理"
+      ],
+      "analysis": "化疗药物应当新鲜配制，以保证其药效；因此类药物对血管组织均有较强的刺激性，故不可溢出静脉外，若出现外渗，应当冷敷，以免药物扩散；因药物有抑制骨髓造血功能，故应每周查血白细胞和血小板；因此类药物具有特殊性，故药瓶等用物应特殊处理。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "抗代谢化疗药物引起的口腔溃疡多发生在",
+      "options": [
+        "A.舌边",
+        "B.舌面",
+        "C.颊黏膜",
+        "D.舌根",
+        "E.口唇"
+      ],
+      "analysis": "化疗药物引起的口腔溃疡主要发生于唇颊黏膜，严重可延及咽部、食管、胃肠以至肛门，少数可波及尿道及阴道。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "对放射治疗最不敏感的肿瘤为",
+      "options": [
+        "A.性腺肿瘤",
+        "B.食管癌",
+        "C.造血系统肿瘤",
+        "D.多发性骨髓瘤",
+        "E.淋巴系统肿瘤"
+      ],
+      "analysis": "临床上根据肿瘤对放射线的反应将其分为三类：一类是对放射线敏感的，如视网膜母细胞瘤、鼻咽癌、卵巢肿瘤中的无性细胞瘤、睾丸精原细胞瘤、肾胚胎瘤、恶性淋巴瘤等；另一类是对放射线中度敏感的，如皮肤癌、食管癌、喉癌、舌癌、乳腺癌、阴茎癌及子宫颈癌等；还有一类是对放射线不敏感的，如多发性骨髓瘤，成骨肉瘤、纤维肉瘤、脂肪肉瘤、恶性黑色素瘤等。故该题选D。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "放疗、化疗的肿瘤患者，血小板降至多少应停止放疗、化疗，并给生血药",
+      "options": [
+        "A.8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' style='max-width:98%; width:auto;'>/L",
+        "B.7×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' style='max-width:98%; width:auto;'>/L",
+        "C.6×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' style='max-width:98%; width:auto;'>/L",
+        "D.5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' style='max-width:98%; width:auto;'>/L",
+        "E.4×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' style='max-width:98%; width:auto;'>/L"
+      ],
+      "analysis": "当白细胞小于3，血小板小于8×10/L时应该停止放疗。待服用相关升高白细胞和血小板的药物，恢复后再判断是否继续化疗。因为白细胞和血小板降低会导致患者严重乏力，免疫力降低，容易引起严重感染甚至出血。",
+      "answer": "A"
+    }
+  ]
+}

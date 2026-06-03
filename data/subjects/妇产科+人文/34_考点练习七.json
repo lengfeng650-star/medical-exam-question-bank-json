@@ -1,0 +1,74 @@
+{
+  "id": "34",
+  "title": "考点练习七",
+  "total": 5,
+  "chapter_total": 101,
+  "actual_total": 101,
+  "questions": [
+    {
+      "index": 1,
+      "title": "狭窄骨盆的处理原则，下列哪项正确",
+      "options": [
+        "A.中骨盆狭窄，先露棘下2cm，可经阴道助产",
+        "B.出口横径+后矢状径之和为15cm，剖宫产",
+        "C.出口横径5cm，估计胎儿体重4000g，在严密监护下试产",
+        "D.均小骨盆，估计胎儿体重3500g，可试产",
+        "E.骨盆畸形，选择性剖宫产"
+      ],
+      "analysis": "骨盆绝对性狭窄已很少见，临床多见的是骨盆相对性狭窄。分娩时应明确狭窄骨盆的类型和程度，了解产力、胎方位 、胎儿大小、胎心率、宫口扩张程度、胎先露下降程度、破膜与否，同时结合年龄、产次、既往分娩史进行综合分析、判断，决定分娩方式，故E正确。根据题意，正确答案选择E",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "建立孕产妇系统保健手册制度的目的不包括",
+      "options": [
+        "A.加强对孕妇的系统管理",
+        "B.提高产科防治质量",
+        "C.降低孕产妇死亡率",
+        "D.降低围生儿死亡率",
+        "E.提高高危妊娠检出率"
+      ],
+      "analysis": "建立孕妇系统保健手册制度，是为了加强对孕妇系统管理，提高产科疾病防治与管理质量，降低“三率”（孕产妇死亡率、围产儿死亡率和病残儿出生率），不包括E。根据题意，正确答案选择E",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "下述哪项检查不是用于确定胎盘功能的",
+      "options": [
+        "A.孕妇尿E<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/XB3.jpg' style='max-width:98%; width:auto;'>",
+        "B.孕妇血清hPL",
+        "C.孕妇血清PSB<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_妇产科/images/XB1.jpg' style='max-width:98%; width:auto;'>G",
+        "D.缩宫素激惹试验",
+        "E.L/S比值"
+      ],
+      "analysis": "L/S比值主要用于测定胎儿肺成熟度，正确答案为E",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "下列哪项是预测胎儿宫内储备能力的",
+      "options": [
+        "A.四步触诊",
+        "B.B型超声",
+        "C.胎儿超声心动检查",
+        "D.羊水容量测定",
+        "E.缩宫素激惹试验"
+      ],
+      "analysis": "缩宫素激惹试验又称为宫缩应激试验，其原理为诱发宫缩，并用胎儿监护仪记录胎心率变化，了解胎盘于宫缩时一过性缺氧的负荷变化，测定胎儿的储备能力，正确答案为E",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "骨盆出口横径&lt;8cm，应进一步测量下列哪条径线",
+      "options": [
+        "A.骶耻外径",
+        "B.骨盆出口后矢状径",
+        "C.坐骨棘间径",
+        "D.耻骨弓角度",
+        "E.坐骨切迹宽度"
+      ],
+      "analysis": "若出口横径稍短，但出口横径与出口后矢状径之和>15cm时，正常大小的胎头可通过后三角区经阴道娩出。骨盆出口横径正常值平均为9cm，正确答案为B",
+      "answer": "B"
+    }
+  ]
+}

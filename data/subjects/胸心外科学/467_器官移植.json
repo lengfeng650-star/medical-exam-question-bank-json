@@ -1,0 +1,74 @@
+{
+  "id": "467",
+  "title": "器官移植",
+  "total": 5,
+  "chapter_total": 63,
+  "actual_total": 63,
+  "questions": [
+    {
+      "index": 1,
+      "title": "采用单纯冷却法需要对移植器官远距离运送，采用的特制溶液其成分与电解质相似，具有防止以下离子外逸的特点",
+      "options": [
+        "A.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "B.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "C.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~2+.jpg' style='max-width:98%; width:auto;'>",
+        "D.Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~-.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~-.jpg' style='max-width:98%; width:auto;'>",
+        "E.Mg<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~2+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/~2+.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "采用单纯冷却法需要对移植器官远距离运送，采用的特制溶液其成分与电解质相似，具有防止K离子外逸的特点。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "一般异体组织或器官移植不可避免地要发生的反应是",
+      "options": [
+        "A.溶血",
+        "B.免疫",
+        "C.发热",
+        "D.过敏",
+        "E.中毒"
+      ],
+      "analysis": "移植物被移植到异体中，该受者视其为异物，必须通过免疫作用引起宿主炎性反应来摧毁移植物，把移植物排斥掉。即使血型与组织配型相配，仍有排斥反应发生，不过相对较短、容易治疗。溶血、中毒、发热几种反应是可以避免的，很少会发生。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "下列不属于细胞移植的是",
+      "options": [
+        "A.脾细胞移植",
+        "B.输血",
+        "C.胰岛细胞移植",
+        "D.血管移植",
+        "E.骨髓与造血干细胞移植"
+      ],
+      "analysis": "血管移植不属于细胞移植。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "进行器官移植时优先考虑的候选供者是患者的（　　）。",
+      "options": [
+        "A.父母",
+        "B.妻子",
+        "C.子女",
+        "D.表兄弟姐妹",
+        "E.同胞兄弟姐妹"
+      ],
+      "analysis": "长期的临床实践证明，器官移植的成败主要取决于供、受者之间的组织相容性，其中HLA等位基因的匹配程度尤为重要。其中同卵双胎或多胎兄弟姐妹（即同胞兄弟姐妹）之间的HLA匹配程度最高，因此进行移植时几乎不发生排斥反应，移植物存活率接近100%。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "患者男，26岁。肾移植术后3个月，近日出现低热、呼吸困难，无明显咳嗽症状，胸片提示双肺间质性肺炎，查：WBC3.5×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，RBC3.35×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/SB12.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_胸心外科/images/SB12.jpg' style='max-width:98%; width:auto;'>/L，Hb90g/L，血清肌酐125μmol/L，痰细菌培养（－），血清CMV-Ag阳性，对该患者首先考虑下列哪项诊断？（　　）",
+      "options": [
+        "A.细菌性肺炎",
+        "B.真菌性肺炎",
+        "C.巨细胞病毒性肺炎",
+        "D.肺结核",
+        "E.卡氏肺孢子虫肺炎"
+      ],
+      "analysis": "CMV-Ag阳性，提示巨细胞病毒感染，结合胸片可诊断巨细胞病毒性肺炎。",
+      "answer": "C"
+    }
+  ]
+}

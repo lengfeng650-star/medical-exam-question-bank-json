@@ -1,0 +1,74 @@
+{
+  "id": "312",
+  "title": "基础知识考点特训（3）",
+  "total": 5,
+  "chapter_total": 95,
+  "actual_total": 95,
+  "questions": [
+    {
+      "index": 1,
+      "title": "石膏模型材料的性能特点是",
+      "options": [
+        "A.混水率越大，凝固时间越长，最后的生成物强度越低",
+        "B.混水率越大，凝固时间越短，最后的生成物强度越低",
+        "C.混水率越大，凝固时间越长，最后的生成物强度越高",
+        "D.混水率越大，凝固时间越短，最后的生成物强度越高",
+        "E.混水率与凝固时间及最后的生成物强度无关"
+      ],
+      "analysis": "混水率大，材料的结构疏松，水量增加，二水硫酸钙的结晶核减少，结晶体间的相互交结现象也少，使材料强度降低。同时当多余的水挥发后，会形成一些微小的孔隙，即石膏的多孔性。混水率越大，孔隙越多，材料强度越低。故答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "牙本质龋最深层的改变是",
+      "options": [
+        "A.脱矿",
+        "B.细菌侵入",
+        "C.透明牙本质形成",
+        "D.成牙本质细胞突起脂肪变性",
+        "E.死区"
+      ],
+      "analysis": "按病变的组织形态、脱矿程度、细菌侵入情况的不同，一般可将牙本质龋的病理变化由病损深层向表面分为四层：①透明层，又称为硬化层，是牙本质龋最深层、最早出现的改变，是由于牙本质小管内钙盐沉积，使管腔内折光率与周围细胞间质相似所致；②脱矿层，位于透明层表面，是在细菌侵入前，酸的扩散所导致的脱矿改变，部分可形成死区；③细菌侵入层，位于脱矿层表面，牙本质小管及其分支内有细菌侵入并繁殖，小管壁由于脱矿和蛋白溶解而破坏、相互融合，形成坏死灶；④坏死崩解层，为牙本质龋损的最表层，牙本质完全崩解破坏。因此，正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "白合金片中含量最高的是",
+      "options": [
+        "A.铬",
+        "B.镍",
+        "C.钴",
+        "D.铁",
+        "E.银"
+      ],
+      "analysis": "是一种焊接合金，其成分为银>57％、铜&lt;28％、锌&lt;15％。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "过度矿化和矿化不全相伴随的牙发育异常是",
+      "options": [
+        "A.釉质发育不全",
+        "B.氟牙症",
+        "C.遗传性乳光牙本质",
+        "D.四环素牙",
+        "E.畸形中央尖"
+      ],
+      "analysis": "氟牙症的病理表现为柱间质矿化不良和釉柱的过度矿化。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "乳牙期牙尖交错<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔颌面外科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔颌面外科/images/yahe.jpg' style='max-width:98%; width:auto;'>的特征有",
+      "options": [
+        "A.上下第二乳磨牙的远中面平齐",
+        "B.上颌两侧中切牙之间萌出初期有间隙",
+        "C.常有牙列拥挤现象",
+        "D.覆<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔颌面外科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔颌面外科/images/yahe.jpg' style='max-width:98%; width:auto;'>较浅或成对刃",
+        "E.纵<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔颌面外科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔颌面外科/images/yahe.jpg' style='max-width:98%; width:auto;'>曲线和横<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔颌面外科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔颌面外科/images/yahe.jpg' style='max-width:98%; width:auto;'>曲线均较明显"
+      ],
+      "analysis": "乳牙期间的特点:完整的乳牙约在2岁半时建成。从2岁半至6岁，皆属乳牙时期。从2岁半至4岁期间的特征为：①牙排列紧密而无间隙；②切缘及面尚无显著磨耗；③上、下颌第二乳磨牙的远中面彼此相齐，成一垂直平面。",
+      "answer": "A"
+    }
+  ]
+}

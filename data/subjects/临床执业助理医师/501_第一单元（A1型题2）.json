@@ -1,0 +1,74 @@
+{
+  "id": "501",
+  "title": "第一单元（A1型题2）",
+  "total": 5,
+  "chapter_total": 89,
+  "actual_total": 89,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男，63岁。突发腹痛，停止排气、排便1天，既往曾因十二指肠溃疡行胃大部切除术。查体：T37.8℃，P100次/分，BP100/80mmHg，全腹压痛，反跳痛（+），立即拍腹部X线平片见多发气液平面。诊断性腹腔穿刺抽出血性液体，该患者下一步首选的处理是",
+      "options": [
+        "A.立即肛管排气",
+        "B.快速补液，扩容",
+        "C.立即手术探查",
+        "D.全消化道X线钡剂造影",
+        "E.严密观察病情12小时"
+      ],
+      "analysis": "腹腔穿刺抽出血性液体考虑绞窄性肠梗阻，应该立即手术治疗。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "女，70岁。反酸、烧心（胃灼热）1年，时轻时重，胃镜检查见食管下段可见条状糜烂，最适合的治疗药物是",
+      "options": [
+        "A.奥美拉唑",
+        "B.雷尼替丁",
+        "C.铝碳酸镁",
+        "D.枸橼酸铋钾",
+        "E.西咪替丁"
+      ],
+      "analysis": "反酸、胃灼热应考虑胃食管反流病，首选质子泵抑制剂奥美拉唑。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "男，43岁。反复上腹痛3个月，胃镜检查见十二指肠球部溃疡，快速尿素酶试验阳性，最佳的治疗方案是",
+      "options": [
+        "A.质子泵抑制剂+两种抗生素",
+        "B.胃黏膜保护剂+H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/XB2.jpg' style='max-width:98%; width:auto;'>受体拮抗剂",
+        "C.H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/XB2.jpg' style='max-width:98%; width:auto;'>受体拮抗剂+两种抗生素",
+        "D.质子泵抑制剂+胃黏膜保护剂",
+        "E.抗酸剂+两种抗生素"
+      ],
+      "analysis": "快速尿素酶试验阳性证明HP感染。根除幽门螺杆菌治疗目前推荐以PPI或胶体铋为基础加上两种抗生素的三联治疗方案。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "男，26岁。饮酒后剧烈呕吐胃内容物数次，后呕鲜血600ml，既往体健。查体：BP90/60mmHg，最可能的出血原因是",
+      "options": [
+        "A.胃癌",
+        "B.消化性溃疡",
+        "C.贲门黏膜撕裂",
+        "D.急性胃黏膜病变",
+        "E.胃血管畸形"
+      ],
+      "analysis": "剧烈呕吐后吐大量鲜血符合贲门黏膜撕裂。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "男，24岁。发热、腹痛、腹泻1天，为黏液脓血便。查体：T38.4℃，BP110/62mmHg，脐周及左下腹有轻压痛。实验室检查：血WBC15.8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，N0.88，L0.12。粪镜检：WBC40个/HP，RBC20个/HP。肠道最可能的病理变化是",
+      "options": [
+        "A.肠黏膜弥漫性纤维蛋白渗出性炎症",
+        "B.肠黏膜出血",
+        "C.肠黏膜隐窝小脓肿",
+        "D.乙状结肠、直肠多发溃疡",
+        "E.全结肠轻度充血、水肿"
+      ],
+      "analysis": "溃疡性结肠炎（UC）多数在直肠乙状结肠。与CD共同称为炎症性肠病。黏液脓血便是本病活动期的重要表现。内镜下所见重要改变有：①黏膜粗糙呈细颗粒状，弥漫性充血、水肿，血管纹理模糊，质脆、出血，可附有脓性分泌物；②病变明显处见弥漫性糜烂或多发性浅溃疡；③慢性病变见假息肉及桥状黏膜，结肠袋往往变钝或消失。大量中性粒细胞浸润于固有膜、隐窝上皮（隐窝炎）、隐窝内（隐窝脓肿）及表面上皮。容易错选C。",
+      "answer": "D"
+    }
+  ]
+}

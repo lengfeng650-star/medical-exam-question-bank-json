@@ -1,0 +1,74 @@
+{
+  "id": "252",
+  "title": "终极冲刺（4）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "妊娠前3个月的妇女不宜行MRI检查的原因是",
+      "options": [
+        "A.孕妇妊娠反应重",
+        "B.MRI检查时间过长",
+        "C.胎儿运动",
+        "D.费用过高",
+        "E.出于生物安全性考虑"
+      ],
+      "analysis": "妊娠前3个月的妇女不宜行MRI检查的原因是出于生物安全性考虑，避免接受MRI产生的小剂量慢性辐射。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>WI成像主要反映",
+      "options": [
+        "A.组织横向弛豫的差别",
+        "B.组织纵向弛豫的差别",
+        "C.组织间含水量的差别",
+        "D.组织间密度的差别",
+        "E.组织间质子含量的差别"
+      ],
+      "analysis": "T加权成像（TWI）突出组织T弛豫（纵向弛豫）差别，T加权成像（TWI）突出组织T弛豫（横向弛豫）差别。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "下列因素中，可造成血流呈高信号的是",
+      "options": [
+        "A.层流引起的分子旋转造成的失相位",
+        "B.流空效应所产生的流动振荡",
+        "C.流入增强效应",
+        "D.流速非常快的血流",
+        "E.质子群位移造成的信号"
+      ],
+      "analysis": "血流呈高信号的原因有：流入增强效应，舒张期假门控现象，非常缓慢的血流，偶回波效应等。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "正常精囊的MRI图像特点为",
+      "options": [
+        "A.长T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>低信号，短T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>低信号",
+        "B.短T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>高信号，短T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>低信号",
+        "C.长T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>低信号，长T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>高信号",
+        "D.均匀等T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>、等T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>信号",
+        "E.短T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>高信号，长T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>高信号"
+      ],
+      "analysis": "正常精囊MRI表现为两侧精囊呈橄榄形，位于前列腺的侧后上方，以倒八字排列于膀胱底和直肠之间，并与膀胱形成精囊膀胱三角。精囊实质为卷曲的管道状结构，T加权图像为均匀的低中信号，T加权图像为蜂窝状高信号。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "关于黄骨髓的信号特征，不正确的是",
+      "options": [
+        "A.脂肪抑制图像上为低信号",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>WI上为高信号",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>WI上为稍高信号",
+        "D.与皮下脂肪信号一致",
+        "E.水抑制图像上为低信号"
+      ],
+      "analysis": "黄骨髓MRI信号强度为TWI高，TWI中高。水抑制呈高信号，范围与TWI基本一致。",
+      "answer": "E"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "41",
+  "title": "血液",
+  "total": 5,
+  "chapter_total": 65,
+  "actual_total": 65,
+  "questions": [
+    {
+      "index": 1,
+      "title": "抗凝血酶Ⅲ抗凝的作用机制是",
+      "options": [
+        "A.除去血浆中的Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SB2jia.jpg' style='max-width:98%; width:auto;'>，实现体外抗凝",
+        "B.封闭某些凝血因子的活性中心",
+        "C.增强其他抗凝蛋白质的抗凝活性",
+        "D.抑制X因子激活",
+        "E.抑制血小板的作用"
+      ],
+      "analysis": "抗凝血酶Ⅲ由肝细胞和血管内皮细胞分泌，它是丝氨酸蛋白酶抑制物中一种最主要的抗凝物质。它能与凝血酶FⅪA、FⅩA等分子活性中心的丝氨酸残基结合，而抑制其活性，故选B。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "血清中含有抗A和抗B凝集素的血型是",
+      "options": [
+        "A.A<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/XB1.jpg' style='max-width:98%; width:auto;'>型",
+        "B.A<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/XB2.jpg' style='max-width:98%; width:auto;'>型",
+        "C.B型",
+        "D.AB型",
+        "E.O型"
+      ],
+      "analysis": "所谓血型，是指红细胞上的特异性的凝集原的类型。当带有某种凝集原的红细胞与血浆中对抗这种凝集原的凝集素相遇时，就会出现凝集反应。凡是红细胞具有某一型的凝集原的，血液中就不会出现相应的凝集素，故A型血只有B凝集素，B型血只有A凝集素，O型血有A和B凝集素。故选E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "关于输血的叙述，错误的是",
+      "options": [
+        "A.父母的血可直接输给子女",
+        "B.O型血可少量、缓慢输给其他血型者",
+        "C.AB型者可少量、缓慢接受其他血型血",
+        "D.Rh阳性者有可能接受Rh阴性的血液",
+        "E.ABO血型相符者输血前仍需做交叉配血"
+      ],
+      "analysis": "Rh阴性的人接受Rh阳性的血液后，会产生抗Rh抗体，一般来说不会引起立即的输血反应或者仅有轻微的反应，但是，当再次接受Rh阳性的血液时会发生抗体-抗原反应，导致溶血。对于ABO血型，在正常情况下，应坚持同型输血，根据ABO血型的特点，在无法得到同型血源的情况下，可以考虑将O型血输给A、B和AB血型的人，或者AB血型可以接受A、B和O型血。不过异型输血是有原则的，只能少量缓慢地进行。故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "下列属于等张溶液的是",
+      "options": [
+        "A.0.85%NaCl",
+        "B.0.85%葡萄糖",
+        "C.1.9%尿素",
+        "D.5%NaCl",
+        "E.10%葡萄糖"
+      ],
+      "analysis": "通常把能使悬浮于其中的红细胞维持细胞膜张力不变、体积和形态正常的盐溶液称为等张溶液。NaCl不能自由透过细胞膜，所以0.85%NaCl既是等渗溶液，也是等张溶液。故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "外源性凝血系统的作用起始于",
+      "options": [
+        "A.组织受伤释放组织因子Ⅲ",
+        "B.凝血酶的形成",
+        "C.第Ⅻ因子被激活",
+        "D.第Ⅹ因子被激活",
+        "E.血小板第Ⅲ因子的释放"
+      ],
+      "analysis": "内源性凝血途径是由于因子Ⅻ与带负电荷的表面接触活化而启动的，外源性凝血途径由血管壁或其他组织损伤时形成的组织因子(Ⅲ)启动的。故选A。",
+      "answer": "A"
+    }
+  ]
+}

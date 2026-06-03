@@ -1,0 +1,74 @@
+{
+  "id": "406",
+  "title": "放射卫生（单选题2）",
+  "total": 5,
+  "chapter_total": 87,
+  "actual_total": 87,
+  "questions": [
+    {
+      "index": 1,
+      "title": "K空间周边区域的数据主要决定",
+      "options": [
+        "A.图像的解剖细节",
+        "B.图像的对比",
+        "C.图像的信噪比",
+        "D.成像的速度",
+        "E.图像的矩阵"
+      ],
+      "analysis": "愈靠近K空间周边的MR信号所含的空间信息越多，图像的解剖细节显得越细。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "颅底部横轴位MR扫描，图像前部出现半环形无信号区，可能为",
+      "options": [
+        "A.化学位移伪影",
+        "B.金属异物伪影",
+        "C.截断伪影",
+        "D.卷褶伪影",
+        "E.搏动伪影"
+      ],
+      "analysis": "铁磁性物体周围呈大片无信号区，使邻近组织发生严重的变形。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "有关磁共振信号强度的描述，错误的是",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/Gus_iPH.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/Gus_iPH.jpg' style='max-width:98%; width:auto;'>值越大，信号强度越大",
+        "B.TE越短，信号强度越大",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/vX8_T3p.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/vX8_T3p.jpg' style='max-width:98%; width:auto;'>值越大，信号强度越大",
+        "D.TR越长，信号强度越大",
+        "E.质子密度越大，信号强度越大"
+      ],
+      "analysis": "T加权成像上短T上为高信号，长T为低信号；T加权成像上短T为低信号，长T为高信号。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "由于细胞内正铁血红蛋白具有较强的顺磁性，使",
+      "options": [
+        "A.血肿的T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/Gus_iPH.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/Gus_iPH.jpg' style='max-width:98%; width:auto;'>值增加",
+        "B.血肿的T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/vX8_T3p.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/vX8_T3p.jpg' style='max-width:98%; width:auto;'>值增加",
+        "C.血肿的T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/Gus_iPH.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/Gus_iPH.jpg' style='max-width:98%; width:auto;'>值缩短",
+        "D.血肿的T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/vX8_T3p.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射卫生/images/vX8_T3p.jpg' style='max-width:98%; width:auto;'>值缩短",
+        "E.血肿的质子密度增加"
+      ],
+      "analysis": "细胞内正铁血红蛋白具有较强的顺磁性，使血肿的T值缩短，MRI表现为高信号影。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "在MR上下列哪种肿瘤看不见化学位移伪影",
+      "options": [
+        "A.神经鞘瘤",
+        "B.皮样囊肿",
+        "C.畸胎瘤",
+        "D.胆脂瘤",
+        "E.脂肪瘤"
+      ],
+      "analysis": "神经鞘瘤含脂含水均少。",
+      "answer": "A"
+    }
+  ]
+}

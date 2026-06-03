@@ -1,0 +1,74 @@
+{
+  "id": "286",
+  "title": "放射治疗（案例题）",
+  "total": 5,
+  "chapter_total": 34,
+  "actual_total": 34,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者男性，59岁，声嘶伴咽部不适半年，痰中带血1月。查体：甲状软骨膨大，右上颈部(11区)可及大小约2cm)＜2.5cm质韧固定包块，无压痛。既往否认结核病史。患者行颈部MRI提示肿瘤位于声门上区，并侵及会厌前间隙、左侧咽壁、会厌及甲状软骨，左侧声带固定，口咽及咽旁无侵犯，上颈可见多个肿大淋巴结。直接喉镜病检提示声门上区中分化鳞癌。其他辅助检查未见转移。根据相关检查，患者临床分期属于(　　)。",
+      "options": [
+        "A.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "B.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "C.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "D.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "E.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "2.局部晚期喉癌(声门上型)颈部淋巴结转移多见，可高达50%。因此照射野的设计以充分包括原发灶颈部淋巴结引流区。若上、中颈淋巴结阳性，双侧下颈、锁骨上均需作预防性照射。 3.适形放疗或IMRT均需对照射靶区做详细的规定。该患者局部肿瘤外侵明显，右侧Ⅱ区淋巴结已明确转移，因此可能累及的高危淋巴结区域应包括双侧下颌下淋巴结(1区)、Ⅱ～Ⅴ区颈淋巴结及咽后淋巴结。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "患者男性，59岁，声嘶伴咽部不适半年，痰中带血1月。查体：甲状软骨膨大，右上颈部(11区)可及大小约2cm)＜2.5cm质韧固定包块，无压痛。既往否认结核病史。患者行颈部MRI提示肿瘤位于声门上区，并侵及会厌前间隙、左侧咽壁、会厌及甲状软骨，左侧声带固定，口咽及咽旁无侵犯，上颈可见多个肿大淋巴结。直接喉镜病检提示声门上区中分化鳞癌。其他辅助检查未见转移。若行常规术前放疗，则下面说法错误的是(　　)。",
+      "options": [
+        "A.DT40～50Gy时复查，如肿瘤消退满意可改行根治性放疗",
+        "B.照射靶区应包括原发肿瘤区+区域淋巴结引流区",
+        "C.必须行上、中颈淋巴结引流区照射，而下颈、锁骨上区不做预防照射",
+        "D.常规双侧水平野的上界平第一颈椎水平，下界为环状软骨下缘，前界为颈前缘，后界应为棘突后缘",
+        "E.照射剂量接近3640Gy时应避开颈段脊髓，颈后区辅以电子线照射补量"
+      ],
+      "analysis": "2.局部晚期喉癌(声门上型)颈部淋巴结转移多见，可高达50%。因此照射野的设计以充分包括原发灶颈部淋巴结引流区。若上、中颈淋巴结阳性，双侧下颈、锁骨上均需作预防性照射。 3.适形放疗或IMRT均需对照射靶区做详细的规定。该患者局部肿瘤外侵明显，右侧Ⅱ区淋巴结已明确转移，因此可能累及的高危淋巴结区域应包括双侧下颌下淋巴结(1区)、Ⅱ～Ⅴ区颈淋巴结及咽后淋巴结。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "患者男性，59岁，声嘶伴咽部不适半年，痰中带血1月。查体：甲状软骨膨大，右上颈部(11区)可及大小约2cm)＜2.5cm质韧固定包块，无压痛。既往否认结核病史。患者行颈部MRI提示肿瘤位于声门上区，并侵及会厌前间隙、左侧咽壁、会厌及甲状软骨，左侧声带固定，口咽及咽旁无侵犯，上颈可见多个肿大淋巴结。直接喉镜病检提示声门上区中分化鳞癌。其他辅助检查未见转移。该患者术前放疗若采用适形放射治疗或IMRT，关于淋巴结区域照射范围下面说法正确的是(　　)。",
+      "options": [
+        "A.照射范围包括右侧Ⅰ～Ⅴ区淋巴结区域+咽后淋巴结",
+        "B.患者同侧Ⅱ区淋巴结阳性，CTV无需包括同侧下颌下淋巴结(即Ⅰ区)",
+        "C.照射范围包括双侧Ⅰ～Ⅴ区淋巴结区域+咽后淋巴结",
+        "D.咽后淋巴结不做预防照射",
+        "E.上纵隔区淋巴结也需做预防照射"
+      ],
+      "analysis": "2.局部晚期喉癌(声门上型)颈部淋巴结转移多见，可高达50%。因此照射野的设计以充分包括原发灶颈部淋巴结引流区。若上、中颈淋巴结阳性，双侧下颈、锁骨上均需作预防性照射。 3.适形放疗或IMRT均需对照射靶区做详细的规定。该患者局部肿瘤外侵明显，右侧Ⅱ区淋巴结已明确转移，因此可能累及的高危淋巴结区域应包括双侧下颌下淋巴结(1区)、Ⅱ～Ⅴ区颈淋巴结及咽后淋巴结。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患者男性，60岁，因“声音嘶哑半月余伴咽痛”就诊，查体发现颈部可及2cm×4cm大小肿大淋巴结，颈部MRI提示①右侧梨状窝新生物，侵及右侧声带，环状软骨部分受侵；②双侧颈部多个肿大淋巴结，最大径＜6cm。下面检查对进一步确诊意义最大的是(　　)。",
+      "options": [
+        "A.痰细胞学",
+        "B.颈部淋巴结穿刺细胞学",
+        "C.颈部B超",
+        "D.纤维喉镜检查+病检",
+        "E.颈部CT"
+      ],
+      "analysis": "2.梨状窝是下咽癌最常见的好发部位。MRI检查已经提示肿瘤侵犯环状软骨，双侧颈部多个肿大淋巴结，但最大径未超过6cm。按照UIOC(2002)分期应为cTaNM。 3.下咽癌有如下特点：局部病变易沿黏膜下广泛侵犯；淋巴管网丰富，容易发生淋巴结转移；早期症状不典型。故对局部晚期病变，无论是单纯手术还是单纯放疗，总的效果均不理想，5年生存率20%左右。目前采用手术+放疗的综合治疗模式明显提高局部控制率和无瘤生存率。 4.该患者颈部淋巴结阳性，其照射靶区应包括双侧颈部V区淋巴结，因此面颈联合水平野后界应该置于颈后皮下1cm或直接放空。如果颈淋巴结无转移，则水平照射野后界置于颈椎棘突即可。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "患者男性，60岁，因“声音嘶哑半月余伴咽痛”就诊，查体发现颈部可及2cm×4cm大小肿大淋巴结，颈部MRI提示①右侧梨状窝新生物，侵及右侧声带，环状软骨部分受侵；②双侧颈部多个肿大淋巴结，最大径＜6cm。患者经病检确诊为梨状窝低分化鳞癌，其他辅助检查未见远处转移情况。则考虑分期为(　　)。",
+      "options": [
+        "A.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "B.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "C.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "D.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>MO",
+        "E.cT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB4.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "2.梨状窝是下咽癌最常见的好发部位。MRI检查已经提示肿瘤侵犯环状软骨，双侧颈部多个肿大淋巴结，但最大径未超过6cm。按照UIOC(2002)分期应为cTaNM。 3.下咽癌有如下特点：局部病变易沿黏膜下广泛侵犯；淋巴管网丰富，容易发生淋巴结转移；早期症状不典型。故对局部晚期病变，无论是单纯手术还是单纯放疗，总的效果均不理想，5年生存率20%左右。目前采用手术+放疗的综合治疗模式明显提高局部控制率和无瘤生存率。 4.该患者颈部淋巴结阳性，其照射靶区应包括双侧颈部V区淋巴结，因此面颈联合水平野后界应该置于颈后皮下1cm或直接放空。如果颈淋巴结无转移，则水平照射野后界置于颈椎棘突即可。",
+      "answer": "A"
+    }
+  ]
+}

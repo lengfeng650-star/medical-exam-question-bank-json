@@ -1,0 +1,74 @@
+{
+  "id": "10100",
+  "title": "解剖与生理基础",
+  "total": 5,
+  "chapter_total": 65,
+  "actual_total": 65,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列物质肯定不能通过完整的血脑屏障的是（　　）。",
+      "options": [
+        "A.电中性分子",
+        "B.带负电荷分子",
+        "C.脂溶性分子",
+        "D.分子量小于500",
+        "E.水分子"
+      ],
+      "analysis": "只有小分子（分子量小于500）、脂溶性、电中性的物质，才能通过完整的血脑屏障。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "有关甲状旁腺的描述错误的是（　　）。",
+      "options": [
+        "A.其中当甲状旁腺功能减低时，可引起血钙下降，出现手足抽搐症",
+        "B.正常甲状旁腺一般分为四个，上下各一对，分别贴附于左、右叶甲状腺背侧上下极的后缘",
+        "C.透明细胞具有合成和分泌甲状旁腺激素（PTH）的作用，用于调节钙磷代谢、维持血钙平衡",
+        "D.甲状旁腺由主细胞、嗜酸性细胞和透明细胞组成",
+        "E.甲状旁腺功能亢进时，则引起骨质过度吸收，容易发生骨折"
+      ],
+      "analysis": "主细胞具有合成和分泌甲状旁腺激素（PTH）的作用，用于调节钙磷代谢、维持血钙平衡。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "门静脉输入肝脏的血量占肝输入血量的（　　）。",
+      "options": [
+        "A.70%～80%",
+        "B.20%～30%",
+        "C.50%～60%",
+        "D.30%～40%",
+        "E.80%～90%"
+      ],
+      "analysis": "门静脉输入肝脏的血量占肝输入血量的70%～80%。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "关于尿生成，错误的是（　　）。",
+      "options": [
+        "A.原尿经过肾小管重吸收和分泌，形成终尿",
+        "B.尿生成分为肾小球滤过、肾小管重吸收和分泌",
+        "C.肾小管仅重吸收水分，从而达到浓缩尿液的目的",
+        "D.血液经肾小球滤过后，基本不含蛋白质仅含血浆的滤液为原尿",
+        "E.终尿仅为原尿的1%"
+      ],
+      "analysis": "肾小管除重吸收水分外，还吸收体内需要的物质如葡萄糖、氨基酸等。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "甲状腺生理功能的描述不准确的是（　　）。",
+      "options": [
+        "A.甲状腺激素包括四碘甲状腺原氨酸（甲状腺素，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/XB4.jpg' style='max-width:98%; width:auto;'>）、三碘甲状腺原氨酸（T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/XB3.jpg' style='max-width:98%; width:auto;'>）和反式T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/XB3.jpg' style='max-width:98%; width:auto;'>（rT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/XB3.jpg' style='max-width:98%; width:auto;'>）",
+        "B.甲状腺组织是由大小不等的腺滤泡及滤泡间组织组成，其滤泡腔内充满胶状物质，主要为甲状腺球蛋白",
+        "C.甲状腺具有从循环血液中摄取无机碘以及合成、储存和分泌甲状腺激素的能力",
+        "D.甲状腺血供丰富，其动脉来自两对甲状腺上动脉及下动脉，前者为颈外动脉分支，分布在甲状腺上部，后者为锁骨下动脉分支，分布在甲状腺下部",
+        "E.99%为游离甲状腺激素，1%为结合甲状腺激素"
+      ],
+      "analysis": "甲状腺激素结合部分大于99%，游离部分不到1%。与血浆蛋白结合的T、T和微量游离T、T（FT、FT）处于动态平衡中，只有游离的甲状腺激素才具有生理活性作用。",
+      "answer": "E"
+    }
+  ]
+}

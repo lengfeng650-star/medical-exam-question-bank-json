@@ -1,0 +1,74 @@
+{
+  "id": "10",
+  "title": "单选题4",
+  "total": 5,
+  "chapter_total": 95,
+  "actual_total": 95,
+  "questions": [
+    {
+      "index": 1,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~131.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~131.jpg' style='max-width:98%; width:auto;'>I治疗甲亢时下列哪一条应考虑减少剂量",
+      "options": [
+        "A.甲状腺大",
+        "B.甲状腺硬",
+        "C.病程长",
+        "D.甲状腺小",
+        "E.有效半衰期短于5天"
+      ],
+      "analysis": "I治疗甲亢时应考虑减少剂量的因素：①病程短、年龄轻、甲状腺较小的患者；②未进行任何治疗或术后复发的患者；③前一次治疗后疗效明显，但未痊愈者；④有效半衰期较长者。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "关于心肌血流灌注显像的临床应用，下列正确的论述是",
+      "options": [
+        "A.心肌血流灌注显像可用于存活心肌的判断",
+        "B.心肌灌注显像诊断心肌炎具有高度的特异性",
+        "C.诊断'室壁瘤'的金标准是心肌灌注显像",
+        "D.心肌灌注显像不能预测心血管事件的发生",
+        "E.心肌运动负荷显像对冠心病诊断的灵敏度和特异性均低于静息显像"
+      ],
+      "analysis": "心肌显像对于CAD心肌缺血的诊断具有重要价值，尤其是负荷断层显像定量分析的开展，明显提高了诊断的灵敏度和特异性。利用心肌灌注显像对判断CAD的相对危险性是有帮助的。诊断室壁瘤的'金标准'仍然是X线左室造影。心肌灌注显像时心肌炎的诊断无特异性，主要表现为心肌壁内放射性分布不均匀。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "有关甲状腺摄<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~131.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~131.jpg' style='max-width:98%; width:auto;'>I率测定正确的是",
+      "options": [
+        "A.可用于甲状腺炎的辅助诊断",
+        "B.摄碘功能高低与病情呈正比关系",
+        "C.甲状腺吸碘功能的高低可作为判断病情轻重的依据",
+        "D.缺碘所致的摄碘功能增高，2小时/24小时之比大于0.8",
+        "E.青春期甲状腺肿甲状腺吸<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~131.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~131.jpg' style='max-width:98%; width:auto;'>I率增高，并出现高峰提前"
+      ],
+      "analysis": "甲状腺摄I试验可用于甲亢、甲状腺炎的辅助诊断，摄碘功能高低与病情不呈正比关系，不能作为判断病情轻重的依据，单纯性甲状腺肿及青春期甲状腺胂甲状腺吸I率增高，但无吸碘高峰提前表现。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "心肌灌注显像极坐标靶心图，是根据下列哪个图像制成",
+      "options": [
+        "A.短轴断层图像",
+        "B.水平长轴图像",
+        "C.冠状断层图像",
+        "D.LA045°图像",
+        "E.垂直长轴图像"
+      ],
+      "analysis": "重建心肌短轴断层图像时，自心尖向心底．部制成连续短轴切面，每一层面形成一个圆周剖面圈，按同心圆方式排列，圆心为左室心尖部，从心尖到心底部的各层圆周剖面圆依次套在外圈，形成左心室展开后的全貌平面图。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "下列哪种病变一般不出现异常的放射性浓聚或增高区",
+      "options": [
+        "A.骨折",
+        "B.原发性骨肿瘤",
+        "C.骨转移瘤",
+        "D.畸形性骨炎",
+        "E.骨囊肿"
+      ],
+      "analysis": "骨囊肿在骨显像图上多表现为异常放射性缺损或减低区。",
+      "answer": "E"
+    }
+  ]
+}

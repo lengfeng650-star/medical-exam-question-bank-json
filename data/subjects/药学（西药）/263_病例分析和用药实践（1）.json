@@ -1,0 +1,74 @@
+{
+  "id": "263",
+  "title": "病例分析和用药实践（1）",
+  "total": 5,
+  "chapter_total": 116,
+  "actual_total": 116,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者肾移植术后1个月，常规口服环孢素A＋霉酚酸酯＋泼尼松三联抗排异治疗。不会影响环孢素的血药浓度的抗菌药物是",
+      "options": [
+        "A.阿奇霉素",
+        "B.伊曲康唑",
+        "C.利福平",
+        "D.多西环素",
+        "E.万古霉素"
+      ],
+      "analysis": "影响环孢素的血药浓度的抗菌药物有阿奇霉素、伊曲康唑、利福平、多西环素等",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "与心源性哮喘相关的症状是",
+      "options": [
+        "A.慢性、阵发性、季节性发作史",
+        "B.呼气性呼吸困难",
+        "C.肺部听诊哮鸣音",
+        "D.心脏无特殊体征",
+        "E.咳粉红色泡沫痰"
+      ],
+      "analysis": "轻者取坐位十余分钟至1小时左右，呼吸困难可自动消退，患者又能入睡。严重者可持续发作，频频咳嗽，气促加重，发绀，大汗淋漓，手足厥冷，咳出粉红色泡沫性痰，并可发展为急性肺水肿。故选E",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "患者男性，55岁，胸部CT：肺右下叶直径3.5cm不规则高密度肿块阴影，同侧肺门处见1cm淋巴结。纤维支气管镜活检组织检查为鳞状细胞癌，腹部CT检查无异常发现，放射性计算机断层扫描（ECT）和颅脑MRI未见明显异常。浅表淋巴结未扪及肿大。根据肺癌TNM分期标准，患者分期是",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB1.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "E.T3N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_药学/images/XB0.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "答案选C 肿瘤大小3.5cm 同侧肺门 无转移。 Tx:原发肿瘤(T) 原发肿瘤不能评价；或痰、支气管灌洗液找到肿瘤细 胞，但影像学或者支气管镜没有可视肿瘤 To:没有原发性肿瘤的证据 Tis 原位癌 T1:肿瘤最大径≤3c，气管镜检查肿瘤浸有累及叶支气管 近端以上位置(即没有累及主支气管) Ta：肿瘤最大径≤1cm Tb：肿瘤最大径》1但≤2cm Tc：肿瘤最大径》但≤3cm T2肿瘤大小或范围符合以下任何一项 肿瘤最大径>3c，但不超过7cn；累及主支气管，但距 隆突&lt;2cn；扩展到肺门的肺不张或阻塞性肺炎，但不 累及全肺 T2a：肿瘤最大径>3cm但≤4cn T2b：肿瘤最大径>4cm但≤5cm T3肿瘤最大径>5cn但≤7cn，或肿瘤已直接侵犯了下述结 杓构之一者： 胸壁(包括肺上沟瘤)、心包；或肿瘤位于距隆突2cn 以内的主支气管，但尚未累及隆突；或全肺的肺不张或 阻塞性肺炎，或同一肺叶内出现分散的单个或多个卫星 结节。 T4肿瘤大小或范围符合以下任何一项： 肿瘤最大径≥7c肿瘤已直接侵犯了下述结构之 者：膈肌、心脏、大血管、气管、食管、喉返神经 体、隆突；或与原发灶不同叶的单发或多发病灶。 区域淋巴结(N) Nx区域淋巴结不能评估。 N0没有区域淋巴结转移。 N1转移至同侧支气管旁淋巴结和(或)同侧肺门淋巴结， 和肺内淋巴结，包括原发肿瘤直接侵犯 N2转移至同侧纵隔和(或)隆突下淋巴结。 N3转移至对侧级隔、对侧肺门淋巴结、同侧或对侧斜角肌 或锁骨上淋巴结。 远处转移(M) Mx远处转移不能评估。 M0没有远处转移 M1有远处转移 Ⅱ1a：恶性胸腔(或心包)积液、或胸膜转移结节；对 侧肺叶内出现分散的单个或多个肿瘤结节。 I1b：远处器官单发转移灶。 c：多个或单个器官多处转移。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患者男性，70岁，阵发心房颤动2年，平时窦性心律，心率50次/分，运动或注射阿托品后，心率无明显加快，口服地高辛0.25mg/d，2周后出现一过性晕厥再次就诊，心率35次/分，血清地高辛浓度1.5μg/L。此时最为合适的治疗方法是",
+      "options": [
+        "A.停服地高辛，给氯化钾",
+        "B.停服地高辛，给苯妥英钠",
+        "C.继续服地高辛，加用阿托品",
+        "D.停用地高辛，给奎尼丁",
+        "E.安置临时心脏起搏器"
+      ],
+      "analysis": "题干中可知患者出现了低血钾症，低血钾症慎用地高辛。故选B",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "抗甲状腺药中最易引起肝酶升高的药物是",
+      "options": [
+        "A.甲巯咪唑",
+        "B.丙硫氧嘧啶",
+        "C.普萘洛尔",
+        "D.复方碘溶液",
+        "E.卡比马唑"
+      ],
+      "analysis": "抗甲状腺药中最易引起肝酶升高的药物为丙硫氧嘧啶。故选B",
+      "answer": "B"
+    }
+  ]
+}

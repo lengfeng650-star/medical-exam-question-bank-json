@@ -1,0 +1,74 @@
+{
+  "id": "546",
+  "title": "综合练习三",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "脊麻时，常在局麻药中加入肾上腺素的目的是",
+      "options": [
+        "A.防止手术野大出血",
+        "B.调整自主神经功能",
+        "C.防止麻醉后心率减慢",
+        "D.防止麻醉后血压下降",
+        "E.减慢局麻药吸收、延长麻醉作用时间"
+      ],
+      "analysis": "脊麻时，常在局麻药中加入肾上腺素的目的是减慢局麻药吸收、延长麻醉作用时间。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "下列哪项不可能是患者二氧化碳蓄积的原因",
+      "options": [
+        "A.钠石灰失效",
+        "B.二氧化碳经腹膜吸收",
+        "C.腹内压升高致使呼吸总顺应性下降",
+        "D.芬太尼抑制呼吸中枢",
+        "E.呼吸机故障"
+      ],
+      "analysis": "大剂量芬太尼静脉麻醉时有可能引起呼吸抑制，而小剂量应用对呼吸影响较轻。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-025.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-025.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-026.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-026.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-027.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-027.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-028.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-028.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-029.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-029.jpg' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-030.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-030.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "低氧主要通过刺激外周化学感受器起作用。低氧对呼吸中枢的直接作用表现为抑制，低氧在正常呼吸活动调节中所起的作用不大，但在某些特殊情况下，如严重肺心病病人，由于中枢化学感受器对二氧化碳敏感性降低，二氧化碳的刺激效应逐渐减弱，此时将主要依靠低氧刺激外周化学感受器反射的兴奋呼吸中枢以增大通气量。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "患者胸外伤已2小时。查体：心率120次／分，呼吸36次／分，血压80/60mmHg(10.6/8kPa)，左胸胀满，触到皮下气肿，气管向右侧移位，叩诊鼓音，左侧呼吸音消失，急救处理的方法是(  )",
+      "options": [
+        "A.输血，补液抗休克",
+        "B.立即胸腔排气",
+        "C.胶布固定",
+        "D.应用升压药",
+        "E.吸氧"
+      ],
+      "analysis": "患者诊断为张力性气胸，急救处理是立即排气。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "影响疼痛的因素中下列哪项是正确的(  )",
+      "options": [
+        "A.性格内向型的人对疼痛的耐受性大于性格外向型的人",
+        "B.环境的变化可以影响病人对疼痛的感受和反应",
+        "C.一般认为男性对疼痛的耐受性大于女性",
+        "D.老年人对疼痛的耐受性降低",
+        "E.以上均是"
+      ],
+      "analysis": "影响疼痛的因素：①年龄；②社会文化背景；③个人的经历；④注意力；⑤情绪；⑥个人心理素质。",
+      "answer": "E"
+    }
+  ]
+}

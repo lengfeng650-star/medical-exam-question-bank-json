@@ -1,0 +1,74 @@
+{
+  "id": "369",
+  "title": "基础知识历年考点（3）",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "对运动诱发电位监测影响最小的药物是",
+      "options": [
+        "A.异氟烷",
+        "B.依托咪酯",
+        "C.地西泮",
+        "D.氧化亚氮",
+        "E.芬太尼"
+      ],
+      "analysis": "一般来说，静脉麻醉药与吸入麻醉药对诱发电位的影响是降低波幅，增加潜伏期。而芬太尼的影响小。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "局麻药中加入肾上腺素行局部麻醉时禁用于",
+      "options": [
+        "A.乳腺手术",
+        "B.指、趾末节手术",
+        "C.头皮手术",
+        "D.腹部手术",
+        "E.背部手术"
+      ],
+      "analysis": "关于局麻药中加肾上腺素的问题，应注意在末梢部位，如手指、足趾、阴茎等处局麻药中不加肾上腺素，以防引起组织坏死。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "关于心肌最大缩短速度(V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/max.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/max.gif' style='max-width:98%; width:auto;'>)的描述正确的是",
+      "options": [
+        "A.是指在适当的后负荷下，心肌收缩时缩短速度最大",
+        "B.它能反映心肌舒张功能",
+        "C.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/max.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/max.gif' style='max-width:98%; width:auto;'>增大，心肌收缩力增强",
+        "D.它受前后负荷的影响",
+        "E.可直接测量"
+      ],
+      "analysis": "心肌最大缩短速度（Vmax）是指在零后负荷条件下心肌收缩的最大缩短速度，反映了肌动蛋白-肌球蛋白横桥循环的速率，是评估心肌收缩力的重要指标。Vmax增大通常表示心肌收缩力增强。选项A错误，因为Vmax定义于零后负荷，而非适当后负荷；B错误，Vmax反映收缩功能，不反映舒张功能；D错误，Vmax理论上不受前后负荷的影响；E错误，Vmax不能直接测量，需通过力-速度曲线外推得到。因此，正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "有关肺循环的特点，错误的是",
+      "options": [
+        "A.肺血管壁薄",
+        "B.肺动脉收缩压为22mmHg，舒张压为8mmHg",
+        "C.正常情况下肺循环血流量几乎等于心排血量",
+        "D.正常情况下肺血量约占全身血量的10％",
+        "E.缺氧导致肺血管舒张"
+      ],
+      "analysis": "缺氧会导致肺血管收缩",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "下列不属于肺的非呼吸功能的是",
+      "options": [
+        "A.灭菌",
+        "B.过滤器功能",
+        "C.参与体内前列腺素的合成、储存、释放和灭活",
+        "D.释放活化血管紧张素",
+        "E.参与去甲肾上腺素的灭活"
+      ],
+      "analysis": "肺血管内皮细胞及其他肺细胞富有各种酶类，具有一定分泌作用，产生许多生物活性物质，在局部发挥作用或释放入血液循环中起全身作用，如组胺、前列腺素、缓激肽、过敏性慢反应物质。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "815",
+  "title": "考前冲刺（8）",
+  "total": 5,
+  "chapter_total": 105,
+  "actual_total": 105,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男性，65岁，有慢性阻塞性肺疾病史20年。近1周咳嗽加重，痰多，黏稠脓痰。3天来常胡言乱语，狂躁不安，1天前开始昏睡。血气分析：pH7.28，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>85mmHg，PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>48mmHg。应诊断  (    )",
+      "options": [
+        "A.急性脑炎",
+        "B.Ⅰ型呼吸衰竭",
+        "C.急性呼吸窘迫综合征",
+        "D.躁狂症",
+        "E.Ⅱ型呼吸衰竭"
+      ],
+      "analysis": "1. **诊断依据：患者有慢性阻塞性肺疾病（COPD）病史，此次急性加重后出现神经精神症状（胡言乱语、狂躁、昏睡）。动脉血气分析结果显示：PaO₂为48mmHg（&lt;60mmHg），存在低氧血症；PaCO₂为85mmHg（>50mmHg），存在高碳酸血症；pH为7.28（&lt;7.35），为失代偿性酸中毒。以上表现符合Ⅱ型呼吸衰竭（即高碳酸性呼吸衰竭）的诊断标准。 2. **病理生理：COPD患者因气道阻塞、通气功能障碍，导致二氧化碳潴留（PaCO₂升高）和缺氧（PaO₂降低）。严重的二氧化碳潴留可引起呼吸性酸中毒，并导致脑血管扩张、脑水肿及颅内压增高，从而出现一系列神经精神症状，称为“肺性脑病”。题目中描述的胡言乱语、狂躁到昏睡，正是肺性脑病的典型表现。 3. **选项辨析： * A. 急性脑炎：多有高热、头痛、脑膜刺激征等感染和颅内病变表现，血气分析通常无如此显著的PaCO₂升高。 * B. Ⅰ型呼吸衰竭：表现为PaO₂&lt;60mmHg，但PaCO₂正常或降低，常见于肺实质病变如ARDS、重症肺炎等，与本例PaCO₂显著升高不符。 * C. 急性呼吸窘迫综合征（ARDS）：表现为急性进行性加重的呼吸困难、顽固性低氧血症（PaO₂/FiO₂≤300mmHg），但早期PaCO₂通常正常或偏低，与本病表现不符。 * D. 躁狂症：属于精神心理疾病，无明确的器质性病因和血气分析的异常。 * E. Ⅱ型呼吸衰竭：即低氧血症伴高碳酸血症，是COPD急性加重最常见的并发症，并能完美解释患者的全部临床表现（基础病史、呼吸道症状、神经精神症状及血气分析结果）。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "下列选项中不符合肺心病体征的是",
+      "options": [
+        "A.心音遥远",
+        "B.肺动脉区第二音(P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/XB2.jpg' style='max-width:98%; width:auto;'>)亢进",
+        "C.剑突下示心脏搏动",
+        "D.下肢水肿",
+        "E.心浊音界向左下扩大"
+      ],
+      "analysis": "心浊音界向左下扩大是左心室肥大或扩张时的体征，肺心病的改变是肺动脉高压，主要改变是右室扩张，所以肺心病时心界一般不会向左下扩大。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "典型肺炎链球菌肺炎体征描述，不正确的是  (    )",
+      "options": [
+        "A.患侧呼吸运动减弱",
+        "B.患侧听诊有支气管呼吸音、湿性啰音",
+        "C.累及胸膜时，可闻及胸膜摩擦音",
+        "D.患侧语颤减弱",
+        "E.患侧叩诊呈浊音"
+      ],
+      "analysis": "典型肺炎链球菌肺炎（大叶性肺炎）的体征特点包括： - A. 患侧呼吸运动减弱：由于炎症累及胸膜引起疼痛，以及肺实变使通气减少，呼吸运动受限。 - B. 患侧听诊有支气管呼吸音、湿性啰音：肺实变区域传导增强，可闻及支气管呼吸音；肺泡内渗出液可产生湿性啰音。 - C. 累及胸膜时，可闻及胸膜摩擦音：炎症波及胸膜，使其表面粗糙，呼吸时可产生摩擦音。 - D. 患侧语颤减弱：错误。实变期语颤应增强，因实变组织传导声波能力增强。 - E. 患侧叩诊呈浊音：肺实变或大量渗出液使叩诊音呈浊音或实音。 因此，不正确的体征描述是D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "女，71岁，咳嗽，咳痰，胸部隐痛2月余，请结合影像学检查，选出最可能的诊断  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22121.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22121.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22122.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22122.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.肺转移瘤",
+        "B.肺癌",
+        "C.肺结核",
+        "D.结节病",
+        "E.肺错构瘤"
+      ],
+      "analysis": "患者为71岁老年女性，临床表现为咳嗽、咳痰、胸部隐痛2月余。影像学检查（推测）显示肺内边界清晰的孤立性结节，内部可见脂肪密度及爆米花样钙化，此为肺错构瘤的特征性影像学表现。肺错构瘤是一种良性肿瘤，通常无症状或症状轻微，偶有咳嗽、胸痛等。肺癌常见于老年人，但影像学多表现为分叶状、毛刺征、胸膜凹陷等恶性特征；肺转移瘤常为多发性结节，多有原发肿瘤病史；肺结核常伴有浸润、空洞、卫星灶等；结节病则多表现为双侧肺门淋巴结肿大及肺间质改变。结合患者年龄、症状及影像学特征，最可能的诊断为肺错构瘤。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "女，23岁，消瘦盗汗1月余，干咳1周，偶痰中带血，影像如图，最可能的诊断为  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13271.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13271.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13272.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13272.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13273.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-13273.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.粟粒性肺结核",
+        "B.慢性支气管炎",
+        "C.弥漫性肺纤维化",
+        "D.含铁血黄素沉着症",
+        "E.SLE肺部侵犯"
+      ],
+      "analysis": "**1. 病因与临床特点：** * 粟粒性肺结核，即急性血行播散性肺结核，是由于结核分枝杆菌一次大量或反复多次进入血液循环，广泛播散至肺部所致。 * 好发于青少年，尤其是有免疫低下风险的人群。 * 典型临床表现为持续的结核中毒症状（如长期发热、盗汗、乏力、消瘦）以及呼吸道症状（咳嗽、气促，部分患者可有痰中带血）。 **2. 影像学特征：** * X线或CT典型表现为双肺弥漫分布、大小一致（1-3mm）、密度均匀、分布均匀的粟粒状结节影。此为诊断的关键影像学依据。 * 题目中虽未展示具体影像（等），但根据题干描述的症状及备选答案设置，可高度推测影像符合上述特征。 **3. 鉴别诊断：** * **B. 慢性支气管炎：多见于中老年吸烟者，主要表现为慢性咳嗽、咳痰，急性加重时可伴有感染，但通常无全身中毒症状及双肺弥漫粟粒样结节影。 * **C. 弥漫性肺纤维化：以进行性加重的呼吸困难为主要表现，影像学可见网格状、蜂窝状改变，而非均匀的粟粒结节。 * **D. 含铁血黄素沉着症：常见于儿童，有反复咯血、贫血、乏力等症状，影像学可为弥漫性小结节或磨玻璃影，但结节大小、分布可能不均匀，且临床病史不同。 * **E. SLE肺部侵犯：系统性红斑狼疮的肺部表现多样，可包括胸膜炎、狼疮性肺炎、肺泡出血等，影像表现各异，且患者通常有多系统受累的临床表现和免疫学异常。 **4. 综合分析：** 患者为23岁青年女性，出现典型的结核中毒症状（消瘦、盗汗）及呼吸道症状（干咳、痰中带血），病程相对较短。这些临床表现与粟粒性肺结核高度吻合。在给出的选项中，粟粒性肺结核是唯一能同时完美解释所有症状（全身中毒症状+呼吸道症状+咯血）且好发于该年龄段的疾病。因此，即使未见影像，根据临床逻辑推断，最可能的诊断仍为A。",
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "10230",
+  "title": "胎心监护",
+  "total": 5,
+  "chapter_total": 12,
+  "actual_total": 12,
+  "questions": [
+    {
+      "index": 1,
+      "title": "29岁初产妇，既往体健，孕期平顺，孕41<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SBjia1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SBjia1.jpg' style='max-width:98%; width:auto;'>周，羊水减少伴胎动减少3天，超声提示AFI4.5cm，行胎心监护提示FHR140次/min，变异消失，NST无反应型，行0CT示FHR140次/min，考虑胎儿宫内窘迫的图形特点是",
+      "options": [
+        "A.持续无胎心加速",
+        "B.基线变异≤5次/min，伴有变异减速",
+        "C.变异消失，反复性晚期减速",
+        "D.胎心最低至90次/min，可迅速自行恢复",
+        "E.胎心降低至100次/min，持续2分钟"
+      ],
+      "analysis": "此题结合病例考查对异常胎心图形和胎儿窘迫的识别。变异消失伴有反复性晚期减速，为Ⅲ类图形，提示胎儿功能窘迫。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "30岁经产妇，孕39周，合并妊娠期高血压，骨盆正常，估计胎儿3500g。自发宫缩进人产程，胎心监护如图所示。检查宫口开大2cm，此时描述不恰当的是<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/202502180913.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/202502180913.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.胎心基线正常范围",
+        "B.宫缩2~4分钟，强度中等",
+        "C.反复性变异减速",
+        "D.胎心减速波形不固定",
+        "E.提示胎儿宫内缺氧"
+      ],
+      "analysis": "此题以病例形式考查产时胎心监护图形的判读。本孕妇存在产程中的变异减速，变异正常，属Ⅱ类图形，应先予宫内复苏，密切观察胎心监护图形的变化。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "37岁经产妇，孕40<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SBjia5.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/SBjia5.jpg' style='max-width:98%; width:auto;'>周，既往体健，核对孕周无误，孕期平顺阴道流液3小时入急诊，胎心监护如图，对结果描述正确的是<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/202502180914.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/202502180914.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.胎心基线增快",
+        "B.显著变异",
+        "C.Ⅱ类图形",
+        "D.NST反应型",
+        "E.胎动减少"
+      ],
+      "analysis": "此题以病例形式考查正常胎心监护图形的识别。本孕妇胎心基线及变异正常，伴3次满意胎心加速，属Ⅰ类图形，临床无需特殊处理。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "35岁初产妇，既往体健，定期产检，患有妊娠糖尿病，饮食运动控制血糖水平正常范围，孕41周。查体:髂棘间径25cm，骶耻外径19cm，骶尾骨中弧，坐骨结节径8cm。估计胎儿3200g，枕先露宫颈Bishop评分4分。人院胎心监护如图。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/202502180915.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/202502180915.jpg' style='max-width:98%; width:auto;'>对于图形特点，下列描述正确的是",
+      "options": [
+        "A.NST反应型",
+        "B.基线变异显著",
+        "C.OCT(-)",
+        "D.胎心加速不满意",
+        "E.Ⅱ类图形"
+      ],
+      "analysis": "此题以病例形式考查正常胎心监护图形的判读。胎心正常、变异良好、20分钟内两次以上满意胎心加速，为NST反应型，Ⅰ类图形。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "35岁初产妇，既往体健，定期产检，患有妊娠糖尿病，饮食运动控制血糖水平正常范围，孕41周。查体:髂棘间径25cm，骶耻外径19cm，骶尾骨中弧，坐骨结节径8cm。估计胎儿3200g，枕先露宫颈Bishop评分4分。人院胎心监护如图。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/202502180915.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_妇产科/images/202502180915.jpg' style='max-width:98%; width:auto;'>该病人诊断不正确的是",
+      "options": [
+        "A.高龄初产",
+        "B.妊娠糖尿病",
+        "C.足月妊娠",
+        "D.胎儿宫内窘迫",
+        "E.正常骨盆"
+      ],
+      "analysis": "此题在胎心监护判读基础上进行诊断。",
+      "answer": "D"
+    }
+  ]
+}

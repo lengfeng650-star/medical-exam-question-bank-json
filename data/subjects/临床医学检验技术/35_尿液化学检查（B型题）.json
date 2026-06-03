@@ -1,0 +1,74 @@
+{
+  "id": "35",
+  "title": "尿液化学检查（B型题）",
+  "total": 5,
+  "chapter_total": 29,
+  "actual_total": 29,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以上哪项是系统性红斑狼疮导致肾损害的敏感指标",
+      "options": [
+        "A.微量清蛋白",
+        "B.β2-M",
+        "C.FSH",
+        "D.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "E.维生素C"
+      ],
+      "analysis": "尿液微量清蛋白检测主要用于早期肾损害的诊断，常作为糖尿病、系统性红斑狼疮等全身性疾病早期肾损害的敏感指标。HCG可用于早期妊娠诊断、流产诊断和监察、异位妊娠及畸胎瘤的诊断等，尿中LH、FSH、TSH等可与HCG诊断试剂发生反应而出现假阳性。血红蛋白尿试带法可因氧化剂等呈假阳性，而在还原剂(如维生素C)等存在时可导致假阴性。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "以上哪项可以引起HCG检测假阳性",
+      "options": [
+        "A.微量清蛋白",
+        "B.β2-M",
+        "C.FSH",
+        "D.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "E.维生素C"
+      ],
+      "analysis": "尿液微量清蛋白检测主要用于早期肾损害的诊断，常作为糖尿病、系统性红斑狼疮等全身性疾病早期肾损害的敏感指标。HCG可用于早期妊娠诊断、流产诊断和监察、异位妊娠及畸胎瘤的诊断等，尿中LH、FSH、TSH等可与HCG诊断试剂发生反应而出现假阳性。血红蛋白尿试带法可因氧化剂等呈假阳性，而在还原剂(如维生素C)等存在时可导致假阴性。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "以上哪项可以引起尿血红蛋白检测假阴性",
+      "options": [
+        "A.微量清蛋白",
+        "B.β2-M",
+        "C.FSH",
+        "D.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/~+.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_临床医学检验技术(师)/images/~+.jpg' style='max-width:98%; width:auto;'>",
+        "E.维生素C"
+      ],
+      "analysis": "尿液微量清蛋白检测主要用于早期肾损害的诊断，常作为糖尿病、系统性红斑狼疮等全身性疾病早期肾损害的敏感指标。HCG可用于早期妊娠诊断、流产诊断和监察、异位妊娠及畸胎瘤的诊断等，尿中LH、FSH、TSH等可与HCG诊断试剂发生反应而出现假阳性。血红蛋白尿试带法可因氧化剂等呈假阳性，而在还原剂(如维生素C)等存在时可导致假阴性。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "Ehrlich试验用于检测",
+      "options": [
+        "A.尿卟啉",
+        "B.尿本周蛋白",
+        "C.尿胆红素",
+        "D.尿胆原",
+        "E.尿肌红蛋白"
+      ],
+      "analysis": "Ehrlich试验用于检测尿胆原，尿胆原在酸性溶液中，与对二甲氨基苯甲醛（Ehrlich试剂）反应，生成樱红色化合物。Harrison试验用于检测尿胆红素，将胆红素氧化为胆绿素，反应呈绿色为阳性。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "Harrison试验用于检测",
+      "options": [
+        "A.尿卟啉",
+        "B.尿本周蛋白",
+        "C.尿胆红素",
+        "D.尿胆原",
+        "E.尿肌红蛋白"
+      ],
+      "analysis": "Ehrlich试验用于检测尿胆原，尿胆原在酸性溶液中，与对二甲氨基苯甲醛（Ehrlich试剂）反应，生成樱红色化合物。Harrison试验用于检测尿胆红素，将胆红素氧化为胆绿素，反应呈绿色为阳性。",
+      "answer": "C"
+    }
+  ]
+}

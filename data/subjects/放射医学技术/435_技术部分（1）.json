@@ -1,0 +1,74 @@
+{
+  "id": "435",
+  "title": "技术部分（1）",
+  "total": 5,
+  "chapter_total": 108,
+  "actual_total": 108,
+  "questions": [
+    {
+      "index": 1,
+      "title": "心脏右前斜位，摄影的角度是",
+      "options": [
+        "A.45°～55°",
+        "B.56°～65°",
+        "C.66°～70°",
+        "D.71°～80°",
+        "E.81°～85°"
+      ],
+      "analysis": "心脏大血管的摄影体位中右前斜位为45°～55°。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "使用立位滤线器最多的摄影部位是",
+      "options": [
+        "A.四肢",
+        "B.腹部",
+        "C.胸部",
+        "D.头颅",
+        "E.腰椎"
+      ],
+      "analysis": "立位滤线器滤线板处于直立位，X线水平投射。使用立位滤线器最多的摄影部位是胸部。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "不属于上肢自由骨的是",
+      "options": [
+        "A.肱骨",
+        "B.尺骨",
+        "C.腕骨",
+        "D.指骨",
+        "E.肩胛骨"
+      ],
+      "analysis": "肩胛骨属于上肢带骨，不属于上肢自由骨。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/SB99zm.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/SB99zm.jpg' style='max-width:98%; width:auto;'>TcO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/XB4.jpg' style='max-width:98%; width:auto;'><img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/SBjian.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_放射医学技术/images/SBjian.jpg' style='max-width:98%; width:auto;'>甲状腺显像的剂量是",
+      "options": [
+        "A.74～185GBq",
+        "B.740～1850MBq",
+        "C.74～185kBq",
+        "D.74～185MBq",
+        "E.4～18.5MBq"
+      ],
+      "analysis": "TcO使用量74～185MBq（2～5mCi)，空腹口服后1h，或静注后20min显像。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "在腰椎前后位片上，不能显示的是",
+      "options": [
+        "A.椎体",
+        "B.椎间隙",
+        "C.椎间孔",
+        "D.椎弓根",
+        "E.横突"
+      ],
+      "analysis": "侧位观察椎间孔。",
+      "answer": "C"
+    }
+  ]
+}

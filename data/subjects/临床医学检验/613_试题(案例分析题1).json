@@ -1,0 +1,74 @@
+{
+  "id": "613",
+  "title": "试题(案例分析题1)",
+  "total": 5,
+  "chapter_total": 101,
+  "actual_total": 101,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者因急性肾功能衰竭入院，医生为其采血化验做离子检查患者的K离子和Na离子可能的变化应该是",
+      "options": [
+        "A.K正常",
+        "B.低Na",
+        "C.均无变化",
+        "D.高Na",
+        "E.Na正常"
+      ],
+      "analysis": "2.MB分子量小，在AMI发病后1～3h血中浓度迅速上升，可以作为AMI的早期诊断标志物。 3.离子选择电极法是临床所有方法中最简单准确的。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "患者因急性肾功能衰竭入院，医生为其采血化验做离子检查以下对检验结果影响最大的是",
+      "options": [
+        "A.标本溶血",
+        "B.患者嗜睡",
+        "C.输血",
+        "D.吸氧",
+        "E.患者饮水"
+      ],
+      "analysis": "2.MB分子量小，在AMI发病后1～3h血中浓度迅速上升，可以作为AMI的早期诊断标志物。 3.离子选择电极法是临床所有方法中最简单准确的。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "患者因急性肾功能衰竭入院，医生为其采血化验做离子检查患者离子检测在临床中常用的方法是",
+      "options": [
+        "A.酶免法",
+        "B.火焰光度法",
+        "C.滴定法",
+        "D.ISE法",
+        "E.酶法"
+      ],
+      "analysis": "2.MB分子量小，在AMI发病后1～3h血中浓度迅速上升，可以作为AMI的早期诊断标志物。 3.离子选择电极法是临床所有方法中最简单准确的。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "患者，女，胸痛10天后来院就诊，心电图检查正常，怀疑为急性心肌梗死，检查一系列生化指标。如果确诊为急性心肌梗死，下列哪一种LDH同工酶显著升高",
+      "options": [
+        "A.LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "B.LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/4.jpg' style='max-width:98%; width:auto;'>",
+        "C.LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "D.LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/5.jpg' style='max-width:98%; width:auto;'>",
+        "E.LD<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验/images/1.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "2.血浆渗透压=（血钾十血钠）×2+血BUN+血糖，均采用mmol／L单位。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "患者，女，胸痛10天后来院就诊，心电图检查正常，怀疑为急性心肌梗死，检查一系列生化指标。肌酸肌酶在急性心肌梗死几小时可见升高",
+      "options": [
+        "A.1～1.5h",
+        "B.10～12h",
+        "C.15～20h",
+        "D.24～36h",
+        "E.3～8h"
+      ],
+      "analysis": "2.血浆渗透压=（血钾十血钠）×2+血BUN+血糖，均采用mmol／L单位。",
+      "answer": "E"
+    }
+  ]
+}

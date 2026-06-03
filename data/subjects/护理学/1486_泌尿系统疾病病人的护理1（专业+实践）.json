@@ -1,0 +1,74 @@
+{
+  "id": "1486",
+  "title": "泌尿系统疾病病人的护理1（专业+实践）",
+  "total": 5,
+  "chapter_total": 99,
+  "actual_total": 99,
+  "questions": [
+    {
+      "index": 1,
+      "title": "肾炎性水肿的特点应除外",
+      "options": [
+        "A.多从眼睑、颜面部开始",
+        "B.球－管失衡",
+        "C.指压凹陷不明显",
+        "D.系肾小球滤过率下降所致",
+        "E.无高血压表现"
+      ],
+      "analysis": "因为水钠潴留，血容量增加，血压常可升高。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "对慢性肾小球肾炎患者进行健康教育错误的是",
+      "options": [
+        "A.嘱患者加强休息，以延缓肾功能减退",
+        "B.嘱患者进食低盐、高热量食物",
+        "C.嘱患者进食含磷量高的食物",
+        "D.嘱患者少去人多的地方，尤其预防呼吸道感染",
+        "E.嘱患者避免预防接种和妊娠"
+      ],
+      "analysis": "慢性肾小球肾炎患者应进食含磷量低的食物；同时由于患者抵抗力较差，所以需要避免预防接种。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "急性肾衰竭少尿期的死因多是",
+      "options": [
+        "A.肺水肿",
+        "B.钠潴留",
+        "C.心衰",
+        "D.碱中毒",
+        "E.高血钾"
+      ],
+      "analysis": "少尿期水电解质失调，其中高钾血症最为常见，高钾血症对心肌细胞有毒性作用，可诱发各种心律失常，严重者出现心室颤动，心搏骤停。 【该题针对“专业知识-慢性肾衰竭临床表现和治疗”知识点进行考核】",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "临床上有意义的细菌尿指的是尿含菌量",
+      "options": [
+        "A.≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB7.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB7.jpg' style='max-width:98%; width:auto;'>",
+        "B.≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB5.jpg' style='max-width:98%; width:auto;'>",
+        "C.≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB6.jpg' style='max-width:98%; width:auto;'>",
+        "D.≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB4.jpg' style='max-width:98%; width:auto;'>",
+        "E.≥10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "临床上有意义的细菌尿指的是尿含菌量≥10。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "以下哪项不是慢性肾衰竭终末期患者发生高血钾的原因",
+      "options": [
+        "A.输库存血",
+        "B.限制含磷丰富的食物",
+        "C.使用保钾利尿药",
+        "D.进食过多水果",
+        "E.进食肉类过多"
+      ],
+      "analysis": "发生高血钾的原因包括的是：①进食过多水果；②进食肉类过多；③输库存血；④使用保钾利尿药。",
+      "answer": "B"
+    }
+  ]
+}

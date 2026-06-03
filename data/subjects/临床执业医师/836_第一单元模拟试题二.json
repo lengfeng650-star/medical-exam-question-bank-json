@@ -1,0 +1,74 @@
+{
+  "id": "836",
+  "title": "第一单元模拟试题二",
+  "total": 5,
+  "chapter_total": 150,
+  "actual_total": 150,
+  "questions": [
+    {
+      "index": 1,
+      "title": "体内氨的主要去路是",
+      "options": [
+        "A.合成谷氨酰胺",
+        "B.合成尿素",
+        "C.生成铵盐",
+        "D.生成非必需氨基酸",
+        "E.参与嘌呤、嘧啶合成"
+      ],
+      "analysis": "氨在体内的主要去路是在肾脏生成无毒的尿素让后由肾脏排泄，这是机体对氨的一种解毒方式。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "PCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/XB2.jpg' style='max-width:98%; width:auto;'>升高引起呼吸加深加快最主要是通过哪部分引起的",
+      "options": [
+        "A.直接刺激呼吸中枢",
+        "B.刺激中枢化学感受器转而兴奋呼吸",
+        "C.刺激颈动脉窦压力感受器",
+        "D.刺激颈动脉体化学感受器",
+        "E.刺激主动脉体化学感受器"
+      ],
+      "analysis": "CO刺激呼吸运动是通过两条途径实现的。1、通过刺激中枢化学感受器再兴奋呼吸中枢。2、刺激外周化学感受器，传入冲动经窦神经和迷走神经进入延髓。二者均反射性地使呼吸运动加深、加快，肺通气量增加。去除外周化学感受器的作用后，CO引起的通气反应仅下降约20%.动脉血PCO只需升高2mmHg，就可以刺激中枢感受器，出现肺通气增加；而刺激外周化学感受器，则需升高10mmHg.可见，中枢化学感受器在CO引起的通气反应中起主要作用。故选B。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "关于骨骼肌兴奋-收缩耦联，哪项是错误的",
+      "options": [
+        "A.电兴奋通过横管系统传向肌细胞深处",
+        "B.横管膜产生动作电位",
+        "C.终末池中Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SB2jia.jpg' style='max-width:98%; width:auto;'>逆浓度差转运",
+        "D.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业医师/images/SB2jia.jpg' style='max-width:98%; width:auto;'>进入肌质与肌钙蛋白结合",
+        "E.兴奋-收缩耦联的结构基础为三联管"
+      ],
+      "analysis": "确切的说是钙释放通道或称ryanodine受体。选项C错在逆浓度差转运.在连接肌质网或终池中，Ca高出胞质中数千到上万倍，ryanodine受体激活可引起Ca向胞质中释放，是一个顺浓度梯度的过程.而胞质内的Ca浓度升高激活LSR膜上的钙泵，钙泵将胞质中的Ca逆浓度梯度回收入肌质网.动作电位引发肌肉收缩的关键是胞质内Ca浓度的瞬间变化.肌细胞的动作电位激活肌膜上的L型钙通道并激活ryanodine受体而释放钙.故选C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "下述情形中，不属于国家、集体医疗机构中的医师在执业活动中享有的权利是",
+      "options": [
+        "A.出具相应的医学证明文件",
+        "B.人格尊严、人身安全不受侵犯",
+        "C.获取工资报酬和津贴",
+        "D.私人营利性医疗服务",
+        "E.享受国家规定的福利待遇"
+      ],
+      "analysis": "医师在执业活动中享有的权利是人格尊严、人身安全不受侵犯；享受国家规定的福利待遇；获取工资报酬和津贴；出具相应的医学证明文件。故选择D。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "给患者造成的危害结果没有达到法定程度的，不属于医疗事故，除了",
+      "options": [
+        "A.体内深部组织遗留纱布，反应轻微",
+        "B.体内遗留器械被及时取出，无明显不良后果",
+        "C.体内遗留物微小，不需再行手术",
+        "D.开错手术部位，有轻微反应",
+        "E.产生严重毁容"
+      ],
+      "analysis": "医疗事故是指医疗机构及其医务人员在医疗活动中，违反医疗卫生管理法律、行政法规、部门规章和诊疗护理规范、常规，过失造成患者人身损害的事故。选项E中严重毁容说明对患者本人造成人身损害，其他几项没有，故选择E。",
+      "answer": "E"
+    }
+  ]
+}

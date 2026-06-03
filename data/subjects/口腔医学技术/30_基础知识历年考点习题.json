@@ -1,0 +1,74 @@
+{
+  "id": "30",
+  "title": "基础知识历年考点习题",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "人工牙种类中的半解剖式牙，其面有牙尖斜面，牙尖斜度约为",
+      "options": [
+        "A.10°左右",
+        "B.无尖牙",
+        "C.33°左右",
+        "D.20°左右",
+        "E.30°左右"
+      ],
+      "analysis": "半解剖式牙：牙尖斜度约20°，上、下颌牙间有一定的锁结关系。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "患者，女，44岁，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/xA8_Qy=.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/xA8_Qy=.jpg' style='max-width:98%; width:auto;'>缺失3月余，要求固定义齿修复。在设计制作固定义齿时，选择基牙不需要考虑的因素是",
+      "options": [
+        "A.基牙的牙周条件",
+        "B.失牙的数目",
+        "C.失牙区牙槽嵴的形状",
+        "D.失牙的部位",
+        "E.咬合力的大小"
+      ],
+      "analysis": "基牙选择需要考虑基牙的牙体情况、牙根情况、牙髓情况、牙周情况、基牙位置、方向和咬合等因素，而失牙区牙槽嵴的形状不是需要考虑的因素。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "牙列缺失后，其牙槽骨吸收的速度与哪项因素无关",
+      "options": [
+        "A.全身健康状况",
+        "B.缺牙原因",
+        "C.缺牙时间",
+        "D.骨质致密度",
+        "E.缺牙区软组织厚度"
+      ],
+      "analysis": "牙槽嵴的吸收速度与缺失牙的原因、时间、骨质致密程度、全身健康状况有关。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "当下颌前伸至上下前牙相对，再滑回正中位过程中，前后牙都有接触，称之为",
+      "options": [
+        "A.牙尖交错<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' style='max-width:98%; width:auto;'>",
+        "B.正中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' style='max-width:98%; width:auto;'>",
+        "C.正中平衡<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' style='max-width:98%; width:auto;'>",
+        "D.侧方平衡<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' style='max-width:98%; width:auto;'>",
+        "E.前伸平衡<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔医学技术(师)/images/CXP_Qre.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "前伸平衡：当下颌前伸至上下前牙相对，在滑回正中合位过程中前后牙都有接触，按后牙的接触情况，可分三点接触的，多点接触的和完全接触的前伸平衡。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "不能用作分离剂的材料是",
+      "options": [
+        "A.蜡",
+        "B.肥皂水",
+        "C.液状石蜡",
+        "D.藻酸钠",
+        "E.甘油"
+      ],
+      "analysis": "藻酸钠、肥皂水、石蜡油、甘油均可用作石膏与塑料之间的分离剂。",
+      "answer": "A"
+    }
+  ]
+}

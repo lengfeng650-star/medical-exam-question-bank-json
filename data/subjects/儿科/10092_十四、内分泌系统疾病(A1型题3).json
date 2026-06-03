@@ -1,0 +1,74 @@
+{
+  "id": "10092",
+  "title": "十四、内分泌系统疾病(A1型题3)",
+  "total": 5,
+  "chapter_total": 84,
+  "actual_total": 84,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列选项不符合糖尿病酮症酸中毒脑水肿的临床特点",
+      "options": [
+        "A.意识改变",
+        "B.头痛",
+        "C.嗜睡加重",
+        "D.心率增快",
+        "E.血压升高"
+      ],
+      "analysis": "糖尿病酮症酸中毒脑水肿患者心率下降。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "糖尿病酮症酸中毒中度脱水首批补液应选择",
+      "options": [
+        "A.0.45%生理盐水10ml/kg，30~60min静脉输入",
+        "B.0.9%生理盐水20ml/kg，30~60min静脉输入",
+        "C.0.45%生理盐水20ml/kg，30~60min静脉输人",
+        "D.0.9%生理盐水30mlkg，30~60min静脉输人",
+        "E.0.9%生理盐水20ml/kg+小剂量胰岛素同时30~60min静脉输入"
+      ],
+      "analysis": "糖尿病酮症酸中毒等张生理盐水20ml/kg，30~60min扩容后予短效胰岛素持续静点。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "糖尿病酮症酸中毒纠酮治疗过程中何时加含糖液静点",
+      "options": [
+        "A.血糖下降至5mmol/L以下",
+        "B.血糖下降至8mmol/L以下",
+        "C.血糖下降至14~17mmol/L",
+        "D.血糖下降至10mmol/L以下",
+        "E.血糖下降至20mmol/L以下"
+      ],
+      "analysis": "补充外源性胰岛素后，在足量葡萄糖的环境中有利于胰岛素发挥作用。由于胰岛素降血糖作用快速，而酮体的代谢较为缓慢，如不注意糖的补充，可出现低血糖和酮血症并存。因此，糖尿病酮症酸中毒血糖降至14~17mmol/L加含糖液静点。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "糖尿病酮症酸中毒治疗补钾的原则，错误的是",
+      "options": [
+        "A.开始补钾的浓度为3%",
+        "B.见尿补钾",
+        "C.开始补钾的浓度为0.3%",
+        "D.血钾>5.5mmol/L停止补钾",
+        "E.缺钾严重时可同时口服补钾"
+      ],
+      "analysis": "发生糖尿病酮症酸中毒时，由于机体组织大量破坏，体内钾离子随大量尿液而丢失，造成总体缺钾。因此需要及时补钾治疗。静脉补氯化钾时，其浓度不应超过0.3%。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "糖尿病酮症酸中毒校正钠计算公式",
+      "options": [
+        "A.2×[(血糖mmol/L-5.6)/5.6]+实测Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "B.2×[(血糖mg/dl-5.6)/5.6]+实测Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "C.[(血糖mmol-5.6)/5.6]/2+实测Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "D.[(血糖mg/dl-5.6)/5.6]/2+实测Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "E.[(血糖mmol/L-5.6)/5.6]+实测Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_儿科/images/SBjia.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "糖尿病酮症酸中毒校正钠计算公式:2×[(血糖mmol/L-5.6)/5.6]+实测Na。",
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "203",
+  "title": "仿真试题二",
+  "total": 5,
+  "chapter_total": 86,
+  "actual_total": 86,
+  "questions": [
+    {
+      "index": 1,
+      "title": "ABO血型系统中，抗A抗体主要是",
+      "options": [
+        "A.IgG型",
+        "B.IgA型",
+        "C.IgM型",
+        "D.IgD型",
+        "E.IgE型"
+      ],
+      "analysis": "ABO血型系统中，抗A和抗B可以是IgM与IgG，甚至是IgM、IgG、IgA的混合物，但主要是IgM。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "关于试带法尿液分析原理，错误的是",
+      "options": [
+        "A.尿蛋白--考马斯亮蓝结合法",
+        "B.尿比密--酸碱指示剂法",
+        "C.尿葡萄糖--葡萄糖氧化酶法",
+        "D.尿胆原--改良Ehrlich法",
+        "E.尿pH-酸碱指示剂法"
+      ],
+      "analysis": "尿蛋白试带法采用pH指示剂蛋白质误差法。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "通常尿10项试带不能测定",
+      "options": [
+        "A.比密",
+        "B.蛋白",
+        "C.葡萄糖",
+        "D.胆红素",
+        "E.维生素C"
+      ],
+      "analysis": "尿8项检测项目包括pH、PRO、GLU、KET、BIL、URO、ERY或HB和NIT；9项检测项目在8项基础上增加了LEU；10项检测项目又在9项的基础上增加了SG；11项则又增加了维生素C",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "尿液中小吞噬细胞来自血液中",
+      "options": [
+        "A.淋巴细胞",
+        "B.单核细胞",
+        "C.中性粒细胞",
+        "D.嗜碱性粒细胞",
+        "E.嗜酸性粒细胞"
+      ],
+      "analysis": "尿中吞噬细胞有2种：小吞噬细胞和大吞噬细胞，前者来自中性粒细胞；后者来自单核细胞。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "高选择性蛋白尿中，不存在的是",
+      "options": [
+        "A.白蛋白",
+        "B.前白蛋白",
+        "C.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>-微球蛋白",
+        "D.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/2.jpg' style='max-width:98%; width:auto;'>-巨球蛋白",
+        "E.α<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/1.jpg' style='max-width:98%; width:auto;'>-微球蛋白"
+      ],
+      "analysis": "选择性蛋白尿是指肾小球滤过膜对血浆蛋白能否通过具有一定选择性。相对分子量较大的蛋白质不易滤过，相对分子量较小的蛋白质较易滤过，即选择性滤过。α-巨球蛋白分子量大，从尿中排出，为非选择性蛋白尿。",
+      "answer": "D"
+    }
+  ]
+}

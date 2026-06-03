@@ -1,0 +1,74 @@
+{
+  "id": "129",
+  "title": "考前冲刺（7）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "确诊症状不典型的哮喘需要下述试验结果，除了",
+      "options": [
+        "A.激发试验阳性",
+        "B.舒张试验阳性",
+        "C.运动试验阳性",
+        "D.峰流速日变异率≥20％",
+        "E.吸入过敏原IgE阳性"
+      ],
+      "analysis": "A、B、C、D四个选项均是诊断不典型哮喘的肺功能实验，其中至少有1个阳性结果，并能排除其他可引起喘息、胸闷和咳嗽的疾病时可作出不典型哮喘的诊断。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "关于病毒性肝炎下列哪项不正确",
+      "options": [
+        "A.病后可获得免疫力，但彼此无交叉免疫保护力",
+        "B.甲肝儿童多见，戊肝成年多见",
+        "C.甲型、戊型肝炎经粪-口传播",
+        "D.传染源均为患者和(或)携带者",
+        "E.各种病毒性肝炎均应进行抗病毒治疗"
+      ],
+      "analysis": "病毒性肝炎包括甲、乙、丙、丁、戊等类型。选项A正确，感染一种肝炎病毒后可获得对该病毒的持久免疫力，但不同病毒之间无交叉免疫保护。选项B正确，甲型肝炎在儿童中发病率较高，戊型肝炎则多见于成年人。选项C正确，甲型和戊型肝炎主要通过粪-口途径传播。选项D正确，患者和病毒携带者是各类病毒性肝炎的传染源。选项E不正确，因为并非所有病毒性肝炎均需抗病毒治疗；例如，甲型和戊型肝炎多为自限性疾病，以对症支持治疗为主；乙型和丙型肝炎部分患者需抗病毒治疗，但需根据病情（如病毒复制水平、肝功能等）个体化决策，并非所有患者一律进行。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "支气管哮喘发作的典型肺部体征为",
+      "options": [
+        "A.全肺语颤增强",
+        "B.可听到典型的Velcro啰音",
+        "C.双肺广泛性哮鸣音",
+        "D.双肺散在密布干、湿啰音",
+        "E.双肺广泛性小水泡音"
+      ],
+      "analysis": "支气管哮喘发作时，气道因炎症、平滑肌痉挛和黏膜水肿而狭窄，气流通过受限，产生特征性的哮鸣音。典型体征为双肺广泛性哮鸣音，以呼气相为主，音调高、呈音乐性。选项A全肺语颤增强多见于肺实变（如肺炎）；选项B Velcro啰音是间质性肺病（如肺纤维化）的典型表现；选项D双肺散在密布干、湿啰音常见于慢性支气管炎或支气管扩张；选项E双肺广泛性小水泡音多提示肺水肿或肺炎。因此，本题正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "某高血压患者出现偏瘫，CT如图，该患者可能出现下列哪种表现\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/YZ241_13_33.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/YZ241_13_33.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.左侧肢体感觉减退",
+        "B.胸4以下感觉减退",
+        "C.双侧下肢振动觉消失",
+        "D.左侧肢体无力",
+        "E.右侧肢体无力"
+      ],
+      "analysis": "高血压患者突发偏瘫，常见原因为脑出血或脑梗死。CT图像通常可显示病变部位，若病变位于左侧大脑半球（如左侧基底节区出血），由于大脑皮层运动区控制对侧肢体活动，患者会出现右侧肢体无力，即对侧偏瘫。选项A和D描述的左侧症状与右侧大脑半球病变相关；选项B（胸4以下感觉减退）提示脊髓损伤，与大脑病变不符；选项C（双侧下肢振动觉消失）多见于脊髓后索或周围神经病变，亦非高血压脑部病变的典型表现。因此，结合CT图像，患者最可能表现为右侧肢体无力，答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "Craves病时，血清激素水平变化中哪一组是正确的",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' style='max-width:98%; width:auto;'>↑、T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/4.jpg' style='max-width:98%; width:auto;'>↑、TSH↓",
+        "B.TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' style='max-width:98%; width:auto;'>↑、TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/4.jpg' style='max-width:98%; width:auto;'>↑、TSH↑",
+        "C.TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' style='max-width:98%; width:auto;'>↓、TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/4.jpg' style='max-width:98%; width:auto;'>↓、TSH",
+        "D.TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' style='max-width:98%; width:auto;'>↑、FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/4.jpg' style='max-width:98%; width:auto;'>↑、TSH↑",
+        "E.TT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' style='max-width:98%; width:auto;'>↓、FT<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/3.jpg' style='max-width:98%; width:auto;'>↓、TSH↓"
+      ],
+      "analysis": "Graves病是甲状腺功能亢进症最常见的病因，由于自身抗体（TSI）持续刺激甲状腺TSH受体，导致甲状腺激素合成与分泌过度增加。因此，血清中甲状腺激素（三碘甲状腺原氨酸T₃和甲状腺素T₄）水平明显升高。高水平的T₃和T₄通过负反馈机制抑制垂体前叶分泌促甲状腺激素（TSH），致使TSH浓度降低。故Graves病的典型血清激素变化为T₃↑、T₄↑、TSH↓，选项A正确。其他选项中TSH升高或甲状腺激素降低均不符合该病的病理生理特点。",
+      "answer": "A"
+    }
+  ]
+}

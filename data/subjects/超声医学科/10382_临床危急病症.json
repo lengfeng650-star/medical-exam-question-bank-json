@@ -1,0 +1,74 @@
+{
+  "id": "10382",
+  "title": "临床危急病症",
+  "total": 5,
+  "chapter_total": 119,
+  "actual_total": 119,
+  "questions": [
+    {
+      "index": 1,
+      "title": "23岁，男，左侧胸壁刺伤3小时，呼吸窘迫，请结合胸片检查选出最可能的诊断（　　）。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_超声诊断科/images/994148b0-df0b-4070-969b-a945a662f1b1.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_超声诊断科/images/994148b0-df0b-4070-969b-a945a662f1b1.png' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.肺气肿",
+        "B.气胸",
+        "C.纵隔气肿",
+        "D.肺挫伤",
+        "E.胸腔积液"
+      ],
+      "analysis": "依题意得，患者左侧胸壁刺伤3小时，呼吸窘迫，胸片见左侧透亮影，气管和纵膈向右侧（健侧）移位，考虑为气胸。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "患者男，33岁，因寒战高热，右上腹胀痛20天入院。查体：体温39℃，消耗病容，右季肋区叩痛，右肋缘下3cm可触及肝下缘，触痛。化验检查Hb80g/L，WBC10.6×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_超声诊断科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_超声诊断科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，中性粒细胞92%。B超检查：肝右叶液性暗区10cm×8cm。这种严重感染的致病菌最可能来自何种病灶？（　　）",
+      "options": [
+        "A.破伤风之伤口",
+        "B.疖病",
+        "C.细菌性痢疾",
+        "D.化脓性胆管炎",
+        "E.血栓性外痔"
+      ],
+      "analysis": "患者有右上腹痛、寒颤高热、右肝肿大，白细胞稍高，以中性粒为主，伴贫血，B超检查：肝右叶液性暗区，考虑诊断为肝脓肿，多为化脓性胆管炎病原菌侵袭肝脏所致。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "需要接受急诊神经影像学检查的患者是（　　）。",
+      "options": [
+        "A.儿童患者不伴有急性颅内病变风险，同时临床表现良好",
+        "B.首次突发抽搐的成年患者",
+        "C.成年抽搐患者存在急性颅内病变的风险因素时",
+        "D.已经服用抗癫痫药物的患者",
+        "E.发热儿童伴有抽搐"
+      ],
+      "analysis": "存在急性颅内病变的风险因素时，需要接受急诊神经影像学检查。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "男性患者，65岁，因胸痛1个月就诊，胸片检查见图，下列诊断中最明确的是（　　）。<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_超声诊断科/images/890c31f7-9cf9-4664-b389-61ce2dc3bbed.png' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_超声诊断科/images/890c31f7-9cf9-4664-b389-61ce2dc3bbed.png' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.右肺胸膜肥厚",
+        "B.右肺不张",
+        "C.右侧胸腔积液",
+        "D.右肺炎症",
+        "E.肺栓塞"
+      ],
+      "analysis": "胸片示右侧肺部均匀性密度增高，考虑为右肺不张。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "患者女，28岁。经常出现短暂性胸前刺痛，部位不定，痛时含硝酸甘油1～2s疼痛即消失，发作时心电图无明显ST段偏移，最可能诊断为（　　）。",
+      "options": [
+        "A.心绞痛",
+        "B.自发性心绞痛",
+        "C.心脏神经症",
+        "D.变异型心绞痛",
+        "E.稳定型心绞痛"
+      ],
+      "analysis": "依题意得，患者经常出现短暂性胸前刺痛，部位不定，痛时含硝酸甘油1～2s疼痛即消失，发作时心电图无明显ST段偏移（暂时排除器质性病变），考虑为心脏神经症。",
+      "answer": "C"
+    }
+  ]
+}

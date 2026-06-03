@@ -1,0 +1,74 @@
+{
+  "id": "154",
+  "title": "综合练习（单选题15）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于网织红细胞（Ret）的叙述，下列哪项是最准确的",
+      "options": [
+        "A.是幼稚的红细胞",
+        "B.是晚幼红细胞脱核后的年轻红细胞",
+        "C.是尚未完成的熟的红细胞",
+        "D.是介于中幼红细胞与晚幼红细胞之间的红细胞",
+        "E.是晚幼红细胞脱核后到成熟红细胞之间尚未完全成熟的红细胞"
+      ],
+      "analysis": "网织红细胞（reticulocyte）是介于晚幼红细胞和成熟红细胞之间尚未完全成熟的红细胞。因其质内尚存留多少不等的嗜碱物质-RNA，经煌焦油蓝或新亚甲蓝活体染色法染色后，嗜碱物质凝聚成颗粒，其颗粒又可联缀成线，而构成网织状，此种红细胞即网织红细胞。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "白蛋白的分子量是",
+      "options": [
+        "A.40万",
+        "B.5.4万",
+        "C.5.5万",
+        "D.6.4万",
+        "E.7.7万"
+      ],
+      "analysis": "本题考查白蛋白的分子量，白蛋白的分子量约为6.4万。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "自身免疫病是机体免疫系统针对",
+      "options": [
+        "A.自身成分发生免疫应答，产生了抗自身组织的抗体",
+        "B.自身抗原发生免疫应答的现象",
+        "C.自身细胞产生了致敏淋巴细胞",
+        "D.自身成分发生免疫应答，产生抗自身组织的抗体和（或）致敏淋巴细胞的现象",
+        "E.自身成分发生免疫应答导致自身组织的损伤并出现临床症状"
+      ],
+      "analysis": "针对自身抗原产生的自身抗体和(或)自身反应性T细胞，通过各种途径导致免疫炎症，使机体发生组织损伤或功能异常，表现出相应的临床症状。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "关于维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XB12.jpg' style='max-width:98%; width:auto;'>和叶酸的论述，错误的是",
+      "options": [
+        "A.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XB12.jpg' style='max-width:98%; width:auto;'>主要存在于动物蛋白和肝脏内",
+        "B.叶酸主要来源于蔬菜",
+        "C.叶酸的主要作用是参与嘌呤代谢",
+        "D.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床化学检验/images/XB12.jpg' style='max-width:98%; width:auto;'>缺乏的患者可出现神经、精神症状",
+        "E.当内因子缺乏时能引起叶酸缺乏"
+      ],
+      "analysis": "内因子是与维生素B吸收相关的物质。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "最先提出并在生产管理中应用控制图的人是",
+      "options": [
+        "A.Belk和Sunderman",
+        "B.Levey和Jennings",
+        "C.J.O Westgard",
+        "D.T.P.Whitehead",
+        "E.W.A.Shewhart"
+      ],
+      "analysis": "控制图由美国休哈特（W.A.Shewhart）于1924年首先提出，并以数理统计的方法预测和预防产品质量变动来保证工业产品的质量。",
+      "answer": "E"
+    }
+  ]
+}

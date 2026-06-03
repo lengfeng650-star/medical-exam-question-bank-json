@@ -1,0 +1,74 @@
+{
+  "id": "9",
+  "title": "习题6",
+  "total": 5,
+  "chapter_total": 102,
+  "actual_total": 102,
+  "questions": [
+    {
+      "index": 1,
+      "title": "对于肾上腺腺癌，哪一项不正确？（　　）",
+      "options": [
+        "A.血中ACTH常降低",
+        "B.病程长，发展缓慢",
+        "C.可发生低钾性碱中毒",
+        "D.女性病人常有明显的男性化",
+        "E.不被大剂量地塞米松抑制"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "下述疾病中，早期治疗预后最好的为（　　）。",
+      "options": [
+        "A.肾上腺皮质腺癌",
+        "B.肾上腺皮质增生",
+        "C.异源ACTH综合征",
+        "D.不依赖ACTH的双侧小结节增生",
+        "E.肾上腺皮质腺瘤"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "下述哪一个药物不宜单独用于治疗嗜铬细胞瘤？（　　）",
+      "options": [
+        "A.硝普钠",
+        "B.B受体阻断剂",
+        "C.酚妥拉明",
+        "D.α-甲基问酪氨酸",
+        "E.哌唑嗪"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "Ⅰ型糖尿病死亡的主要原因是（　　）。",
+      "options": [
+        "A.脑血管病",
+        "B.冠心病",
+        "C.肾小球硬化症",
+        "D.酮症酸中毒",
+        "E.感染性休克"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "成人低血糖指（　　）。",
+      "options": [
+        "A.血糖低于3.08mmol/L（55mg/dl）（真糖法）",
+        "B.血糖低于3.36mmol/L（60mg/dl）（真糖法）",
+        "C.血糖低于2.8mmol/L（50mg/dl）（真糖法）",
+        "D.血糖低于或等于2.52mmol/L（45mg/dl）（真糖法）",
+        "E.血糖低于或等于2.24mmol/L（40mg/dl）（真糖法）"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    }
+  ]
+}

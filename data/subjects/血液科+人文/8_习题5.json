@@ -1,0 +1,74 @@
+{
+  "id": "8",
+  "title": "习题5",
+  "total": 5,
+  "chapter_total": 107,
+  "actual_total": 107,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男性，60岁，诊断为难治性贫血1年。关于该患者的输血治疗错误的是（　　）。",
+      "options": [
+        "A.患者缺氧症状不严重不必输血",
+        "B.应当给予输血使血红蛋白水平&gt;60g/L",
+        "C.最好给予压积红细胞输注，输血速度应慢",
+        "D.长期输血可造成铁负荷过重",
+        "E.输血有传染肝炎等疾病的危险"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "女性，28岁，近半年来月经量增多，出现乏力、头晕。查：血红蛋白60g/L，RBC 3.4×10&lt;sup>12&lt;/sup>/L，WBC 9×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，血小板189×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，外周血红细胞以小细胞为主，中央浅染区扩大。对该患者下列检查结果最为可能的是（　　）。",
+      "options": [
+        "A.血清铁降低，总铁结合力增加，未饱和铁结合力减少",
+        "B.血清铁降低，总铁结合力增加，未饱和铁结合力增加",
+        "C.血清铁降低，总铁结合力降低，未饱和铁结合力增加",
+        "D.血清铁降低，总铁结合力降低，骨髓含铁血黄素减少",
+        "E.血清铁降低，骨髓铁粒幼细胞减少，未饱和铁减少"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "缺铁性贫血患者服用铁剂后，血象首先表现为（　　）。",
+      "options": [
+        "A.血红蛋白先上升",
+        "B.网织红细胞先上升",
+        "C.血红蛋白和网织红细胞同时上升",
+        "D.出现幼稚红细胞",
+        "E.出现幼稚粒细胞"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "女性，33岁，月经量增多伴头晕、乏力3个月，某医院检查发现贫血而给予硫酸亚铁治疗6天，因血红蛋白不升来院就诊。查：血红蛋白67g/L，白细胞和血小板正常。红细胞大小不等，中心浅染扩大，网织红细胞8%，骨髓中铁粒幼红细胞减少。最可能的诊断是（　　）。",
+      "options": [
+        "A.溶血性贫血",
+        "B.缺铁性贫血",
+        "C.感染性贫血",
+        "D.巨幼细胞性贫血",
+        "E.海洋性贫血"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "男性，24岁，贫血1年，皮肤散在出血点，肝脾未及，血红蛋白65g/L，红细胞2.0×10&lt;sup>12&lt;/sup>/L，白细胞2×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，血小板27×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_血液科/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，骨髓增生活跃，粒系和红系多为晚期阶段，巨核细胞缺如，酸溶血试验阴性。最可能的诊断是（　　）。",
+      "options": [
+        "A.急性白血病",
+        "B.原发性血小板减少性紫癜",
+        "C.骨髓增生异常综合征",
+        "D.阵发性睡眠性血红蛋白尿",
+        "E.再生障碍性贫血"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "E"
+    }
+  ]
+}

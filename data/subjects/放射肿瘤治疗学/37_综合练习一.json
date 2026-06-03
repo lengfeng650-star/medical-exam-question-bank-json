@@ -1,0 +1,74 @@
+{
+  "id": "37",
+  "title": "综合练习一",
+  "total": 5,
+  "chapter_total": 103,
+  "actual_total": 103,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者男性，63岁。因“胸背部疼痛3月余，加重1天”入院。胸部CT示：右上肺占位性病变，纵隔淋巴结肿大、增多，T9、T10椎体骨质破坏。纤维支气管镜于右上肺叶支气管处见新生物，活检示：低分化腺癌。骨ECT示：T9、T10、L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/XB1.jpg' style='max-width:98%; width:auto;'>、右侧第5肋骨转移性病变。头颅MRI、腹部B超均未发现异常。若患者目前身体活动正常，那么应当接受的治疗不包括",
+      "options": [
+        "A.镇痛治疗",
+        "B.手术",
+        "C.化疗",
+        "D.T9、T10椎体放疗",
+        "E.双磷酸盐治疗"
+      ],
+      "analysis": "1.患者系右肺低分化腺癌Ⅳ期(骨转移)，在没有出现病理性骨折、明显脊髓压迫症状的时候，应当接受镇痛治疗、化疗、T9、T10椎体放疗和双磷酸盐治疗。当患者出现病理性骨折和明显脊髓压迫症状的时候，方考虑进行姑息性手术治疗。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "患者男性，63岁。因“胸背部疼痛3月余，加重1天”入院。胸部CT示：右上肺占位性病变，纵隔淋巴结肿大、增多，T9、T10椎体骨质破坏。纤维支气管镜于右上肺叶支气管处见新生物，活检示：低分化腺癌。骨ECT示：T9、T10、L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/XB1.jpg' style='max-width:98%; width:auto;'>、右侧第5肋骨转移性病变。头颅MRI、腹部B超均未发现异常。若对T9、T10椎体进行放疗，那么镇痛作用维持时间最短的照射剂量与剂量分割是",
+      "options": [
+        "A.D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' style='max-width:98%; width:auto;'>40Gy／20F",
+        "B.D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' style='max-width:98%; width:auto;'>30Gy／10F",
+        "C.D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' style='max-width:98%; width:auto;'>20Gy／5F",
+        "D.D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' style='max-width:98%; width:auto;'>8Gy／1F",
+        "E.D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/T.jpg' style='max-width:98%; width:auto;'>6Gy／1F"
+      ],
+      "analysis": "主要目标是镇痛，且需要快速起效，单次大剂量照射可能是一个选择。然而，考虑到长期疼痛和肿瘤控制的平衡，以及可能的放疗副作用，通常更倾向于选择分次照射方案。在给出的选项中，D[T]8Gy／1F的单次剂量最大，因此它们的镇痛作用起效可能最快，但维持时间也最短。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "患者男性，63岁。因“胸背部疼痛3月余，加重1天”入院。胸部CT示：右上肺占位性病变，纵隔淋巴结肿大、增多，T9、T10椎体骨质破坏。纤维支气管镜于右上肺叶支气管处见新生物，活检示：低分化腺癌。骨ECT示：T9、T10、L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/XB1.jpg' style='max-width:98%; width:auto;'>、右侧第5肋骨转移性病变。头颅MRI、腹部B超均未发现异常。患者在3个月后突发一侧肢体乏力状况，需要考虑进行的检查是",
+      "options": [
+        "A.头颅MRI，以了解有无脑转移",
+        "B.脊髓MRI，以了解有无脊髓转移",
+        "C.腹部CT，以了解有无肝转移",
+        "D.血生化检查，以了解有无低钙血症等电解质异常",
+        "E.暂时不需要检查，观察病情变化"
+      ],
+      "analysis": "3.肺癌患者在出现一侧肢体乏力症状时，需要高度警惕有无脑转移的发生。在部分脑转移患者，可能仅表现为精神状态的改变，如海马回等部位的转移，此时需要对患者进行头颅MRI检查。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "患者男性，63岁。因“胸背部疼痛3月余，加重1天”入院。胸部CT示：右上肺占位性病变，纵隔淋巴结肿大、增多，T9、T10椎体骨质破坏。纤维支气管镜于右上肺叶支气管处见新生物，活检示：低分化腺癌。骨ECT示：T9、T10、L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_肿瘤放射治疗学/images/XB1.jpg' style='max-width:98%; width:auto;'>、右侧第5肋骨转移性病变。头颅MRI、腹部B超均未发现异常。应该马上进行的后续治疗措施为(提示：头颅MRI证实脑转移)",
+      "options": [
+        "A.分子靶向治疗",
+        "B.全身化疗",
+        "C.姑息性放疗辅助脱水治疗",
+        "D.口服替莫唑胺化疗",
+        "E.最佳支持对症治疗"
+      ],
+      "analysis": "4.在出现脑转移时，应该对患者进行全脑放疗，并辅助以脱水治疗。脑转移全脑放疗的剂量为30Gy／10F，对单发的脑转移病灶，还可在立体定向放疗的基础上进行推量放疗。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "患者男性，56岁，消瘦3个月余，伴血便2周。无低热、盗汗。查体：体温36．4℃，右下腹似触及一包块，无明显压痛及反跳痛，肠鸣音稍亢进。白细胞9．2×10／L，血CEA147．4μg／L，血AFP在正常水平。PPD试验(1:2000)：(-)。大便OB(+)。对右下腹包块性质鉴别特异性最好的核医学检查项目是",
+      "options": [
+        "A.Tc-MIBI显像",
+        "B.Tc-抗CEA McAb RII",
+        "C.Ga显像",
+        "D.F-FDG PET／CT显像",
+        "E.Tl显像"
+      ],
+      "analysis": "目前，Tc-抗CEA McAb RII是一种特异性肿瘤显像，其特异性好。Ga及F-FDG PET均为非特异性肿瘤显像。Tc-MIBI及Tl均未能应用于消化道肿瘤的性质评价，故答案为B。",
+      "answer": "B"
+    }
+  ]
+}

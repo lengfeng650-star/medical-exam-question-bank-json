@@ -1,0 +1,74 @@
+{
+  "id": "275",
+  "title": "腰腿痛和颈肩痛",
+  "total": 5,
+  "chapter_total": 71,
+  "actual_total": 71,
+  "questions": [
+    {
+      "index": 1,
+      "title": "腰椎间盘突出症，最常见的临床症状是",
+      "options": [
+        "A.伸腰痛",
+        "B.久坐腰痛加重",
+        "C.弯腰痛",
+        "D.腰腿痛",
+        "E.腰部活动受限"
+      ],
+      "analysis": "腰椎间盘突出症最常见的临床症状是腰腿痛，即腰痛伴下肢放射痛。这是因为突出的椎间盘压迫或刺激神经根（尤其是坐骨神经），导致疼痛从腰部向臀部、大腿后侧、小腿等区域放射，形成典型的坐骨神经痛表现。其他选项如伸腰痛、久坐加重、弯腰痛或活动受限虽可伴随出现，但腰腿痛作为核心症状，更具特异性和诊断意义，反映了神经根受压的病理本质。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "腰椎间盘突出症最常见的退变间隙依次排列为",
+      "options": [
+        "A.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' style='max-width:98%; width:auto;'>;L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' style='max-width:98%; width:auto;'>;L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' style='max-width:98%; width:auto;'>",
+        "B.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' style='max-width:98%; width:auto;'>;L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' style='max-width:98%; width:auto;'>;L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' style='max-width:98%; width:auto;'>",
+        "C.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' style='max-width:98%; width:auto;'>;L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' style='max-width:98%; width:auto;'>;L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' style='max-width:98%; width:auto;'>",
+        "D.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' style='max-width:98%; width:auto;'>;L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' style='max-width:98%; width:auto;'>;L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' style='max-width:98%; width:auto;'>",
+        "E.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4~5.jpg' style='max-width:98%; width:auto;'>；L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3~4.jpg' style='max-width:98%; width:auto;'>；L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "腰椎间盘突出最常累及L4~5、L5~S1间隙，即L5、S1神经。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "确诊为腰椎间盘突出症者，术前不必要的检查是",
+      "options": [
+        "A.腰椎管造影",
+        "B.肌电图",
+        "C.腰椎MRI或CT",
+        "D.腰穿",
+        "E.腰椎正侧位X线平片"
+      ],
+      "analysis": "腰椎间盘突出症的术前检查主要围绕明确病变解剖位置、神经受压程度及排除其他疾病。腰椎正侧位X线平片（E）可初步观察骨质结构，排除骨折、肿瘤等骨性病变；腰椎MRI或CT（C）能清晰显示椎间盘突出、神经根受压情况，是确诊和术前规划的核心检查；肌电图（B）可客观评估神经功能损害，有助于定位和判断预后；腰椎管造影（A）历史上用于显示椎管内占位，现多被MRI替代，但在特定情况下仍有参考价值。腰穿（D）即腰椎穿刺，主要用于采集脑脊液以诊断中枢神经系统感染、出血等疾病，与腰椎间盘突出症的术前评估无直接关联，故为不必要检查。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下列哪个间隙椎间盘突出能使跟腱反射改变",
+      "options": [
+        "A.S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "B.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4.jpg' style='max-width:98%; width:auto;'>～L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' style='max-width:98%; width:auto;'>",
+        "C.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/2.jpg' style='max-width:98%; width:auto;'>～L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "D.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/5.jpg' style='max-width:98%; width:auto;'>～S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/1.jpg' style='max-width:98%; width:auto;'>",
+        "E.L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/3.jpg' style='max-width:98%; width:auto;'>～L<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_骨外科学/images/4.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "跟腱反射受S神经根支配，LS间盘突出压迫S神经根，跟腱反射多改变。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "腰4～5椎间盘突出通常压迫的神经根是",
+      "options": [
+        "A.腰3",
+        "B.腰4",
+        "C.腰5",
+        "D.骶1",
+        "E.骶2"
+      ],
+      "analysis": "腰4～5椎间盘突出通常压迫的神经根是腰5。",
+      "answer": "C"
+    }
+  ]
+}

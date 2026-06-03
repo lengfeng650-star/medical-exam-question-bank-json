@@ -1,0 +1,74 @@
+{
+  "id": "817",
+  "title": "考前冲刺（10）",
+  "total": 5,
+  "chapter_total": 102,
+  "actual_total": 102,
+  "questions": [
+    {
+      "index": 1,
+      "title": "呼吸衰竭患者血气分析结果：pH7.188，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>75mmHg，PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>50mmHg，HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/z3-.jpg' style='max-width:98%; width:auto;'>17.6mmol/L，BE-5mmol/L，据此结果诊断该患者酸碱失衡类型是  (    )",
+      "options": [
+        "A.代谢性酸中毒",
+        "B.呼吸性酸中毒合并代谢性酸中毒",
+        "C.代谢性碱中毒",
+        "D.呼吸性酸中毒",
+        "E.呼吸性酸中毒合并代谢性碱中毒"
+      ],
+      "analysis": "根据血气分析结果：pH 7.188＜7.35，提示酸中毒；PaCO₂ 75mmHg＞45mmHg，提示呼吸性酸中毒；HCO₃⁻ 17.6mmol/L＜22mmol/L，BE -5mmol/L＜-3mmol/L，提示代谢性酸中毒。使用预计代偿公式计算：急性呼吸性酸中毒时，预计HCO₃⁻=24+(PaCO₂-40)×0.1±2=24+35×0.1±2=27.5±2，即25.5~29.5mmol/L；慢性呼吸性酸中毒时，预计HCO₃⁻=24+(PaCO₂-40)×0.4±3=24+35×0.4±3=38±3，即35~41mmol/L。实际HCO₃⁻ 17.6mmol/L均低于预计代偿范围，表明存在代谢性酸中毒，因此诊断为呼吸性酸中毒合并代谢性酸中毒。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "女，23岁，咳嗽咳痰反复发作，根据CT图像，应考虑为  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-07881.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-07881.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-07882.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-07882.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-07883.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-07883.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.大叶性肺炎",
+        "B.多发肺气囊肿",
+        "C.多发性肺脓肿",
+        "D.支气管扩张并感染",
+        "E.多发性肺囊肿并感染"
+      ],
+      "analysis": "患者为23岁女性，慢性咳嗽、咳痰反复发作，提示存在慢性或复发性肺部疾病。多发性肺囊肿多为先天性发育异常，CT图像通常显示多个大小不一的薄壁囊状透亮区，边界清晰，合并感染时囊壁可增厚、周围出现渗出性改变。该病好发于青少年，临床症状与感染反复发作相关。其他选项鉴别如下： - A. 大叶性肺炎：急性起病，CT表现为肺叶或肺段实变，无多发性囊性结构。 - B. 多发肺气囊肿：通常为含气囊肿，壁菲薄，缺乏感染表现，临床以无症状或突发气胸多见。 - C. 多发性肺脓肿：多为急性化脓性感染，CT显示厚壁空洞伴液平，周围浸润明显，病程急重。 - D. 支气管扩张并感染：CT可见支气管呈囊状、柱状或静脉曲张样扩张，典型征象如“轨道征”、“印戒征”，常伴有支气管壁增厚和黏液栓。 综上，结合病史及影像学特征，多发性肺囊肿并感染为最可能诊断。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "下列哪种情况禁忌使用吗啡或哌替啶",
+      "options": [
+        "A.肺心病合并肺性脑病",
+        "B.肺水肿",
+        "C.肺结核小量咯血",
+        "D.肺癌",
+        "E.干性胸膜炎"
+      ],
+      "analysis": "由于吗啡或哌替啶是一种强止痛镇静剂，除镇痛外还具有很强的呼吸中枢抑制作用。肺性脑病是由于呼吸功能衰竭所致缺氧、二氧化碳潴留而引起的中枢神经系统病变，治疗时必须增加呼吸中枢的兴奋性，加快二氧化碳的排出，所以，吗啡或哌替啶是属禁忌使用的药物。肺水肿为急性左心功能衰竭的临床表现，在不伴有颅内出血、神志障碍、慢性肺部疾患时，吗啡是抢救的有效药物，其作用为减弱中枢交感冲动，扩张外周静脉及小动脉，减轻病人的烦躁不安。小量咯血并非是吗啡或哌替啶的禁忌证，但大咯血时应禁用或慎用。肺癌、干性胸膜炎不是禁忌证。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "21岁，男，1个月前触及颈部淋巴结肿大，现有上腔静脉综合征，请结合胸片和CT，选出最可能的诊断  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22221.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22221.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22222.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22222.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.结节病",
+        "B.转移性淋巴结肿大",
+        "C.淋巴瘤",
+        "D.淋巴结核",
+        "E.胸腺瘤"
+      ],
+      "analysis": "患者为21岁年轻男性，病程1个月，以颈部淋巴结肿大起病，现已出现上腔静脉综合征（表现为头面部、颈部及上肢水肿，胸壁静脉曲张等）。此临床过程提示存在进展迅速的胸腔内占位性病变压迫上腔静脉。 结合胸片和CT（虽未展示图片，但根据题干描述）分析各选项： 1. **A. 结节病：多见于青年女性，常表现为双侧肺门淋巴结对称性肿大，但极少引起上腔静脉综合征。 2. **B. 转移性淋巴结肿大：多有明确的原发肿瘤病史（如肺癌），常见于中老年患者，与患者年轻特点不符，但并非绝对不可能，需结合影像看是否为单侧或非对称性肿大。 3. **C. 淋巴瘤：是本题最可能的诊断。好发于青壮年，常表现为无痛性、进行性淋巴结肿大，可融合成团。纵隔淋巴瘤肿块是导致年轻患者上腔静脉综合征的最常见原因之一，与患者年龄、临床表现（颈部淋巴结肿大进展至上腔静脉压迫）高度吻合。 4. **D. 淋巴结核：常有低热、盗汗、消瘦等结核中毒症状，淋巴结肿大进展相对缓慢，形成上腔静脉综合征者相对少见。 5. **E. 胸腺瘤：好发于前上纵隔，多见于中老年人，可伴重症肌无力，但较少以颈部淋巴结肿大为首发表现并快速导致上腔静脉综合征。 综合患者年龄、临床表现（颈部淋巴结肿大、上腔静脉综合征）及病程，淋巴瘤的可能性最大。影像学检查（胸片/CT）通常会显示前中纵隔巨大分叶状肿块，融合成团，强化均匀，可伴其他区域淋巴结肿大。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "女性，62岁。进行性系统性硬化症15年。近2年出现呼吸困难，进行性加重，伴干咳。查体：消瘦，呼吸浅促。呼吸频率26次/分。双肺底可闻及吸气相高调湿啰音。胸片示双肺弥漫性网状影。肺功能检查最可能的结果  (    )",
+      "options": [
+        "A.限制性通气功能障碍和弥散量增加",
+        "B.限制性通气功能障碍和弥散量减少",
+        "C.肺功能检查结果正常",
+        "D.阻塞性通气功能障碍和弥散量减少",
+        "E.阻塞性通气功能障碍和弥散量增加"
+      ],
+      "analysis": "患者为老年女性，有长期系统性硬化症病史，近2年出现进行性呼吸困难、干咳，查体呼吸浅促、双肺底吸气相高调湿啰音，胸片示双肺弥漫性网状影，符合系统性硬化症继发间质性肺病（肺纤维化）的典型表现。系统性硬化症是一种结缔组织病，常累及肺部，引起肺间质纤维化。肺功能检查在肺纤维化中表现为限制性通气功能障碍（因肺顺应性下降，肺总量、肺活量减少，FEV1/FVC正常或升高）和弥散功能障碍（因肺泡-毛细血管膜增厚，气体交换面积减少，导致弥散量DLCO下降）。选项A弥散量增加不符合；选项C肺功能正常与症状体征矛盾；选项D和E为阻塞性通气功能障碍，常见于慢性阻塞性肺疾病或哮喘，与本病例不符。故最可能的结果为B。",
+      "answer": "B"
+    }
+  ]
+}

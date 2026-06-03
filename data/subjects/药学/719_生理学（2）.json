@@ -1,0 +1,74 @@
+{
+  "id": "719",
+  "title": "生理学（2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "红细胞成熟必需的物质是",
+      "options": [
+        "A.蛋白质和铁",
+        "B.铁",
+        "C.叶酸",
+        "D.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB12.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB12.png' style='max-width:98%; width:auto;'>",
+        "E.C+D"
+      ],
+      "analysis": "蛋白质和铁是合成血红蛋白的重要原料，而叶酸和维生素B是红细胞成熟所必需的物质。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "下列不属于腺垂体分泌的激素的是",
+      "options": [
+        "A.促甲状腺激素",
+        "B.黄体生成素",
+        "C.催产素",
+        "D.催乳素",
+        "E.生长素"
+      ],
+      "analysis": "腺垂体主要分泌七种激素：生长素、催乳素、促黑激素、促甲状腺激素、促肾上腺皮质激素、卵泡刺激素、黄体生成素。催产素由下丘脑视上核和室旁核的巨细胞分泌。故正确答案为C.",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "静息电位的大小接近于",
+      "options": [
+        "A.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' style='max-width:98%; width:auto;'>平衡电位",
+        "B.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' style='max-width:98%; width:auto;'>平衡电位",
+        "C.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SB2jia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SB2jia.png' style='max-width:98%; width:auto;'>平衡电位",
+        "D.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' style='max-width:98%; width:auto;'>平衡电位与K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' style='max-width:98%; width:auto;'>平衡电位之差",
+        "E.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' style='max-width:98%; width:auto;'>平衡电位与K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' style='max-width:98%; width:auto;'>平衡电位之和"
+      ],
+      "analysis": "本题要点是静息电位及其产生机制。静息状态下细胞膜主要是K离子通道开放，K受浓度梯度驱动向膜外扩散，当达到平衡时，电位差形成的驱动力与浓度差驱动力相等，方向相反。此时膜电位称为K平衡电位。安静状态下的膜只对K有通透性，因此静息电位相当于K的平衡电位。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "有关心脏射血的描述，错误的是",
+      "options": [
+        "A.血液射入动脉依赖于心室收缩",
+        "B.房室瓣关闭依赖于室内压高于房内压",
+        "C.房室瓣开放依赖于心房收缩",
+        "D.心室充盈主要依赖于心室舒张的抽吸作用",
+        "E.左、右心室的每搏输出量基本相等"
+      ],
+      "analysis": "等容收缩期时，心室开始收缩，心室内压升高，当超过心房内压时，心室内血液推动二尖瓣，将其关闭；快速充盈期时，心室肌继续舒张，心室内压继续下降。当心室内压低于心房内压时，二尖瓣开放。所以房室瓣关闭依赖于室内压高于房内压。故正确答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "下列关于血液与组织细胞之间气体交换的叙述中，正确的是",
+      "options": [
+        "A.组织细胞的氧气和二氧化碳同时进入血液",
+        "B.血液中的氧气和二氧化碳同时进入组织细胞",
+        "C.血液中的氧气和二氧化碳先后进入组织细胞",
+        "D.组织细胞的氧气进入血液，同时血液中的一氧化碳进入组织细胞",
+        "E.血液中的氧气进入组织细胞，同时组织细胞中的二氧化碳进入血液"
+      ],
+      "analysis": "血液与组织细胞的气体交换：血液中的氧气运送到组织细胞处，通过气体的扩散作用，氧气可以透过较薄的血管壁进入到组织细胞内，同时细胞所产生的二氧化碳气体也通过扩散作用进入到血液中。进入细胞的氧气，最终在细胞内的线粒体中参与呼吸作用，分解有机物，为生命活动提供能量。",
+      "answer": "E"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "312",
+  "title": "人体解剖与生理学（2）",
+  "total": 5,
+  "chapter_total": 102,
+  "actual_total": 102,
+  "questions": [
+    {
+      "index": 1,
+      "title": "通过卵圆孔的结构，正确的是（　　）。",
+      "options": [
+        "A.上颌神经",
+        "B.下颌神经",
+        "C.颈内动脉",
+        "D.脑膜中动脉",
+        "E.颈动脉导管"
+      ],
+      "analysis": "下颌神经出卵圆孔后，立即发出肌支，支配咀嚼肌。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "以下不是长骨的是（　　）。",
+      "options": [
+        "A.掌骨",
+        "B.腓骨",
+        "C.股骨",
+        "D.肋骨",
+        "E.指骨"
+      ],
+      "analysis": "肋骨属于扁骨。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "箭头所指位置准确的解剖\n　　<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(士)/images/CF_20190410163003.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_放射医学技术(士)/images/CF_20190410163003.png' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.右下叶支气管",
+        "B.左上舌段支气管",
+        "C.右主支气管",
+        "D.左下叶支气管",
+        "E.左上叶支气管"
+      ],
+      "analysis": "左下叶支气管分出背段支气管、前内基底段支气管、外基底段支气管和后基底段支气管",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "将人体分为左右对称两部分的面为",
+      "options": [
+        "A.矢状面",
+        "B.冠状面",
+        "C.水平面",
+        "D.额状面",
+        "E.正中矢状面"
+      ],
+      "analysis": "将人体分为左右对称两部分的切面称为正中矢状面。将人体分为前后两部分的面称为冠状面。将人体横断分为上下两部分的切面称为水平面。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "食管第二个生理狭窄距中切牙的距离约",
+      "options": [
+        "A.15cm",
+        "B.25cm",
+        "C.40cm",
+        "D.45cm",
+        "E.50cm"
+      ],
+      "analysis": "食管第一个生理狭窄距中切牙的距离约15cm，食管第二个生理狭窄距中切牙的距离约25cm，食管第三个生理狭窄距中切牙的距离约40cm。",
+      "answer": "B"
+    }
+  ]
+}

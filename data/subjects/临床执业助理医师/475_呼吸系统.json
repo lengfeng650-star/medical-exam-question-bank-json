@@ -1,0 +1,74 @@
+{
+  "id": "475",
+  "title": "呼吸系统",
+  "total": 5,
+  "chapter_total": 55,
+  "actual_total": 55,
+  "questions": [
+    {
+      "index": 1,
+      "title": "支气管炎(B型)慢性阻塞性肺气肿的临床特征是",
+      "options": [
+        "A.多见于老年人",
+        "B.气喘多呈持续性",
+        "C.肺呼吸音明显降低",
+        "D.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/2.jpg' style='max-width:98%; width:auto;'>显著降低",
+        "E.PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/2.jpg' style='max-width:98%; width:auto;'>一般正常"
+      ],
+      "analysis": "肺气肿支气管炎型亦称紫绀臃肿型(B型)，支气管病变较重，黏膜肿胀，黏液腺增生，肺气肿病变轻微。患者常有多年吸烟史及慢性咳嗽、咳痰史。体检肥胖、紫绀、颈静脉怒张、下肢浮肿，两肺底闻及啰音。胸部X线片检查肺充血，肺纹理增粗，未见明显肺气肿征。肺功能测验通气功能明显损害，气体分布不匀，功能残气及肺总量增加，弥散功能正常，动脉血氧分压降低，二氧化碳分压升高，红细胞压积增高，易发展为呼吸衰竭和(或)右心衰竭。故选D。考点：肺气肿的症状",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "符合肺气肿A型表现的是",
+      "options": [
+        "A.年龄较轻",
+        "B.桶状胸不明显",
+        "C.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/2.jpg' style='max-width:98%; width:auto;'>明显降低",
+        "D.全小叶型肺气肿",
+        "E.PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/2.jpg' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_临床执业助理医师/images/2.jpg' style='max-width:98%; width:auto;'>常明显升高"
+      ],
+      "analysis": "肺气肿A型，亦称无绀喘息型，肺气肿较严重，桶状胸明显，但支气管病变不严重。多见于老年，体质消瘦，呼吸困难明显，无紫绀。患者常取特殊的姿态，如两肩高耸、双臂扶床、呼气时两颊鼓起和缩唇。病理上为全小叶型肺气肿。故选D。考点：肺气肿的类型",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "慢支伴小气道阻塞时。最早出现的肺功能改变是",
+      "options": [
+        "A.流量一容积曲线降低",
+        "B.残气容积增加",
+        "C.闭合容量减小",
+        "D.肺最大通气量降低",
+        "E.第1秒肺活量占用力肺活量的比值减小"
+      ],
+      "analysis": "流量一容积曲线以纵坐标示呼气流量(L/s)，描记受试者最大吸气后用立快呼气时呼气流量与肺容积关系的曲线。在呼气一开始，因主动用力，流速达最大，此时不能作为早期诊断的依据。在用力呼气的其余部分(75％肺活量以下)，随着肺容积逐渐减少，流速也相应减慢。此曲线受肺的弹性和周围小气道阻力的影响。故选A。考点：慢支的检查",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "引起阻塞性肺气肿的病因中最主要的因素是",
+      "options": [
+        "A.吸烟",
+        "B.感染",
+        "C.大气污染",
+        "D.过敏反应",
+        "E.副交感神经功能亢进"
+      ],
+      "analysis": "阻塞性肺气肿病因极为复杂：①吸烟，纸烟含有多种有害成分，如焦油、尼古丁和一氧化碳等。②气候和经济条件相似情况下，大气污染严重地区肺气肿发病率比污染较轻地区为高。③感染呼吸道病毒和细菌感染与肺气肿的发生有一定关系。肺部感染时，蛋白酶活性增高与肺气肿形成也可能有关。故选A。考点：阻塞性肺气肿病因",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "关于慢性支气管炎病因的描述不正确的是",
+      "options": [
+        "A.感染是慢支急性发作的主要诱因",
+        "B.吸烟、大气污染是慢支发生、发展的重要因素",
+        "C.急性发作期的主要病原菌为肺炎球菌和流感嗜血杆菌",
+        "D.慢支是感染性和非感染性多种因素长期综合作用所致",
+        "E.多种抗原引起的过敏反应、气道痉孪"
+      ],
+      "analysis": "一般将慢支的病因分为：①吸烟：吸烟时间愈长，烟量愈大，患病率也愈高。戒烟后可使症状减轻或消失，病情缓解，甚至痊愈。②感染因素：感染是慢性支气管炎发生发展的重要因素，主要为病毒和细菌感染，鼻病毒、黏液病毒、腺病毒和呼吸道合胞病毒为多见，急性发'作期的主要病原菌为肺炎球菌和流感嗜血杆菌。③理化因素：如刺激性烟雾、粉尘、大气污染的慢性刺激，常为慢性支气管炎的诱发因素之一。故选E。考点：慢支的病因",
+      "answer": "E"
+    }
+  ]
+}

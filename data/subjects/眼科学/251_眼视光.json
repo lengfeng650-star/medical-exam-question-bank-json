@@ -1,0 +1,74 @@
+{
+  "id": "251",
+  "title": "眼视光",
+  "total": 5,
+  "chapter_total": 58,
+  "actual_total": 58,
+  "questions": [
+    {
+      "index": 1,
+      "title": "间歇性外斜视，充分矫正()可通过刺激调节带动集合，减轻外斜视度",
+      "options": [
+        "A.近视",
+        "B.远视",
+        "C.散光",
+        "D.屈光参差",
+        "E.老视"
+      ],
+      "analysis": "此题主要考查调节和集合的相互影响，调节带动集合，集合也可带动集合。正相对调节小于负相对调节，就难以维持较长时间的阅读或近距离工作。负镜片促发调节为正相对调节，正镜片方松调节为负相对调节。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "近反射三联动指看近处目标同时发生的()三种现象",
+      "options": [
+        "A.调节、集合及瞳孔收缩",
+        "B.调节、集合及瞳孔扩大",
+        "C.调节、集合及眼球内转",
+        "D.调节、集合及眼球下转",
+        "E.集合、眼球下转及眼球内转"
+      ],
+      "analysis": "此题主要考查视近时眼球发生的反射称为调节三组合或者称为近反射，由三部分组成：瞳孔收缩、集合运动和调节。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "右眼戴-5.00D的镜片,光心向下移3mm,通过镜片看正远方所产生的三棱镜效应为",
+      "options": [
+        "A.15<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' style='max-width:98%; width:auto;'>BD",
+        "B.15<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' style='max-width:98%; width:auto;'>BU",
+        "C.1.5<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' style='max-width:98%; width:auto;'>BD",
+        "D.1.5<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' style='max-width:98%; width:auto;'>BU",
+        "E.1.5<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_眼科/images/20241203174931.png' style='max-width:98%; width:auto;'>BO"
+      ],
+      "analysis": "此题主要考查眼镜模镜计算公式P=D×L/10。P：产生的三棱镜效应度数；D：透镜的屈光度数；L：偏离光心的毫米数。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "对于交流不畅的低龄儿童和弱视患者，检影验光作为主要依据时，为得到准确的屈光不正度数，除认准中和状态外，还要做到()准确",
+      "options": [
+        "A.检影距离",
+        "B.所加镜片度数",
+        "C.交流的语言",
+        "D.问话",
+        "E.注视目标"
+      ],
+      "analysis": "此题主要考查：①验光员必须是正视眼或屈光不正已全矫；②检影需在暗室中进行；③检影距离固定(1m,0.67m,0.5m);④患者14岁以下应麻痹睫状肌。14岁以上要注视5m视标，松弛眼调节；⑤正确调整试镜架或综合验光仪的PD，前倾角和后顶距。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "对成年屈光参差者配镜，根据主观感觉调整，以()为宜",
+      "options": [
+        "A.能接受和不产生症状",
+        "B.两眼相差2.5D",
+        "C.两眼相差2.0D",
+        "D.一眼视力能达到1.0",
+        "E.双眼视力平衡"
+      ],
+      "analysis": "此题主要考查成年屈光参差者配镜首先考虑舒适度。",
+      "answer": "A"
+    }
+  ]
+}

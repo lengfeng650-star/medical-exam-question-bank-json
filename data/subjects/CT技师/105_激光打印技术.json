@@ -1,0 +1,74 @@
+{
+  "id": "105",
+  "title": "激光打印技术",
+  "total": 5,
+  "chapter_total": 59,
+  "actual_total": 59,
+  "questions": [
+    {
+      "index": 1,
+      "title": "以DV 8900为例，PTG干式激光系统可获得小于多少D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CT技师/images/XBmin.gif' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CT技师/images/XBmin.gif' style='max-width:98%; width:auto;'>的黑白影像？（　　）",
+      "options": [
+        "A.0.1",
+        "B.0.15",
+        "C.0.2",
+        "D.0.25",
+        "E.0.3"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "关于激光热成像技术胶片的种类，目前市场上主要的胶片是（　　）。",
+      "options": [
+        "A.DVB＋和DI-HL",
+        "B.PIN和SD-P",
+        "C.DI-HL和PIN",
+        "D.SD-P和DVB",
+        "E.DVB和DI-HL"
+      ],
+      "analysis": "目前市场上主要的胶片就是DVB＋、DI-HL、SD-P。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "激光打印的优点不包括（　　）。",
+      "options": [
+        "A.高效性",
+        "B.影像打印质量好",
+        "C.网络化",
+        "D.多接口性",
+        "E.需手动添加显影液"
+      ],
+      "analysis": "激光打印的优点包括影像打印质量好、多接口性、连续打印、高效性、具有质量控制系统、文字注释、网络化。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "激光打印机控制系统的组成部分包括（　　）。",
+      "options": [
+        "A.记忆板和各种控制键",
+        "B.电源和各种控制键",
+        "C.控制板和记忆板",
+        "D.键盘和控制板",
+        "E.电源和控制板"
+      ],
+      "analysis": "控制系统的组成部分包括键盘、控制板及各种控制键。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "关于激光打印机分类的叙述，正确的是（　　）。",
+      "options": [
+        "A.湿式激光打印和水式激光打印",
+        "B.干式激光打印和水式激光打印",
+        "C.电式和水式激光打印",
+        "D.湿式激光打印和干式激光打印",
+        "E.电式和干式激光打印"
+      ],
+      "analysis": "激光打印机又称激光相机，它是应用广泛的数字影像输出设备。激光打印机分为湿式激光打印机和干式激光打印机。",
+      "answer": "D"
+    }
+  ]
+}

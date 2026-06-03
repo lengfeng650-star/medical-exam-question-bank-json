@@ -1,0 +1,74 @@
+{
+  "id": "117",
+  "title": "攻毒杀虫止痒药",
+  "total": 5,
+  "chapter_total": 26,
+  "actual_total": 26,
+  "questions": [
+    {
+      "index": 1,
+      "title": "火煅能生成砒霜(As<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_中药学/images/2.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_中药学/images/2.jpg' style='max-width:98%; width:auto;'>O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_中药学/images/3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_中药学/images/3.jpg' style='max-width:98%; width:auto;'>)的药物是",
+      "options": [
+        "A.硫黄",
+        "B.白矾",
+        "C.雄黄",
+        "D.朱砂",
+        "E.铅丹"
+      ],
+      "analysis": "雄黄来源于硫化物类矿物雄黄族雄黄，主含二硫化二砷。性味归经：辛、苦，温。有毒。归心、肝、大肠、胃经。煅后生成三氧化二砷而使其毒性剧增，故入药忌火煅。故此题应选C。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "外用清热解毒，内服清肺化痰的药物是（  ）。",
+      "options": [
+        "A.桔梗",
+        "B.硼砂",
+        "C.贝母",
+        "D.雄黄",
+        "E.朱砂"
+      ],
+      "analysis": "硼砂的功效：外用清热解毒，内服清肺化痰。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "下列哪项不是白矾的功能",
+      "options": [
+        "A.解毒杀虫",
+        "B.燥湿止痒",
+        "C.活血散结",
+        "D.止泻止血",
+        "E.清热化痰"
+      ],
+      "analysis": "白矾来源与硫酸盐类矿石明矾石的加工提炼品，主含含水硫酸铝钾。煅后名枯矾。性味归经：酸，寒。归肺、肝、脾、大肠经。性能特点：酸涩收敛，性寒清泄，药力较强，应用广泛。外用解毒杀虫、燥湿止痒，内服止血止泻、清热消痰。此外，还能祛湿热而退黄疸。功效：外用解毒杀虫，燥湿止痒；内服止血止泻，清热消痰。主治病证：(1)疮疡，疥癣，湿疹瘙痒，阴痒带下。(2)吐衄下血，泻痢不止。(3)风痰痫病，痰热癫狂。(4)湿热黄疸。故此题应选C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "内服壮阳通便，外用杀虫止痒的药物是（  ）。",
+      "options": [
+        "A.硫黄",
+        "B.雄黄",
+        "C.铅丹",
+        "D.轻粉",
+        "E.石膏"
+      ],
+      "analysis": "硫磺的功效是：外用解毒杀虫疗疮；内服补火助阳通便。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "蟾酥具有的功效是",
+      "options": [
+        "A.杀虫，解毒，止痛",
+        "B.清热，开窍醒神",
+        "C.解毒消痈，敛疮",
+        "D.解毒，止痛，开窍醒神",
+        "E.消痈止痛，蚀疮"
+      ],
+      "analysis": "蟾酥功能主治：解毒，消肿，强心，止痛。治疔疮，痈疽，发背，瘰疬，慢性骨髓炎，咽喉肿痛，小儿疳积，心衰，风、虫牙痛。",
+      "answer": "D"
+    }
+  ]
+}

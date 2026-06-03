@@ -1,0 +1,74 @@
+{
+  "id": "920",
+  "title": "流行性脑脊髓膜炎",
+  "total": 5,
+  "chapter_total": 10,
+  "actual_total": 10,
+  "questions": [
+    {
+      "index": 1,
+      "title": "流行性脑脊髓膜炎患者出现皮疹，以下的护理不妥的是",
+      "options": [
+        "A.床单位保持干燥、清洁、平整，可使用气垫床",
+        "B.皮疹发生破溃，大面积者用0.02％过氧乙酸纱布外敷",
+        "C.定时翻身，翻身时避免拖、拉、拽等动作",
+        "D.内衣宽松、柔软，勤换洗",
+        "E.皮疹发生破溃，小面积者涂以抗生素软膏"
+      ],
+      "analysis": "皮疹的护理:对有大片疲斑的皮肤应注意保护，翻身时避免拖、拉、拽等动作;并应防止尿液、粪便浸渍;也可用海绵垫、气垫等保护,尽量不使其发生破溃;皮疹发生破溃后，小面积者涂以抗生素软膏,大面积者用消毒纱布外敷’防止继发感染。如有继发感染者给以定时换药;床褥应保持干燥、清洁、松软、平整，内衣应宽松、柔软，并应勤换洗;病室应保持整洁,定时通风，定时空气消毒。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "患儿，3岁。高热2天，昏迷抽搐1天，体查：体温40.2℃，深度昏迷，呼吸节律不规则，瞳孔缩小，脑膜刺激征阳性，血象：WBC22.0×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' style='max-width:98%; width:auto;'>/L，N0.90，L0.10，PLT80×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB9.jpg' style='max-width:98%; width:auto;'>/L。该患儿的治疗措施错误的是",
+      "options": [
+        "A.快速静脉推注甘露醇",
+        "B.吸氧，保持气道通畅",
+        "C.立即腰椎穿刺送脑脊液检查",
+        "D.物理降温",
+        "E.应用镇静剂"
+      ],
+      "analysis": "昏迷患者禁止用镇静剂。镇静剂是一个化学上的作用物，用作减少身体某一部份的机能或是活动，昏迷患者使用镇静剂不利于观察病情。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "男孩，4岁。发热、头痛2天入院。查体：全身皮肤有散在出血点，脑脊液检查：压力240mmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/XB2.jpg' style='max-width:98%; width:auto;'>O，WBC924×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师/images/SB6.jpg' style='max-width:98%; width:auto;'>/L，多核0.92，单核0.08，蛋白2.5g/L，氯化物102mmol/L，糖1.0mmol/L。对该患儿应采取的隔离方式是",
+      "options": [
+        "A.接触隔离",
+        "B.肠道感染",
+        "C.血液/体液隔离",
+        "D.严密隔离",
+        "E.呼吸道隔离"
+      ],
+      "analysis": "该患儿诊断为流行性脑脊髓膜炎，该病经呼吸道传播。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "对流行性脑脊髓膜炎哪项检查有助于快速诊断本病",
+      "options": [
+        "A.血象",
+        "B.脑脊液检查",
+        "C.影像学检查",
+        "D.咽拭子细菌培养",
+        "E.免疫学检测"
+      ],
+      "analysis": "答案选E，流行性脑脊髓膜炎检查：免疫学试验：脑脊液中抗原的检测有利于早期诊断，敏感性高，特异性强。目前临床常用的有对流免疫电泳、乳胶凝集、反向间接血凝试验、菌体协同凝集试验、放射免疫法等，如恢复期血清效价大于急性期4倍以上，则有诊断价值。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "患儿，男性，6岁，畏寒、高热、头痛、呕吐8小时以“流行性脑脊髓膜炎”收入院，查体可见患者全身广泛性瘀点及大片的瘀斑。下列该患者皮肤护理措施中不当的是",
+      "options": [
+        "A.用海绵垫保护瘀点、瘀斑处皮肤",
+        "B.避免压迫瘀点、瘀斑处皮肤",
+        "C.按摩瘀点、瘀斑处皮肤，促进血液循环",
+        "D.防止尿液浸渍瘀点、瘀斑处皮肤",
+        "E.定期观察瘀点、瘀斑处皮肤"
+      ],
+      "analysis": "皮疹的护理：对有大片瘀斑的皮肤应注意保护，翻身时避免拖、拉、拽等动作；并应防止尿液、粪便浸渍；也可用海绵垫、气垫等保护，尽量不使其发生破溃；皮疹发生破溃后，小面积者涂以抗生素软膏，大面积者用消毒纱布外敷，防止继发感染。如有继发感染者给以定时换药。",
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "816",
+  "title": "考前冲刺（9）",
+  "total": 5,
+  "chapter_total": 101,
+  "actual_total": 101,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男性，72岁，有慢性支气管炎、阻塞性肺气肿病史20年。胸闷、气短加重1周，血气检查：pH7.29，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>10.26kPa，PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>7.6kPa，HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/z3-.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/z3-.jpg' style='max-width:98%; width:auto;'>32mmol/L，BE5mmol/L。据此结果该患者酸碱失衡的类型最可能是  (    )",
+      "options": [
+        "A.代谢性酸中毒",
+        "B.失代偿性呼吸性酸中毒",
+        "C.代偿性呼吸性酸中毒",
+        "D.失代偿性呼吸性碱中毒",
+        "E.代偿性呼吸性碱中毒"
+      ],
+      "analysis": "患者老年男性，慢性支气管炎、阻塞性肺气肿病史20年，急性加重症状提示慢性阻塞性肺疾病急性发作。血气分析结果：pH 7.29（低于正常值7.35-7.45，提示酸中毒），PaCO₂ 10.26 kPa（换算为约77 mmHg，显著高于正常35-45 mmHg），PaO₂ 7.6 kPa（约57 mmHg，降低），HCO₃⁻ 32 mmol/L（高于正常22-26 mmol/L），BE 5 mmol/L（正值升高）。pH降低伴PaCO₂升高，符合呼吸性酸中毒。HCO₃⁻升高为慢性呼吸性酸中毒时代偿性改变，但pH仍低于7.35，表明代偿不完全，故为失代偿性呼吸性酸中毒。根据慢性呼吸性酸中毒预计代偿公式（ΔHCO₃⁻ = 0.35×ΔPaCO₂ ± 5.58），计算预计HCO₃⁻范围为31.37-42.53 mmol/L，实际HCO₃⁻ 32 mmol/L在此范围内，支持单纯性慢性呼吸性酸中毒，但pH未恢复正常，故属失代偿。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "COPD并发肺心病急性加重时，采取的治疗措施中最重要的是",
+      "options": [
+        "A.应用利尿剂",
+        "B.应用呼吸兴奋剂",
+        "C.控制肺部感染",
+        "D.应用血管扩张剂",
+        "E.应用强心剂"
+      ],
+      "analysis": "COPD患者可导致肺源性心脏病、呼吸衰竭等严重后果。呼吸道感染是诱发肺源性心脏病急性加重的主要病因。当呼吸道感染时，由于炎症所致的气道内膜肿胀、炎性分泌物等进一步加重已经阻塞的气道，导致机动体缺氧、PaCO增高。所以，肺心病急性加重期时的处理原则是：积极控制感染；保持呼吸道通畅；纠正缺氧和CO潴留；控制呼吸衰竭及心功能不全。应用利尿剂、呼吸兴奋剂、血管扩张剂、强心剂可用于肺心病急性加重期，但不能直接解除急性加重的原因。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "关于吸入性肺脓肿，下列哪一项不正确  (    )",
+      "options": [
+        "A.多属厌氧菌为主的混合感染，痰一般细菌培养不易生长",
+        "B.有效抗生素的治疗，一般不应少于8周",
+        "C.X线片可见空洞，其内壁凹凸不平，为偏心性的空洞",
+        "D.咳出大量脓痰，且常有恶臭",
+        "E.好发于右上叶后段和右或左下叶的背段"
+      ],
+      "analysis": "吸入性肺脓肿多为厌氧菌为主的混合感染（A正确），痰普通细菌培养常为阴性；抗生素疗程需足够，一般持续8周左右（B正确）；临床常咳出大量脓痰，伴恶臭（D正确）；好发于仰卧位时吸入物易积聚的部位，如右上叶后段和双侧下叶背段（E正确）。X线典型表现为空洞内壁相对光滑，常有液平面，而内壁凹凸不平、偏心性空洞多为肺癌特征，因此C项错误，为本题答案。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "男，28岁，胸闷、右肺呼吸音减弱，请结合影像图像，选择最可能的诊断  (    )\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22161.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22161.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22162.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22162.jpg' style='max-width:98%; width:auto;'>\r\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22163.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_呼吸内科/images/HX-22163.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.支气管囊肿",
+        "B.胸腺瘤",
+        "C.肺癌",
+        "D.先天性囊性腺瘤样畸形",
+        "E.畸胎瘤"
+      ],
+      "analysis": "1. **临床分析：患者为青年男性，主要症状为胸闷、右肺呼吸音减弱，提示右侧胸腔或纵隔可能存在占位性病变，压迫肺组织导致通气减弱。 2. **影像学特点（推断）： 畸胎瘤：好发于前纵隔，常见于20-40岁青少年及青年。影像学典型表现为边界清晰的肿块，内含脂肪、钙化（如牙齿或骨骼影）、囊性及实性成分，增强后实性部分可强化。 其他选项排除： A. 支气管囊肿：多为先天性，常见于儿童或青少年，影像表现为单房囊性病变，密度均匀，无钙化或脂肪成分。 B. 胸腺瘤：好发于中老年人（40-60岁），前纵隔常见，但较少含脂肪或钙化，常呈均匀软组织密度。 C. 肺癌：常见于中老年吸烟者，影像多表现为肺实质内结节或肿块，可伴毛刺、分叶等恶性征象，青年患者相对少见。 D. 先天性囊性腺瘤样畸形：多见于婴幼儿，成人罕见，影像表现为肺内多囊性病变，累及单个肺叶。 3. **综合判断：患者年龄、症状及影像学表现（如前纵隔肿块含脂肪、钙化等特征）最支持畸胎瘤的诊断。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "浸润型肺结核自然演变过程中，下列哪种情况最常见",
+      "options": [
+        "A.结核性胸膜炎形成",
+        "B.空洞形成",
+        "C.慢性纤维空洞型肺结核形成",
+        "D.亚急性血行播散",
+        "E.干酪性肺炎形成"
+      ],
+      "analysis": "浸润型肺结核是成人肺结核中最常见的类型，病变以渗出和细胞浸润为主，常伴有不同程度的干酪样坏死。在自然演变过程中，干酪样坏死病灶可液化并经支气管排出，形成空洞。空洞形成是浸润型肺结核较常见的转归，其他选项如结核性胸膜炎、慢性纤维空洞型肺结核、亚急性血行播散或干酪性肺炎虽可发生，但并非最常见。",
+      "answer": "B"
+    }
+  ]
+}

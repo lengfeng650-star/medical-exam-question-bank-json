@@ -1,0 +1,74 @@
+{
+  "id": "108",
+  "title": "单选题3",
+  "total": 5,
+  "chapter_total": 150,
+  "actual_total": 150,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于心音的描述，不正确的是",
+      "options": [
+        "A.儿童和青少年有时可听到S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "B.正常人一般听不到S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/4.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/4.jpg' style='max-width:98%; width:auto;'>",
+        "C.心房颤动时可出现S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' style='max-width:98%; width:auto;'>强弱不等",
+        "D.二尖瓣狭窄时可出现S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' style='max-width:98%; width:auto;'>减弱",
+        "E.S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/2.jpg' style='max-width:98%; width:auto;'>分裂可为生理性的"
+      ],
+      "analysis": "二尖瓣狭窄时，由于心室充盈量减小，二尖瓣关闭前位置相对较低，所以S增强。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "可作为二尖瓣分离术适应证的重要参考条件的是",
+      "options": [
+        "A.S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' style='max-width:98%; width:auto;'>增强",
+        "B.可见负性心尖搏动",
+        "C.心界向左增大",
+        "D.可闻及开瓣音",
+        "E.心尖部可触及舒张期震颤"
+      ],
+      "analysis": "闻及开瓣音说明狭窄的二尖瓣弹性尚好，可作为二尖瓣分离术适应证的重要参考条件之一。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "下列关于二尖瓣关闭不全的体征的描述，错误的是",
+      "options": [
+        "A.心尖搏动向左下移位",
+        "B.心尖搏动呈抬举性",
+        "C.心尖部S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' style='max-width:98%; width:auto;'>减弱",
+        "D.心尖部可闻及3／6级以上收缩期杂音，常局限于心尖",
+        "E.杂音性质粗糙，可遮盖S<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_中医儿科/images/1.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "二尖瓣关闭不全的杂音在心尖部最响，并向左腋下及左肩胛下角处传导，二尖瓣关闭不全时，左心室增大，心尖搏动向左下移位，心尖搏动呈抬举性，由于心室充盈量增加，二尖瓣关闭前位置相对较高，心尖部S减弱。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "最易出现水冲脉的是",
+      "options": [
+        "A.二尖瓣狭窄",
+        "B.二尖瓣关闭不全",
+        "C.主动脉瓣狭窄",
+        "D.主动脉瓣关闭不全",
+        "E.缩窄性心包炎"
+      ],
+      "analysis": "水冲脉属于周围血管征，由脉压增大所致，常见于主动脉瓣关闭不全、发热、贫血及甲亢等。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "下列关于心脏杂音的特性，正确的是",
+      "options": [
+        "A.杂音的强度与病变的严重程度成正比",
+        "B.左侧卧位可使主动脉瓣关闭不全的舒张期杂音更易于听到",
+        "C.前倾坐位可使二尖瓣狭窄的杂音更明显",
+        "D.运动可使二尖瓣狭窄的杂音增强",
+        "E.主动脉瓣狭窄的杂音是递增型的"
+      ],
+      "analysis": "运动使血流速度加快，在一定范围内可使杂音增强。杂音的强度与狭窄程度、血流速度、狭窄口两侧压力差以及胸壁厚薄有关。左侧卧位可使二尖瓣听诊区更贴近胸壁，所以二尖瓣狭窄的杂音更明显；前倾坐位可使主动脉瓣关闭不全的杂音更易于听到；主动脉瓣狭窄的收缩期杂音是递增-递减型。",
+      "answer": "D"
+    }
+  ]
+}

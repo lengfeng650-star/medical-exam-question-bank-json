@@ -1,0 +1,48 @@
+{
+  "id": "298",
+  "title": "十、产后并发症妇女的护理",
+  "total": 3,
+  "chapter_total": 3,
+  "actual_total": 3,
+  "questions": [
+    {
+      "index": 1,
+      "title": "某产妇足月顺产后6天，阴道内少量血液流出，无腹痛，无发热，宫底位于脐耻之间，无压痛，处理是",
+      "options": [
+        "A.正常产褥不需处理",
+        "B.应用止血药",
+        "C.阴道分泌物培养",
+        "D.B超了解宫内有无胎盘胎膜残留",
+        "E.应用子宫收缩药"
+      ],
+      "analysis": "产后第六天阴道内少量流血应先查明原因而后采取对应措施。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "产妇若发生肾盂肾炎，其症状通常出现在产后第",
+      "options": [
+        "A.12小时",
+        "B.1天",
+        "C.2天",
+        "D.3天",
+        "E.4天"
+      ],
+      "analysis": "产后肾盂肾炎其症状通常出现在产后第二天。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "某24岁产妇，G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/1.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/1.jpg' style='max-width:98%; width:auto;'>P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/0.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/0.jpg' style='max-width:98%; width:auto;'>，孕39周，胎膜已破15小时临产入院，产程延长，产钳助产，产后出血约300ml。产后第三天高热，体温39.1℃，宫底平脐，右侧宫旁压痛明显，恶露血性混浊有臭味，白细胞25×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/~9.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/~9.jpg' style='max-width:98%; width:auto;'>／L，中性粒细胞90%。下列处理不妥的是",
+      "options": [
+        "A.入院后臀下放置无菌垫，保持外阴清洁",
+        "B.助产后仔细检查软产道",
+        "C.为了解产程，多次行阴道检查",
+        "D.预防产后出血",
+        "E.产后使用广谱抗生素"
+      ],
+      "analysis": "产褥感染患者应减少不必要的阴道检查，防止感染进一步加重。",
+      "answer": "C"
+    }
+  ]
+}

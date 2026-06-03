@@ -1,0 +1,74 @@
+{
+  "id": "405",
+  "title": "试题（A1型题3）",
+  "total": 5,
+  "chapter_total": 73,
+  "actual_total": 73,
+  "questions": [
+    {
+      "index": 1,
+      "title": "10岁小儿腕骨骨化中心的数目是",
+      "options": [
+        "A.9个",
+        "B.8个",
+        "C.10个",
+        "D.11个",
+        "E.12个"
+      ],
+      "analysis": "1～9岁腕部骨化中心的数目约为岁数加1，出齐为10个。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "关于上部量正确的是",
+      "options": [
+        "A.从头顶到耻骨联合上缘",
+        "B.从头顶到耻骨联合下缘",
+        "C.从头顶到坐骨结节",
+        "D.6岁时上部量与下部量相等",
+        "E.12岁时上部量小于下部量"
+      ],
+      "analysis": "12岁时人体的中点位于耻骨联合上缘，上部量与下部量相等。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "生理维持液的张力是",
+      "options": [
+        "A.等张",
+        "B.1/2张",
+        "C.2/3张",
+        "D.1/3张",
+        "E.1/4张"
+      ],
+      "analysis": "生理维持液的张力一般是1/5～1/4张。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "关于幼儿时期的保健重点不包括下列哪一项",
+      "options": [
+        "A.注意饮食卫生",
+        "B.防止意外事故",
+        "C.培养良好的生活习惯",
+        "D.加强常见病及传染病防治",
+        "E.预防维生素D缺乏性佝偻病"
+      ],
+      "analysis": "预防维生素D缺乏性佝偻病是婴儿期保健的重点。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "结构中含有必需矿物质的维生素是",
+      "options": [
+        "A.维生素D",
+        "B.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_儿科学/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_儿科学/images/XB12.jpg' style='max-width:98%; width:auto;'>",
+        "C.维生素A",
+        "D.维生素E",
+        "E.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_儿科学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_儿科学/images/XB1.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "维生素B是唯一含必需矿物质的维生素，因含钴而呈红色。",
+      "answer": "B"
+    }
+  ]
+}

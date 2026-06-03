@@ -1,0 +1,74 @@
+{
+  "id": "16",
+  "title": "习题13",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "乳头平面以下感觉运动消失，对应的脊髓平面是",
+      "options": [
+        "A.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB6.jpg' style='max-width:98%; width:auto;'>",
+        "B.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB7.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB7.jpg' style='max-width:98%; width:auto;'>",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB4.jpg' style='max-width:98%; width:auto;'>",
+        "E.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB6.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB6.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "T脊髓平面对应的感觉平面位于乳头。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB5.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB5.jpg' style='max-width:98%; width:auto;'>平面神经损伤，其感觉检查关键点位于",
+      "options": [
+        "A.肩锁关节",
+        "B.肘前外侧",
+        "C.拇指",
+        "D.中指",
+        "E.小指"
+      ],
+      "analysis": "C平面神经损伤，感觉平面检查关键点位于肘关节前外侧。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "使用甲泼尼龙治疗急性脊髓损伤，首剂剂量为",
+      "options": [
+        "A.10mg/kg",
+        "B.20mg/kg",
+        "C.30mg/kg",
+        "D.40mg/kg",
+        "E.50mg/kg"
+      ],
+      "analysis": "甲泼尼龙冲击治疗，首剂按30mg/kg，15min输液完毕。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "脊髓半侧损伤综合征主要表现为",
+      "options": [
+        "A.损伤平面以下同侧肢体上位神经元损害性瘫，深感觉丧失。对侧肢体痛觉、温度觉丧失",
+        "B.损伤节段的1～2个神经根支配区功能障碍",
+        "C.损伤平面以下四肢瘫，痛觉、温度觉丧失，而位置觉等深感觉存在",
+        "D.感觉障碍和神经根刺激症状为主，损伤平面以下深感觉障碍",
+        "E.以上都不是"
+      ],
+      "analysis": "脊髓半侧损伤综合征的主要表现是损伤平面以下同侧肢体上位神经元损害性瘫，深感觉丧失。对侧肢体痛觉、温度觉丧失。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "脊髓震荡表现为",
+      "options": [
+        "A.伤后脊髓功能处于抑制状态，日后不能恢复",
+        "B.伤后脊髓功能处于暂时性生理抑制状态，日后（一般在2～3周）可全部恢复",
+        "C.伤后脊髓功能处于暂时性抑制状态，日后部分恢复",
+        "D.伤后脊髓功能无任何影响",
+        "E.以上均不是"
+      ],
+      "analysis": "脊髓震荡表现为可逆性的，其表现为伤后脊髓功能处于暂时性生理抑制状态，日后（一般在2～3周）可全部恢复。",
+      "answer": "B"
+    }
+  ]
+}

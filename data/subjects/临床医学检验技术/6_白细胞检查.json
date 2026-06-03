@@ -1,0 +1,48 @@
+{
+  "id": "6",
+  "title": "白细胞检查",
+  "total": 3,
+  "chapter_total": 3,
+  "actual_total": 3,
+  "questions": [
+    {
+      "index": 1,
+      "title": "血涂片计数100个WBC见到25个有核RBC，WBC计数值为10×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L，则WBC计数的真实值为",
+      "options": [
+        "A.4×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "B.6×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "C.8×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "D.10×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "E.25×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床医学检验技术/images/SB9.jpg' style='max-width:98%; width:auto;'>／L"
+      ],
+      "analysis": "血涂片计数100个WBC见到25个有核RBC，也就是说125个有核细胞中只有100个是白细胞，白细胞所占的比例是80%。故尽管WBC计数值为10×10／L时，WBC计数的真实值为实际值，即8×10／L。白细胞校正数／L＝未校正前白细胞数×100／(100+计数100个白细胞同时计数到的有核红细胞数)",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "关于白细胞在血涂片中的分布情况描述正确的是",
+      "options": [
+        "A.中性粒细胞多位于涂片的头部",
+        "B.单核细胞多位于涂片长轴均匀分布",
+        "C.淋巴细胞多位于涂片的边缘",
+        "D.嗜碱性粒细胞多位于涂片的尾部",
+        "E.幼稚细胞多位于涂片的体部"
+      ],
+      "analysis": "由于白细胞相对于血液的其他成分而言，体积更大一些，所以在推片的过程多位于涂片的尾部和两侧。通常涂片尾部嗜中性粒细胞较多，淋巴细胞较少，单核细胞沿涂片的长轴均匀分布。幼稚细胞分布在涂片的尾部和边缘，淋巴细胞、嗜碱性粒细胞分布在涂片头部和体部。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "某患者进行骨髓细胞涂片检查，发现存在大量异常细胞，形态如下：细胞大小不一，外形多不规则，胞核较大不规则，呈扭曲折叠状，染色质呈稀疏网状，无核仁。该细胞最可能是",
+      "options": [
+        "A.原粒细胞",
+        "B.早幼粒细胞",
+        "C.幼稚单核细胞",
+        "D.原红细胞",
+        "E.原浆细胞"
+      ],
+      "analysis": "本题该患者的骨髓细胞涂片检查发现的大量异常细胞，其形态符合幼稚单核细胞的特征。",
+      "answer": "C"
+    }
+  ]
+}

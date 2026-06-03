@@ -1,0 +1,74 @@
+{
+  "id": "25",
+  "title": "综合练习2",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "为防止在保存期间Sb(Ⅲ)被氧化，采用预还原剂将Sb(Ⅴ)预还原为Sb(Ⅲ)，使用的预还原剂是",
+      "options": [
+        "A.5%硫脲和5%抗坏血酸",
+        "B.5%硫脲",
+        "C.5%抗坏血酸",
+        "D.硼氢化钠",
+        "E.盐酸羟胺"
+      ],
+      "analysis": "为提高As(V)还原为As(Ⅲ)的还原率，加入5%硫脲和5%抗坏血酸预还原As(Ⅲ)。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "用0.1mol/L的HCI标准溶液滴定0.1mol/L，的NH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/XB3.jpg' style='max-width:98%; width:auto;'>H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/XB2.jpg' style='max-width:98%; width:auto;'>O溶液，应选用指示剂为",
+      "options": [
+        "A.甲基橙",
+        "B.甲基黄",
+        "C.酚酞",
+        "D.百里酚酞",
+        "E.中性红"
+      ],
+      "analysis": "强酸滴定弱碱的滴定突越范围在pH6.3～4.3，等当点pH偏酸性，选择甲基红、甲基橙做指示剂。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "我国制定了镉的生物限值，它的生物监测指标是",
+      "options": [
+        "A.尿中镉",
+        "B.血中镉",
+        "C.尿中镉和血中镉",
+        "D.骨中镉",
+        "E.尿中镉和骨中镉"
+      ],
+      "analysis": "机体吸收的镉主要由尿排出，因此尿镉是评价机体接触镉的常用生物监测指标。血镉反映近期接触情况，是评价镉近期接触和急性中毒的指标。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "在气相色谱法中，哪个不是定性指标",
+      "options": [
+        "A.保留时间",
+        "B.死体积",
+        "C.调整保留体积",
+        "D.调整保留时间",
+        "E.保留体积"
+      ],
+      "analysis": "在气相色谱法中，以保留时间、调整保留时间、保留体积、调整保留体积定性。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "烟酸的国标检测方法为",
+      "options": [
+        "A.微生物法",
+        "B.红外检测法",
+        "C.高效液相色谱法",
+        "D.磁共振法",
+        "E.气相色谱法"
+      ],
+      "analysis": "烟酸的国标检测方法为微生物法。",
+      "answer": "A"
+    }
+  ]
+}

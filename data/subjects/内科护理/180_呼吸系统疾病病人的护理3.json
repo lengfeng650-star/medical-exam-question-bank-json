@@ -1,0 +1,74 @@
+{
+  "id": "180",
+  "title": "呼吸系统疾病病人的护理3",
+  "total": 5,
+  "chapter_total": 54,
+  "actual_total": 54,
+  "questions": [
+    {
+      "index": 1,
+      "title": "控制哮喘急性发作的首选药物是。",
+      "options": [
+        "A.脱离变应原",
+        "B.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB2.jpg' style='max-width:98%; width:auto;'>-肾上腺素受体激动剂",
+        "C.低浓度茶碱",
+        "D.抗胆碱药",
+        "E.糖皮质激素"
+      ],
+      "analysis": "在临床上控制支气管哮喘发作时首选的药物是β-肾上腺素受体激动剂，可以很明显的抗炎、抗过敏,能够保证气道黏膜细胞的完整性,能够消除气道的充血、水肿、炎性分泌物渗出的病理状态。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "防治哮喘最有效的药物是。",
+      "options": [
+        "A.脱离变应原",
+        "B.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB2.jpg' style='max-width:98%; width:auto;'>-肾上腺素受体激动剂",
+        "C.低浓度茶碱",
+        "D.抗胆碱药",
+        "E.糖皮质激素"
+      ],
+      "analysis": "防治哮喘最有效的药物是应用糖皮质激素，这类药物可以抑制免疫，并且抗过敏，可以减少炎症细胞和炎症介质释放，并且降低气道高敏反应。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "对明确过敏原病人，护士应第一时间告知。",
+      "options": [
+        "A.脱离变应原",
+        "B.β<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(内科护理)/images/XB2.jpg' style='max-width:98%; width:auto;'>-肾上腺素受体激动剂",
+        "C.低浓度茶碱",
+        "D.抗胆碱药",
+        "E.糖皮质激素"
+      ],
+      "analysis": "治疗支气管哮喘，首先要脱离变应原，可做过敏原测定，及时脱离过敏原。平时避免接触尘螨、动物皮屑、花粉、虾蟹食物，预防细菌或病毒感染，注意气候变化，避免剧烈运动。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "喉头水肿",
+      "options": [
+        "A.吸气性呼吸困难",
+        "B.呼气性呼吸困难",
+        "C.混合性呼吸困难",
+        "D.劳力性呼吸困难",
+        "E.发作性呼吸困难"
+      ],
+      "analysis": "吸气性呼吸困难：吸气困难，吸气时间延长，可表现为“三凹征”，见于喉头水肿、痉挛、气管异物、肿瘤等引起的上呼吸道机械性梗阻。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "慢性阻塞性肺疾病",
+      "options": [
+        "A.吸气性呼吸困难",
+        "B.呼气性呼吸困难",
+        "C.混合性呼吸困难",
+        "D.劳力性呼吸困难",
+        "E.发作性呼吸困难"
+      ],
+      "analysis": "呼气性呼吸困难：呼气费力，呼气时间延长，见于支气管哮喘、喘息型慢性支气管炎、慢性阻塞性肺气肿等。",
+      "answer": "B"
+    }
+  ]
+}

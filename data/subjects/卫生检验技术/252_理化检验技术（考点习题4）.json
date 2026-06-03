@@ -1,0 +1,74 @@
+{
+  "id": "252",
+  "title": "理化检验技术（考点习题4）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在下列干燥剂中，哪项不可以作为氯的干燥剂(　　)。",
+      "options": [
+        "A.磷酐(P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/wo1_s62.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/wo1_s62.jpg' style='max-width:98%; width:auto;'>O5)",
+        "B.硅胶(网状多孔的SiO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/wo1_s62.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/wo1_s62.jpg' style='max-width:98%; width:auto;'>)",
+        "C.无水氯化钙",
+        "D.浓硫酸",
+        "E.碱石灰(NaOH和CaO的混合物)"
+      ],
+      "analysis": "氯遇水生成次氯酸和盐酸，潮湿的氯与碱石灰(NaOH和CaO的混合物)会发生化学反应。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "根据气相色谱流出曲线中色谱峰的位置，可以(　　)。",
+      "options": [
+        "A.对检测器灵敏度进行评价",
+        "B.对色谱柱效能进行评价",
+        "C.对被测物质进行定性测定",
+        "D.对被测物质进行定量测定",
+        "E.对检测器的紫外线强度进行评价"
+      ],
+      "analysis": "出峰位置或出峰时间用于定性，峰面积或峰高用于定量。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "以下说法中错误的是(　　)。",
+      "options": [
+        "A.气相色谱法主要用来分离沸点低、热稳定性好的物质",
+        "B.担体是气液色谱的固定相",
+        "C.气相色谱法是一个分离效能高、分析速度快的分析方法",
+        "D.N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/wo1_s62.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_卫生检验技术/images/wo1_s62.jpg' style='max-width:98%; width:auto;'>是气相色谱的流动相",
+        "E.气相色谱法是从事物理化学学科科学研究的主要工具之一"
+      ],
+      "analysis": "气液色谱的固定相为涂在固体担体上或毛细管壁上的液体。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "食用植物油的主要成分是(　　)。",
+      "options": [
+        "A.磷脂",
+        "B.色素",
+        "C.不饱和脂肪酸甘油酯",
+        "D.饱和脂肪酸甘油酯",
+        "E.饱和脂肪酸"
+      ],
+      "analysis": "植物油的主要成分是不饱和脂肪酸的甘油脂，动物油是饱和的。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "用间接碘量法滴定，加入淀粉指示剂的正确时间是(　　)。",
+      "options": [
+        "A.滴定近终点时",
+        "B.任何时候",
+        "C.滴定至中途时",
+        "D.滴定开始",
+        "E.滴定至碘的颜色褪去时"
+      ],
+      "analysis": "间接碘量法滴定加入淀粉指示剂的时间为近终点时，加入过早会出现深蓝色，很难变化。",
+      "answer": "A"
+    }
+  ]
+}

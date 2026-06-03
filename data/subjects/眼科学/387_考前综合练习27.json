@@ -1,0 +1,74 @@
+{
+  "id": "387",
+  "title": "考前综合练习27",
+  "total": 5,
+  "chapter_total": 83,
+  "actual_total": 83,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列眼病不会引起并发性白内障的是",
+      "options": [
+        "A.急性闭角型青光眼",
+        "B.慢性葡萄膜炎",
+        "C.高度近视",
+        "D.中心性浆液性脉络膜视网膜病变",
+        "E.视网膜色素变性"
+      ],
+      "analysis": "引起并发性白内障的原因很多，一般是由于眼内的炎症或退行性病变引起眼内环境的改变而导致晶状体混浊。慢性葡萄膜炎及变性疾病（高度近视、视网膜色素变性等）可引起并发性白内障，中心性视网膜炎一般不引起并发性白内障。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "老年性白内障虹膜投影阳性，见于白内障哪一期",
+      "options": [
+        "A.初发期",
+        "B.膨胀期",
+        "C.成熟期",
+        "D.过熟期",
+        "E.以上均可见"
+      ],
+      "analysis": "本题要求考生了解老年性白内障各期的特点，在膨胀期时患者的晶状体皮质部分混浊，用斜照法能看见深层的混浊皮质，故出现虹膜投影（新月形暗影），这个现象是膨胀期的特征性表现。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "最常见的白内障是",
+      "options": [
+        "A.老年性",
+        "B.先天性",
+        "C.外伤性",
+        "D.并发性",
+        "E.代谢性"
+      ],
+      "analysis": "老年性白内障多见于50岁以上的中老年人，随年龄增加其发病率升高，随着人口增加和老龄化，其发生率位于各种白内障的首位。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "引起代谢性白内障，最常见的疾病是",
+      "options": [
+        "A.中毒性",
+        "B.手足搐搦症",
+        "C.肌强直性营养不良",
+        "D.糖尿病",
+        "E.硬皮症"
+      ],
+      "analysis": "糖尿病目前是一个高发病，患者血糖升高时进入晶状体内的葡萄糖增多，已糖激酶被饱和，醛糖还原酶活化，将葡萄糖转化为山梨醇在晶状体储积，细胞内渗透压升高，晶状体纤维吸水肿胀易引起混浊。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "关于LOCSⅡ系统分类法错误的是",
+      "options": [
+        "A.N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB1.jpg' style='max-width:98%; width:auto;'>表示晶状体核早期混浊",
+        "B.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB0.jpg' style='max-width:98%; width:auto;'>表示晶状体皮质透明",
+        "C.P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB3.jpg' style='max-width:98%; width:auto;'>表示晶状体后囊膜下50%混浊",
+        "D.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB4.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB4.jpg' style='max-width:98%; width:auto;'>表示晶状体皮质混浊占瞳孔区50%",
+        "E.P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/XB1.jpg' style='max-width:98%; width:auto;'>表示晶状体后囊膜下3%混浊"
+      ],
+      "analysis": "本题要求考生了解临床常用的白内障LOCSⅡ系统分类法，C表示晶状体皮质混浊占瞳孔区90%。",
+      "answer": "D"
+    }
+  ]
+}

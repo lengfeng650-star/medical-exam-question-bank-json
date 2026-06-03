@@ -1,0 +1,74 @@
+{
+  "id": "386",
+  "title": "考前综合练习26",
+  "total": 5,
+  "chapter_total": 93,
+  "actual_total": 93,
+  "questions": [
+    {
+      "index": 1,
+      "title": "老年性后囊下型白内障的特点是",
+      "options": [
+        "A.早期出现近视改变",
+        "B.早期即影响视力",
+        "C.容易引起青光眼发作",
+        "D.必须等皮质完全混浊才能手术",
+        "E.以上均不是"
+      ],
+      "analysis": "老年性后囊下型白内障一般早期是晶状体后囊下中央发生混浊，混浊部位在视轴区上，故可引起视力下降。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "老年性白内障最主要的临床表现是",
+      "options": [
+        "A.无痛性视力逐渐下降",
+        "B.色觉异常",
+        "C.双眼复视",
+        "D.眩光",
+        "E.老视减轻"
+      ],
+      "analysis": "无痛性视力逐渐下降是老年性白内障患者普遍存在的症状，而其他临床表现因晶状体混浊的部位、程度及范围而出现。同时应注意皮质性白内障早期晶状体周边部的轻度混浊可不影响视力。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "关于LOCSⅡ系统分类法错误的是",
+      "options": [
+        "A.N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/1.jpg' style='max-width:98%; width:auto;'>表示晶状体核早期混浊",
+        "B.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/0.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/0.jpg' style='max-width:98%; width:auto;'>表示晶状体皮质透明",
+        "C.P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/3.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/3.jpg' style='max-width:98%; width:auto;'>表示晶状体后囊膜下50%混浊",
+        "D.C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/4.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/4.jpg' style='max-width:98%; width:auto;'>表示晶状体皮质混浊占瞳孔区50%",
+        "E.P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/1.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_眼科学/images/1.jpg' style='max-width:98%; width:auto;'>表示晶状体后囊膜下3%混浊"
+      ],
+      "analysis": "本题要求考生了解临床常用的白内障LOCSⅡ系统分类法，C表示晶状体皮质混浊占瞳孔区90%。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "有关晶状体脱位治疗错误的是",
+      "options": [
+        "A.一旦发现晶状体脱位，可马上手术摘除",
+        "B.脱位位于前房的透明晶状体，应手术摘除",
+        "C.脱入玻璃体腔的晶状体可通过睫状体平坦部切除",
+        "D.不全脱位的晶状体可在囊袋内植入张力环后用超声乳化吸除",
+        "E.脱入玻璃体腔核较硬的晶状体可考虑应用超声粉碎的方法"
+      ],
+      "analysis": "晶状体脱位的手术适应证及手术方法，对于不全脱位的透明晶状体，未引起严重并发症的可考虑随访观察，暂缓手术。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "超声乳化白内障吸除术中，应用能量不当直接可引起术后的严重并发症是",
+      "options": [
+        "A.青光眼",
+        "B.葡萄炎",
+        "C.角膜水肿致失代偿",
+        "D.前房积血",
+        "E.后囊膜混浊"
+      ],
+      "analysis": "超声乳化白内障吸除术中应用能量过大时，可损伤角膜内皮，术后出现角膜的明显水肿，当角膜内皮数低于临界值时可出现角膜失代偿。",
+      "answer": "C"
+    }
+  ]
+}

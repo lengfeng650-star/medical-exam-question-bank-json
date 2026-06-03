@@ -1,0 +1,74 @@
+{
+  "id": "44",
+  "title": "消化和吸收",
+  "total": 5,
+  "chapter_total": 94,
+  "actual_total": 94,
+  "questions": [
+    {
+      "index": 1,
+      "title": "胃液中内因子的作用为",
+      "options": [
+        "A.激活胃蛋白酶原",
+        "B.参与胃黏膜屏障作用",
+        "C.促进促胃液素的释放",
+        "D.促进维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/XB12.jpg' style='max-width:98%; width:auto;'>的吸收",
+        "E.抑制胃蛋白酶的激活"
+      ],
+      "analysis": "内因子也是泌酸腺的壁细胞分泌的糖蛋白，内因子的功能是与进入胃内的维生素B结合成复合物，保护维生素B不被破坏，并促进其在肠道的吸收。故选D。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "正常情况下胃黏膜不会被胃液所消化，是由于",
+      "options": [
+        "A.胃液中不含有可消化胃黏膜的酶",
+        "B.黏液碳酸氢盐屏障的作用",
+        "C.胃液中的内因子对胃黏膜具有保护作用",
+        "D.胃液中的糖蛋白可中和胃酸",
+        "E.胃液中含有大量HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjianXB3.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/SBjianXB3.jpg' style='max-width:98%; width:auto;'>可中和胃酸"
+      ],
+      "analysis": "胃黏膜不会被胃液所消化是由于存在胃黏膜屏障，它由黏液层和上皮细胞组成。覆盖于胃黏膜之上的厚黏液层为第一道防线，它将胃黏膜与胃腔内的胃酸、胃蛋白酶以及各种损伤因素隔离开来，同时胃黏膜上皮细胞还能分泌HCO，可中和渗透黏液层的H，防止H直接与上皮细胞接触造成损伤。故选B。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "胆汁可促进",
+      "options": [
+        "A.糖的吸收",
+        "B.蛋白质消化",
+        "C.钙、铁的吸收",
+        "D.维生素A的吸收",
+        "E.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/XB12.jpg' src='https://h5.img.zhukao.com.cn/H/青岛/H_青岛_高级职称卫生能力/images/XB12.jpg' style='max-width:98%; width:auto;'>的吸收"
+      ],
+      "analysis": "胆汁中不含消化酶，其成分中除胆盐与脂肪的消化和吸收有关外，胆汁的其他成分在消化中无重要作用。胆汁可促使脂溶性维生素(A、D、E、K)的吸收。故选D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "胆汁可以促进脂肪的消化和吸收，主要是由于它含有",
+      "options": [
+        "A.脂肪酶",
+        "B.胆红素",
+        "C.胆绿素",
+        "D.胆盐",
+        "E.胆固醇"
+      ],
+      "analysis": "胆盐是胆汁中最重要的成分，它可以乳化脂肪，降低脂肪表面张力，增加与胰脂肪酶的接触面积，促使脂肪分解消化。它还可以作为运载工具将不溶于水的脂肪分解产物运送到小肠黏膜，促使脂肪吸收。故选D。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "关于胃排空的叙述，正确的是",
+      "options": [
+        "A.食物入胃后30分钟开始",
+        "B.大块食物排空快于小颗粒",
+        "C.糖类最快，蛋白质最慢",
+        "D.高渗溶液快于等渗溶液",
+        "E.混合食物完全排空需4～6小时"
+      ],
+      "analysis": "胃排空在食物入胃后5分钟开始，胃排空的速度与食物的物理性状和化学组成有很大关系。切碎的、颗粒小的食物比大块食物排空快，等渗液体比非等渗液体排空快，在三种主要食物中，糖类排空最快，其次是蛋白质和脂肪。混合性食物完全排空需要4～6小时。故选E。",
+      "answer": "E"
+    }
+  ]
+}

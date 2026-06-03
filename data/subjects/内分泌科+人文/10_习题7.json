@@ -1,0 +1,74 @@
+{
+  "id": "10",
+  "title": "习题7",
+  "total": 5,
+  "chapter_total": 102,
+  "actual_total": 102,
+  "questions": [
+    {
+      "index": 1,
+      "title": "某患者，因巨大结节性甲状腺肿并发甲亢行双侧甲状腺大部切除术，第3天清晨，突发手足疼痛，持续性痉挛，且呼吸困难，应立即（　　）。",
+      "options": [
+        "A.气管切开",
+        "B.肌内注射地西泮10mg",
+        "C.口服AT10滴",
+        "D.口服葡萄糖酸钙片3g",
+        "E.静脉注射10%氯化钙15ml"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "患者女性，34岁，因原发性甲亢行甲状腺双侧次全切除术。下列有关术中操作的描述，正确的是（　　）。",
+      "options": [
+        "A.结扎切断甲状腺上动脉要远离甲状腺上极",
+        "B.结扎切断甲状腺下动脉要靠近甲状腺背面",
+        "C.切除腺体的70%～80%",
+        "D.止血后不必放置引流",
+        "E.须保留腺体的背面部分"
+      ],
+      "analysis": "结扎切断甲状腺上动脉要靠近甲状腺上极以免损伤喉上神经，结扎切断甲状腺下动脉要尽量离开甲状腺背面，以免损伤喉返神经，应切除腺体的80%～90%，术后常规放置引流，预防积血压迫气管，而且须保留腺体的背面部分，以免损伤喉返神经和甲状旁腺。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "患者女性，40岁，行甲状腺次全切除术，术后出现声音嘶哑，喉镜检查显示左侧声带麻痹，术中可能损伤的结构是（　　）。",
+      "options": [
+        "A.舌咽神经",
+        "B.喉上神经",
+        "C.舌下神经襻",
+        "D.左侧喉返神经",
+        "E.右侧喉返神经"
+      ],
+      "analysis": "甲状腺手术后声音嘶哑是由于喉返神经的损伤，使声带内收肌或外展肌瘫痪，声带运动失控。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "病人头晕、乏力、恶心呕吐，血清Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB+.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB+.gif' style='max-width:98%; width:auto;'>130mmol/L、血清K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB+.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_内分泌科/images/SB+.gif' style='max-width:98%; width:auto;'>4.5mmol/L、尿比重1.010，是哪一种电解质失调（　　）。",
+      "options": [
+        "A.等渗性缺水",
+        "B.高渗性缺水",
+        "C.低渗性缺水",
+        "D.低钾血症",
+        "E.高钾血症"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "高钾血症时，血清钾高于（　　）。",
+      "options": [
+        "A.4.5mmol/L",
+        "B.5mmol/L",
+        "C.4mmol/L",
+        "D.5.5mmol/L",
+        "E.3.5mmol/L"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    }
+  ]
+}

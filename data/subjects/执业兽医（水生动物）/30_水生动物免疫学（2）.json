@@ -1,0 +1,69 @@
+{
+  "id": "30",
+  "title": "水生动物免疫学（2）",
+  "total": 5,
+  "chapter_total": 112,
+  "actual_total": 112,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于主要抗原与次要抗原描述正确的是（ ）",
+      "options": [
+        "A.红细胞中，I<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业兽医(水生动物)/images/SBA.gif' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业兽医(水生动物)/images/SBA.gif' style='max-width:98%; width:auto;'>、I<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业兽医(水生动物)/images/SBB.gif' src='https://h5.img.zhukao.com.cn/L/全国/L_全国_执业兽医(水生动物)/images/SBB.gif' style='max-width:98%; width:auto;'>抗原对Rh抗原来说是次要抗原",
+        "B.红细胞中，MN是主要抗原",
+        "C.在器官移植抗原中，HLA是次要抗原",
+        "D.在微生物中，主要抗原决定微生物种、型和株的特异性"
+      ],
+      "analysis": "几种抗原的混合组成中，起主要作用的抗原称为主要抗原，不起主要作用的称为次要抗原。AB两项，在红细胞中，I、I抗原为主要抗原；而MN抗原、Rh抗原为次要抗原。C项，在器官移植抗原中，HLA是主要抗原，其他为次要抗原。D项，在微生物中，主要抗原决定微生物种、型和株的特异性。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "DNA疫苗和RNA疫苗属于下列哪一类疫苗？（ ）",
+      "options": [
+        "A.大分子疫苗",
+        "B.基因工程重组亚单位疫苗",
+        "C.基因缺失疫苗",
+        "D.核酸疫苗"
+      ],
+      "analysis": "D项，核酸疫苗DNA疫苗和RNA疫苗，是将编码保护性原基因克隆后与质粒载体重组，制成重组质粒，免疫动物后可诱导特异性的免疫反应。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "下列不属于传统疫苗的是（ ）",
+      "options": [
+        "A.活疫苗",
+        "B.灭活疫苗",
+        "C.代谢产物",
+        "D.核酸疫苗"
+      ],
+      "analysis": "疫苗可分为传统疫苗和生物技术疫苗两类。ABC三项，均属于传统疫苗。D项，核酸疫苗属于生物技术疫苗。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "影响抗原免疫原性的因素不包括（ ）",
+      "options": [
+        "A.抗原分子的特性",
+        "B.宿主生物特性",
+        "C.免疫剂量",
+        "D.免疫应答类型"
+      ],
+      "analysis": "A项，抗原分子的异源性、分子大小及化学组成与结构等都对免疫原性有关键的影响。B项，不同种类的动物对同一抗原的应答差别很大。C项，在一定范围内，机体免疫应答的强弱与免疫剂量成正比。D项，免疫应答类型分为非特异性反应和特异性反应，与免疫原性无关。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "关于脾脏，下列表述不正确的是（ ）",
+      "options": [
+        "A.低等鱼类盲鳗没有脾脏",
+        "B.软骨和硬骨鱼类都具有独立脾脏，由红髓和黄髓组成",
+        "C.鱼类脾脏是粒细胞产生、贮存和成熟的主要器官",
+        "D.大多数鱼类脾脏主要由椭圆体、脾髓及黑色巨噬细胞中心组成"
+      ],
+      "analysis": "B项，软骨鱼类和硬骨鱼类都具有独立的脾脏，由红髓和白髓组成。",
+      "answer": "B"
+    }
+  ]
+}

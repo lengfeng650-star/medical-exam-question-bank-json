@@ -1,0 +1,74 @@
+{
+  "id": "65",
+  "title": "基础知识冲刺习题（2）",
+  "total": 5,
+  "chapter_total": 88,
+  "actual_total": 88,
+  "questions": [
+    {
+      "index": 1,
+      "title": "对高脉冲重复频率多普勒(HPRF)的描述错误的是",
+      "options": [
+        "A.增大脉冲多普勒检测高速血流的能力",
+        "B.在多普勒超声取样线上可显示两个或两个以上取样容积",
+        "C.增大测量频移f<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/XBzd.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/XBzd.jpg' style='max-width:98%; width:auto;'>的最大值",
+        "D.比连续多普勒技术方便",
+        "E.以速度-时间曲线波形显示"
+      ],
+      "analysis": "连续波多普勒可测高速血流，不会产生混迭伪像，但不能提供深度信息。脉冲重复频率多普勒(HPRF)在脉冲多普勒技术的基础上提高了对血流速度的可测范围。连续波多普勒与HPRF各有优缺点。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "超声成像的帧频数不受影响的是",
+      "options": [
+        "A.脉冲重复频率",
+        "B.聚焦点的数目",
+        "C.彩色取样框",
+        "D.灰阶数",
+        "E.所需观察声像图的深度"
+      ],
+      "analysis": "帧频是指每秒显示图像的帧数（幅数），它与脉冲重复频率(PRF)、所需观察声像图的深度、多点聚焦的数目、彩色多普勒取样框的大小等因素有关，而与灰阶数无关。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "无血流时出现彩色多普勒信号的情况是",
+      "options": [
+        "A.频谱滤波设置过高",
+        "B.多普勒增益过低",
+        "C.闪烁伪像",
+        "D.声速失真伪像",
+        "E.入射角度过大"
+      ],
+      "analysis": "低频运动的多普勒信号，例如呼吸、心脏搏动、腹肌收缩运动等，可在血流的彩色成像图上闪烁出现不规则的彩色信号。屏住呼吸可防止彩色信号闪烁伪像。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "简化的伯努利方程(Bernoulli)为",
+      "options": [
+        "A.△P=2V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' style='max-width:98%; width:auto;'>min",
+        "B.△P=4V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' style='max-width:98%; width:auto;'>min",
+        "C.△P=4V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' style='max-width:98%; width:auto;'>max",
+        "D.△P=2V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' style='max-width:98%; width:auto;'>max",
+        "E.△P=4V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_超声波医学/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "简化伯努利方程为△P=4Vmax，式中△P即压差(PG)，V为频移的峰值速度(Vp)。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "能够减少声束远场扩散现象的方法是",
+      "options": [
+        "A.缩短波长",
+        "B.增高深度增益补偿",
+        "C.声束聚焦",
+        "D.增加发射频率",
+        "E.降低发射频率"
+      ],
+      "analysis": "频率越高、半径越大、扩散角越小，指向性越好。远场横断面上的能量分布比较均匀。在超声装置中，一般都采用聚焦探头或聚焦技术来提高分辨力。",
+      "answer": "C"
+    }
+  ]
+}

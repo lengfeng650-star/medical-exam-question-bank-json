@@ -1,0 +1,74 @@
+{
+  "id": "113",
+  "title": "三十八、喉镜及其临床应用",
+  "total": 5,
+  "chapter_total": 25,
+  "actual_total": 25,
+  "questions": [
+    {
+      "index": 1,
+      "title": "观察图中两种喉罩，请问有关喉罩LMA的尺寸规格，下列哪项正确  (    )\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/MZ-2981.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/MZ-2981.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.和气管导管相比，规格相同",
+        "B.由于规格较少，故只适用于成人",
+        "C.有28F、30F、32F、34F、36F",
+        "D.有1号、2号、2.5号、3号和4号",
+        "E.以上全错"
+      ],
+      "analysis": "喉罩（LMA）的尺寸规格通常以号码表示，适用于不同年龄和体重的患者。标准LMA Classic的尺寸包括1号、1.5号、2号、2.5号、3号、4号、5号等，对应从婴儿到成人的体重范围。选项A错误，因为喉罩和气管导管的规格体系不同，气管导管常用内径（毫米）或French尺寸表示。选项B错误，喉罩规格多样，不仅适用于成人，也适用于儿童。选项C错误，28F、30F等French尺寸是气管导管的常见规格，并非喉罩所用。选项D正确，列出了喉罩常见的部分尺寸号码，符合临床实际。因此，正确答案是D。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "喉罩LMA插入失败率为  (    )",
+      "options": [
+        "A.5%",
+        "B.4%",
+        "C.2%",
+        "D.3%",
+        "E.10%"
+      ],
+      "analysis": "喉罩（LMA）是一种声门上气道设备，常用于麻醉和急救中管理气道。其插入失败率受操作者经验、患者解剖特点（如张口度、咽部结构）及LMA类型等因素影响。根据多项临床研究数据，在成人择期手术中，经验丰富的麻醉医师首次插入经典LMA的失败率约为1%-5%，其中5%常被视为一个保守且具有代表性的上限值。初学者或存在困难气道的患者中失败率可能更高，但总体而言，LMA因其设计简单、操作便捷，成功率保持在较高水平。因此，本题选项中5%符合一般临床实践中的常见统计数据。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "关于LMA的适应征，下列正确的是  (    )",
+      "options": [
+        "A.诊断性喉、支气管镜检查术",
+        "B.声带活检术",
+        "C.甲状腺手术",
+        "D.经皮气管切开",
+        "E.上述全部"
+      ],
+      "analysis": "喉罩（LMA）的适应证广泛。A项正确，诊断性喉、支气管镜检查术中，LMA可提供有效通气，同时便于器械通过。B项正确，部分声带活检术可通过LMA进行，尤其对于无需精确声门暴露的操作。C项正确，甲状腺手术中，使用LMA可避免气管插管对喉返神经的潜在损伤风险。D项正确，经皮气管切开时，使用LMA维持通气，可以为手术操作留出空间，且不影响手术区域。因此，所有选项均为LMA的适应证，正确答案是E。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "LMA应用最多的场合是  (    )",
+      "options": [
+        "A.气管内插管困难",
+        "B.老年人",
+        "C.儿童",
+        "D.孕妇",
+        "E.上述均是"
+      ],
+      "analysis": "LMA（喉罩气道）是一种声门上气道装置，主要用于维持气道通畅。在气管内插管困难的情况下，LMA的应用最为广泛，因为它放置简便、对患者刺激小，且能有效保障通气。与直接喉镜插管相比，LMA无需暴露声门，适用于多种困难气道场景，如颈椎不稳定、张口受限等。虽然LMA在儿童、老年人及孕妇中也有应用，但这些并非其最主要的适用场合。因此，本题正确答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "一般情况下，LMA的通气密封压是  (    )",
+      "options": [
+        "A.5～15cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0",
+        "B.35～45cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0",
+        "C.45～50cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0",
+        "D.25～35cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0",
+        "E.15～20cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>0"
+      ],
+      "analysis": "喉罩气道（LMA）的通气密封压是指在正压通气时维持气道密封所需的最小压力，常用于评估LMA放置是否到位及通气有效性。一般情况下，经典LMA（如LMA-Classic）的密封压典型范围为15～20 cmH₂O，该压力下能有效实施通气且避免明显漏气。选项A压力过低，易导致密封不足；选项B和C压力过高，更接近气管导管套囊压力；选项D可能适用于部分特殊设计的LMA（如ProSeal型），但非一般情况下的标准值。因此，根据常规临床实践，正确答案为E（15～20 cmH₂O）。",
+      "answer": "E"
+    }
+  ]
+}

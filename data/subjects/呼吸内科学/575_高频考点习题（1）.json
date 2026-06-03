@@ -1,0 +1,74 @@
+{
+  "id": "575",
+  "title": "高频考点习题（1）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "肺泡通气量下降可引起下列哪种情况(   )",
+      "options": [
+        "A.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>上升，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>下降",
+        "B.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>下降，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>下降",
+        "C.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>下降，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>不变",
+        "D.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>上升，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>上升",
+        "E.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>下降，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>上升"
+      ],
+      "analysis": "肺泡通气量下降时，进入肺泡进行气体交换的新鲜空气减少。氧气供应不足导致肺泡氧分压降低，进而使动脉血氧分压（PaO₂）下降；同时，二氧化碳排出受阻而在体内潴留，引起动脉血二氧化碳分压（PaCO₂）升高。因此，肺泡通气量下降典型表现为PaO₂降低和PaCO₂升高，对应选项E。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "女性，75岁。慢性咳喘20余年，近3年伴有双下肢水肿，5天来咳喘加重，应用抗生素、利尿剂，效果不著，1天来失眠、烦躁。血气分析：pH7.35，PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>55mmHg，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_呼吸内科/images/2.jpg' style='max-width:98%; width:auto;'>74mmHg，AB42mmol/L，血氯80mmol/L。该患者可能的诊断为",
+      "options": [
+        "A.代谢性酸中毒失代偿",
+        "B.呼吸性酸中毒失代偿",
+        "C.呼吸性酸中毒伴代谢性酸中毒",
+        "D.呼吸性酸中毒伴代谢性碱中毒",
+        "E.呼吸性酸中毒代偿"
+      ],
+      "analysis": "根据临床资料，提示可能存在肺心病，血气结果诊断Ⅱ型呼吸衰竭，存在有高碳酸血症，虽pH在7.35，但AB值高达42mmol/L并有低血氯，均可能与利尿剂应用有关，造成低氯性碱中毒，而使pH值仍在正常低限。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "女性，78岁。慢性支气管炎30余年。咳嗽咳痰伴高热3天来诊，痰呈砖红色、胶冻状。查体：右下肺叩诊浊音，可闻及支气管呼吸音及湿啰音。胸片示右下肺大片实变影。诊断为右下肺炎。最可能的病原体是",
+      "options": [
+        "A.肺炎链球菌",
+        "B.肺炎克雷伯杆菌",
+        "C.支原体",
+        "D.军团菌",
+        "E.白色念珠菌"
+      ],
+      "analysis": "患者老年女性，有慢性支气管炎病史，出现高热、咳嗽咳痰，痰呈砖红色、胶冻状，这是肺炎克雷伯杆菌肺炎的典型痰液表现。查体右下肺叩诊浊音，闻及支气管呼吸音及湿啰音，胸片示右下肺大片实变影，符合大叶性肺炎特征。肺炎克雷伯杆菌常见于老年、慢性基础病患者，易导致肺组织坏死和脓肿形成。其他病原体中，肺炎链球菌肺炎痰液多为铁锈色；支原体肺炎痰液少且为白色黏液；军团菌肺炎痰液不典型，常伴多系统症状；白色念珠菌肺炎多见于免疫抑制者，痰液为白色。因此，结合病史、症状及影像学，最可能病原体为肺炎克雷伯杆菌。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "女性，50岁。发热咳嗽、咳痰3周，近1周来咳大量脓性臭痰，量约300ml/d。体检：T40℃，右下肺叩诊呈浊音，可闻及湿啰音，杵状指(+)。应考虑的诊断为(   )",
+      "options": [
+        "A.支气管炎",
+        "B.肺炎球菌肺炎",
+        "C.急性肺脓肿",
+        "D.葡萄球菌肺炎",
+        "E.克雷伯杆菌肺炎"
+      ],
+      "analysis": "肺脓肿临床特征为高热、咳嗽、咳大量浓臭痰。脓肿周围有大量炎症时，叩诊呈浊音或实音，听诊呼吸音减低，有时可闻及湿啰音，如空洞大，叩诊可出现鼓音或听诊闻及空瓮性呼吸音。转为慢性时，可出现杵状指。单纯肺炎多无杵状指表现。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "鼻导管吸氧患者，吸入氧流量3L/min时，氧浓度约为",
+      "options": [
+        "A.21%",
+        "B.25%",
+        "C.29%",
+        "D.33%",
+        "E.38%"
+      ],
+      "analysis": "鼻导管吸氧时，吸入氧浓度（FiO₂）常用经验公式估算：FiO₂ = 21% + 4% × 氧流量（L/min）。其中21%为空气中氧浓度，4%表示每增加1L/min氧流量大致提升的氧浓度。代入氧流量3L/min，计算得FiO₂ = 21% + 4% × 3 = 21% + 12% = 33%。因此，氧浓度约为33%。该公式适用于氧流量1-6L/min的情况，但实际浓度可能因患者呼吸深度、频率等个体差异而略有波动。",
+      "answer": "D"
+    }
+  ]
+}

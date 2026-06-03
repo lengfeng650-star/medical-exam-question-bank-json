@@ -1,0 +1,74 @@
+{
+  "id": "266",
+  "title": "口腔修复科（单选题15）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "全口义齿人工牙排列时，有平衡<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>的原因是",
+      "options": [
+        "A.增强义齿的稳定性",
+        "B.发音清楚",
+        "C.增强美感",
+        "D.提高接触面积",
+        "E.纠正不良习惯"
+      ],
+      "analysis": "前伸时全口义齿有三点或更多多点接触，使义齿稳定不移动。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "与前伸<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>平衡有关的主要因素哪项不对",
+      "options": [
+        "A.切道斜度",
+        "B.补偿曲度",
+        "C.开口度",
+        "D.牙尖功能面斜度",
+        "E.髁导斜度"
+      ],
+      "analysis": "前伸平衡与髁导斜度、切导斜度、牙尖斜度、补偿曲线曲度和定位平面斜度五个因素有关。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "全口义齿初戴时，产生疼痛的原因不包括",
+      "options": [
+        "A.组织面有小瘤",
+        "B.颌位关系不正确",
+        "C.个别牙有早接触",
+        "D.印模、模型不准",
+        "E.选用的人工牙为瓷牙"
+      ],
+      "analysis": "组织面局部问题在牙槽嵴上有骨尖、骨棱的部位；上颌隆突、上颌结节的颊侧；下颌舌隆突等骨质隆起处；有组织倒凹的区域；下颌舌骨嵴覆盖黏膜较薄的区域等，受力后容易造成组织压伤，义齿在戴上或取下时，义齿基托边缘常造成倒凹区黏膜的擦伤。由于取印模时压力不均匀或模型有破损，常可刮伤组织。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "全口义齿初戴，侧方<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_口腔正畸科/images/yahe.jpg' style='max-width:98%; width:auto;'>选磨，通常应调整",
+      "options": [
+        "A.上尖牙",
+        "B.上前牙",
+        "C.下尖牙",
+        "D.下前牙",
+        "E.上后牙"
+      ],
+      "analysis": "侧方选磨时要特别注意上、下尖牙的干扰，妨碍侧方运动的进行。选磨部位为下尖牙的唇斜面或上尖牙的舌斜面，通常以选磨下尖牙为主，选磨上尖牙时不可选磨过多而使尖牙短于上切牙。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "全口义齿初戴，义齿唇颊侧边缘应是",
+      "options": [
+        "A.越厚越好，固位力强",
+        "B.越薄越好，舒适轻巧",
+        "C.让开唇、颊系带处",
+        "D.半圆形略越过唇颊沟",
+        "E.圆形离开唇颊沟"
+      ],
+      "analysis": "全口义齿初戴时，要特别注意唇、颊系带处，观察边缘切迹是否让开，有无妨碍系带活动情况，如有，要用柱形石磨改。",
+      "answer": "C"
+    }
+  ]
+}

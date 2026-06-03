@@ -1,0 +1,74 @@
+{
+  "id": "61",
+  "title": "核医学仪器",
+  "total": 5,
+  "chapter_total": 57,
+  "actual_total": 57,
+  "questions": [
+    {
+      "index": 1,
+      "title": "医用核素活度计探测射线的依据是（　　）。",
+      "options": [
+        "A.康普顿散射",
+        "B.电离作用",
+        "C.感光效应",
+        "D.荧光现象",
+        "E.光电效应"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "光电峰的FWHM与射线能量之比的百分数表示（　　）。",
+      "options": [
+        "A.闪烁探测器的能量线性",
+        "B.闪烁探测器的计数率特性",
+        "C.闪烁探测器的探测效率",
+        "D.闪烁探测器的能量分辨率",
+        "E.闪烁探测器的空间分辨率"
+      ],
+      "analysis": "属于基本理论",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "关于PET的电子准直，其正确说法包括：（　　）。",
+      "options": [
+        "A.电子准直不使用吸收材料，探测效率较低",
+        "B.由于正电子的射程很短，电子准直的探测效率低",
+        "C.利用时间符合确定湮灭反应的空间位置",
+        "D.电子准直将正电子核素发射的正电子准直，使探测器能探溅到正电子",
+        "E.电子准直可以使向各个方向辐射的光子改变方向，并将其按角度分组"
+      ],
+      "analysis": "电子准直不是通过吸收射线起作用，因而探测效率高。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "接受<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB131.jpg' style='max-width:98%; width:auto;'>I治疗的患者，出院时允许的最大活度为（　　）。",
+      "options": [
+        "A.400MBq",
+        "B.100MBq",
+        "C.300MBq",
+        "D.200MBq",
+        "E.500MBq"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "核医学计算机增加的软件部分没有（　　）。",
+      "options": [
+        "A.图像重建软件",
+        "B.采集软件",
+        "C.校准和质量控制软件",
+        "D.图像处理软件",
+        "E.数模转换软件"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "E"
+    }
+  ]
+}

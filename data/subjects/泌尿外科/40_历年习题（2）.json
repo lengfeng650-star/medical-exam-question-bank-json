@@ -1,0 +1,74 @@
+{
+  "id": "40",
+  "title": "历年习题（2）",
+  "total": 5,
+  "chapter_total": 82,
+  "actual_total": 82,
+  "questions": [
+    {
+      "index": 1,
+      "title": "尿细菌培养菌落计数每毫升尿在多少个以上提示尿路感染  (    )",
+      "options": [
+        "A.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~2.jpg' style='max-width:98%; width:auto;'>以上",
+        "B.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~3.jpg' style='max-width:98%; width:auto;'>以上",
+        "C.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~5.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~5.jpg' style='max-width:98%; width:auto;'>以上",
+        "D.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~7.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~7.jpg' style='max-width:98%; width:auto;'>以上",
+        "E.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_泌尿外科/images/~9.jpg' style='max-width:98%; width:auto;'>以上"
+      ],
+      "analysis": "清洁中段尿培养结果，若菌落数＞10/ml，提示为尿路感染。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "初始血尿提示病变部位多在  (    )",
+      "options": [
+        "A.输尿管上段",
+        "B.后尿道及膀胱顶部",
+        "C.尿道及膀胱颈部",
+        "D.肾脏",
+        "E.输尿管下段"
+      ],
+      "analysis": "排尿开始时尿内有血，以后逐渐转清。病变多在尿道或膀胱颈。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "终末血尿提示病变部位多在  (    )",
+      "options": [
+        "A.后尿道、膀胱颈部及膀胱三角区",
+        "B.输尿管上段",
+        "C.肾脏",
+        "D.膀胱",
+        "E.输尿管下段"
+      ],
+      "analysis": "排尿终了时尿内有血或血色加深。病变多在膀胱三角区、膀胱颈或后尿道，故本题答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "关于多囊肾的病因及病理，下列哪项是错误的  (    )",
+      "options": [
+        "A.是一种遗传性疾病，有家庭史",
+        "B.其外观特征是肾布满大小不等含有浅黄色液体的囊肿",
+        "C.肾上管与集合管间连接不良，尿液排出受阻，形成肾小管潴留性囊肿",
+        "D.常伴有肝、脾和胰腺囊肿",
+        "E.常染色体隐性多囊肾多见，常于40岁左右出现症状"
+      ],
+      "analysis": "常染色体显性多囊肾多见，患者多在40岁开始出现症状，表现为腰痛或间歇性血尿。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "隐睾小儿肌注绒毛膜促性腺激素的方法为  (    )",
+      "options": [
+        "A.每周肌注2次，每次1000U，连续10周",
+        "B.每周肌注1次，每次1000U，连续5周",
+        "C.每周肌注2次，每次500U，连续5周",
+        "D.每周肌注2次，每次1000U，连续5周",
+        "E.每周肌注2次，每次2000U，连续2周"
+      ],
+      "analysis": "小儿隐睾肌注绒毛膜促性腺激素的方案为每周肌注2次，每次500U，连续5周。",
+      "answer": "C"
+    }
+  ]
+}

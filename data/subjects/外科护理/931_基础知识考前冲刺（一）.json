@@ -1,0 +1,74 @@
+{
+  "id": "931",
+  "title": "基础知识考前冲刺（一）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "世界卫生组织推荐的预防接种的4种疫苗是",
+      "options": [
+        "A.卡介苗、麻疹疫苗、风疹疫苗、脊髓灰质炎疫苗",
+        "B.麻疹疫苗、流感疫苗、天花疫苗、脊髓灰质炎疫苗",
+        "C.卡介苗、麻疹疫苗、百白破混合疫苗、脊髓灰质炎疫苗",
+        "D.卡介苗、麻疹疫苗、伤寒疫苗、霍乱疫苗",
+        "E.卡介苗、流感疫苗、白喉疫苗、脊髓灰质炎疫苗"
+      ],
+      "analysis": "卡介苗、麻疹疫苗、百白破混合疫苗、脊髓灰质炎疫苗是世界卫生组织推荐的预防接种的4种疫苗。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "阑尾的体表投影在",
+      "options": [
+        "A.脐与右髂前上棘连线中外1／3交界处",
+        "B.脐与右髂前上棘连线中内1／3交界处",
+        "C.脐与左髂前上棘连线中外1／3交界处",
+        "D.脐与左髂前上棘连线中内1／3交界处",
+        "E.左右髂前上棘中右1／3处"
+      ],
+      "analysis": "阑尾的体表投影,通常在脐与右髂前上棘连线的外、中1/3交点处 。故选A。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "引起高钾血症的最主要原因是",
+      "options": [
+        "A.急性酸中毒引起细胞内K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SBjia.jpg' style='max-width:98%; width:auto;'>释放至细胞外液",
+        "B.血管内溶血使K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SBjia.jpg' style='max-width:98%; width:auto;'>从细胞内释放至血浆",
+        "C.缺氧时细胞K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SBjia.jpg' style='max-width:98%; width:auto;'>释放至细胞外液",
+        "D.肾脏排钾减少",
+        "E.大量使用保钾性利尿剂"
+      ],
+      "analysis": "因为肾脏是机体排钾的最主要器官，其基本的排钾过程包括肾小球的滤过和远曲小管集合管的分泌，因此肾脏有较强的排钾功能，所以在肾功能良好的情况下不容易发生高钾血症，只有当肾脏排钾减少时，才容易发生高钾血症。如肾小球滤过率明显下降，或远曲小管、集合管泌K功能障碍时均可使肾脏排K减少，导致钾在体内潴留，故肾脏排钾减少是引起高钾血症的最主要原因。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "室性期前收缩心电图的特征不包括",
+      "options": [
+        "A.提前出现的QRS波群",
+        "B.宽大畸形的QRS波群",
+        "C.不完全代偿间歇",
+        "D.QRS波群前无P波",
+        "E.完全代偿间歇"
+      ],
+      "analysis": "室性期前收缩心电图表现：①提前出现的QRS波群，时限超过0.12秒，宽大畸形，其前无P波；②ST-T与主波方向相反；③代偿间歇完全。故此题正确的选项为C。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "心源性哮喘与支气管哮喘不同点在于",
+      "options": [
+        "A.慢性、阵发性、季节性发作史",
+        "B.呼气性呼吸困难",
+        "C.肺部听诊哮鸣音",
+        "D.心脏无特殊体征",
+        "E.咳粉红色泡沫样痰"
+      ],
+      "analysis": "心源性哮喘常见于左心衰竭，多有心脏病史，阵发性咳嗽，常咳出粉红色泡沫痰。",
+      "answer": "E"
+    }
+  ]
+}

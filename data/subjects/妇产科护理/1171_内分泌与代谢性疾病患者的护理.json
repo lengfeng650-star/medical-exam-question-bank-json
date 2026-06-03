@@ -1,0 +1,74 @@
+{
+  "id": "1171",
+  "title": "内分泌与代谢性疾病患者的护理",
+  "total": 5,
+  "chapter_total": 88,
+  "actual_total": 88,
+  "questions": [
+    {
+      "index": 1,
+      "title": "诊断糖尿病的化验最有价值的是",
+      "options": [
+        "A.血脂测定",
+        "B.空腹血糖尿糖测定",
+        "C.餐后2小时血糖",
+        "D.糖化血红蛋白",
+        "E.葡萄糖耐量试验"
+      ],
+      "analysis": "空腹及餐后2小时血糖升高是诊断糖尿病的主要依据，是判断糖尿病病情和控制情况的主要指标。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "对可疑糖尿病患者最有诊断价值的检查是",
+      "options": [
+        "A.口服葡萄糖耐量试验",
+        "B.尿糖定性试验",
+        "C.胰岛素抗体测验",
+        "D.尿糖定量试验",
+        "E.空腹血糖测定"
+      ],
+      "analysis": "口服葡萄糖耐量试验（OGTT），适用于血糖高于正常范围而又未达到诊断糖尿病标准者，OGTT在无任何热量摄入8小时后，清晨空腹进行，成人口服75g葡萄糖，溶于水，5～10分钟饮完，2小时后测静脉血浆葡萄糖，注意OGTT受试者不喝茶及咖啡，不吸烟，不做剧烈运动，以免影响测定的准确性。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "可鉴别甲亢与单纯性甲状腺肿的检查是",
+      "options": [
+        "A.甲状腺摄<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB131.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/SB131.jpg' style='max-width:98%; width:auto;'>Ⅰ率",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(妇产科护理)/images/XB3.jpg' style='max-width:98%; width:auto;'>抑制试验",
+        "C.甲状腺自身抗体测定",
+        "D.血清甲状腺素测定",
+        "E.促甲状腺素测定"
+      ],
+      "analysis": "T抑制试验是先测基础摄Ⅰ率，后口服一定剂量T再做摄Ⅰ率，甲亢时不受抑制，而单纯性甲状腺肿时受抑制。此试验可作为甲亢与单纯性甲状腺肿的鉴别。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "不可能出现库欣综合征的是",
+      "options": [
+        "A.肝癌",
+        "B.肺癌",
+        "C.甲状腺髓样癌",
+        "D.胸腺癌",
+        "E.胰腺癌"
+      ],
+      "analysis": "库欣综合征的异位肾上腺皮质增多，系垂体以外肿瘤分泌大量ACTH（促肾上腺皮质分泌激素）刺激肾上腺皮质增生，分泌过量的皮质醇，最常见的是肺癌（约占50%），其次是胸腺癌、胰腺癌（各约占10%）和甲状腺髓样癌等。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "皮质醇增多症，血游皮质醇升高特点是",
+      "options": [
+        "A.早晨高于正常，晚上不显著低于早晨",
+        "B.早晨低于正常，晚上高于早晨",
+        "C.早晨低于正常，晚上不显著低于早晨",
+        "D.早晨低于正常，晚上高于正常",
+        "E.早晨高于正常，晚上高于早晨"
+      ],
+      "analysis": "血游离皮质醇升高特点为：血浆皮质醇水平增高且昼夜节律消失，早晨高于正常，晚上不显著低于早晨。",
+      "answer": "A"
+    }
+  ]
+}

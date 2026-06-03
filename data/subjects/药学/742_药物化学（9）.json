@@ -1,0 +1,74 @@
+{
+  "id": "742",
+  "title": "药物化学（9）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "含有羧基的药物一般对胃肠道有较大刺激，具有较大的极性，影响吸收。为了改变以上性质，可对含有羧基的药物进行哪种化学结构修饰",
+      "options": [
+        "A.酯化或酰胺化",
+        "B.使之成盐",
+        "C.酸化",
+        "D.碱化",
+        "E.烷基化"
+      ],
+      "analysis": "含有羟基的药物为了减少其胃肠道刺激，可对其进行酯化和酰胺化修饰。通过修饰可以降低药物的极性、解离度或酸碱性，增加药物的稳定性，减少药物的刺激性和改变药物的药代动力学性质等。所以答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "抗心律失常药按作用机制不包括",
+      "options": [
+        "A.钠通道阻滞剂",
+        "B.β受体阻滞剂",
+        "C.延长动作电位时程药",
+        "D.钙通道阻滞剂",
+        "E.钾通道阻滞剂"
+      ],
+      "analysis": "抗心律失常药按其药理作用机制分为四类：钠通道阻滞剂、β受体阻滞剂、延长动作电位时程的药物、钙通道阻滞剂。所以答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "磺胺甲<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/e.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/e.jpg' style='max-width:98%; width:auto;'>唑的作用机制为",
+      "options": [
+        "A.抑制二氢叶酸还原酶",
+        "B.抑制二氢叶酸合成酶",
+        "C.抑制四氢叶酸还原酶",
+        "D.抑制四氢叶酸合成酶",
+        "E.干扰细菌对叶酸的摄取"
+      ],
+      "analysis": "考查磺胺甲唑的作用机制。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "下列哪些性质与硝酸异山梨酯不符",
+      "options": [
+        "A.化学结构中有两个含氧五元环，两个硝酸酯基为反式",
+        "B.为强心药",
+        "C.在强热或撞击下会发生爆炸",
+        "D.在酸、碱溶液中易发生水解",
+        "E.持续作用时间很长"
+      ],
+      "analysis": "硝酸异山梨酯为血管扩张药，用于缓解和预防心绞痛，也用于充血性心力衰竭。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "如下结构是哪个药物\n\n<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ284_284_73_230.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ284_284_73_230.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/2.jpg' style='max-width:98%; width:auto;'>",
+        "B.维生素K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "C.维生素D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "D.维生素C",
+        "E.维生素B<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/6.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "结构为L(+)苏阿糖型2,3,4,5,6-五羟基-2-己烯酸-4-内酯，为维生素C。故正确答案为D.",
+      "answer": "D"
+    }
+  ]
+}

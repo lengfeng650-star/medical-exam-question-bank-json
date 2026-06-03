@@ -1,0 +1,74 @@
+{
+  "id": "277",
+  "title": "历年习题（2）",
+  "total": 5,
+  "chapter_total": 90,
+  "actual_total": 90,
+  "questions": [
+    {
+      "index": 1,
+      "title": "患者男，45岁，<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/30_73_7.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/30_73_7.jpg' style='max-width:98%; width:auto;'>残冠，铸造金属全冠修复粘固后修复体边缘龈组织易出血，其原因不可能是",
+      "options": [
+        "A.冠边缘过长",
+        "B.边缘抛光不良",
+        "C.龈组织过敏",
+        "D.修复体轴壁聚合度不良",
+        "E.嵌塞食物压迫"
+      ],
+      "analysis": "铸造金属全冠修复后边缘牙龈易出血，多因局部刺激或炎症所致。冠边缘过长（A）可直接刺激牙龈；边缘抛光不良（B）易积聚菌斑，引发牙龈炎；修复体轴壁聚合度不良（D）会影响适合性，导致食物嵌塞或边缘微渗漏，刺激牙龈；嵌塞食物压迫（E）可直接损伤牙龈组织。而龈组织过敏（C）通常表现为红肿、瘙痒等过敏反应，并非牙龈出血的常见原因，出血主要与机械刺激、感染或炎症有关，因此C选项不可能是导致出血的原因。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "三种可重复的基本颌位是",
+      "options": [
+        "A.姿势位，牙位，肌位",
+        "B.牙尖交错<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' style='max-width:98%; width:auto;'>，侧方接触位，息止颌位",
+        "C.牙尖交错位，后退接触位，姿势位",
+        "D.正中<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' style='max-width:98%; width:auto;'>位，前伸<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' style='max-width:98%; width:auto;'>位，侧方<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_口腔内科/images/牙合.jpg' style='max-width:98%; width:auto;'>位",
+        "E.牙尖交错位，前伸接触位，息止颌位"
+      ],
+      "analysis": "三种可重复的基本颌位是指下颌在生理状态下能够稳定重复的位置，包括牙尖交错位、后退接触位和姿势位。牙尖交错位是上下颌牙尖交错最广泛接触的位置，曾称正中颌位；后退接触位是下颌从牙尖交错位向后下轻微移动的位置，可重复且与韧带相关；姿势位是下颌在休息状态时的位置，上下牙列自然分开，存在息止颌间隙。这些颌位在口腔功能评估和修复治疗中至关重要。其他选项中，侧方接触位、前伸接触位等属于功能运动中的位置，并非基本颌位；A项中的“牙位”“肌位”非标准术语，因此C选项正确。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "12岁之后迁入饮水含氟量高的流行区，那他出现氟牙症的情况是",
+      "options": [
+        "A.双侧下颌尖牙，双尖牙和第二磨牙",
+        "B.双侧上颌第二磨牙",
+        "C.双侧下颌第二磨牙",
+        "D.双侧上颌尖牙，双尖牙和第二磨牙",
+        "E.以上都不是"
+      ],
+      "analysis": "氟牙症是由于在牙齿发育期（主要是牙冠形成阶段）摄入过量氟化物所致。恒牙牙冠形成多在儿童期完成，如上颌尖牙、双尖牙和第二磨牙的牙冠形成通常在4-8岁左右。12岁之后迁入高氟区时，这些牙齿的发育已经完成，不再受高氟影响，因此不会出现氟牙症。选项所列牙齿均属此类，故正确答案为“以上都不是”。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "最好发肿瘤的小唾液腺是",
+      "options": [
+        "A.唇腺",
+        "B.磨牙后腺",
+        "C.腭腺",
+        "D.舌腺",
+        "E.颊腺"
+      ],
+      "analysis": "小唾液腺肿瘤中，腭腺是最好发的部位。小唾液腺包括唇腺、磨牙后腺、腭腺、舌腺和颊腺等，分布广泛。据统计，腭腺肿瘤在小唾液腺肿瘤中占比最高，尤其是多形性腺瘤（良性肿瘤最常见）。这可能与腭腺的解剖特点有关：腭部黏膜下腺体密集，以黏液腺和浆液腺混合为主，局部易受慢性刺激或炎症影响。其他小唾液腺如唇腺、颊腺等也可发生肿瘤，但发病率相对较低。因此，临床评估小唾液腺肿瘤时，应优先考虑腭腺来源的可能性。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "全口义齿人工后牙的近远中总长度应等于该侧",
+      "options": [
+        "A.尖牙近中面至磨牙后垫1／2的距离",
+        "B.尖牙近中面至磨牙后垫前缘的距离",
+        "C.尖牙远中面至磨牙后垫1／3处的距离",
+        "D.尖牙近中面至磨牙后垫后缘的距离",
+        "E.尖牙远中面至磨牙后垫前缘的距离"
+      ],
+      "analysis": "全口义齿人工后牙的近远中总长度需基于明确的解剖标志确定。下颌尖牙的远中面是前牙与后牙的分界点，磨牙后垫前缘则是义齿后界的常用参考点。从尖牙远中面至磨牙后垫前缘的距离，恰好覆盖了下颌牙槽嵴的后牙承托区，确保后牙排列在理想区域内，既能提供足够的咀嚼功能，又能保持义齿的稳定性和舒适性。其他选项或起点错误（如从尖牙近中面开始），或终点不当（如至磨牙后垫后缘或1/2处），可能导致义齿过长或过短，影响固位和功能。因此，正确答案为E。",
+      "answer": "E"
+    }
+  ]
+}

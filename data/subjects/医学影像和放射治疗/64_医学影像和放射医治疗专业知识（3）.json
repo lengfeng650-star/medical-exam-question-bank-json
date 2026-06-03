@@ -1,0 +1,74 @@
+{
+  "id": "64",
+  "title": "医学影像和放射医治疗专业知识（3）",
+  "total": 5,
+  "chapter_total": 75,
+  "actual_total": 75,
+  "questions": [
+    {
+      "index": 1,
+      "title": "在儿童肿瘤的PET研究中,家长同意参与,但患儿表现出明显抗拒且哭闹不止。研究者应:",
+      "options": [
+        "A.无视患儿反应,只依家长意愿",
+        "B.用安慰或轻度镇静强行完成",
+        "C.推迟检查,并尽力取得患儿配合",
+        "D.用奖励引诱患儿配合",
+        "E.转为体外检测替代影像"
+      ],
+      "analysis": "儿童虽为限制行为能力人，但其意愿仍需被尊重，不可通过强制（A、B）或诱导（D）方式完成检查；体外检测（E）并非所有情况均适用，且需评估是否符合研究目的；正确做法为推迟检查，通过沟通、安抚等方式尽力取得患儿配合，故答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "我国现行标准规定,对体内有放射性物质的患者,儿童探视人员在探视期间所受的剂量不超过:",
+      "options": [
+        "A.5mSv",
+        "B.15mSv",
+        "C.20mSv",
+        "D.50mSv",
+        "E.1mSv"
+      ],
+      "analysis": "我国现行放射防护标准明确规定，体内有放射性物质的患者，其儿童探视人员在探视期间所受的辐射剂量需严格控制，上限为1mSv，以保护儿童（辐射敏感人群）免受过量辐射危害，故答案为E。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "核医学治疗常用的发射射线的核素是:",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB131.png' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB131.png' style='max-width:98%; width:auto;'>I、<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB211.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB211.gif' style='max-width:98%; width:auto;'>At",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB131.png' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB131.png' style='max-width:98%; width:auto;'>I、<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB212.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB212.gif' style='max-width:98%; width:auto;'>Bi",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB131.png' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB131.png' style='max-width:98%; width:auto;'>I、<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB32.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB32.gif' style='max-width:98%; width:auto;'>P",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB125.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB125.gif' style='max-width:98%; width:auto;'>I、<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB123.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB123.gif' style='max-width:98%; width:auto;'>I",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB131.png' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB131.png' style='max-width:98%; width:auto;'>I、<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' src='https://h5.img.zhukao.com.cn/L/T/L_T_医学影像和放射治疗/images/SB99m.gif' style='max-width:98%; width:auto;'>Tc"
+      ],
+      "analysis": "核医学治疗需选择能发射治疗性射线（如β射线）的核素：I可发射β射线，用于治疗甲状腺功能亢进、分化型甲状腺癌；P也可发射β射线，用于治疗血液系统疾病（如真性红细胞增多症）、骨转移瘤（C正确）；At、Bi（A、B）临床应用较少；I、I（D）主要发射γ射线，多用于显像；Tc（E）发射γ射线，为常用显像剂，非治疗核素，故答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "探头沿晶片矩阵Y轴进行方位转向形成二维图像,再沿Z轴进行立体仰角转向,最后形成三维图像,应用于下列哪项技术",
+      "options": [
+        "A.立体三维超声心动图",
+        "B.实时三维超声心动图",
+        "C.动态三维超声心动图",
+        "D.静态三维超声心动图",
+        "E.组织多普勒成像"
+      ],
+      "analysis": "实时三维超声心动图通过探头晶片矩阵沿Y轴（方位）扫描形成二维图像，再沿Z轴（仰角）立体转向，快速获取金字塔形三维图像数据库，可实时显示心脏结构动态变化（B正确）；立体三维（A）、动态三维（C）多为非实时重建；静态三维（D）需采集多幅二维图像后离线重建，无法实时显示；组织多普勒成像（E）用于评估心肌运动速度，非三维成像技术，故答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "检查乳腺肿物的彩色多普勒血流信号及血流流速,以下哪个探头最适用?",
+      "options": [
+        "A.3.5MHz凸阵探头",
+        "B.2.5MHz相控阵阵探头",
+        "C.3-3.5MHz线阵探头",
+        "D.3.5MHz扇扫探头",
+        "E.7-7.5MHz线阵探头"
+      ],
+      "analysis": "乳腺为浅表器官，需高频探头（7-10MHz）以提高图像分辨率，清晰显示肿物细节及血流信号；线阵探头扫描范围规则，适合浅表组织检查（E正确）；3.5MHz（A、D）、2.5MHz（B）、3-3.5MHz（C）均为低频探头，分辨率低，适合深部器官（如腹部、心脏）检查，无法满足乳腺肿物精细评估需求，故答案为E。",
+      "answer": "E"
+    }
+  ]
+}

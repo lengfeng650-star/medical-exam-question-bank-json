@@ -1,0 +1,74 @@
+{
+  "id": "108",
+  "title": "围手术期输血",
+  "total": 5,
+  "chapter_total": 14,
+  "actual_total": 14,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列不是大量快速输血引起出血倾向的原因的是",
+      "options": [
+        "A.体内凝血因子被稀释",
+        "B.凝血因子V、Ⅷ、Ⅸ的耗损",
+        "C.血小板减少",
+        "D.钙离子减少",
+        "E.酸碱平衡失调"
+      ],
+      "analysis": "与大量快速输血有关的并发症有：循环超负荷、出血倾向、酸碱平衡失调。而引起出血倾向的原因有：体内凝血因子被稀释、凝血因子V、Ⅷ、Ⅸ的耗损、血小板减少和钙离子减少。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "静脉快速输入1000ml生理盐水，血浆渗透压将",
+      "options": [
+        "A.降低",
+        "B.升高",
+        "C.不变",
+        "D.先升高后降低",
+        "E.先降低后升高"
+      ],
+      "analysis": "生理盐水为等渗。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "低渗性缺水时，体液的容量改变为",
+      "options": [
+        "A.细胞外液正常，细胞内液减少",
+        "B.细胞外液减少，细胞内液正常",
+        "C.细胞外液显著减少，细胞内液轻度减少",
+        "D.细胞外液轻度减少，细胞内液显著减少",
+        "E.细胞内外液按比例减少"
+      ],
+      "analysis": "缺钠以后，细胞外液渗透压低。水分一方面转入细胞内引起细胞水肿，同时由于渗透压感受器的反射，神经垂体抗利尿激素减少，从而减弱了肾小管对水的回吸收。“水分从尿中排出，细胞外液减少，血容量随之下降。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "严重低渗性缺水补液治疗应首选",
+      "options": [
+        "A.5%葡萄糖溶液",
+        "B.5%高渗盐水溶液",
+        "C.生理盐水",
+        "D.10%葡萄糖溶液",
+        "E.10%氯化钠溶液"
+      ],
+      "analysis": "高渗盐水是重度低渗性缺水补液治疗的首选。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "为使血浆pH保持在正常的范围，HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_小儿外科/images/zz-3.png' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_小儿外科/images/zz-3.png' style='max-width:98%; width:auto;'>/H<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_小儿外科/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_小儿外科/images/3.jpg' style='max-width:98%; width:auto;'>CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_小儿外科/images/3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_小儿外科/images/3.jpg' style='max-width:98%; width:auto;'>应保持在",
+      "options": [
+        "A.10：1",
+        "B.15：1",
+        "C.20：1",
+        "D.25：1",
+        "E.30：1"
+      ],
+      "analysis": "HCO/HCO=20：1时，血浆的pH为7.40。它们能中和强酸或强碱。如体内产酸增多，则HCO结合H，中和酸；如体内碱增多，碳酸就以H去中和碱，以免血液的酸碱度发生急剧变化。机体正常的生理活动和代谢需要一个酸碱度适宜的体液环境。其中HCO/HCO最为重要，只要HCO/HCO保持在20：1，无论HCO及HCO的绝对值高低，血浆的pH仍然能保持在正常水平7.40。",
+      "answer": "C"
+    }
+  ]
+}

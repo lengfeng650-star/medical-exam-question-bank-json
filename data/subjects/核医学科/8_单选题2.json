@@ -1,0 +1,74 @@
+{
+  "id": "8",
+  "title": "单选题2",
+  "total": 5,
+  "chapter_total": 91,
+  "actual_total": 91,
+  "questions": [
+    {
+      "index": 1,
+      "title": "1居里(Ci)等于每1秒内发生核衰变次数为",
+      "options": [
+        "A.3.7×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~9.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~9.jpg' style='max-width:98%; width:auto;'>次",
+        "B.3.7×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~3.jpg' style='max-width:98%; width:auto;'>次",
+        "C.100次",
+        "D.3.7×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~6.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~6.jpg' style='max-width:98%; width:auto;'>次",
+        "E.3.7×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~10.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~10.jpg' style='max-width:98%; width:auto;'>次"
+      ],
+      "analysis": "放射性活度的旧单位是居里(Ci)，1居里表示1秒内发生3.7×10次核衰变。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "肾动态显像显像剂<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~99m.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_核医学科/images/~99m.jpg' style='max-width:98%; width:auto;'>Tc-DTPA",
+      "options": [
+        "A.由肾小球滤过再由肾小管上皮细胞重吸收",
+        "B.被肾小管上皮细胞吸收然后分泌到肾小管腔内",
+        "C.进入肾实质后较长一段时间停留在肾内",
+        "D.被肾小管上皮细胞吸收并暂时固定在细胞内",
+        "E.大部分经肾小球滤过并很快随尿排出"
+      ],
+      "analysis": "Tc-DTPA大部分通过肾小球滤过而直接排出，因此可用来进行肾动态显像。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "下列哪种说法是错误的",
+      "options": [
+        "A.当静脉注射某些受损红细胞后，可被肝脏微血管拦截而使肝脏显影",
+        "B.放射性药物可通过离子交换等作用吸附于特定组织中",
+        "C.放射性药物经一定途径排泄，从而可对排泄系统显影",
+        "D.放射性药物由于浓度梯度扩散进入细胞，分布于组织中，此为简单扩散",
+        "E.将放射性药物引入某一通道或当它通过某一通道时，可使这些通道静态或动态地显影"
+      ],
+      "analysis": "当静脉注射某些受损红细胞后，可被脾脏微血管拦截而使脾脏显影。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "关于肾单位，以下哪项是不正确的",
+      "options": [
+        "A.表浅肾单位在调节排出尿的渗透浓度和尿量中起主要作用",
+        "B.成人双肾共有170万～240万个肾单位",
+        "C.老年人肾单位减少",
+        "D.肾单位分为表浅肾单位和髓旁肾单位",
+        "E.肾单位由肾小体、近曲小管、髓袢和远曲小管组成"
+      ],
+      "analysis": "表浅肾单位主要与保留水和电解质有关，髓旁肾单位在调节排出尿的渗透浓度和尿量中起主要作用。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "肾静态显像瘢痕征的特点，以下哪种说法不正确",
+      "options": [
+        "A.X线及超声检查也可检查出",
+        "B.表明肾实质已受累",
+        "C.局部放射性减低，多发生在肾上、下极近边缘处",
+        "D.作为急性肾盂肾炎的诊断参考标准",
+        "E.有时仅为局部血流减少"
+      ],
+      "analysis": "肾静态显像瘢痕征表现为局部放射性减低，多发生在肾上、下极近边缘处。它有时仅为局部血流减少，X线及超声检查皆不能发现。肾静态显像出现瘢痕征表明肾实质已受累，可作为急性肾盂肾炎的诊断参考标准；结合GFR和ERPF测定，还可以提供受损的程度等重要信息。",
+      "answer": "A"
+    }
+  ]
+}

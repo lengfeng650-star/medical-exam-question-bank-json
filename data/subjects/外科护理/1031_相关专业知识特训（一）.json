@@ -1,0 +1,74 @@
+{
+  "id": "1031",
+  "title": "相关专业知识特训（一）",
+  "total": 5,
+  "chapter_total": 98,
+  "actual_total": 98,
+  "questions": [
+    {
+      "index": 1,
+      "title": "蚤类主要传播的疾病是",
+      "options": [
+        "A.疟疾",
+        "B.霍乱",
+        "C.麻疹",
+        "D.鼠疫",
+        "E.布鲁斯菌病"
+      ],
+      "analysis": "蚤主要通过生物性方式传播疾病。最主要的是鼠疫，其次是鼠型斑疹伤寒（地方性斑疹伤寒）；还能传播犬复孔绦虫、缩小膜壳绦虫和微小膜壳绦虫病。动物和人之间鼠疫的传播主要以鼠蚤为媒介。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "下列属于低度危险性物品的是(   )",
+      "options": [
+        "A.手术器械和用品",
+        "B.毛巾、便器",
+        "C.腹腔镜",
+        "D.呼吸机管道",
+        "E.气管镜"
+      ],
+      "analysis": "低危险性物品与完整皮肤接触而不与黏膜接触的器材，如听诊器、血压计袖带等；病床围栏、床面以及床头柜、被褥；墙面、地面；痰盂(杯)和便器等。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "女性，65岁。因肺癌住院治疗，使用头孢噻肟钠和利巴韦林抗感染，第5天出现发热(39℃)、腹痛、腹泻。大便培养可见大量白色念珠菌。白色念珠菌属于",
+      "options": [
+        "A.细菌",
+        "B.放线菌",
+        "C.真菌",
+        "D.支原体",
+        "E.螺旋体"
+      ],
+      "analysis": "常见的真菌感染是白色念珠菌、热带念珠菌和曲霉菌。念珠菌感染多发生在长期应用广谱抗生素或免疫力低下病人身上，常导致深部感染。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "管理的职能不包括（　　）。",
+      "options": [
+        "A.计划职能",
+        "B.组织职能",
+        "C.指挥职能",
+        "D.控制职能",
+        "E.经济职能"
+      ],
+      "analysis": "法国人法约尔对组织管理进行了系统的、独创的研究，他提出管理活动包含五种职能：计划、组织、指挥、协调、控制。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "病房空气培养细菌总数的卫生学标准为(   )",
+      "options": [
+        "A.≤20cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "B.≤50cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "C.≤100cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "D.≤200cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "E.≤500cfu/m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管护师(外科护理)/images/SB3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "Ⅲ类环境的空气消毒：这类环境包括儿科病房、妇产科检查室、注射室、换药室、治疗室、供应室清洁区、急诊室、化验室、各类普通病室和房间，这类环境要求空气中的细菌总数≤500cfu/m。",
+      "answer": "E"
+    }
+  ]
+}

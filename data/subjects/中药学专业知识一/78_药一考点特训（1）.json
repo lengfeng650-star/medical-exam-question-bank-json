@@ -1,0 +1,74 @@
+{
+  "id": "78",
+  "title": "药一考点特训（1）",
+  "total": 5,
+  "chapter_total": 120,
+  "actual_total": 120,
+  "questions": [
+    {
+      "index": 1,
+      "title": "具缓泻而不伤气，逐瘀而不败正之功，用于年老、体弱及久病患者的大黄炮制品种是（   ）",
+      "options": [
+        "A.酒大黄",
+        "B.熟大黄",
+        "C.大黄炭",
+        "D.醋大黄",
+        "E.清宁片"
+      ],
+      "analysis": "清宁片泻下作用缓和，具缓泻而不伤气，逐瘀而不败正之功。用于饮食停滞，口燥舌干，大便秘结之年老、体弱者及久病患者，可单用。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "辛夷来源于(    )。",
+      "options": [
+        "A.豆科",
+        "B.菊科",
+        "C.唇形科",
+        "D.木兰科",
+        "E.茄科"
+      ],
+      "analysis": "本题考查要点是'常用花类中药--辛夷'。辛夷为木兰科植物望春花、玉兰、武当玉兰的干燥花蕾。因此，本题的正确答案为D。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "Gibb's反应呈现阳性时通常呈的颜色是（   ）",
+      "options": [
+        "A.蓝色",
+        "B.红色",
+        "C.黄色",
+        "D.绿色",
+        "E.紫色"
+      ],
+      "analysis": "Gibb's反应出现蓝色。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "图中，原植物属于豆科的药材是（   ）",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_44.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_44.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_45.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_45.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_46.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_46.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_47.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_47.jpg' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_48.jpg' src='https://h5.img.zhukao.com.cn/Y/全国/Y_全国_执业药师中药（中药学专业知识一）/images/ZYX_20160419_48.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "图中药物为豆科药材鸡血藤。鉴别要点为皮部内侧有树脂状分泌物，红褐色或黑棕色，与木部相间排列呈偏心性的半圆形环。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "软胶囊的囊壳是由明胶、增塑剂、水三者所构成的，其干明胶：干增塑剂：水的重量比例通常是（   ）",
+      "options": [
+        "A.1：(0.4～0.6)：1",
+        "B.1：(0.6～0.8)：1",
+        "C.1：(0.1～0.3)：1",
+        "D.1：(0.8～1.0)：1",
+        "E.1：(0.2～0.4)：1"
+      ],
+      "analysis": "常用甘油、山梨醇等，增塑剂用量过高则囊壁过软，用量过低则囊壁过硬，通常其与明胶、水三者的重量比是干明胶：增塑剂：水=1：(0.4～0.6)：1。",
+      "answer": "A"
+    }
+  ]
+}

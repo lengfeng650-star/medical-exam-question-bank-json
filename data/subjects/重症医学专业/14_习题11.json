@@ -1,0 +1,74 @@
+{
+  "id": "14",
+  "title": "习题11",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "重症晚发性医院获得性肺炎抗生素的经验性治疗不正确的是",
+      "options": [
+        "A.哌拉西林／三唑巴坦静脉滴注+环丙沙星静脉滴注",
+        "B.头孢他啶静脉滴注+环丙沙星静脉滴注",
+        "C.氨曲南静脉滴注+环丙沙星静脉滴注",
+        "D.美罗培南静脉滴注+万古霉素静脉滴注",
+        "E.头孢呋辛静脉滴注+复方新诺明口服"
+      ],
+      "analysis": "重症晚发性医院获得性肺炎病原菌主要以高耐药的金黄色葡萄球菌和革兰阴性杆菌包括铜绿假单胞菌、肠杆菌等。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "以消毒吸管经气管导管吸取分泌物行细菌定量培养，符合呼吸机相关性肺炎(VAP)病原学诊断标准的分离细菌浓度（cfu/ml）≥",
+      "options": [
+        "A.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB3.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB3.jpg' style='max-width:98%; width:auto;'>",
+        "C.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB4.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB4.jpg' style='max-width:98%; width:auto;'>",
+        "D.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB5.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB5.jpg' style='max-width:98%; width:auto;'>",
+        "E.10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB7.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB7.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "VAP病原学诊断标准如下：①气管内抽吸物培养。以消毒吸管经气管导管吸取分泌物行细菌定量培养，如分离细菌浓度≥10Cfu/ml，则可诊断；②经气管镜保护性毛刷。刷取分泌物定量培养，以≥10Cfu/ml为诊断标准，是VAP最可靠的诊断方法；③经气管镜支气管肺泡灌洗。本法可克服气管镜保护性毛刷取样范围小的缺点，以分离细菌≥10Cfu/ml为阳性，在排除VAP时有重要作用；④阳性的脓液或血培养结果。此4项中满足任何一项即可。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "以下有关血管内导管相关感染的描述错误的是",
+      "options": [
+        "A.导管出口部位感染是指导管出口部位2cm内的红斑、硬结和（或）触痛；或导管出口部位的渗出物培养出微生物，可伴有其他感染征象和症状，伴或不伴有血行感染",
+        "B.导管病原菌定植是指导管头部、皮下部分或导管接头处定量或半定量培养，确认有微生物生长>15菌落形成单位(cfu)",
+        "C.隧道感染是指导管出口部位，沿导管隧道的触痛、红斑和（或）大于2cm的硬结，伴或不伴有血行感染",
+        "D.皮下囊感染是指完全植入血管内装置皮下囊内有感染性积液；常有表面皮肤组织触痛、红斑和（或）硬结；自发的破裂或引流，或表面皮肤的坏死。可伴或不伴有血行感染",
+        "E.导管相关血行感染是指留置血管内装置的患者出现菌血症，经外周静脉抽取血液培养至少一次结果阳性，同时伴有感染的临床表现"
+      ],
+      "analysis": "血管内导管相关感染包括导管病原菌定植及导管相关感染。A、B、C、D描述均无误。E选项导管相关血行感染的诊断尚需确认除导管外无其他明确的血行感染源。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "以下可确诊血管内导管相关感染，哪项除外",
+      "options": [
+        "A.从导管和外周静脉同时抽血做定量血培养，两者菌落计数比（导管血：外周血）≥5：1",
+        "B.具有导管相关的严重感染表现，在拔除导管和适当抗生素治疗后症状消退",
+        "C.有1次半定量导管培养阳性（每导管节段≥15cfu）或定量导管培养阳性（每导管节段≥1000cfu），同时外周静脉血也培养阳性并与导管节段为同一微生物",
+        "D.外周血和导管出口部位脓液培养均阳性，并为同一株微生物",
+        "E.从中心静脉导管和外周静脉同时抽血做定性血培养，中心静脉导管血培养阳性出现时间比外周血培养阳性至少早2小时"
+      ],
+      "analysis": "血管内导管相关感染的诊断分为确诊、临床诊断及拟诊3个级别。以上选项除B外均为血管内导管相关感染的确诊标准，B为拟诊标准。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "以下有关血管内导管相关感染的危险因素，错误的是",
+      "options": [
+        "A.导管留置的时间",
+        "B.穿刺部位（股静脉>颈内静脉>锁骨下静脉）",
+        "C.导管腔数(3>2>1)",
+        "D.导管的种类（塑料>金属）",
+        "E.放置方法（经皮穿刺置管>切开置管）"
+      ],
+      "analysis": "导管置管感染的危险相关因素包括：导管（留置针）的种类（塑料>金属）、穿刺部位（股静脉>颈内静脉>锁骨下静脉）、放置方法（切开置管>经皮穿刺置管）、导管腔数(3>2>1)和导管留置的时间。由于切开置管创伤大，所以动脉或者静脉切开已不再作为置入导管的常规方法。",
+      "answer": "E"
+    }
+  ]
+}

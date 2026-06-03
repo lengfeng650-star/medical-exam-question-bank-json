@@ -1,0 +1,74 @@
+{
+  "id": "1041",
+  "title": "考前冲刺（17）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男性，25岁。因车祸造成多发性损伤，急救时发现有窒息，腹部内脏脱出，股骨开放性骨折，病人血压低，脉微速。首先要处理的情况是",
+      "options": [
+        "A.腹部受伤",
+        "B.脉搏微弱",
+        "C.休克",
+        "D.股骨开放性骨折",
+        "E.窒息"
+      ],
+      "analysis": "在多发伤急救中，应遵循“先救命后治伤”的原则，优先处理危及生命的情况。根据急救ABC原则（Airway-气道、Breathing-呼吸、Circulation-循环），窒息属于气道梗阻，若不立即处理，患者可在数分钟内因缺氧死亡。其他选项如腹部内脏脱出、股骨开放性骨折及休克（血压低、脉微速）虽严重，但均应在确保气道通畅后再进行处理。因此，首先处理窒息是正确的选择。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "下列基础代谢率值属轻度甲亢的是",
+      "options": [
+        "A.+15%",
+        "B.+50%",
+        "C.+10%",
+        "D.+25%",
+        "E.+40%"
+      ],
+      "analysis": "基础代谢率指人体在清醒、空腹、安静和无外界环境影响下的能量消耗率，可用来了解甲状腺的功能状态。基础代谢率正常值为±10%;增高至+20%～30%为轻度甲亢，+30%～60%为中度甲亢，+60%以上为重度甲亢。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "妊娠合并心脏病孕妇的护理，不正确的措施是",
+      "options": [
+        "A.避免过度疲劳",
+        "B.休息取左侧卧位",
+        "C.预防感染，临产遵医嘱给抗生素至产后3天",
+        "D.间断吸氧",
+        "E.为防止便秘，必要时可使用缓泻剂"
+      ],
+      "analysis": "本题考察妊娠合并心脏病孕妇的护理措施。A正确，避免过度疲劳可减轻心脏负荷；B正确，左侧卧位有利于增加子宫胎盘血供，减轻对心脏的压迫；C不正确，抗生素使用时间应依据患者病情及医嘱个体化调整，一般需覆盖分娩过程及产后一段时间，但“至产后3天”并非通用标准；D正确，间断吸氧可改善母儿缺氧状态；E正确，缓泻剂有助于避免排便用力增加心脏负担。故答案为C。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "慢性肾功能衰竭后期病人，一旦出现下列哪种情况提示病情严重：",
+      "options": [
+        "A.中度贫血",
+        "B.乏力、食欲减退",
+        "C.少尿、高血钾",
+        "D.呼气有尿臭味",
+        "E.水肿、低钠血症"
+      ],
+      "analysis": "慢性肾功能衰竭（CRF）后期即尿毒症期，病情严重程度常由并发症的紧急性和危险性决定。 - **选项C：少尿、高血钾**。少尿表示肾功能严重下降，肾小球滤过率极低，导致排尿减少。高血钾是CRF最危险的电解质紊乱之一，因肾脏排钾能力丧失所致。血钾过高可导致严重心律失常、心搏骤停，是需紧急处理的急症，故最能提示病情严重。 - **选项A：中度贫血**。CRF因促红细胞生成素减少导致肾性贫血，为慢性、常见表现，虽影响生活质量但非急性危重征象。 - **选项B：乏力、食欲减退**。为尿毒症常见非特异性症状（属于氮质血症表现），不提示急性病情恶化。 - **选项D：呼气有尿臭味**。因尿素经唾液分解为氨所致，是尿毒症典型体征，但更多提示慢性病程而非急性危险。 - **选项E：水肿、低钠血症**。水肿常见于水钠潴留；低钠血症在CRF中常因水过多（稀释性）引起，通常进展缓慢，严重低钠虽危险但并非CRF最特征性的急症。 因此，少尿与高血钾是直接威胁生命的紧急情况，提示病情严重。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "化疗病人，考虑停药的白细胞计数为",
+      "options": [
+        "A.1.0×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L",
+        "B.2.0×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "C.3.0×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "D.4.0×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' style='max-width:98%; width:auto;'>／L",
+        "E.5.0×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_护理学/images/SB9.jpg' style='max-width:98%; width:auto;'>／L"
+      ],
+      "analysis": "化疗药物会抑制骨髓造血功能，导致白细胞减少。当白细胞计数降至 3.0×10⁹/L 以下时，患者感染风险显著增加，因此常作为考虑暂停化疗或给予干预（如使用升白细胞药物）的参考标准。选项 A、B 数值过低，已属重度骨髓抑制；选项 D、E 数值较高，通常不需停药。",
+      "answer": "C"
+    }
+  ]
+}

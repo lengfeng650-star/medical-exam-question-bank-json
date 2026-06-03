@@ -1,0 +1,74 @@
+{
+  "id": "47",
+  "title": "循环系统",
+  "total": 5,
+  "chapter_total": 112,
+  "actual_total": 112,
+  "questions": [
+    {
+      "index": 1,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB111.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB111.jpg' style='max-width:98%; width:auto;'>In－AM的摄取浓度与发病时间及局部血流量的关系，下列正确的是（　　）。",
+      "options": [
+        "A.与发病时间呈反向，与局部血流量呈同向关系",
+        "B.与发病时间及血流量呈同向的关系",
+        "C.与发病时间及血流量呈反向关系",
+        "D.与发病时间呈同向，与局部血流量呈反向关系",
+        "E.以上均不对"
+      ],
+      "analysis": "梗死区对In－AM的摄取与梗死发生时间的长短成反比，与局部血流量多少成反比。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' style='max-width:98%; width:auto;'>Tc－Glu亲心肌梗死显像的特点，下列不正确的是（　　）。",
+      "options": [
+        "A.肝胆显影不明显，能提高下壁心肌梗死检出率",
+        "B.对新鲜坏死心肌细胞有高度亲和力",
+        "C.本底降低快",
+        "D.不被骨骼摄取",
+        "E.其摄取与梗死范围、血清CPK高峰水平明显相关"
+      ],
+      "analysis": "Tc－葡糖二酸摄取强度与梗死区范围、血清CPK高峰水平无明显相关性。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "抗肌凝蛋白单克隆抗体显像，显像剂为（　　）。",
+      "options": [
+        "A.99mTc－MDP",
+        "B.111In－AM",
+        "C.99mTc－PYP",
+        "D.111In－DTPA",
+        "E.99mTc－Glu"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "下列疾病中心钠素水平降低的是（　　）。",
+      "options": [
+        "A.室上性心动过速合并充血性心力衰竭",
+        "B.瓣膜病",
+        "C.心肌病",
+        "D.冠心病",
+        "E.急性病毒性心肌炎"
+      ],
+      "analysis": "急性病毒性心肌炎患者的血浆ANF水平显著降低。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "心肌灌注显像和心肌<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB18.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB18.jpg' style='max-width:98%; width:auto;'>F－FDG葡萄糖代谢显像结合评价存活心肌，不正确的是（　　）。",
+      "options": [
+        "A.灌注、代谢均缺失，即灌注/代谢匹配，表示心肌梗死或者瘢痕",
+        "B.灌注、代谢显像均正常，是心肌存活的表现",
+        "C.灌注异常，代谢存在，即灌注/代谢不匹配，是心肌存活的表现",
+        "D.灌注、代谢均缺失，即灌注/代谢匹配，也表示心肌有一定的活力",
+        "E.13N－NH3灌注/18F－FDG代谢PET显像检测存活心肌较SPECT显像方法，如201Tl再注射法、99mTc－MIBI硝酸盐介入法等更为准确可靠"
+      ],
+      "analysis": "灌注、代谢均缺失，即灌注/代谢匹配，则表示心肌无活力，是心肌组织完全梗死、瘢痕化的表现。",
+      "answer": "D"
+    }
+  ]
+}

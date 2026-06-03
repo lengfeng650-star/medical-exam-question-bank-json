@@ -1,0 +1,74 @@
+{
+  "id": "637",
+  "title": "基础知识考点冲刺（2）",
+  "total": 5,
+  "chapter_total": 91,
+  "actual_total": 91,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于角蛋白的说法错误的是（　）。",
+      "options": [
+        "A.角蛋白是表皮及毛发角质形成的细胞内主要结构蛋白",
+        "B.角蛋白纤维聚集不形成张力丝",
+        "C.角蛋白分为Ⅰ型和Ⅱ型",
+        "D.角蛋白的缺陷可导致许多皮肤病的发生",
+        "E.多个角蛋白聚集在一起可形成角蛋白纤维"
+      ],
+      "analysis": "角蛋白是表皮及毛发角质形成细胞内的主要结构蛋白，多个角蛋白汇聚在一起形成角蛋白纤维。角蛋白纤维聚集形成张力丝，贯穿于胞浆。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "成人皮肤的总面积为",
+      "options": [
+        "A.1.0m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "B.1.5m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.2.0m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "D.2.5m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.3.0m<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_皮肤与性病学/images/SB2.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "成人皮肤是人体最大的器官，其总面积约为1.5平方米，重量约占体重的16%。皮肤具有保护、感觉、调节体温、分泌与排泄等多种生理功能。临床常用“九分法”等估算烧伤面积，而本题考察的是皮肤总面积的常识值。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "表皮组织的能量代谢特点哪项正确？（　　）",
+      "options": [
+        "A.糖酵解是最主要的途径",
+        "B.三羧酸循环是主要的途径",
+        "C.磷酸戊糖途径是主要的途径",
+        "D.正常表皮中含有大量的糖原",
+        "E.表皮中乳酸脱氢酶的含量较丙酮酸脱氢酶低"
+      ],
+      "analysis": "皮肤中糖酵解途径特别旺盛，表皮糖酵解速度更快。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "仅见于掌跖部的是（　）。",
+      "options": [
+        "A.颗粒层",
+        "B.棘层",
+        "C.透明层",
+        "D.基底层",
+        "E.角质层"
+      ],
+      "analysis": "透明层仅见于掌跖部位。光镜下角质层与颗粒层之间可见2～3层扁平、境界不清、无核、嗜酸性、紧密相连的细胞。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "与脂质代谢有关的疾病是（　）。",
+      "options": [
+        "A.黄褐斑",
+        "B.黑变病",
+        "C.斑驳病",
+        "D.黄瘤病",
+        "E.白塞病"
+      ],
+      "analysis": "皮肤黄色瘤病为吞噬脂质的组织细胞呈限局性集聚在皮肤引起的，为脂质代谢异常的皮肤病。",
+      "answer": "D"
+    }
+  ]
+}

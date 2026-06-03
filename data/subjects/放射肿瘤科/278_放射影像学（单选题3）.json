@@ -1,0 +1,74 @@
+{
+  "id": "278",
+  "title": "放射影像学（单选题3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>WI表现均匀低信号病灶，T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>WI随着TE的延长肿瘤信号强度递增似灯泡，注入Gd-DTPA后病灶周边结节状强化，延迟后增强范围逐渐扩大应诊断为",
+      "options": [
+        "A.肝癌",
+        "B.肝腺瘤",
+        "C.肝囊肿",
+        "D.肝海绵状血管瘤",
+        "E.胆管癌"
+      ],
+      "analysis": "肝海绵状血管瘤的典型表现。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "关于肝局灶性结节性增生(FNH)的描述，正确的是",
+      "options": [
+        "A.有包膜",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>WI瘢痕为低信号",
+        "C.延迟期中央瘢痕为低密度或低信号",
+        "D.不摄取超顺磁性氧化铁SPIO",
+        "E.没有出血或钙化"
+      ],
+      "analysis": "肝局灶性结节性增生(FNH)无包膜，多无出血及钙化，TWI瘢痕为高信号，增强扫描延迟期中央瘢痕为高密度或高信号。能显著摄取超顺磁性氧化铁SPIO是FNH的一大特点。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "靶征是哪一种病变的影像特点",
+      "options": [
+        "A.肝囊肿",
+        "B.肝脓肿",
+        "C.肝炎性假瘤",
+        "D.原发性肝癌",
+        "E.转移性肝癌"
+      ],
+      "analysis": "转移性肝癌，病灶中央坏死明显，在TWI上，坏死区呈一圆形或不规则形的更低信号区，在TWI上这个区域的信号强度极高。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "关于肝血管瘤的描述，错误的是",
+      "options": [
+        "A.女性发生率比男性略高",
+        "B.终生缓慢生长",
+        "C.多数血管瘤直径≥3cm",
+        "D.多发血管瘤发生率并不低",
+        "E.血管瘤无恶变倾向"
+      ],
+      "analysis": "肝海绵状血管瘤可单发或多发，多发者占10%～30％，各病灶之间的大小差异很大。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "直肠癌术后随访，应首选哪种影像学检查方法",
+      "options": [
+        "A.钡剂灌肠",
+        "B.内镜",
+        "C.CT增强扫描",
+        "D.MRI平扫及增强扫描",
+        "E.B超"
+      ],
+      "analysis": "胃肠道MRI检查以直肠为佳。直肠位置固定，其周围结构不受各种运动的影响，在盆腔脂肪信号的衬托下，直肠与周围组织分界清楚，特别是矢状位成像可清晰显示直肠及其周围结构的解剖关系。高分辨率TWI对于评估直肠癌肠壁受累程度，判断肿瘤与相邻结构的关系，鉴别肿瘤再发与纤维化均有较高价值。",
+      "answer": "D"
+    }
+  ]
+}

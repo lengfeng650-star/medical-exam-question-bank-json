@@ -1,0 +1,74 @@
+{
+  "id": "160",
+  "title": "七十六、呼吸功能监测",
+  "total": 5,
+  "chapter_total": 69,
+  "actual_total": 69,
+  "questions": [
+    {
+      "index": 1,
+      "title": "对于静息肺功能测定，错误的是  (    )",
+      "options": [
+        "A.不能反映换气功能",
+        "B.最常用的是肺活量和潮气量",
+        "C.肺容量测定是静息肺功能测定",
+        "D.用于推断单位时间的肺容量变化",
+        "E.不能动态反映通气变化"
+      ],
+      "analysis": "静息肺功能测定主要评估静态肺容量，如肺活量、潮气量、残气量等，不涉及时间因素。选项D错误，因为“推断单位时间的肺容量变化”属于动态肺功能范畴（如每分钟通气量），需通过动态肺功能测试（如肺量计）完成，静息测定无法直接推断。选项A正确，静息测定不反映换气功能（如气体交换），换气功能需弥散测定。选项B正确，肺活量和潮气量是常用静态指标。选项C正确，肺容量测定是静息测定的核心内容。选项E正确，静息测定不能动态反映通气变化。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "在临床麻醉中和ICU内下列哪项是必备的常规监测项目  (    )",
+      "options": [
+        "A.动脉血气监测",
+        "B.脉搏血氧饱和度监测",
+        "C.CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>浓度监测",
+        "D.氧浓度监测",
+        "E.氮气浓度监测"
+      ],
+      "analysis": "在临床麻醉和ICU中，脉搏血氧饱和度监测（SpO₂）是必备的常规监测项目。它通过无创方式连续、实时监测动脉血氧饱和度，能早期发现低氧血症，对维持患者氧合安全至关重要，已被视为基础生命体征之一。其他选项中，动脉血气监测虽重要，但属于间歇性检查，非持续常规监测；CO₂浓度监测（如呼气末二氧化碳）在麻醉中常规用于通气监测，在ICU中多用于机械通气患者，并非所有患者必需；氧浓度监测通常是麻醉机或呼吸机的内置功能，不作为独立常规患者监测；氮气浓度监测在临床中无常规应用价值。因此，B选项最符合“必备常规监测”的要求。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "肺功能监测的一个重要观点是  (    )",
+      "options": [
+        "A.呼吸功能监测比循环功能监测更重要",
+        "B.尽量做全套监测",
+        "C.青年人不需要呼吸功能监测",
+        "D.除对疾病本身的诊断外，更重要的是用以指导围术期的呼吸治疗",
+        "E.没有呼吸功能监测，则不能进行开胸术的术前准备"
+      ],
+      "analysis": "肺功能监测在临床中的核心价值不仅在于辅助诊断呼吸系统疾病，更关键的是用于评估手术风险、指导围术期呼吸治疗及优化患者管理。选项D准确体现了这一观点，强调监测应服务于治疗决策，尤其在围术期，通过评估肺功能可制定个体化通气策略、预防并发症，从而改善预后。其他选项均有局限：A片面比较监测重要性，实际中呼吸与循环监测需协同；B“全套监测”可能造成过度医疗；C忽视了青年人在特定疾病或手术中的监测需求；E表述绝对化，临床中在紧急或资源有限时仍可进行术前评估。因此，D最符合肺功能监测的临床应用原则。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "理想的肺通气/血流比值应为  (    )",
+      "options": [
+        "A.1.0",
+        "B.0.9",
+        "C.0.82",
+        "D.0.75",
+        "E.0.70"
+      ],
+      "analysis": "肺通气/血流比值（V/Q比）指每分钟肺泡通气量与肺血流量的比值，反映肺部通气与血流灌注的匹配程度。理想状态下，该比值应确保肺泡气与血液间高效气体交换。正常成人安静时，肺泡通气量约4.2 L/min，肺血流量约5.0 L/min，计算比值为0.84。选项C（0.82）最接近这一生理理想值，因此为正确答案。若比值过高或过低，提示通气与血流失衡，可能影响氧合和二氧化碳排出。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "Ⅱ型呼吸衰竭是指(    )",
+      "options": [
+        "A.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>升高",
+        "B.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>升高，SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>升高",
+        "C.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>升高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>升高",
+        "D.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>下降，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>升高",
+        "E.pH升高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>升高"
+      ],
+      "analysis": "血气分析：静息状态吸空气时动脉血氧分压(PaO2)＜8.0Kpa (60mmHg)、动脉血二氧化碳分压(PaCO2)＞6.7Kpa(50mmHg)为Ⅱ型呼衰。",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "7",
+  "title": "习题4",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "药物的血浆半衰期是",
+      "options": [
+        "A.50%药物从体内排出所需要的时间",
+        "B.50%药物进行了生物转化",
+        "C.药物从血浆中消失所需要的时间的一半",
+        "D.血浆浓度下降一半所需要的时间",
+        "E.药物作用强度减弱一半所需要的时间"
+      ],
+      "analysis": "药物半衰期是指血液中药物浓度下降一半所需要的时间，其长短可以反映药物消除的速度。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "男性，68岁，因'右股骨骨折7天，咳黄痰、发热10小时'入院。查体：体温38.7℃，脉搏102/分钟，呼吸24/分钟，血压138/75mmHg，无皮损、右下肺细湿啰音。血常规检查：白细胞14×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L。引起患者SIRS的主要原因是",
+      "options": [
+        "A.肺部感染",
+        "B.骨折急性期反应",
+        "C.骨折血肿吸收热",
+        "D.压疮发生",
+        "E.骨折疼痛"
+      ],
+      "analysis": "感染或非感染因素都可能诱发SIRS，而感染是引起SIRS的主要原因；有统计表明由感染引起的SIRS多达70%。本病例老年患者因右股骨骨折而卧床，极易并发肺部或泌尿系感染；其临床表现也提示患者并发肺炎，表现为SIRS/脓毒症，故答案应为A。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "患者，男性，79岁，突发解鲜红色血便1500ml，四肢冰凉，脉搏细数，血压90/50mmHg，给予大量输血输液，出现球结膜水肿，室性心律失常，双肺底听诊明显湿啰音。曾行冠状动脉旁路移植术、经皮冠脉血管成形术。考虑此患者出现缺血-再灌注的病因是",
+      "options": [
+        "A.心律失常",
+        "B.冠状动脉旁路移植术",
+        "C.经皮冠脉血管成形术",
+        "D.失血性休克",
+        "E.心肺复苏"
+      ],
+      "analysis": "患者下消化道大出血后出现低血容量性休克，输血输液后出现心、脑、肺的再灌注损伤，故选D。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "男性，84岁，反复咳嗽、咳痰30余年，喘息10余年。突发气喘加重，血象明显增高，需要机械通气支持，多次出现血氧饱和度下降，治疗后可维持在90%左右。血气：二氧化碳分压11.3kPa;氧分压9.82kPa，pH7.22;血糖11.5mmol/L，乳酸3.2mmol/L。关于患者体内的糖代谢过程描述错误的是",
+      "options": [
+        "A.葡萄糖直接氧化的速率加快",
+        "B.葡萄糖酵解代谢产生的ATP减少",
+        "C.无氧糖酵解增加",
+        "D.过多葡萄糖增加呼吸肌做功",
+        "E.葡萄糖酵解代谢产生的热量下降"
+      ],
+      "analysis": "患者诊断：①COPD（急性加重期）；②呼吸衰竭(Ⅱ)型，乳酸升高，说明机体处于缺氧状态，此时通过有氧氧化途径代谢的葡萄糖减少，通过无氧糖酵解途径增加，结果是产生的热量下降，仅产生2个ATP（有氧氧化可产生38个ATP）。糖代谢的终产物是CO，过多补充增加CO产生，增加呼吸肌做功。而重症病人在应激状态下，葡萄糖直接氧化的速率下降，由4～5mg/（kg ·分钟）下降至3～4mg/（kg ·分钟）。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "患者，男性，56岁。因'头部创伤休克3h'入院。血生化检查：白细胞9×10<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB9.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/SB9.jpg' style='max-width:98%; width:auto;'>/L。动脉血氧饱和度(SaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>)62%。免疫学检查：C反应蛋白14mg/L。补体成分C3:4.20g/L。促炎细胞因子TNF-α大量增多。引起患者发生免疫紊乱的根本原因是",
+      "options": [
+        "A.患者体内促炎细胞素的异常增多",
+        "B.患者体内抗炎细胞素的异常减少",
+        "C.休克并发缺血缺氧引起",
+        "D.感染引起",
+        "E.患者本身免疫功能低下"
+      ],
+      "analysis": "机体在创伤、感染、休克等严重打击以后，如处理不当，发生缺血、缺氧、感染或组织坏死等并发症，则会导致机体内的炎症反应和免疫调节失控，进而导致机体的免疫紊乱。",
+      "answer": "C"
+    }
+  ]
+}

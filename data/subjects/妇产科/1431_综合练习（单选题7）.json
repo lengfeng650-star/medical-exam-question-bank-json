@@ -1,0 +1,74 @@
+{
+  "id": "1431",
+  "title": "综合练习（单选题7）",
+  "total": 5,
+  "chapter_total": 95,
+  "actual_total": 95,
+  "questions": [
+    {
+      "index": 1,
+      "title": "27岁初产妇，妊娠40周，规律宫缩12小时，自然破膜8小时，宫口开大3cm，胎心116次/分，胎心监护有多个晚期减速出现。本例正确处置是",
+      "options": [
+        "A.吸氧，严密观察产程进展",
+        "B.急查尿雌激素/肌酐比值",
+        "C.立即行剖宫产术",
+        "D.静脉滴注缩宫素，加速产程进展",
+        "E.静注25%葡萄糖液内加维生素C"
+      ],
+      "analysis": "宫口未开全：应立即行剖宫产，指征有①胎心率&lt;120bpm或>180bpm，伴羊水污染Ⅱ度；②羊水污染Ⅲ度，伴羊水过少；③胎儿电子监护CST或OCT出现频繁晚期减速或重度变异减速；④胎儿头皮血pH&lt;7.20。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "关于口服避孕药的副反应，不包括以下哪项",
+      "options": [
+        "A.卵巢肿瘤",
+        "B.体重增加",
+        "C.短期闭经",
+        "D.类早孕反应",
+        "E.色素沉着"
+      ],
+      "analysis": "口服避孕药的副反应包括：①类早孕反应：一般无须特殊处理，1～2个月后减轻或消失；②少数使用者可有轻微体重增加，因合成代谢增加或水钠潴留所致，停药后可恢复；③色素沉着，某些妇女颜面出现淡褐色斑；④影响月经：服药数月后可使经量逐渐减少，或短期闭经，停药后多可恢复。口服避孕药抑制排卵作用对子宫内膜癌和卵巢肿瘤有保护作用。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "女性，51岁，经量增多，经期延长1年余，无明显痛经，妇科检查：子宫大小正常，活动好，双侧附件区未及异常。其为了诊断应首选的检查是",
+      "options": [
+        "A.CA125",
+        "B.腹腔镜+组织病理检查",
+        "C.诊断性刮宫",
+        "D.B型超声",
+        "E.宫腔镜"
+      ],
+      "analysis": "患者51岁，处于围绝经期，出现经量增多、经期延长，应首先考虑子宫内膜病变。诊断性刮宫可直接获取子宫内膜标本进行病理学检查，是诊断子宫内膜异常出血的金标准。其他选项中，B型超声（D）可作为初步筛查，但无法替代病理诊断；CA125（A）主要用于卵巢肿瘤监测；腹腔镜（B）和宫腔镜（E）虽有诊断价值，但属于有创操作，通常在其他检查提示异常或需要进一步评估时选用，并非首选。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "初产妇，26岁，妊娠38周临产。查体：BP110/70mmHg，HR 80bpm。宫缩每3～4分钟一次，宫口从4cm扩张至7cm，用时2小时，骨盆各径线测量正常，估计胎儿体重3kg。下一步正确处理是",
+      "options": [
+        "A.静脉滴注缩宫素",
+        "B.行人工破膜加速产程进展",
+        "C.抑制宫缩，使其维持至妊娠40周",
+        "D.不需干涉产程进展，等待自然分娩",
+        "E.行剖宫产术"
+      ],
+      "analysis": "初产妇在规律宫缩前提下，宫口扩张>4cm，宫口扩张速度>1. 2cm/小时，骨盆各径线测量正常，无胎儿体重异常。属于正常分娩，正确的做法是不采取干预措施，继续观察产程进展。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "孕妇，25岁，G<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/XB3.jpg' style='max-width:98%; width:auto;'>P<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/XB0.jpg' style='max-width:98%; width:auto;'>，39<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/SBjia2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_妇产科/images/SBjia2.jpg' style='max-width:98%; width:auto;'>周妊娠，胎儿估计3800g，LOA，胎头高浮，胎心125～140次/分，骶耻外径&lt;18cm，对角径&lt;11cm，最适合的分娩方式为",
+      "options": [
+        "A.经阴试产",
+        "B.产钳助产",
+        "C.水囊引产",
+        "D.剖宫产",
+        "E.缩宫素引产"
+      ],
+      "analysis": "骶耻外径&lt;18cm，对角径&lt;11.5cm为扁平骨盆，入口平面狭窄，胎头不能衔接，剖宫产结束分娩。",
+      "answer": "D"
+    }
+  ]
+}

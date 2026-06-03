@@ -1,0 +1,74 @@
+{
+  "id": "90",
+  "title": "考点特训（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "含有T细胞百分率最高的部位是",
+      "options": [
+        "A.胸导管",
+        "B.胸腺",
+        "C.脾脏",
+        "D.外周血",
+        "E.扁桃体"
+      ],
+      "analysis": "淋巴样祖细胞一部分在骨髓内继续发育为成熟B淋巴细胞，一部分则进入胸腺发育为成熟T淋巴细胞，胸腺是T细胞分化成熟的场所。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "化学试带法检测尿液中的白细胞其原理是针对尿液中的",
+      "options": [
+        "A.中性粒细胞",
+        "B.淋巴细胞",
+        "C.嗜酸性粒细胞",
+        "D.巨噬细胞",
+        "E.单核细胞"
+      ],
+      "analysis": "干化学法白细胞检测采用中性粒细胞酯酶法。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "细胞内液含量最多的阳离子是",
+      "options": [
+        "A.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "B.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SBjia.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SBjia.jpg' style='max-width:98%; width:auto;'>",
+        "C.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB2jia.jpg' style='max-width:98%; width:auto;'>",
+        "D.Mg<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB2jia.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SB2jia.jpg' style='max-width:98%; width:auto;'>",
+        "E.HCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SBjianXB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_临床血液检验技术/images/SBjianXB3.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "本题考查细胞内外的离子分布，钾是细胞内液中主要阳离子，细胞外含量很少。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "白血病中最重要、最基础的分型是",
+      "options": [
+        "A.临床分型",
+        "B.形态学分型",
+        "C.免疫学分型",
+        "D.细胞遗传学分型",
+        "E.分子生物学分型"
+      ],
+      "analysis": "白血病MICM分型中以细胞形态学分型为最基础最重要的分型，其他分型是此分型的补充。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "颗粒管型的形成原因之一，是来自血浆中不同的",
+      "options": [
+        "A.结晶",
+        "B.氧化物",
+        "C.铁离子",
+        "D.蛋白质及细胞崩解物",
+        "E.脂肪"
+      ],
+      "analysis": "依据颗粒管型的颗粒来自崩解变性的细胞残渣、血浆蛋白及其他物质。",
+      "answer": "D"
+    }
+  ]
+}

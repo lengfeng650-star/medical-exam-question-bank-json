@@ -1,0 +1,74 @@
+{
+  "id": "549",
+  "title": "综合练习六",
+  "total": 5,
+  "chapter_total": 93,
+  "actual_total": 93,
+  "questions": [
+    {
+      "index": 1,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-052.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-052.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-053.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-053.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-054.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-054.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-055.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-055.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-056.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-056.jpg' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-057.jpg' src='https://h5.img.zhukao.com.cn/W/S/W_S_麻醉学/images/wsxtzp-mzx-057.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "增加新鲜气流量可加快吸入麻醉的诱导速度和从肺的排泄速度。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "一10岁患儿行斜视矫正术，麻醉时应注意",
+      "options": [
+        "A.监测心率变",
+        "B.不用阿托品",
+        "C.使用阿托品",
+        "D.注意体温变化",
+        "E.避免使用琥珀胆碱"
+      ],
+      "analysis": "斜视矫正术，应注意胆一心反射发生。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "蒸发室内吸液芯的作用原理是",
+      "options": [
+        "A.过滤气体",
+        "B.降低热传导",
+        "C.减缓载气流动",
+        "D.吸收储存麻醉药液",
+        "E.毛细虹吸扩大气液表面"
+      ],
+      "analysis": "提高蒸发室效能主要有以下3个技术途径: 1．扩大液气接触表面,增加蒸发面积 目前气流拂过汽化原理的蒸发室广泛采用抗腐蚀的石棉纤维材料制成的蒸发芯,利用毛细管原理将药液虹吸到蒸发芯上以扩大有效蒸发面积。 2.加强热导 蒸发芯材料导热性差,工作时表面温度下降快,恢复慢,影响蒸发效率，所以现代蒸发器常将蒸发芯紧贴蒸发室内壁安装,并采用螺旋铜管内固定,加强热传导能力。 3.附加热源（如恒温水浴、电加热等） 补充热源在理论上是解决蒸发室温度降低的最有效方法。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "行颈浅丛阻滞时，以下操作错误的是",
+      "options": [
+        "A.局麻药中一般要加肾上腺素",
+        "B.穿刺点位于胸锁乳突肌后缘中点",
+        "C.穿刺针触及横突时，即可注局麻药",
+        "D.病人取仰卧位，去枕，头偏向对侧",
+        "E.除在穿刺点注射药物外另向乳突和锁骨方向做浸润注射"
+      ],
+      "analysis": "浅丛阻滞不需要触及横突，深丛阻滞需要。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "连续硬膜外麻醉行胆囊切除手术时，出现血压骤降伴心动过缓，最可能的原因是",
+      "options": [
+        "A.休克",
+        "B.神经反射",
+        "C.血容量不足",
+        "D.局麻药过量",
+        "E.缺氧及二氧化碳蓄积"
+      ],
+      "analysis": "胆-心反射是指胆道手术时由于牵扯胆囊，或探查胆道时所引起的心率减慢、血压下降甚至心搏骤停等现象",
+      "answer": "C"
+    }
+  ]
+}

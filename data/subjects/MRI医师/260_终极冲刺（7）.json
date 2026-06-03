@@ -1,0 +1,74 @@
+{
+  "id": "260",
+  "title": "终极冲刺（7）",
+  "total": 5,
+  "chapter_total": 121,
+  "actual_total": 121,
+  "questions": [
+    {
+      "index": 1,
+      "title": "提示恶性畸胎瘤的最主要指征是",
+      "options": [
+        "A.病变的信号强度",
+        "B.病变侵犯周围结构",
+        "C.发病年龄",
+        "D.病变的部位",
+        "E.痛变的大小"
+      ],
+      "analysis": "恶性畸胎瘤早期肿瘤体积较小，可无任何症状，随着体积增大出现压迫症状、继发感染和恶变，或侵入周围组织，产生相应的临床表现，病变侵犯周围结构是恶性畸胎瘤的最主要指征。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "关于纵隔神经源性肿瘤的描述，错误的是",
+      "options": [
+        "A.一般不强化",
+        "B.多为良性",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>WI高信号",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>WI低信号",
+        "E.境界清楚"
+      ],
+      "analysis": "纵隔神经源性肿瘤的特点：多为良性，境界清楚，TWI低信号、TWI高信号。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "下列肺部肿块的信号改变哪项不对",
+      "options": [
+        "A.炎性肿块在T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Dw6_6FR.jpg' style='max-width:98%; width:auto;'>WI和T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>WI上均呈高信号",
+        "B.肺原发癌或转移癌在T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>WI上呈高信号",
+        "C.血管性肿块由于流空效应表现无信号",
+        "D.脂肪瘤呈高信号",
+        "E.慢性内芽肿干酪样结核在T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_MRI医师/images/Jfv_oWj.jpg' style='max-width:98%; width:auto;'>WI上呈低信号"
+      ],
+      "analysis": "炎性肿块内部信号不均匀，增强扫描多出现整体强化。MRI检查能清晰显示肿块的大小，所处的位置。在TWI上呈低信号，TWI上呈高信号。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "为了减少心脏搏动伪影对心脏大血管MRI图像的影响，一般采用心电门控技术，应用本法的TR时间决定于",
+      "options": [
+        "A.2P-R间期",
+        "B.P-R间期",
+        "C.R-P间期",
+        "D.2R-R间期",
+        "E.R-R间期"
+      ],
+      "analysis": "心电门控技术的TR时间决定于R-R间期。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "心肌梗死合并室壁瘤MRI表现错误的是",
+      "options": [
+        "A.可有附壁血栓形成",
+        "B.节段收缩增厚率增加",
+        "C.节段性室壁运动消失",
+        "D.多合并左心功能受损",
+        "E.局限性室壁变薄"
+      ],
+      "analysis": "心肌梗死并发室壁瘤MRI表现：限局性室壁变薄、节段性室壁运动消失、多合并左心功能受损、可有附壁血栓形成。",
+      "answer": "B"
+    }
+  ]
+}

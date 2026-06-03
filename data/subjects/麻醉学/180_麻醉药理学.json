@@ -1,0 +1,74 @@
+{
+  "id": "180",
+  "title": "麻醉药理学",
+  "total": 5,
+  "chapter_total": 318,
+  "actual_total": 318,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下列哪项不是哌替啶的特点",
+      "options": [
+        "A.抑制胃肠蠕动，增加胆道内压力",
+        "B.降低心肌应激性",
+        "C.直接抑制心肌",
+        "D.无组胺释放作用",
+        "E.可使心率增快"
+      ],
+      "analysis": "哌替啶有时可使组胺释放，导致血压降低。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "关于芬太尼，下列哪项错误",
+      "options": [
+        "A.作用持续时间约30分钟",
+        "B.抑制呼吸，主要表现为潮气量降低",
+        "C.没有组胺释放作用",
+        "D.不抑制心肌收缩力，使心率减慢",
+        "E.镇痛强度约为吗啡的75～125倍"
+      ],
+      "analysis": "芬太尼对呼吸有抑制作用，主要表现为呼吸频率减慢。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "关于麻醉性镇痛药下列叙述哪项是错误的",
+      "options": [
+        "A.吗啡可以用于治疗左心衰所致肺水肿",
+        "B.纳洛酮可用于治疗麻醉性镇痛药的急性中毒",
+        "C.哌替啶可用于缓解胆绞痛",
+        "D.瑞芬太尼可用于静脉和硬膜外腔给药",
+        "E.阿片受体分为μ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/1.gif' style='max-width:98%; width:auto;'>、μ<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/2.gif' style='max-width:98%; width:auto;'>、κ、δ和σ受体"
+      ],
+      "analysis": "瑞芬太尼的游离碱与甘氨酸形成溶液，因为甘氨酸被证实为一种抑制性神经递质，在啮齿类动物鞘内注射时可引起可逆性运动无力，因此瑞芬太尼未被允许通过脊髓或硬膜外应用。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "分娩前2～4小时禁用的药物是",
+      "options": [
+        "A.缩宫素",
+        "B.利多卡因",
+        "C.甲氧氯普胺",
+        "D.哌替啶",
+        "E.普鲁卡因"
+      ],
+      "analysis": "产程和阴道分娩时的麻醉：哌替啶是最常用的阿片类药物，可以静脉注射10～25mg或肌内注射25～50mg，通常总量可以用到100mg。对母亲和胎儿呼吸抑制最显著的是静脉注射后10～20分钟和肌内注射后的1～3小时。所以，哌替啶通常应用于4小时内不会分娩的临产早期。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "关于瑞芬太尼，错误的是",
+      "options": [
+        "A.是人工合成的新型阿片受体激动剂",
+        "B.起效迅速",
+        "C.由于其独特的酯键结构，可被血浆和组织中的非特异性酯酶代谢",
+        "D.假性胆碱酯酶缺乏影响瑞芬太尼的代谢",
+        "E.消除迅速"
+      ],
+      "analysis": "瑞芬太尼不是假性胆碱酯酶的底物，因此不受假性胆碱酯酶缺乏的影响。",
+      "answer": "D"
+    }
+  ]
+}

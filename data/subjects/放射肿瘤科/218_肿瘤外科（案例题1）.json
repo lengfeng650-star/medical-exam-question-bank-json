@@ -1,0 +1,74 @@
+{
+  "id": "218",
+  "title": "肿瘤外科（案例题1）",
+  "total": 5,
+  "chapter_total": 55,
+  "actual_total": 55,
+  "questions": [
+    {
+      "index": 1,
+      "title": "男性，60岁，刺激性干咳2个月，抗感染及止咳化痰效果不明显。近1个月来发现2次痰中带血丝。X线胸片示左肺阴影首先考虑的诊断是",
+      "options": [
+        "A.支气管扩张症",
+        "B.肺结核空洞",
+        "C.肺脓肿",
+        "D.支气管肺癌",
+        "E.肺部炎症"
+      ],
+      "analysis": "1.刺激性干咳,痰中带血,肺部阴影符合肺癌的表现",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "男性，60岁，刺激性干咳2个月，抗感染及止咳化痰效果不明显。近1个月来发现2次痰中带血丝。X线胸片示左肺阴影进一步检查应是",
+      "options": [
+        "A.痰细胞学检查+纤维支气管镜检查",
+        "B.肿物穿刺活检",
+        "C.胸腔镜检查",
+        "D.CT检查",
+        "E.剖胸探查"
+      ],
+      "analysis": "1.刺激性干咳,痰中带血,肺部阴影符合肺癌的表现",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "男性，74岁，咳嗽，咳血丝痰6个月，发热2个月入院。X线胸片和胸部CT发现右肺叶不张，纵隔内未见淋巴结肿大。纤维支气管镜检查见一新生物阻塞右上叶支气管管口，活检证实为鳞癌。肺功能示中度限制性、阻塞性通气障碍术后病理报告为：右上肺鳞状细胞癌。肿瘤大小3cm×2cm，侵及右上叶支气管管口、脏胸膜，切缘未见癌，下气管旁淋巴结一个见癌转移。请根据肺癌国际1997分期诊断标准对该例病人进行分期",
+      "options": [
+        "A.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "B.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "C.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB3.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "D.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>",
+        "E.T<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB1.jpg' style='max-width:98%; width:auto;'>N<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB2.jpg' style='max-width:98%; width:auto;'>M<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_放射肿瘤科/images/XB0.jpg' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "1.TMN分期",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "男性，74岁，咳嗽，咳血丝痰6个月，发热2个月入院。X线胸片和胸部CT发现右肺叶不张，纵隔内未见淋巴结肿大。纤维支气管镜检查见一新生物阻塞右上叶支气管管口，活检证实为鳞癌。肺功能示中度限制性、阻塞性通气障碍应选择何种手术方法为宜",
+      "options": [
+        "A.右肺叶切除术",
+        "B.右全肺切除术",
+        "C.右上叶袖状切除术",
+        "D.右上叶+隆突切除术",
+        "E.剖胸探查"
+      ],
+      "analysis": "1.TMN分期",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "某男，40岁，B超发现右肾肿瘤1周。体格检查未见明显异常。血生化检查：肝、肾功能正常。B超：双肾多发性无回声肿物，右肾下极一直径3cm均质低回声团块，包膜完整。CT：双肾多发囊性病变，右肾下极一直径3cm低密度肿物，密度均匀，增强后略有强化最佳治疗方案应选择",
+      "options": [
+        "A.等待观察",
+        "B.右肾部分切除术",
+        "C.右肾切除术",
+        "D.根治性右肾切除术",
+        "E.根治性右肾切除术+术后放疗"
+      ],
+      "analysis": "1.根治性肾切除手术是目前唯一得到公认可能治愈肾癌的方法,pT1a肾癌手术治疗5年生存率高达90%以上，不推荐术后选用辅助治疗",
+      "answer": "D"
+    }
+  ]
+}

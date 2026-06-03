@@ -1,0 +1,74 @@
+{
+  "id": "52",
+  "title": "血液与淋巴系统",
+  "total": 5,
+  "chapter_total": 63,
+  "actual_total": 63,
+  "questions": [
+    {
+      "index": 1,
+      "title": "可标记McAb进行放射免疫PET显像的核素是（　　）。",
+      "options": [
+        "A.124I",
+        "B.99mTc",
+        "C.111In",
+        "D.123I",
+        "E.201Tl"
+      ],
+      "analysis": "I为正电子核素，可标记单克隆抗体进行放射免疫PET显像。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "标记McAb进行放射免疫显像（RⅡ）最为理想的核素是（　　）。",
+      "options": [
+        "A.111In",
+        "B.99mTc",
+        "C.201Tl",
+        "D.123I",
+        "E.131I"
+      ],
+      "analysis": "Tc标记McAb方法目前较成熟、简便，且Tc价廉、易得，故Tc为目前标记抗体进行RIl最理想的核素，答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB51.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB51.jpg' style='max-width:98%; width:auto;'>Cr标记红细胞时是与红细胞的哪种成分结合？（　　）",
+      "options": [
+        "A.血红蛋白中的血红素",
+        "B.细胞膜蛋白",
+        "C.血红蛋白中的珠蛋白",
+        "D.细胞膜磷脂",
+        "E.以上均不正确"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "下列不是<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' style='max-width:98%; width:auto;'>Tc－RBC的化学变性方法的是（　　）。",
+      "options": [
+        "A.亚锡离子法",
+        "B.高渗法",
+        "C.PMB法",
+        "D.NEM法",
+        "E.过量ACD法"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "在组织间隙内注入放射性标记的胶体物质后，下列哪种细胞不是摄取显像剂的主要细胞？（　　）",
+      "options": [
+        "A.淋巴窦内皮细胞",
+        "B.肝脏库普弗细胞",
+        "C.骨髓网状吞噬细胞",
+        "D.脾脏巨噬细胞",
+        "E.以上均不是"
+      ],
+      "analysis": "在组织间隙内注入放射性标记的大分子或胶体物质，不能透过毛细血管基底膜而主要经毛细淋巴管吸收，并在向心性引流过程中部分为引流淋巴窦内皮细胞所摄取，部分随淋巴液归入体循环，最后被肝、脾单核—吞噬细胞系统清除。",
+      "answer": "C"
+    }
+  ]
+}

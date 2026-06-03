@@ -1,0 +1,74 @@
+{
+  "id": "544",
+  "title": "基础知识终极冲刺（2）",
+  "total": 5,
+  "chapter_total": 96,
+  "actual_total": 96,
+  "questions": [
+    {
+      "index": 1,
+      "title": "溶于Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管中药师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管中药师/images/2.jpg' style='max-width:98%; width:auto;'>CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管中药师/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管中药师/images/3.jpg' style='max-width:98%; width:auto;'>，不溶于NaHCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管中药师/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管中药师/images/3.jpg' style='max-width:98%; width:auto;'>的化合物是",
+      "options": [
+        "A.7-OH黄酮",
+        "B.7，4'-二OH黄酮",
+        "C.2'-OH黄酮",
+        "D.5-OH黄酮",
+        "E.3-OH黄酮"
+      ],
+      "analysis": "黄酮类化合物的酚羟基酸性强弱影响其在碱液中的溶解性。酸性强弱顺序一般为：7,4'-二羟基＞7-或4'-单羟基＞一般酚羟基（如2'-OH、3-OH）＞5-羟基。碳酸氢钠（NaHCO₃）碱性较弱，只能溶解酸性较强的酚羟基（如7,4'-二羟基黄酮）；碳酸钠（Na₂CO₃）碱性稍强，可溶解酸性中等的酚羟基（如7-羟基黄酮）。本题中，7-OH黄酮具有中等酸性，溶于Na₂CO₃但不溶于NaHCO₃；7,4'-二OH黄酮酸性强，可溶于NaHCO₃；5-OH黄酮酸性最弱，不溶于Na₂CO₃；2'-OH和3-OH黄酮酸性较弱，一般不溶于Na₂CO₃。因此，符合题意的化合物是7-OH黄酮。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "下列各项，不属桑叶与菊花共同功效的是",
+      "options": [
+        "A.清肝热",
+        "B.清肺润燥",
+        "C.明目",
+        "D.疏散风热",
+        "E.平抑肝阳"
+      ],
+      "analysis": "桑叶与菊花均归肺、肝经，具有疏散风热、清肝明目、平抑肝阳的功效。因此，选项A（清肝热）、C（明目）、D（疏散风热）、E（平抑肝阳）均为二者的共同作用。桑叶还能清肺润燥，常用于肺热燥咳；而菊花虽可疏散风热，但无清肺润燥之功，故选项B不属于桑叶与菊花的共同功效。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "属于黄酮醇的化合物是",
+      "options": [
+        "A.橙皮苷",
+        "B.槲皮素",
+        "C.黄芩素",
+        "D.大豆素",
+        "E.葛根素"
+      ],
+      "analysis": "黄酮醇是黄酮类化合物的一个亚类，其结构特征为黄酮骨架的3-位有羟基取代。槲皮素是典型的黄酮醇，具有3,5,7,3',4'-五羟基黄酮的结构。其他选项中，橙皮苷属于黄烷酮苷类（二氢黄酮衍生物），黄芩素为黄酮类（无3-羟基），大豆素和葛根素均属于异黄酮类，这些化合物的结构均不符合黄酮醇的定义。因此，本题正确答案为槲皮素（B）。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "越鞠丸所治郁证的成因包括",
+      "options": [
+        "A.风、寒、暑、湿、燥、火",
+        "B.风、寒、痰、湿、燥、食",
+        "C.气、血、痰、火、食、湿",
+        "D.气、血、痰、热、食、湿",
+        "E.气、血、痰、火、暑、燥"
+      ],
+      "analysis": "越鞠丸主治：六郁牙齿痛，口疮，或胸满吐酸，饮食少思。六郁指气、血、火、食、湿、痰。故选C",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "性质黏腻，有碍消化，脾胃虚弱者慎用的药物是",
+      "options": [
+        "A.阿胶",
+        "B.山药",
+        "C.当归",
+        "D.白芍",
+        "E.党参"
+      ],
+      "analysis": "阿胶由驴皮熬制而成，质地黏腻，不易消化，服用后容易阻碍脾胃的运化功能，因此脾胃虚弱者应慎用，以免加重腹胀、食欲不振等消化不良症状。山药性平味甘，能健脾益胃，常用于脾胃虚弱之证；当归虽补血活血，但其性偏温，黏腻性不及阿胶；白芍养血敛阴，性微寒，无明显黏腻之性；党参补中益气，性质平和，能健脾益肺，适用于脾胃气虚。综上，只有阿胶具有明显的黏腻碍消化之性，故本题答案为A。",
+      "answer": "A"
+    }
+  ]
+}

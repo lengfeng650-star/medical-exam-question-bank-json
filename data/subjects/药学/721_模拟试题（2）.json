@@ -1,0 +1,74 @@
+{
+  "id": "721",
+  "title": "模拟试题（2）",
+  "total": 5,
+  "chapter_total": 102,
+  "actual_total": 102,
+  "questions": [
+    {
+      "index": 1,
+      "title": "对脂肪和蛋白质的消化作用最强的消化液是",
+      "options": [
+        "A.唾液",
+        "B.胃液",
+        "C.胰液",
+        "D.胆汁",
+        "E.小肠液"
+      ],
+      "analysis": "胰液中含有多种消化酶，如蛋白水解酶、淀粉酶、脂肪酶等，可分解三大类营养物质。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "三羧酸循环中有1次底物水平磷酸化生成",
+      "options": [
+        "A.ATP",
+        "B.GDP",
+        "C.ADP",
+        "D.TDP",
+        "E.GTP"
+      ],
+      "analysis": "每次三羧酸循环氧化1分子乙酰CoA，同时发生2次脱羧产生2分子CO;有4次脱氢，其中3次产生NADHH，1次产生FADH;有1次底物水平磷酸化生成GTP;产生12分子ATP。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "下列有关丹参素论述正确的除外",
+      "options": [
+        "A.属于苯丙素类成分",
+        "B.基本骨架结构为C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/6.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/6.jpg' style='max-width:98%; width:auto;'>-C<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/3.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/3.jpg' style='max-width:98%; width:auto;'>",
+        "C.是丹参中水溶性成分之一",
+        "D.是丹参中脂溶性成分之一",
+        "E.丹参素丙为其二聚体"
+      ],
+      "analysis": "丹参素是丹参的水溶性成分，属于苯丙素类成分，可以聚合成二聚体成为丹参素丙。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下列关于肺换气的叙述，正确的是",
+      "options": [
+        "A.是指肺泡与外界环境之间的气体交换",
+        "B.肺泡中O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' style='max-width:98%; width:auto;'>分压低于静脉血，CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' style='max-width:98%; width:auto;'>分压高于静脉血",
+        "C.静脉血流经肺泡时，O<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' style='max-width:98%; width:auto;'>向肺泡扩散",
+        "D.静脉血流经肺泡时，肺泡中CO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管药师/images/2.jpg' style='max-width:98%; width:auto;'>向血液扩散",
+        "E.气体交换的结果是使静脉血变成动脉血"
+      ],
+      "analysis": "当高CO和低O的静脉血流经肺部时，与肺泡气存在较大的分压差，O从肺泡向静脉血扩散，而CO则由静脉向肺泡扩散。经气体交换后，静脉血变成动脉血，实现肺换气。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "γ-羟基丁酸钠的临床用途是",
+      "options": [
+        "A.局部麻醉药",
+        "B.全身麻醉药",
+        "C.解热镇痛药",
+        "D.抗精神病药",
+        "E.镇静催眠药"
+      ],
+      "analysis": "γ-羟基丁酸钠为全身麻醉药物，用于诱导麻醉或维持麻醉。",
+      "answer": "B"
+    }
+  ]
+}

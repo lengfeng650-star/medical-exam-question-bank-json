@@ -1,0 +1,74 @@
+{
+  "id": "76",
+  "title": "试题(单项选择题2)",
+  "total": 5,
+  "chapter_total": 70,
+  "actual_total": 70,
+  "questions": [
+    {
+      "index": 1,
+      "title": "如果ST段抬高持续时间>2个月，抬高幅度≥0．2mV，同时伴有坏死型Q波，则高度提示",
+      "options": [
+        "A.室壁瘤形成",
+        "B.心脏破裂",
+        "C.冠状动脉溶栓未通",
+        "D.再次心肌梗死",
+        "E.心肌梗死后综合征"
+      ],
+      "analysis": "室壁瘤是指心肌梗死区心室壁呈瘤样向外膨出，收缩期更加明显。心电图上表现为ST段抬高持续时间>2个月，抬高幅度≥0．2mV，同时伴有坏死型Q波。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "关于心尖肥厚型心肌病的阐述，不正确的是",
+      "options": [
+        "A.心肌细胞肥大是导致心电图发生改变的病理基础",
+        "B.常表现为左心室肥大",
+        "C.常出现异常Q波",
+        "D.胸前导联可出现巨大而倒置的T波",
+        "E.QT间期延长"
+      ],
+      "analysis": "心尖肥厚型心肌病的心电图特征为：①ST-T改变：胸前导联出现ST段压低、T波深倒置，以V～V导联最为明显，但无动态改变；②常表现为左心室肥大，V～V导联R波增高；③无异常Q波；④QT间期延长。心肌细胞肥大是导致心电图发生上述改变的病理基础。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "关于扩张型心肌病的表述，正确的是",
+      "options": [
+        "A.ST段压低，T波低平或倒置",
+        "B.心电图改变常无特异性",
+        "C.心肌广泛纤维化是出现心电图改变的病理基础",
+        "D.可出现心房颤动、传导阻滞和各种心律失常",
+        "E.以上都是"
+      ],
+      "analysis": "多数扩张型心肌病患者的心电图改变无特异性。可出现各种形式的心律失常、ST-T改变、左心室肥大，病变晚期由于心肌广泛纤维化可出现QRS波群低电压。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "关于急性心包炎心电图特征的描述，不正确的是",
+      "options": [
+        "A.除aVR、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联外，其他导联ST段均呈凹面向上抬高",
+        "B.常伴有窦性心动过速",
+        "C.除aVR、V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联外，其他导联PR段可出现下移",
+        "D.T波倒置常出现于ST段抬高回至基线之前",
+        "E.PR段的变化多出现于T波倒置之前"
+      ],
+      "analysis": "急性心包炎时，炎症迅速波及心外膜下的浅层心肌，造成暂时的心外膜下浅层心肌损伤，此为其心电图改变的病理基础。其典型的心电图改变是：①急性心包炎早期，除aVR、V导联外，其他导联PR段可出现下移，广泛的心外膜下浅层心肌损伤导致ST段在大多数导联呈凹面向上抬高；②急性期过后，ST段回到等电位线，T波变为低平或倒置；③心包积液时，可出现QRS波群低电压，大量心包积液时，还可出现P波、QRS波群和T波电交替；④常伴有窦性心动过速。",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "急性肺动脉栓塞的心电图改变不包括",
+      "options": [
+        "A.额面QRS心电轴右偏",
+        "B.窦性心动过速",
+        "C.右束支阻滞",
+        "D.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/4.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/6.jpg' style='max-width:98%; width:auto;'>导联ST-T改变",
+        "E.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>～V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/2.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_心电学技术/images/2.jpg' style='max-width:98%; width:auto;'>导联T波倒置"
+      ],
+      "analysis": "急性肺动脉栓塞时，心电图可出现窦性心动过速、肺型P波、右束支阻滞、SIQⅢTⅢ图形、额面QRs心电轴右偏和其他右心室压力增高的改变：如V～V导联R／S&lt;1、肢体导联低电压、V～V导联T波倒置等，但V～V导联ST-T一般无改变。",
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "942",
+  "title": "基础知识历年习题（1）",
+  "total": 5,
+  "chapter_total": 105,
+  "actual_total": 105,
+  "questions": [
+    {
+      "index": 1,
+      "title": "直接滴定法测定药物含量的计算式为",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_1.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_1.png' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_2.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_2.png' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_3.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_3.png' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_4.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_4.png' style='max-width:98%; width:auto;'>",
+        "E.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_5.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/YZ866_157_5.png' style='max-width:98%; width:auto;'>"
+      ],
+      "analysis": "直接滴定法：；剩余滴定法：。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "静息电位的产生是由于",
+      "options": [
+        "A.Cl<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjian.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjian.png' style='max-width:98%; width:auto;'>内流",
+        "B.Ca<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SB2jia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SB2jia.png' style='max-width:98%; width:auto;'>内流",
+        "C.Na<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' style='max-width:98%; width:auto;'>内流",
+        "D.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' style='max-width:98%; width:auto;'>内流",
+        "E.K<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/SBjia.png' style='max-width:98%; width:auto;'>外流"
+      ],
+      "analysis": "本题考查静息电位。K受浓度差的驱动由膜内向膜外扩散，形成跨膜电位差，当K的移动达到平衡，此时的跨膜电位称为K平衡电位，因安静状态下的膜只对K有通透性，故平衡电位静息电位就相当于K平衡电位。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "甲型肝炎病毒的特点正确的是",
+      "options": [
+        "A.感染后多为显性感染",
+        "B.能在体外组织细胞中培养",
+        "C.为双股DNA病毒",
+        "D.无特异性预防可使用的疫苗",
+        "E.抵抗力弱，对脂溶剂敏感"
+      ],
+      "analysis": "人类感染HAV后，大多表现为亚临床或隐性感染，仅少数人表现为急性甲型肝炎。一般可完全恢复，不转为慢性肝炎，也无慢性携带者，所以A项错；在病毒的核心部分，为单股正链RNA。所以C项错误；减毒活疫苗和灭活疫苗均上市，并有效，所以D项错误；抵抗力较强，耐热，60℃可存活4小时。耐酸，pH1.0条件下存活2～8小时。对乙醚和氯仿均有抵抗力。所以E项错误。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "人体内20种氨基酸的主要形式为",
+      "options": [
+        "A.L，D-β-氨基酸",
+        "B.D-β-氨基酸",
+        "C.L-α-氨基酸",
+        "D.L，D-α-氨基酸",
+        "E.D-α-氨基酸"
+      ],
+      "analysis": "人体内有20种氨基酸，均为 L-α-氨基酸（除甘氨酸外）。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "下述哪项属于Ⅳ型变态反应",
+      "options": [
+        "A.接触性皮炎",
+        "B.新生儿溶血症",
+        "C.药物过敏性休克",
+        "D.荨麻疹",
+        "E.血清过敏性休克"
+      ],
+      "analysis": "Ⅳ型变态反应又称迟发型变态反应。是由致敏T细胞与相应抗原结合而引起的，以单核细胞浸润和细胞变性坏死为特征的局部变态反应性炎症。传染性变态反应、接触性皮炎、异体组织移植排斥反应等，都属于Ⅳ型变态反应。故正确答案为A.",
+      "answer": "A"
+    }
+  ]
+}

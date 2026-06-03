@@ -1,0 +1,73 @@
+{
+  "id": "574",
+  "title": "呼吸内科（3）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "下述对改善睡眠呼吸暂停综合征无效的是",
+      "options": [
+        "A.睡眠时仰卧位",
+        "B.控制体重",
+        "C.戒烟酒",
+        "D.勿服安眠药",
+        "E.睡前勿饱食及饮酒"
+      ],
+      "analysis": "睡眠呼吸暂停综合征的改善需针对病因及诱因进行干预。控制体重（B）可减轻颈部脂肪对气道的压迫；戒烟酒（C）能避免酒精和烟草对呼吸中枢及上气道肌肉的抑制作用；勿服安眠药（D）防止药物导致呼吸抑制；睡前勿饱食及饮酒（E）可减少胃食管反流及肌肉松弛带来的气道阻塞风险。而睡眠时仰卧位（A）易使舌根后坠，加重气道狭窄，因此对改善症状无效，通常建议侧卧位睡眠。故本题正确答案为A。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "女性，12岁，3天前游泳，当晚出现发热，伴咽痛。查体：咽及结膜明显充血，最可能的诊断是",
+      "options": [
+        "A.支气管炎",
+        "B.普通感冒",
+        "C.咽结膜热",
+        "D.肺炎"
+      ],
+      "analysis": "本题中患者为12岁女性，游泳后出现发热、咽痛，查体见咽及结膜明显充血，符合咽结膜热的典型表现。咽结膜热多由腺病毒感染引起，常见于儿童，夏季因游泳接触被污染的水源而传播，临床以发热、咽炎和结膜炎三联征为特征。其他选项中，支气管炎以咳嗽、咳痰为主，结膜充血非典型表现；普通感冒虽有发热、咽痛，但结膜充血较少见；肺炎多伴呼吸道症状如咳嗽、呼吸困难，而结膜充血不是其常见体征。因此，结合病史和体征，最可能的诊断为咽结膜热（选项C）。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "男性，25岁，因哮喘发作就诊，查体发现，患者端坐呼吸，大汗淋漓，话语不连贯，下列体征预示病情严重的是",
+      "options": [
+        "A.肺内广泛高响度哮呜音",
+        "B.两肺呼吸音低，偶闻散在哮鸣音",
+        "C.肋间隙增宽",
+        "D.心脏绝对浊音界缩小",
+        "E.肺叩诊过清音"
+      ],
+      "analysis": "哮喘发作时，病情的严重程度可通过体征判断。当患者出现端坐呼吸、大汗淋漓、话语不连贯时，已提示重度发作。若查体发现两肺呼吸音低，仅偶闻散在哮鸣音，表明气道严重痉挛、水肿，致通气量急剧下降，哮鸣音反而减弱或消失，即“沉默胸”，此为危重征兆。而肺内广泛高响度哮鸣音常见于轻中度发作，此时气流受限但仍能产生响亮声音。肋间隙增宽、叩诊过清音及心浊音界缩小多反映慢性肺过度充气，并非急性严重度的直接指标。因此，B选项预示病情严重。",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "男性，57岁，慢性咳嗽、咳痰15年，伴活动后气短2年。因病情加重伴呼吸困难、发绀收入院，在未吸氧时做动脉血气分析，下面结果与其病情相符的是",
+      "options": [
+        "A.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>正常，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>降低",
+        "B.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>正常，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>升高",
+        "C.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>降低，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>升高",
+        "D.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>升高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>降低",
+        "E.PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>升高，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>正常"
+      ],
+      "analysis": "慢性呼吸衰竭时由于肺泡通气不足、通气／血流比例失调、弥散功能障碍等导致缺氧及二氧化碳潴留。由于氧的弥散力仅为二氧化碳的1／20，在病理情况下，弥散障碍主要影响的是氧的交换，出现低氧血症。慢性阻塞性肺气肿出现呼吸衰竭首先表现为低氧血症，病情进一步加重则可合并二氧化碳潴留。血气分析结果在非吸氧情况下应为动脉血氧分压降低，二氧化碳分压增高，而不应出现氧分压正常或增高结果。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "患者女性，68岁，有慢性咳嗽、喘息史15年，近日感冒后症状加重。查体：神志清楚，口唇发绀，桶状胸，双肺叩诊过清音，呼吸音减低。动脉血气分析：PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>55mmHg，PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_内科/images/2.jpg' style='max-width:98%; width:auto;'>45mmHg，经过治疗后病情缓解。此患者出院后，不适宜采用的治疗是",
+      "options": [
+        "A.做腹式呼吸，加强膈肌运动",
+        "B.长期口服中等量激素",
+        "C.吸入支气管扩张剂",
+        "D.间断应用止咳、化痰药物",
+        "E.家庭氧疗"
+      ],
+      "analysis": "患者有慢性咳嗽、喘息史15年，查体见桶状胸、双肺过清音，结合血气分析（PaO₂ 55mmHg，PaCO₂ 45mmHg），符合慢性阻塞性肺疾病（COPD）急性加重后缓解期的表现。COPD稳定期治疗以改善症状、减少急性发作为主。长期口服中等剂量糖皮质激素（选项B）副作用明显，如骨质疏松、感染风险增加等，且无证据表明可改善稳定期预后，因此不推荐使用。其他选项均为合理措施：腹式呼吸（A）可增强膈肌运动，改善通气效率；吸入支气管扩张剂（C）是缓解症状的基础治疗；间断使用止咳化痰药物（D）有助于排痰对症；家庭氧疗（E）适用于PaO₂≤55mmHg的患者，能提高生存质量。故答案B为不适宜的治疗。",
+      "answer": "B"
+    }
+  ]
+}

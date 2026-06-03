@@ -1,0 +1,74 @@
+{
+  "id": "55",
+  "title": "炎　症",
+  "total": 5,
+  "chapter_total": 36,
+  "actual_total": 36,
+  "questions": [
+    {
+      "index": 1,
+      "title": "有关<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB67.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB67.jpg' style='max-width:98%; width:auto;'>Ga炎症显像的叙述，正确的是（　　）。",
+      "options": [
+        "A.探测发热在2周以内的急性炎症病灶，111In－WBC优于67Ga",
+        "B.炎性病灶聚集是特异性的",
+        "C.24小时前显像易受肠道干扰",
+        "D.24小时影像无异常浓聚，即考虑无炎症病灶存在",
+        "E.显像时采用低能平行孔准直器"
+      ],
+      "analysis": "对于探测发热在2周以内的急性炎症病灶，核素标记的WBC优于Ga。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB67.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB67.jpg' style='max-width:98%; width:auto;'>Ga炎症显像，叙述错误的是（　　）。",
+      "options": [
+        "A.骨67Ga局灶性异常浓聚程度高于99mTc－MDP骨显像，提示骨髓炎病变",
+        "B.特异性鉴别肿瘤与炎症",
+        "C.24小时后各时相检查应进行肠道准备",
+        "D.对于发热超过2周的慢性炎症病灶的探测67Ga优于111In－WBC",
+        "E.易受糖皮质激素应用的影响"
+      ],
+      "analysis": "Ga即为肿瘤显像剂，亦为炎症显像剂，肿瘤病灶及炎症病灶聚均可摄取Ga，因此选项AGa特异性鉴别肿瘤与炎症说法不正确，本题答案为B项。",
+      "answer": "B"
+    },
+    {
+      "index": 3,
+      "title": "有一发热待查患者，临床疑有炎症性肠道病变而行<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' style='max-width:98%; width:auto;'>Tc－HMPAO－WBC显像，应完成影像采集的时间是（　　）。",
+      "options": [
+        "A.注射显像剂24小时后",
+        "B.注射显像剂后2小时内",
+        "C.注射显像剂4小时后",
+        "D.注射显像剂2小时后",
+        "E.以上均可"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "B"
+    },
+    {
+      "index": 4,
+      "title": "对<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB18.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB18.jpg' style='max-width:98%; width:auto;'>F－FDG炎症显像征象的解读，错误的是（　　）。",
+      "options": [
+        "A.病灶浓聚通常较弥散，SUV常小于2.5",
+        "B.消化道出现FDG摄取，需进一步与消化道生理性摄取鉴别",
+        "C.糖尿病合并炎症患者，炎性病灶未出现FDG明显异常浓聚，应考虑血葡萄糖水平的影响",
+        "D.特异性鉴别肿瘤与炎症病灶",
+        "E.病灶放射性浓聚较弥散"
+      ],
+      "analysis": "&nbsp;",
+      "answer": "D"
+    },
+    {
+      "index": 5,
+      "title": "下列<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_主管技师(核医学技术)/images/SB99m.jpg' style='max-width:98%; width:auto;'>Tc标记抗人粒细胞单抗炎症显像叙述错误的是（　　）。",
+      "options": [
+        "A.标记方法与一步法99mTc标记IgG相似",
+        "B.特异性鉴别感染病灶与非感染病灶",
+        "C.显像当日口服过氯酸钠",
+        "D.采用抗人粒细胞单抗的（Fab）片段，可减少HAMA产生",
+        "E.延迟相放射性主要浓聚于骨髓、脾脏及肝脏"
+      ],
+      "analysis": "Tc标记抗人粒细胞单扰显像局部异常浓聚仅反映病灶部位存有炎性病变，无法鉴别感染性病灶与非感染性病变，故本题答案为选项B。",
+      "answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "10",
+  "title": "考点习题二",
+  "total": 5,
+  "chapter_total": 101,
+  "actual_total": 101,
+  "questions": [
+    {
+      "index": 1,
+      "title": "食品包装用聚乙烯、聚苯乙烯、聚丙烯成型品的卫生标准中，重金属的指标是",
+      "options": [
+        "A.以铅计",
+        "B.以铁计",
+        "C.以镍计",
+        "D.以锰计",
+        "E.以汞计"
+      ],
+      "analysis": "食品包装材料的卫生标准中重金属是以铅金属含量计。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "从经过充分混匀的原始样品中分一部分作为检验用的样品称之为",
+      "options": [
+        "A.平均样品",
+        "B.原始样品",
+        "C.代表性样品",
+        "D.送检样品",
+        "E.待检样品"
+      ],
+      "analysis": "从经过充分混匀的原始样品中分一部分作为检验用的样品称之为平均样品。",
+      "answer": "A"
+    },
+    {
+      "index": 3,
+      "title": "食品粉碎后，在中性洗涤剂和淀粉酶的作用下，可溶性成分被过滤除去，不被消化和溶解的残渣为",
+      "options": [
+        "A.纤维素",
+        "B.半纤维素",
+        "C.膳食纤维",
+        "D.果胶",
+        "E.粗纤维"
+      ],
+      "analysis": "膳食纤维是食品中不能被人体消化酶所消化的多糖类和木质素的总和。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "工作场所空气采样后，要求将采样体积换算成标准状况下的采样体积，它的换算公式为",
+      "options": [
+        "A.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' style='max-width:98%; width:auto;'>=V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' style='max-width:98%; width:auto;'>×［273/（273＋t）］ ×(P/101.3)",
+        "B.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' style='max-width:98%; width:auto;'>=V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' style='max-width:98%; width:auto;'>＋［273/（273＋t）］ ×(P/101.3)",
+        "C.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' style='max-width:98%; width:auto;'>=V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' style='max-width:98%; width:auto;'>×［273/（273＋t）］ ＋ (P/101.3)",
+        "D.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' style='max-width:98%; width:auto;'>=V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' style='max-width:98%; width:auto;'>×［273/（273＋t）］ ×(P/101.3)",
+        "E.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XB0.jpg' style='max-width:98%; width:auto;'>=V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_理化检验技术/images/XBzt.jpg' style='max-width:98%; width:auto;'>＋［273/（273＋t）］ ＋ (P/101.3)"
+      ],
+      "analysis": "工作场所空气采样后，将采样体积换算成标准状况下的采样体积的正确公式是： V0=Vt×[273/(273+t)]×(P/101.3) 其中： V0 是标准状况下的采样体积， Vt是实际采样体积， t是采样点的气温（℃）， P是采样点的大气压（kPa）。 因此，正确答案是A。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "在弱氨溶液中的氰化物（KCN或NaCN）是很好的掩蔽剂，许多金属的氰络合物要比双硫腙络合物稳定。氰化物络合的金属是",
+      "options": [
+        "A.Cd",
+        "B.Pb",
+        "C.Bi",
+        "D.Fe",
+        "E.Ti"
+      ],
+      "analysis": "在弱氨溶液中的氰化物（KCN或NaCN）是很好的掩蔽剂，许多金属的氰络合物要比双硫腙络合物稳定，只有Cd、Pb、Bi、Sc和Ti例外。",
+      "answer": "D"
+    }
+  ]
+}

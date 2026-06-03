@@ -1,0 +1,74 @@
+{
+  "id": "28",
+  "title": "心电图产生的基本原理",
+  "total": 5,
+  "chapter_total": 27,
+  "actual_total": 27,
+  "questions": [
+    {
+      "index": 1,
+      "title": "关于心肌除极与复极的描述，不正确的是",
+      "options": [
+        "A.心房的复极是先除极的部位最后复极",
+        "B.心室的复极是从心外膜向心内膜方向推进",
+        "C.除极的扩布是被动的",
+        "D.复极的扩布是主动的",
+        "E.正常人心室除极波(QRS波群)与复极波(T波)方向相同"
+      ],
+      "analysis": "心房的复极是先除极的部位最先复极，与心室肌不同。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "引起心电图波形振幅减低的因素有",
+      "options": [
+        "A.肥胖",
+        "B.肺气肿",
+        "C.胸腔积液",
+        "D.心包积液",
+        "E.以上都是"
+      ],
+      "analysis": "肥胖、肺气肿、皮下气肿、全身明显水肿、心包积液、胸腔积液等都可能引起心电图波形振幅减低。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "关于心房肌复极的描述，不正确的是",
+      "options": [
+        "A.Ta波的方向与P波的方向相反",
+        "B.先除极的部分最先复极",
+        "C.Ta波振幅较小",
+        "D.心率增快时，Ta波可增大",
+        "E.后除极的部分较先复极"
+      ],
+      "analysis": "心房肌复极的顺序是先除极的部分最先复极，后除极的部分较晚复极，因此，心房肌复极的方向与除极的方向一致。心电图上表现为Ta波的方向与P波的方向相反。Ta波振幅较小，常埋没在QRS波群或ST段之中。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "关于正常心房除极波形态的描述，不正确的是",
+      "options": [
+        "A.Ⅱ导联P波向上",
+        "B.Ⅲ导联P波向上",
+        "C.aVR导联P波向下",
+        "D.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/5.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/5.jpg' style='max-width:98%; width:auto;'>导联P波向上",
+        "E.V<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/1.jpg' src='https://h5.img.zhukao.com.cn/H/H/H_H_心电学技术/images/1.jpg' style='max-width:98%; width:auto;'>导联P波通常为双向"
+      ],
+      "analysis": "P波形态取决于探查电极与心房除极向量的相互位置。Ⅲ导联定位在+120°，几乎垂直于P环，因此，Ⅲ导联P波形态多变，可以为正向、双向或负向。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "有关心电图各波段的含义，错误的是",
+      "options": [
+        "A.P波为心房除极波",
+        "B.QRS波群为心室除极波",
+        "C.ST段和T波为心室复极波",
+        "D.QT间期为心室复极时间",
+        "E.Ta波为心房复极波"
+      ],
+      "analysis": "QT间期为心室除极和复极的总时间。",
+      "answer": "D"
+    }
+  ]
+}

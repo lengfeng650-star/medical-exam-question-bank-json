@@ -1,0 +1,74 @@
+{
+  "id": "88",
+  "title": "考点特训（2）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s1-yysbsy-kp-0097.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s1-yysbsy-kp-0097.jpg' style='max-width:98%; width:auto;'>",
+      "options": [
+        "A.双侧附件区纺锤形肿块",
+        "B.肿块边缘较清晰，呈薄壁状",
+        "C.肿块间隔及囊壁较厚，多为实性结构",
+        "D.肿块内部呈明显无回声区",
+        "E.内壁可见黏膜皱褶"
+      ],
+      "analysis": "慢性输卵管积水是输卵管炎症致伞端闭锁，宫腔内渗出液体积存而成。也可由输卵管长期积脓，脓液吸收成浆液性演变为输卵管积水。输卵管呈迂曲管状或多房性，囊壁薄，内透声性好。输卵管积水多为双侧，积水少时如腊肠形，积水多时，可呈椭圆形无回声区，转动探头探查常见黏膜皱褶。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "关于频谱多普勒测量的应用，下列错误的是(  )",
+      "options": [
+        "A.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s9-qgyysb-cdfiys-0004.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s9-qgyysb-cdfiys-0004.jpg' style='max-width:98%; width:auto;'>",
+        "B.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s9-qgyysb-cdfiys-0005.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s9-qgyysb-cdfiys-0005.jpg' style='max-width:98%; width:auto;'>",
+        "C.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s9-qgyysb-cdfiys-0006.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s9-qgyysb-cdfiys-0006.jpg' style='max-width:98%; width:auto;'>",
+        "D.<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s9-qgyysb-cdfiys-0007.jpg' src='https://h5.img.zhukao.com.cn/U/全国/U_全国_CDFI技师/images/s9-qgyysb-cdfiys-0007.jpg' style='max-width:98%; width:auto;'>",
+        "E.测量脏器的大小"
+      ],
+      "analysis": "频谱多普勒可以测量血流的相关数据，不能测量脏器的大小。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "动静脉瘘的超声表现不包括(  )",
+      "options": [
+        "A.瘘道近端动静脉管径明显增宽",
+        "B.创伤性动静脉瘘可直接显示瘘道",
+        "C.瘘口处可见五彩镶嵌血流",
+        "D.瘘道远端动脉血流速度减慢，频带变窄",
+        "E.静脉内出现动脉化血流频谱"
+      ],
+      "analysis": "窦道近端动、静脉均有扩张，是动脉血流分流到静脉内，受动脉血流压力作用所致，表现为静脉管腔明显扩张，呈瘤样或梭样，且具有搏动感。",
+      "answer": "A"
+    },
+    {
+      "index": 4,
+      "title": "室间隔缺损患者出现艾森曼格综合征时，血流动力学改变错误的是(  )",
+      "options": [
+        "A.左房、左室增大",
+        "B.左向右分流",
+        "C.肺动脉高压",
+        "D.右室增大",
+        "E.肺动脉增宽"
+      ],
+      "analysis": "室间隔缺损患者由于左心室血液经缺损口进入右心室，导致肺血流量增加与肺动脉压力增高，肺血管阻力上升。随着肺血管病变进展，当肺循环阻力大于体循环阻力时，出现右向左分流，临床出现发绀，即称艾森曼格综合征。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "甲状旁腺功能亢进的患者中，各类甲状旁腺疾病所占的比例，大约是(  )",
+      "options": [
+        "A.甲状旁腺增生，占40%",
+        "B.甲状旁腺增生，占80%",
+        "C.甲状旁腺瘤，占20%",
+        "D.甲状旁腺瘤，占40%",
+        "E.甲状旁腺癌，占2%"
+      ],
+      "analysis": "甲状旁腺腺癌引起的甲状旁腺功能亢进很少见，仅占1% ～2%。而甲状旁腺腺瘤是引起甲状旁腺功能亢进的主要原因。",
+      "answer": "E"
+    }
+  ]
+}

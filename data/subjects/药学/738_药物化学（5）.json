@@ -1,0 +1,74 @@
+{
+  "id": "738",
+  "title": "药物化学（5）",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "盐酸氯胺酮化学结构中含有",
+      "options": [
+        "A.环己酮",
+        "B.芳伯胺基",
+        "C.酚羟基",
+        "D.叔胺基",
+        "E.氯代环己烷"
+      ],
+      "analysis": "盐酸氯胺酮化学名为2-(2-氯苯基)-2-（甲氨基）-环己酮盐酸盐。其结构中含有环己酮，所以本题答案选A。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "下列哪个药物作用于多巴胺受体，临床上主要用于升压、抗休克",
+      "options": [
+        "A.盐酸麻黄碱",
+        "B.盐酸克仑特罗",
+        "C.盐酸甲氧明",
+        "D.盐酸肾上腺素",
+        "E.盐酸多巴胺"
+      ],
+      "analysis": "麻黄碱可激动α和β受体；克伦特罗为β受体激动剂；甲氧明为α1受体激动剂，临床上用于阵发性室上性心动过速；肾上腺素激动α和β受体；多巴胺作用于多巴胺受体，升高血压，用于升压和抗休克治疗。故正确答案为E.",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "关于维生素D的描述哪个不正确",
+      "options": [
+        "A.维生素D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB3.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB3.png' style='max-width:98%; width:auto;'>的活性结构是1，25-二羟基维生素D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB3.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB3.png' style='max-width:98%; width:auto;'>",
+        "B.阿法骨化醇在体内可进一步转化为1α，25-羟基维生素",
+        "C.维生素D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB2.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB2.png' style='max-width:98%; width:auto;'>与D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB3.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB3.png' style='max-width:98%; width:auto;'>类似，只有经体内代谢才产生活性",
+        "D.维生素D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB2.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB2.png' style='max-width:98%; width:auto;'>可以直接产生活性",
+        "E.维生素D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB2.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB2.png' style='max-width:98%; width:auto;'>比维生素D<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB3.png' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_药剂师/images/XB3.png' style='max-width:98%; width:auto;'>多22位双键和24位角甲基"
+      ],
+      "analysis": "维生素D为常见的D族维生素的另一种，与维生素D类似，只有在体内被代谢为25-羟基维生素D和1，25-二羟基维生素D，才有活性。它属于前药。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "硫杂蒽类衍生物的母核与侧链以双键相连，有几何异构体存在，其活性一般是",
+      "options": [
+        "A.反式大于顺式",
+        "B.顺式大于反式",
+        "C.两者相等",
+        "D.反式是顺式的2倍",
+        "E.不确定"
+      ],
+      "analysis": "硫杂蒽类衍生物的母核与侧链以双键相连，故存在几何异构体，通常顺式异构体的活性大于反式异构体，如顺式氯普噻吨的抗精神病活性为反式异构体的5～7倍。可能是顺式异构体与多巴胺受体的构象能部分重叠而利于与受体相互作用。所以答案为B。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "属于磺酰脲类降血糖药的是",
+      "options": [
+        "A.二甲双胍",
+        "B.米格列醇",
+        "C.甲苯磺丁脲",
+        "D.阿卡波糖",
+        "E.胰岛素"
+      ],
+      "analysis": "考查甲苯磺丁脲的结构类型。A属于双胍类，B、D属于糖类，E属于多肽类，故选C。",
+      "answer": "C"
+    }
+  ]
+}

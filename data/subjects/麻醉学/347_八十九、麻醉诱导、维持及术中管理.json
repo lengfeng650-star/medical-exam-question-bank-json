@@ -1,0 +1,74 @@
+{
+  "id": "347",
+  "title": "八十九、麻醉诱导、维持及术中管理",
+  "total": 5,
+  "chapter_total": 56,
+  "actual_total": 56,
+  "questions": [
+    {
+      "index": 1,
+      "title": "丙泊酚静脉注射不是减少注射痛的预防措施是",
+      "options": [
+        "A.选择较细的静脉",
+        "B.预先静脉滴注芬太尼",
+        "C.丙泊酚中混人利多卡因",
+        "D.减慢注射速度",
+        "E.选用中长链脂肪乳丙泊酚注射剂"
+      ],
+      "analysis": "丙泊酚注射痛比较明显，通过较粗的或中心静脉输注有助于减轻丙泊酚引起的注射痛。",
+      "answer": "A"
+    },
+    {
+      "index": 2,
+      "title": "患者禁食时间不足，麻醉诱导前采用具体措施避免反流、误吸的方法错误的是",
+      "options": [
+        "A.在病房置人粗大胃管吸引胃内容物并催吐",
+        "B.口服枸橼酸钠溶液",
+        "C.静脉注射西咪替丁",
+        "D.适度头低位减少反流",
+        "E.为预防反流误吸，对饱胃患者，应尽量推迟手术时间"
+      ],
+      "analysis": "适度头高位可减少反流。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "起效最快的肌松药",
+      "options": [
+        "A.罗库溴铵",
+        "B.维库溴铵",
+        "C.阿曲库铵",
+        "D.顺式阿曲库铵",
+        "E.琥珀胆碱"
+      ],
+      "analysis": "琥珀胆碱是起效最快的肌松药，起效时间为0.75~1分钟。",
+      "answer": "E"
+    },
+    {
+      "index": 4,
+      "title": "快速顺序诱导适用患者不包括",
+      "options": [
+        "A.饱胃患者",
+        "B.妊娠妇女",
+        "C.肠梗阻患者",
+        "D.病态肥胖患者",
+        "E.小儿"
+      ],
+      "analysis": "快速顺序诱导用于饱胃、肠梗阻、病态肥胖患者和妊娠妇女",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "通气压力低于多少一般不增加反流",
+      "options": [
+        "A.20cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' style='max-width:98%; width:auto;'>O",
+        "B.22cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' style='max-width:98%; width:auto;'>O",
+        "C.24cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' style='max-width:98%; width:auto;'>O",
+        "D.26cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' style='max-width:98%; width:auto;'>O",
+        "E.28cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' src='https://h5.img.zhukao.com.cn/M/全国/M_全国_麻醉/images/XB2.gif' style='max-width:98%; width:auto;'>O"
+      ],
+      "analysis": "若通气压力控制在‌低于20cmHO‌（气道压力正常范围上限），通常认为不会引起括约肌异常开放，从而减少反流风险。",
+      "answer": "A"
+    }
+  ]
+}

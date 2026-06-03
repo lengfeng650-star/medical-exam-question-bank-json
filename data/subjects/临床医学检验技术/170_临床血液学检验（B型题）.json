@@ -1,0 +1,74 @@
+{
+  "id": "170",
+  "title": "临床血液学检验（B型题）",
+  "total": 5,
+  "chapter_total": 13,
+  "actual_total": 13,
+  "questions": [
+    {
+      "index": 1,
+      "title": "大细胞性贫血(   )",
+      "options": [
+        "A.MCV&lt;80;MCH&lt;26;MCHC&lt;31",
+        "B.MCV>94;MCH>32",
+        "C.MCV80～94;MCH26～32;MCHC31～35",
+        "D.MCV&lt;80;MCH&lt;26;MCHC31～35",
+        "E.MCV&lt;94;MCH>32"
+      ],
+      "analysis": "平均红细胞体积英文简写为MCV，平均红细胞血红蛋白量英文简写为MCH，临床上根据MCV、MCH和MCHC可将贫血分为正细胞性贫血（MCV、MCH和MCHC都正常）、大细胞性贫血（MCV增高、MCH增高、MCHC正常）、单纯小细胞贫血（MCV减低、MCH减低、MCHC正常）和小细胞低色素性贫血（MCV减低、MCH减低、MCHC减低）。",
+      "answer": "B"
+    },
+    {
+      "index": 2,
+      "title": "单纯小细胞性贫血(   )",
+      "options": [
+        "A.MCV&lt;80;MCH&lt;26;MCHC&lt;31",
+        "B.MCV>94;MCH>32",
+        "C.MCV80～94;MCH26～32;MCHC31～35",
+        "D.MCV&lt;80;MCH&lt;26;MCHC31～35",
+        "E.MCV&lt;94;MCH>32"
+      ],
+      "analysis": "平均红细胞体积英文简写为MCV，平均红细胞血红蛋白量英文简写为MCH，临床上根据MCV、MCH和MCHC可将贫血分为正细胞性贫血（MCV、MCH和MCHC都正常）、大细胞性贫血（MCV增高、MCH增高、MCHC正常）、单纯小细胞贫血（MCV减低、MCH减低、MCHC正常）和小细胞低色素性贫血（MCV减低、MCH减低、MCHC减低）。",
+      "answer": "D"
+    },
+    {
+      "index": 3,
+      "title": "正常细胞性贫血(   )",
+      "options": [
+        "A.MCV&lt;80;MCH&lt;26;MCHC&lt;31",
+        "B.MCV>94;MCH>32",
+        "C.MCV80～94;MCH26～32;MCHC31～35",
+        "D.MCV&lt;80;MCH&lt;26;MCHC31～35",
+        "E.MCV&lt;94;MCH>32"
+      ],
+      "analysis": "平均红细胞体积英文简写为MCV，平均红细胞血红蛋白量英文简写为MCH，临床上根据MCV、MCH和MCHC可将贫血分为正细胞性贫血（MCV、MCH和MCHC都正常）、大细胞性贫血（MCV增高、MCH增高、MCHC正常）、单纯小细胞贫血（MCV减低、MCH减低、MCHC正常）和小细胞低色素性贫血（MCV减低、MCH减低、MCHC减低）。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "巨幼细胞性贫血(   )",
+      "options": [
+        "A.RDW增加，MCV升高",
+        "B.RDW增加，MCV降低",
+        "C.RDW正常，MCV降低",
+        "D.RDW增加，MCV正常",
+        "E.RDW正常，MCV正常"
+      ],
+      "analysis": "巨幼细胞性贫血系脱氧核糖核酸(DNA)合成的生物化学障碍及DNA复制速度减缓所致的疾病。影响到骨髓造血细胞——红细胞系、粒细胞系及巨核细胞系而形成贫血，甚至全血细胞减少。红细胞体积分布宽度为反映红细胞体积大小异质性的参数，常以所测得红细胞体积大小的变异系数。 这是一项由血液分析仪测量获得的反映周围血红细胞体积异质性的参数。简言之，是反映红细胞大小不等的客观指标。一般通过RDW和MCV这两个参数进行贫血的形态学分类。巨幼细胞性贫血为RDW增加，MCV升高。",
+      "answer": "A"
+    },
+    {
+      "index": 5,
+      "title": "地中海贫血(   )",
+      "options": [
+        "A.RDW增加，MCV升高",
+        "B.RDW增加，MCV降低",
+        "C.RDW正常，MCV降低",
+        "D.RDW增加，MCV正常",
+        "E.RDW正常，MCV正常"
+      ],
+      "analysis": "巨幼细胞性贫血系脱氧核糖核酸(DNA)合成的生物化学障碍及DNA复制速度减缓所致的疾病。影响到骨髓造血细胞——红细胞系、粒细胞系及巨核细胞系而形成贫血，甚至全血细胞减少。红细胞体积分布宽度为反映红细胞体积大小异质性的参数，常以所测得红细胞体积大小的变异系数。 这是一项由血液分析仪测量获得的反映周围血红细胞体积异质性的参数。简言之，是反映红细胞大小不等的客观指标。一般通过RDW和MCV这两个参数进行贫血的形态学分类。巨幼细胞性贫血为RDW增加，MCV升高。",
+      "answer": "C"
+    }
+  ]
+}

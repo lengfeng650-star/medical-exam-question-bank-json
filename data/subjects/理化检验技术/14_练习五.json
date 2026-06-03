@@ -1,0 +1,74 @@
+{
+  "id": "14",
+  "title": "练习五",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "酸碱滴定选择指示剂时，不需要考虑的情况是",
+      "options": [
+        "A.等当点的pH",
+        "B.指示剂的pH范围",
+        "C.滴定方向",
+        "D.指示剂的颜色",
+        "E.指示剂的摩尔浓度"
+      ],
+      "analysis": "酸碱滴定时，指示剂的摩尔浓度不用考虑。",
+      "answer": "E"
+    },
+    {
+      "index": 2,
+      "title": "造成气相色谱固定液流失的原因是固定液在使用条件下",
+      "options": [
+        "A.熔点高",
+        "B.化学惰性差",
+        "C.蒸气压高",
+        "D.蒸气压低",
+        "E.黏度低"
+      ],
+      "analysis": "对于固定液，在操作温度下蒸气压要低，否则固定液会流失，增大噪音，影响柱寿命和保留值的重现。",
+      "answer": "C"
+    },
+    {
+      "index": 3,
+      "title": "二乙氨基二硫代甲酸银分光光度法可测定水样中的",
+      "options": [
+        "A.sO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB4.jpg' style='max-width:98%; width:auto;'>＋有机砷",
+        "B.AsO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB4.jpg' style='max-width:98%; width:auto;'>",
+        "C.AsO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB3.jpg' style='max-width:98%; width:auto;'>+",
+        "D.AsO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB3.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB3.jpg' style='max-width:98%; width:auto;'>+AsO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB4.jpg' src='https://h5.img.zhukao.com.cn/H/全国/H_全国_理化检验技术/images/SB3jianXB4.jpg' style='max-width:98%; width:auto;'>",
+        "E.有机砷"
+      ],
+      "analysis": "二乙氨基二硫代甲酸银分光光度法中将五价砷还原为三价砷，然后测量三价砷的含量。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "氟离子选择电极测试时，为了求得氟离子活度与浓度之差有一固定值(使氟离子的活度系数为一常数)，起主要作用的是离子强度缓冲液中的",
+      "options": [
+        "A.氢氧化钠",
+        "B.氯化钠",
+        "C.冰醋酸",
+        "D.柠檬酸钠",
+        "E.冰醋酸和氢氧化钠"
+      ],
+      "analysis": "NaCl是离子强度调节剂，HAc-NaAc是缓冲溶液，柠檬酸钠是掩蔽剂，掩蔽其他离子。",
+      "answer": "B"
+    },
+    {
+      "index": 5,
+      "title": "有机氯农药中六六六的同分异构体有",
+      "options": [
+        "A.3种",
+        "B.4种",
+        "C.1种",
+        "D.6种",
+        "E.2种"
+      ],
+      "analysis": "有机氯农药中六六六共有4种同分异构体。",
+      "answer": "B"
+    }
+  ]
+}

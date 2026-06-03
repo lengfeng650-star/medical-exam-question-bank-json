@@ -1,0 +1,74 @@
+{
+  "id": "5",
+  "title": "习题2",
+  "total": 5,
+  "chapter_total": 100,
+  "actual_total": 100,
+  "questions": [
+    {
+      "index": 1,
+      "title": "俯卧位通气主要用于难以纠正的ARDS，下列情况可考虑俯卧位通气的是",
+      "options": [
+        "A.FiO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>＞60%时氧合指数＜200mmHg，持续＞24小时",
+        "B.Pplat＞30cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "C.PEEP＜15cmH<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>O",
+        "D.A+B",
+        "E.A+C"
+      ],
+      "analysis": "俯卧位通气主要用于难以纠正的ARDS，FiO＞60%时氧合指数＜200mmHg，持续＞24小时，并且Pplat＞30cmHO或PEEP＞15cmHO。",
+      "answer": "D"
+    },
+    {
+      "index": 2,
+      "title": "判断俯卧位通气的临床疗效，不包括",
+      "options": [
+        "A.动脉血PaO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>升高",
+        "B.吸氧浓度降低",
+        "C.降低PEEP",
+        "D.缩短机械通气时间",
+        "E.动脉血PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>降低"
+      ],
+      "analysis": "俯卧位通气主要改善氧合，对通气及促进CO排出无影响。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "高频振荡通气的频率设置一般为",
+      "options": [
+        "A.200～400次/分",
+        "B.400～600次/分",
+        "C.600～900次/分",
+        "D.100～200次/分",
+        "E.80～100次/分"
+      ],
+      "analysis": "高频振荡通气主要用于重症ARDS患者，频率设置一般为600～900次/分，降低频率有助于降低PaCO。",
+      "answer": "C"
+    },
+    {
+      "index": 4,
+      "title": "关于高频振荡通气，下列说法错误的是",
+      "options": [
+        "A.是一种以高频率、低潮气量、低气道压为特点的通气方式",
+        "B.气囊漏气有助于降低PaCO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/L/T/L_T_重症医学/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "C.吸气是主动的，呼气是被动的",
+        "D.振荡频率可达300～3000次/分",
+        "E.可产生正弦波振荡"
+      ],
+      "analysis": "高频振荡通气是一种以高频率、低潮气量、低气道压为特点的通气方式，不同于高频正压通气和高频喷射通气，其吸气和呼气相均是主动的，即吸气时气体被送入肺内，呼气时由呼吸机主动将气体吸出。振荡频率可达300～3000次/分，不仅频率高，而且产生正弦波振荡形式。气囊漏气、降低呼吸频率、增加吸呼比等有助于降低PaCO。",
+      "answer": "C"
+    },
+    {
+      "index": 5,
+      "title": "胸腔穿刺抽液时，下列错误的是",
+      "options": [
+        "A.严格无菌操作",
+        "B.抽液不宜过多过快",
+        "C.穿刺针应沿肋骨下缘进针以免损伤血管",
+        "D.穿刺发生“胸膜反应”应立即停止抽液",
+        "E.抽液后胸腔内可以不用药"
+      ],
+      "analysis": "胸腔穿刺抽液时穿刺针应沿下一肋骨上缘进针以免损伤血管。",
+      "answer": "C"
+    }
+  ]
+}

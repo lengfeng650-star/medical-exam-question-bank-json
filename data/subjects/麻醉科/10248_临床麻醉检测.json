@@ -1,0 +1,74 @@
+{
+  "id": "10248",
+  "title": "临床麻醉检测",
+  "total": 5,
+  "chapter_total": 9,
+  "actual_total": 9,
+  "questions": [
+    {
+      "index": 1,
+      "title": "巨脾切除手术的麻醉应严密监测血容量，避免向脾内注射肾上腺素，原因是（　　）。",
+      "options": [
+        "A.心率增快",
+        "B.血压增高",
+        "C.脾血管收缩，回心血量骤增，引起充血性心力衰竭",
+        "D.脾坏死",
+        "E.以上都不是"
+      ],
+      "analysis": "脾内通常存有大量血液，巨脾则含血量更多。脾内注入肾上腺素会导致脾血管收缩，回心血量骤增，而引起充血性心力衰竭。",
+      "answer": "C"
+    },
+    {
+      "index": 2,
+      "title": "颅内压监测的常用部位为（　　）。",
+      "options": [
+        "A.第三脑室或室间孔",
+        "B.硬膜外腔或蛛网膜下腔",
+        "C.第四脑室或硬膜下",
+        "D.颅内任何部位",
+        "E.侧脑室或硬脑膜外"
+      ],
+      "analysis": "颅内压监测的方法包括脑室导管法、硬脑膜外或硬膜下置管法，其中以脑室导管法最常用。",
+      "answer": "E"
+    },
+    {
+      "index": 3,
+      "title": "下述哪项监测更能反映休克的本质？（　　）",
+      "options": [
+        "A.CI",
+        "B.PCWP",
+        "C.CVP",
+        "D.DO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB2.jpg' style='max-width:98%; width:auto;'>和VO<img class='showpics' data-preview-src='' data-preview-group='1' layer-src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB2.jpg' src='https://h5.img.zhukao.com.cn/Z/全国/Z_全国_麻醉科/images/XB2.jpg' style='max-width:98%; width:auto;'>",
+        "E.动脉血压"
+      ],
+      "analysis": "休克是一种急性组织细胞灌注量和功能不足而引起的临床综合征，其本质为氧供和氧耗的失衡。D项，氧供应（DO）和氧耗（VO）更能反映休克的本质。",
+      "answer": "D"
+    },
+    {
+      "index": 4,
+      "title": "下列哪项监测可以反映肺的换气功能？（　　）",
+      "options": [
+        "A.超声流量计",
+        "B.旁流式通气监测",
+        "C.差压式呼吸流速描记仪",
+        "D.Wright通气量计",
+        "E.以上都不能"
+      ],
+      "analysis": "E项，可以反映肺的换气功能的指标是肺泡动脉氧分压差、肺内分流量和动脉氧分压与氧合指数。",
+      "answer": "E"
+    },
+    {
+      "index": 5,
+      "title": "目前常用的记录脑电活动的方法为（　　）。",
+      "options": [
+        "A.运动神经电刺激",
+        "B.自发节律脑电图与脑诱发电位",
+        "C.放射性核素清除法",
+        "D.脑血流图",
+        "E.经颅多普勒超声法"
+      ],
+      "analysis": "B项，记录脑电活动常用的方法为自发节律脑电图与脑诱发电位。DE两项，经颅多普勒超声法和脑血流图为测量脑血流的方法。",
+      "answer": "B"
+    }
+  ]
+}
