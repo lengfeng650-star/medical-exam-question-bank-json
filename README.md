@@ -16,6 +16,13 @@ configs:
 
 # 医学考试题库 JSON 数据集
 
+## 直接下载
+
+- [下载完整题库 ZIP](https://github.com/lengfeng650-star/medical-exam-question-bank-json/archive/refs/heads/main.zip)
+- [metadata/dataset_summary.json](https://github.com/lengfeng650-star/medical-exam-question-bank-json/raw/refs/heads/main/metadata/dataset_summary.json)
+- [metadata/exam_files_manifest.jsonl](https://github.com/lengfeng650-star/medical-exam-question-bank-json/raw/refs/heads/main/metadata/exam_files_manifest.jsonl)
+- [metadata/subjects_summary.jsonl](https://github.com/lengfeng650-star/medical-exam-question-bank-json/raw/refs/heads/main/metadata/subjects_summary.jsonl)
+
 本数据集整理自医学考试题库资料，面向医学教育、考试题库检索、医疗问答训练、题目解析生成、知识点覆盖分析等场景开放。数据以 JSON 文件为主，每个文件通常包含试卷或章节标题、题目列表、选项、答案和解析。
 
 如需更完整的医学考试、药品说明书、中医古籍、电子病历等医疗数据合作，可发送邮件至 zhouhaoran@shujuyoupu.com。
